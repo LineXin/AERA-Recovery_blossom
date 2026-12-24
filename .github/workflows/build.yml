@@ -67,7 +67,7 @@ jobs:
       - name: Sync AERA source
         run: |
           repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 --depth=1
-          repo sync -c --force-sync --no-clone-bundle --no-tags -j"$(nproc)"
+          repo sync -c --force-sync --no-clone-bundle --no-tags -j4
 
       - name: Trim source tree
         run: |
@@ -84,11 +84,14 @@ jobs:
           source build/envsetup.sh
           export ALLOW_MISSING_DEPENDENCIES=true
           export USE_CCACHE=0
+          export MALLOC_ARENA_MAX=2
+          export MAKEFLAGS="-j1"
+          export NINJAFLAGS="-j1"
           df -h
           free -h
           lunch twrp_blossom-bp2a-eng
           # Keep parallelism conservative on hosted runners to avoid Soong/linker OOM kills.
-          BUILD_JOBS=2
+          BUILD_JOBS=1
           echo "Building with ${BUILD_JOBS} parallel jobs"
           mka adbd recoveryimage -j"${BUILD_JOBS}" 2>&1 | tee build.log
           ls -lh out/target/product/blossom/recovery.img
@@ -99,6 +102,7 @@ jobs:
           df -h || true
           free -h || true
           swapon --show || true
+          sudo dmesg 2>/dev/null | grep -iE 'oom|killed process|out of memory' | tail -n 30 || true
           if [ -f build.log ]; then tail -n 100 build.log; fi
 
       - name: Prepare artifact
