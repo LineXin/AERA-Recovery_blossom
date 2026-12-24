@@ -29,12 +29,19 @@ jobs:
 
       - name: Set up zram
         run: |
+          set +e
           sudo apt-get update
-          sudo apt-get install -y linux-modules-extra-$(uname -r) zram-tools || true
-          sudo modprobe zram || true
-          sudo sed -i 's/^#PERCENT=50/PERCENT=90/' /etc/default/zramswap
-          sudo sed -i 's/^#PRIORITY=100/PRIORITY=1000/' /etc/default/zramswap
-          sudo systemctl restart zramswap || true
+          sudo apt-get install -y zram-tools
+          sudo modprobe zram
+          ZRAM_SIZE=$(( $(free -b | awk '/^Mem:/{print $2}') * 9 / 10 ))
+          sudo swapoff /dev/zram0 2>/dev/null
+          sudo zramctl --find --size "$ZRAM_SIZE" || true
+          if [ -b /dev/zram0 ]; then
+            sudo mkswap /dev/zram0
+            sudo swapon -p 1000 /dev/zram0
+          fi
+          sudo sysctl -w vm.swappiness=100 || true
+          swapon --show || true
           zramctl || true
 
       - name: Set up build tools
