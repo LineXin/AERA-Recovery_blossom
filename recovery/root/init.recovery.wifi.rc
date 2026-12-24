@@ -1,0 +1,36 @@
+# MediaTek MT6631 (CONSYS_6765) Wi-Fi bring-up for AERA recovery.
+
+# Start the driver bring-up helper once at boot. The helper is idempotent and
+# exits early if wlan0 already exists.
+on boot
+    start aera-blossom-wlan
+
+# AERA's Wi-Fi page sets this property when the user enables Wi-Fi.
+# If the driver is already up, restart wpa_supplicant right away. If the
+# driver is still starting, the property:wifi.driver.ready=true trigger below
+# starts it as soon as the driver is ready.
+on property:sys.aera.wlan.up=1 && property:wifi.driver.ready=true
+    setprop sys.aera.wlan.up 0
+    mkdir /tmp/recovery 0777 root root
+    mkdir /tmp/recovery/sockets 0777 root root
+    start wpa_supplicant
+
+on property:wifi.driver.ready=true
+    write /dev/kmsg "[wlan] driver ready; starting wpa_supplicant"
+    mkdir /tmp/recovery 0777 root root
+    mkdir /tmp/recovery/sockets 0777 root root
+    start wpa_supplicant
+
+service wpa_supplicant /system/bin/wpa_supplicant -Dnl80211 -iwlan0 -dd -O/tmp/recovery/sockets -c/vendor/etc/wifi/wpa_supplicant.conf
+    disabled
+    seclabel u:r:recovery:s0
+
+# Idempotent one-shot WLAN bring-up helper.
+service aera-blossom-wlan /system/bin/sh /system/bin/aera_blossom_wlan.sh
+    class core
+    disabled
+    oneshot
+    user root
+    group root
+    seclabel u:r:recovery:s0
+    stdio_to_kmsg
