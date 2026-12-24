@@ -1,74 +1,79 @@
-# AERA Recovery для Xiaomi blossom (Redmi 9A / 9C / 9AT / 10A / 9i)
+# AERA Recovery for Xiaomi blossom (Redmi 9A / 9C / 9AT / 10A / 9i)
 
-Дерево устройства `device/xiaomi/blossom` для [AERA Recovery](https://github.com/AERA-Recovery/android_manifest) (ветка `aera-16.0`).
+Device tree `device/xiaomi/blossom` for [AERA Recovery](https://github.com/AERA-Recovery/android_manifest) (branch `aera-16.0`).
 
-Поддерживаемые модели: `blossom`, `dandelion`, `angelica`, `angelican`, `cattail`, `angelicain` (SoC MediaTek MT6765 + Wi-Fi/BT MT6631).
+Supported models: `blossom`, `dandelion`, `angelica`, `angelican`, `cattail`, `angelicain` (MediaTek MT6765 SoC + MT6631 Wi-Fi/BT).
 
-За основу взято дерево TeamWin `android_device_xiaomi_blossom` (TWRP), переведённое на соглашения AERA (`AERA_*`, `lunch twrp_blossom-eng`, `aera_blossom.mk`, `vendorsetup.sh`).
+The tree is based on the TeamWin `android_device_xiaomi_blossom` tree (TWRP), converted to AERA conventions (`AERA_*`, `lunch twrp_blossom-eng`, `aera_blossom.mk`, `vendorsetup.sh`).
 
-## Что исправлено с WLAN
+## WLAN fix
 
-В дереве TeamWin Wi-Fi в рекавери не работал: recovery использовал ядро `4.19.248-niigo`, а готовых WLAN-модулей под него нет. Драйвер MTK загружается модулями (`CONFIG_MODVERSIONS=y`), поэтому ядро, модули и прошивка должны быть от одной сборки.
+Wi-Fi did not work in recovery with the TeamWin tree: recovery used kernel `4.19.248-niigo`, and no ready WLAN modules exist for it. The MTK driver loads as modules (`CONFIG_MODVERSIONS=y`), so the kernel, modules and firmware must come from one build.
 
-Сейчас в дереве согласованный набор:
+The tree now ships a matching set:
 
-| Компонент | Файл |
+| Component | File |
 | --- | --- |
-| Ядро (стоковое Xiaomi, `4.19.127-perf-g7288046673d5`) | `prebuilt/Image.gz` |
+| Kernel (stock Xiaomi, `4.19.127-perf-g7288046673d5`) | `prebuilt/Image.gz` |
 | DTB / DTBO | `prebuilt/dtb/mt6765.dtb`, `prebuilt/dtbo.img` |
-| Модули WLAN (vermagic `4.19.127-perf-g7288046673d5 ... modversions aarch64`) | `recovery/root/vendor/lib/modules/{wmt_drv.ko,wmt_chrdev_wifi.ko,wlan_drv_gen4m.ko}` |
-| Прошивка CONSYS/MT6631 | `recovery/root/vendor/firmware/{WMT_SOC.cfg,BT_FW.cfg,soc1_0_patch_mcu_1_1_hdr.bin,soc1_0_ram_mcu_1_1_hdr.bin,soc1_0_ram_wifi_1_1_hdr.bin,WIFI_RAM_CODE_soc1_0_1_1.bin}` |
-| Конфиги supplicant | `recovery/root/vendor/etc/wifi/` |
-| Скрипт и init | `recovery/root/system/bin/aera_blossom_wlan.sh`, `init.recovery.wifi.rc`, `init.recovery.mt6765.rc` |
+| WLAN modules (vermagic `4.19.127-perf-g7288046673d5 ... modversions aarch64`) | `recovery/root/vendor/lib/modules/{wmt_drv.ko,wmt_chrdev_wifi.ko,wlan_drv_gen4m.ko}` |
+| CONSYS/MT6631 firmware | `recovery/root/vendor/firmware/{WMT_SOC.cfg,BT_FW.cfg,soc1_0_patch_mcu_1_1_hdr.bin,soc1_0_ram_mcu_1_1_hdr.bin,soc1_0_ram_wifi_1_1_hdr.bin,WIFI_RAM_CODE_soc1_0_1_1.bin}` |
+| Supplicant configs | `recovery/root/vendor/etc/wifi/` |
+| Script and init | `recovery/root/system/bin/aera_blossom_wlan.sh`, `init.recovery.wifi.rc`, `init.recovery.mt6765.rc` |
 
-Порядок запуска (`init.recovery.wifi.rc` → `aera-blossom-wlan` на `on boot`):
+Start sequence (`init.recovery.wifi.rc` -> `aera-blossom-wlan` on `on boot`):
 
-1. `insmod wmt_drv.ko` → `wmt_chrdev_wifi.ko` → `wlan_drv_gen4m.ko`.
-2. Раньше на `/sys/module/firmware_class/parameters/path` выставляется `/vendor/firmware`, каталог также прописан в `firmware_directories` в `ueventd.rc`.
-3. В `/dev/wmtWifi` пишется `STA` — WMT включает CONSYS, драйвер загружает прошивку и создаёт `wlan0`.
-4. Скрипт ждёт `/sys/class/net/wlan0` (до 20 с) и назначает стабильный локально администрируемый MAC из `ro.serialno` (в рекавери драйвер не читает NVRAM, иначе MAC случайный).
-5. Ставится `wifi.driver.ready=true`, init создаёт `/tmp/recovery/sockets` и запускает `wpa_supplicant` с `/vendor/etc/wifi/wpa_supplicant.conf` (`ctrl_interface=/tmp/recovery/sockets`).
-6. AERA при включении Wi-Fi ставит `sys.aera.wlan.up=1` и ждёт `init.svc.wpa_supplicant=running`; триггер в `init.recovery.wifi.rc` сбрасывает свойство и (пере)запускает supplicant.
+1. `insmod wmt_drv.ko` -> `wmt_chrdev_wifi.ko` -> `wlan_drv_gen4m.ko`.
+2. First, set `/sys/module/firmware_class/parameters/path` to `/vendor/firmware`; the same directory is listed in `firmware_directories` in `ueventd.rc`.
+3. Write `STA` to `/dev/wmtWifi`. WMT turns on CONSYS, the driver loads the firmware and creates `wlan0`.
+4. The script waits for `/sys/class/net/wlan0` (up to 20 s) and sets a stable locally administered MAC from `ro.serialno` (in recovery the driver does not read NVRAM, so the MAC would be random otherwise).
+5. The script sets `wifi.driver.ready=true`; init creates `/tmp/recovery/sockets` and starts `wpa_supplicant` with `/vendor/etc/wifi/wpa_supplicant.conf` (`ctrl_interface=/tmp/recovery/sockets`).
+6. When Wi-Fi is enabled, AERA sets `sys.aera.wlan.up=1` and waits for `init.svc.wpa_supplicant=running`. A trigger in `init.recovery.wifi.rc` clears the property and (re)starts supplicant.
 
-AERA-опции WLAN включаются через `AERA_ENABLE_WLAN := 1` в `aera_blossom.mk`. `AERA_LOAD_VENDOR_MODULES` не используется — модули грузит только наш скрипт, чтобы не подхватить несовместимые модули из `/vendor`.
+The AERA WLAN options are enabled by `AERA_ENABLE_WLAN := 1` in `aera_blossom.mk`. `AERA_LOAD_VENDOR_MODULES` is not used: only our script loads modules, so it does not pick up incompatible modules from `/vendor`.
 
-## Важно про ядро
+## Kernel note
 
-`prebuilt/Image.gz` и модули в `recovery/root/vendor/lib/modules` — единый комплект. Нельзя заменить ядро (например, на niigo `4.19.248`), не заменив модули на собранные под него. Провертка vermagic:
+`prebuilt/Image.gz` and the modules in `recovery/root/vendor/lib/modules` are one set. Do not replace the kernel (for example with niigo `4.19.248`) without also replacing the modules with modules built for it. Check vermagic:
 
 ```bash
 modinfo -F vermagic recovery/root/vendor/lib/modules/wlan_drv_gen4m.ko
 # 4.19.127-perf-g7288046673d5 SMP preempt mod_unload modversions aarch64
 ```
 
-## Сборка
+## Build locally
 
-Требования: Linux x86_64, `repo`, `git`, ~300+ ГБ на диске, 16+ ГБ RAM (рекомендуется 32 ГБ), JDK для AOSP 16.
+Requirements: Linux x86_64, `repo`, `git`, ~300+ GB of disk, 16+ GB RAM (32 GB recommended), JDK for AOSP 16.
 
-Из корня этого репозитория (рядом с каталогом `blossom-aera`):
-
-```bash
-chmod +x build_blossom.sh
-./build_blossom.sh
-```
-
-Скрипт делает:
+Use the helper script `build_blossom.sh` if you have it, or run the commands directly:
 
 ```bash
+mkdir -p aera && cd aera
 repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0
 repo sync -c --force-sync --no-clone-bundle --no-tags -j$(nproc)
-cp -a blossom-aera aera/device/xiaomi/blossom
-cd aera
+git clone https://github.com/LineXin/AERA-Recovery_blossom.git -b main device/xiaomi/blossom
 source build/envsetup.sh
 lunch twrp_blossom-eng
 mka adbd recoveryimage -j$(nproc)
 ```
 
-Результат: `aera/out/target/product/blossom/recovery.img`.
+Output: `out/target/product/blossom/recovery.img`.
 
-Ручная сборка без скрипта — те же команды; дерево устройства должно лежать в `device/xiaomi/blossom`.
+Keep the device tree in `device/xiaomi/blossom`.
 
-## Прошивка и проверка
+## Build with GitHub Actions
+
+Workflow file: `.github/workflows/build.yml`.
+
+- Runs on `workflow_dispatch` and on every push to `main`.
+- Uses `ubuntu-latest`, frees disk space, sets up ccache and zram.
+- Syncs the AERA `aera-16.0` manifest, checks out this repo into `device/xiaomi/blossom`, runs `lunch twrp_blossom-eng` and `mka adbd recoveryimage`.
+- Uploads `recovery.img` as a workflow artifact named `aera-recovery-blossom`.
+- On a tag push, also attaches `recovery.img` to a GitHub Release.
+
+Note: the full Android 16 source tree is large. GitHub-hosted runners have limited disk and RAM. If sync runs out of space or the build runs out of memory, use a larger or self-hosted runner.
+
+## Flash and check
 
 ```bash
 adb reboot bootloader
@@ -76,13 +81,13 @@ fastboot flash recovery out/target/product/blossom/recovery.img
 fastboot reboot recovery
 ```
 
-Что проверить на устройстве:
+Check on the device:
 
-- рекавери загружается, работает тач, экран, ADB/MTP;
-- Wi-Fi: в меню AERA включить Wi-Fi, найти сети, подключиться (пароль/скан), проверить `ip addr show wlan0`;
-- если Wi-Fi не поднялся, снять логи (см. ниже).
+- recovery boots; touch, display and ADB/MTP work;
+- Wi-Fi: enable Wi-Fi in the AERA menu, scan for networks, connect (password/scan), check `ip addr show wlan0`;
+- if Wi-Fi does not come up, collect logs (see below).
 
-## Отладка WLAN
+## WLAN debug
 
 ```bash
 adb shell cat /tmp/aera_blossom_wlan.log
@@ -92,23 +97,24 @@ adb shell lsmod
 adb shell ls /sys/class/net
 adb shell cat /sys/class/net/wlan0/address
 adb shell dmesg | grep -iE 'wlan|wmt|mtk|hotknot|gen4m'
-adb shell netstat -ln 2>/dev/null | grep recovery   # или ls -l /tmp/recovery/sockets
+adb shell netstat -ln 2>/dev/null | grep recovery   # or ls -l /tmp/recovery/sockets
 adb shell /system/bin/wpa_cli -p /tmp/recovery/sockets -i wlan0 status
 ```
 
-Возможные причины:
+Possible causes:
 
-- `insmod ... failed` — ядро не совпадает с модулями (vermagic) или модуль не скопирован в ramdisk;
-- `wlan0 did not appear` — не загрузилась прошивка (проверить наличие файлов в `/vendor/firmware` и dmesg `request_firmware`), либо WMT не включил CONSYS;
-- supplicant не видит wlan0 — проверить `/tmp/recovery/sockets` и права (`0777 root root`).
+- `insmod ... failed`: the kernel and modules do not match (vermagic), or a module is missing from the ramdisk;
+- `wlan0 did not appear`: firmware did not load (check files in `/vendor/firmware` and `request_firmware` in dmesg), or WMT did not turn on CONSYS;
+- supplicant does not see wlan0: check `/tmp/recovery/sockets` and its permissions (`0777 root root`).
 
-## Файлы
+## Files
 
 ```
-BoardConfig.mk        AERA/board-конфиг, prebuilt-ядро, AVB, dynamic partitions
-aera_blossom.mk       AERA-опции устройства (WLAN, partition tools, UI)
-device.mk             пакеты/свойства рекавери (gatekeeper/keymaster beanpod, USB, TEE)
-twrp_blossom.mk       продукт twrp_blossom, модель/бренд
-AndroidProducts.mk    lunch-цели twrp_blossom-user/userdebug/eng
-vendorsetup.sh        окружение AERA (утилиты, каталог настроек /persist)
+BoardConfig.mk        AERA/board config, prebuilt kernel, AVB, dynamic partitions
+aera_blossom.mk       AERA device options (WLAN, partition tools, UI)
+device.mk             recovery packages/properties (gatekeeper/keymaster beanpod, USB, TEE)
+twrp_blossom.mk       twrp_blossom product, model/brand
+AndroidProducts.mk    lunch targets twrp_blossom-user/userdebug/eng
+vendorsetup.sh        AERA environment (tools, settings directory /persist)
+.github/workflows/build.yml   GitHub Actions build workflow
 ```
