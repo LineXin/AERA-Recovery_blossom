@@ -22,7 +22,7 @@ jobs:
       - name: Maximize build space
         uses: easimon/maximize-build-space@master
         with:
-          root-reserve-mb: 8192
+          root-reserve-mb: 16384
           temp-reserve-mb: 100
           swap-size-mb: 4096
           remove-dotnet: true
@@ -30,23 +30,6 @@ jobs:
           remove-haskell: true
           remove-codeql: true
           remove-docker-images: false
-
-      - name: Set up zram
-        run: |
-          set +e
-          sudo apt-get update
-          sudo apt-get install -y zram-tools
-          sudo modprobe zram
-          ZRAM_SIZE=$(( $(free -b | awk '/^Mem:/{print $2}') * 9 / 10 ))
-          sudo swapoff /dev/zram0 2>/dev/null
-          sudo zramctl --find --size "$ZRAM_SIZE" || true
-          if [ -b /dev/zram0 ]; then
-            sudo mkswap /dev/zram0
-            sudo swapon -p 1000 /dev/zram0
-          fi
-          sudo sysctl -w vm.swappiness=100 || true
-          swapon --show || true
-          zramctl || true
 
       - name: Set up build tools
         run: |
@@ -59,6 +42,21 @@ jobs:
           git config --global user.name "${{ github.actor }}"
           git config --global user.email "${{ github.actor }}@users.noreply.github.com"
           git lfs install
+
+      - name: Set up zram
+        run: |
+          set +e
+          sudo modprobe zram
+          ZRAM_SIZE=$(( $(free -b | awk '/^Mem:/{print $2}') * 9 / 10 ))
+          sudo swapoff /dev/zram0 2>/dev/null
+          sudo zramctl --find --size "$ZRAM_SIZE" || true
+          if [ -b /dev/zram0 ]; then
+            sudo mkswap /dev/zram0
+            sudo swapon -p 1000 /dev/zram0
+          fi
+          sudo sysctl -w vm.swappiness=100 || true
+          swapon --show || true
+          zramctl || true
 
       - name: Check out device tree
         uses: actions/checkout@v4
