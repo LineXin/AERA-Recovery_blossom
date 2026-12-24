@@ -66,8 +66,9 @@ Keep the device tree in `device/xiaomi/blossom`.
 Workflow file: `.github/workflows/build.yml`.
 
 - Runs on `workflow_dispatch` and on every push to `main`.
-- Uses `ubuntu-latest`, frees disk space, sets up ccache and zram.
-- Syncs the AERA `aera-16.0` manifest, checks out this repo into `device/xiaomi/blossom`, runs `lunch twrp_blossom-bp2a-eng` and `mka adbd recoveryimage`.
+- Uses `ubuntu-latest`, frees disk space (slimhub, maximize-build-space with removals and a larger root reserve), sets up zram.
+- Syncs the AERA `aera-16.0` manifest, checks out this repo into `device/xiaomi/blossom`, removes `.git` metadata and `.repo` to free disk, runs `lunch twrp_blossom-bp2a-eng` and `mka adbd recoveryimage`.
+- No ccache: on a fresh runner it only uses disk and does not fit into the root reserve.
 - Uploads `recovery.img` as a workflow artifact named `aera-recovery-blossom`.
 - On a tag push, also attaches `recovery.img` to a GitHub Release.
 
