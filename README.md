@@ -4,7 +4,7 @@ Device tree `device/xiaomi/blossom` for [AERA Recovery](https://github.com/AERA-
 
 Supported models: `blossom`, `dandelion`, `angelica`, `angelican`, `cattail`, `angelicain` (MediaTek MT6765 SoC + MT6631 Wi-Fi/BT).
 
-The tree is based on the TeamWin `android_device_xiaomi_blossom` tree (TWRP), converted to AERA conventions (`AERA_*`, `lunch twrp_blossom-eng`, `aera_blossom.mk`, `vendorsetup.sh`).
+The tree is based on the TeamWin `android_device_xiaomi_blossom` tree (TWRP), converted to AERA conventions (`AERA_*`, `lunch twrp_blossom-bp2a-eng`, `aera_blossom.mk`, `vendorsetup.sh`).
 
 ## WLAN fix
 
@@ -53,7 +53,7 @@ repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0
 repo sync -c --force-sync --no-clone-bundle --no-tags -j$(nproc)
 git clone https://github.com/LineXin/AERA-Recovery_blossom.git -b main device/xiaomi/blossom
 source build/envsetup.sh
-lunch twrp_blossom-eng
+lunch twrp_blossom-bp2a-eng
 mka adbd recoveryimage -j$(nproc)
 ```
 
@@ -67,7 +67,7 @@ Workflow file: `.github/workflows/build.yml`.
 
 - Runs on `workflow_dispatch` and on every push to `main`.
 - Uses `ubuntu-latest`, frees disk space, sets up ccache and zram.
-- Syncs the AERA `aera-16.0` manifest, checks out this repo into `device/xiaomi/blossom`, runs `lunch twrp_blossom-eng` and `mka adbd recoveryimage`.
+- Syncs the AERA `aera-16.0` manifest, checks out this repo into `device/xiaomi/blossom`, runs `lunch twrp_blossom-bp2a-eng` and `mka adbd recoveryimage`.
 - Uploads `recovery.img` as a workflow artifact named `aera-recovery-blossom`.
 - On a tag push, also attaches `recovery.img` to a GitHub Release.
 
@@ -114,7 +114,7 @@ BoardConfig.mk        AERA/board config, prebuilt kernel, AVB, dynamic partition
 aera_blossom.mk       AERA device options (WLAN, partition tools, UI)
 device.mk             recovery packages/properties (gatekeeper/keymaster beanpod, USB, TEE)
 twrp_blossom.mk       twrp_blossom product, model/brand
-AndroidProducts.mk    lunch targets twrp_blossom-user/userdebug/eng
+AndroidProducts.mk    lunch targets twrp_blossom-bp2a-user/userdebug/eng
 vendorsetup.sh        AERA environment (tools, settings directory /persist)
 .github/workflows/build.yml   GitHub Actions build workflow
 ```
