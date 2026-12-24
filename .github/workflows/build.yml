@@ -89,7 +89,10 @@ jobs:
           df -h
           free -h
           lunch twrp_blossom-bp2a-eng
-          mka adbd recoveryimage -j"$(nproc)" 2>&1 | tee build.log
+          # Keep parallelism conservative on hosted runners to avoid Soong/linker OOM kills.
+          BUILD_JOBS=2
+          echo "Building with ${BUILD_JOBS} parallel jobs"
+          mka adbd recoveryimage -j"${BUILD_JOBS}" 2>&1 | tee build.log
           ls -lh out/target/product/blossom/recovery.img
 
       - name: Show build diagnostics
