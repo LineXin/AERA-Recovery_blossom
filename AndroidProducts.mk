@@ -9,6 +9,6 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/twrp_blossom.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_blossom-user \
-    twrp_blossom-userdebug \
-    twrp_blossom-eng
+    twrp_blossom-bp2a-user \
+    twrp_blossom-bp2a-userdebug \
+    twrp_blossom-bp2a-eng

@@ -75,7 +75,7 @@ jobs:
           export CCACHE_DIR="$PWD/.ccache"
           export CCACHE_EXEC="$(command -v ccache)"
           export CCACHE_MAXSIZE=5G
-          lunch twrp_blossom-eng
+          lunch twrp_blossom-bp2a-eng
           mka adbd recoveryimage -j"$(nproc)"
           ls -lh out/target/product/blossom/recovery.img
 
