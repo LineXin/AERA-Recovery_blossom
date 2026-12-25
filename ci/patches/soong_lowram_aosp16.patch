@@ -1,0 +1,417 @@
+diff --git a/android/compliance_metadata.go b/android/compliance_metadata.go
+index 16a3853..447e38d 100644
+--- a/android/compliance_metadata.go
++++ b/android/compliance_metadata.go
+@@ -171,6 +171,9 @@ func (c *ComplianceMetadataInfo) GobDecode(data []byte) error {
+ }
+ 
+ func (c *ComplianceMetadataInfo) SetStringValue(propertyName string, value string) {
++	if c.properties == nil {
++		return
++	}
+ 	if !slices.Contains(COMPLIANCE_METADATA_PROPS, propertyName) {
+ 		panic(fmt.Errorf("Unknown metadata property: %s.", propertyName))
+ 	}
+@@ -178,10 +181,16 @@ func (c *ComplianceMetadataInfo) SetStringValue(propertyName string, value strin
+ }
+ 
+ func (c *ComplianceMetadataInfo) SetListValue(propertyName string, value []string) {
++	if c.properties == nil {
++		return
++	}
+ 	c.SetStringValue(propertyName, strings.TrimSpace(strings.Join(value, " ")))
+ }
+ 
+ func (c *ComplianceMetadataInfo) SetFilesContained(files []string) {
++	if c.properties == nil {
++		return
++	}
+ 	c.filesContained = files
+ }
+ 
+@@ -190,6 +199,9 @@ func (c *ComplianceMetadataInfo) GetFilesContained() []string {
+ }
+ 
+ func (c *ComplianceMetadataInfo) SetPrebuiltFilesCopied(files []string) {
++	if c.properties == nil {
++		return
++	}
+ 	c.prebuiltFilesCopied = files
+ }
+ 
+@@ -198,6 +210,9 @@ func (c *ComplianceMetadataInfo) GetPrebuiltFilesCopied() []string {
+ }
+ 
+ func (c *ComplianceMetadataInfo) getStringValue(propertyName string) string {
++	if c.properties == nil {
++		return ""
++	}
+ 	if !slices.Contains(COMPLIANCE_METADATA_PROPS, propertyName) {
+ 		panic(fmt.Errorf("Unknown metadata property: %s.", propertyName))
+ 	}
+@@ -216,6 +231,9 @@ var (
+ // for different module types without accessing their private fields but through android.Module interface
+ // and public/private fields of package android. The final metadata is stored to a module's ComplianceMetadataProvider.
+ func buildComplianceMetadataProvider(ctx *moduleContext, m *ModuleBase) {
++	if ctx.Config().IsEnvTrue("SOONG_DISABLE_LICENSE_METADATA") {
++		return
++	}
+ 	complianceMetadataInfo := ctx.ComplianceMetadataInfo()
+ 	complianceMetadataInfo.SetStringValue(ComplianceMetadataProp.NAME, m.Name())
+ 	complianceMetadataInfo.SetStringValue(ComplianceMetadataProp.PACKAGE, ctx.ModuleDir())
+@@ -294,6 +312,16 @@ func (c *complianceMetadataSingleton) GenerateBuildActions(ctx SingletonContext)
+ 	if !ctx.Config().HasDeviceProduct() {
+ 		return
+ 	}
++	if ctx.Config().IsEnvTrue("SOONG_DISABLE_LICENSE_METADATA") {
++		deviceProduct := ctx.Config().DeviceProduct()
++		complianceMetadataDb := PathForOutput(ctx, "compliance-metadata", deviceProduct, "compliance-metadata.db")
++		WriteFileRuleVerbatim(ctx, complianceMetadataDb, "")
++		ctx.Build(pctx, BuildParams{
++			Rule:   blueprint.Phony,
++			Output: PathForPhony(ctx, "compliance-metadata.db"),
++		})
++		return
++	}
+ 	var buffer bytes.Buffer
+ 	csvWriter := csv.NewWriter(&buffer)
+ 
+diff --git a/android/license_metadata.go b/android/license_metadata.go
+index 0b880dd..9d32b07 100644
+--- a/android/license_metadata.go
++++ b/android/license_metadata.go
+@@ -45,6 +45,18 @@ func buildLicenseMetadata(ctx *moduleContext, licenseMetadataFile WritablePath)
+ 		return
+ 	}
+ 
++	if ctx.Config().IsEnvTrue("SOONG_DISABLE_LICENSE_METADATA") {
++		// Skip the expensive dependency graph traversal. Keep an (empty) file and
++		// provider so that notice, dist and dexpreopt rules still have a valid
++		// input path.
++		WriteFileRuleVerbatim(ctx, licenseMetadataFile, "")
++		SetProvider(ctx, LicenseMetadataProvider, &LicenseMetadataInfo{
++			LicenseMetadataPath:   licenseMetadataFile,
++			LicenseMetadataDepSet: depset.New(depset.TOPOLOGICAL, Paths{licenseMetadataFile}, nil),
++		})
++		return
++	}
++
+ 	var outputFiles Paths
+ 	if outputFiles, err := outputFilesForModule(ctx, ctx.Module(), ""); err == nil {
+ 		outputFiles = PathsIfNonNil(outputFiles...)
+diff --git a/android/makevars.go b/android/makevars.go
+index 7017e7d..b5a5585 100644
+--- a/android/makevars.go
++++ b/android/makevars.go
+@@ -332,23 +332,34 @@ func (s *makeVarsSingleton) GenerateBuildActions(ctx SingletonContext) {
+ 	if err := pathtools.WriteFileIfChanged(outFile, outBytes, 0666); err != nil {
+ 		ctx.Errorf(err.Error())
+ 	}
++	outBytes = nil
++	vars = nil
+ 
+ 	lateOutBytes := s.writeLate(phonies, dists)
+ 
+ 	if err := pathtools.WriteFileIfChanged(lateOutFile, lateOutBytes, 0666); err != nil {
+ 		ctx.Errorf(err.Error())
+ 	}
++	phonies = nil
++	dists = nil
+ 
+ 	installsBytes := s.writeInstalls(katiInstalls, katiSymlinks, katiVintfManifestInstalls)
+ 	if err := pathtools.WriteFileIfChanged(installsFile, installsBytes, 0666); err != nil {
+ 		ctx.Errorf(err.Error())
+ 	}
++	katiInstalls = nil
++	katiInitRcInstalls = nil
++	katiVintfManifestInstalls = nil
++	katiSymlinks = nil
+ 
+ 	// Only save state for tests when testing.
+ 	if ctx.Config().RunningInsideUnitTest() {
+ 		s.varsForTesting = vars
+ 		s.installsForTesting = installsBytes
+ 		s.lateForTesting = lateOutBytes
++	} else {
++		lateOutBytes = nil
++		installsBytes = nil
+ 	}
+ }
+ 
+@@ -444,8 +455,18 @@ func (s *makeVarsSingleton) writeLate(phonies []phony, dists []dist) []byte {
+ `)
+ 
+ 	for _, phony := range phonies {
+-		fmt.Fprintf(buf, ".PHONY: %s\n", phony.name)
+-		fmt.Fprintf(buf, "%s: %s\n", phony.name, strings.Join(phony.deps, "\\\n  "))
++		buf.WriteString(".PHONY: ")
++		buf.WriteString(phony.name)
++		buf.WriteByte('\n')
++		buf.WriteString(phony.name)
++		buf.WriteString(": ")
++		for i, dep := range phony.deps {
++			if i > 0 {
++				buf.WriteString("\\\n  ")
++			}
++			buf.WriteString(dep)
++		}
++		buf.WriteByte('\n')
+ 	}
+ 
+ 	fmt.Fprintln(buf)
+diff --git a/android/module_context.go b/android/module_context.go
+index 0a23a74..5ee9d12 100644
+--- a/android/module_context.go
++++ b/android/module_context.go
+@@ -957,9 +957,15 @@ func (m *moduleContext) SetLicenseInstallMap(installMap []string) {
+ 	m.licenseInstallMap = append(m.licenseInstallMap, installMap...)
+ }
+ 
++var disabledComplianceMetadataInfo = &ComplianceMetadataInfo{}
++
+ func (m *moduleContext) ComplianceMetadataInfo() *ComplianceMetadataInfo {
+ 	if m.complianceMetadataInfo == nil {
+-		m.complianceMetadataInfo = NewComplianceMetadataInfo()
++		if m.Config().IsEnvTrue("SOONG_DISABLE_LICENSE_METADATA") {
++			m.complianceMetadataInfo = disabledComplianceMetadataInfo
++		} else {
++			m.complianceMetadataInfo = NewComplianceMetadataInfo()
++		}
+ 	}
+ 	return m.complianceMetadataInfo
+ }
+diff --git a/android/notices.go b/android/notices.go
+index dc2290c..863e6b0 100644
+--- a/android/notices.go
++++ b/android/notices.go
+@@ -15,9 +15,12 @@
+ package android
+ 
+ import (
++	"bytes"
++	"compress/gzip"
+ 	"fmt"
+ 	"path/filepath"
+ 	"strings"
++	"sync"
+ 
+ 	"github.com/google/blueprint"
+ )
+@@ -64,6 +67,10 @@ func modulesLicenseMetadata(ctx OtherModuleProviderContext, modules ...ModulePro
+ func buildNoticeOutputFromLicenseMetadata(
+ 	ctx BuilderAndOtherModuleProviderContext, tool, ruleName string, outputFile WritablePath,
+ 	libraryName string, stripPrefix []string, modules ...ModuleProxy) {
++	if ctx.Config().IsEnvTrue("SOONG_DISABLE_LICENSE_METADATA") {
++		WriteFileRuleVerbatim(ctx, outputFile, DefaultNoticeContent(outputFile.String()))
++		return
++	}
+ 	depsFile := outputFile.ReplaceExtension(ctx, strings.TrimPrefix(outputFile.Ext()+".d", "."))
+ 	rule := NewRuleBuilder(pctx, ctx)
+ 	if len(modules) == 0 {
+@@ -123,3 +130,70 @@ func BuildNoticeXmlOutputFromLicenseMetadata(
+ 	buildNoticeOutputFromLicenseMetadata(ctx, "xmlnotice", "xml_notice_"+ruleName,
+ 		outputFile, libraryName, stripPrefix, modules...)
+ }
++
++const defaultApacheLicenseText = `
++   Copyright (C) The Android Open Source Project
++
++   Licensed under the Apache License, Version 2.0 (the "License");
++   you may not use this file except in compliance with the License.
++   You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++   Unless required by applicable law or agreed to in writing, software
++   distributed under the License is distributed on an "AS IS" BASIS,
++   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++   See the License for the specific language governing permissions and
++   limitations under the License.
++`
++
++var (
++	defaultNoticeGzXmlOnce sync.Once
++	defaultNoticeGzXmlStr  string
++
++	defaultNoticeGzHtmlOnce sync.Once
++	defaultNoticeGzHtmlStr  string
++)
++
++// DefaultNoticeContent returns standard notice file content (e.g. Apache 2.0)
++// matching the expected format based on the file extension (.xml.gz, .html.gz, .html, .txt).
++func DefaultNoticeContent(filename string) string {
++	if strings.HasSuffix(filename, ".xml.gz") {
++		defaultNoticeGzXmlOnce.Do(func() {
++			xmlContent := "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<licenses>\n" +
++				"<file-name contentId=\"0\" lib=\"Android Open Source Project\">/system</file-name>\n" +
++				"<file-content contentId=\"0\"><![CDATA[" + defaultApacheLicenseText + "]]></file-content>\n" +
++				"</licenses>\n"
++			var buf bytes.Buffer
++			zw := gzip.NewWriter(&buf)
++			_, _ = zw.Write([]byte(xmlContent))
++			_ = zw.Close()
++			defaultNoticeGzXmlStr = buf.String()
++		})
++		return defaultNoticeGzXmlStr
++	}
++
++	htmlContent := "<!DOCTYPE html>\n<html>\n<head>\n" +
++		"<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n" +
++		"<title>Notices</title>\n</head>\n<body>\n" +
++		"<h1>Android Open Source Project</h1>\n<pre>\n" +
++		defaultApacheLicenseText +
++		"\n</pre>\n</body>\n</html>\n"
++
++	if strings.HasSuffix(filename, ".html.gz") {
++		defaultNoticeGzHtmlOnce.Do(func() {
++			var buf bytes.Buffer
++			zw := gzip.NewWriter(&buf)
++			_, _ = zw.Write([]byte(htmlContent))
++			_ = zw.Close()
++			defaultNoticeGzHtmlStr = buf.String()
++		})
++		return defaultNoticeGzHtmlStr
++	}
++
++	if strings.HasSuffix(filename, ".html") {
++		return htmlContent
++	}
++
++	return defaultApacheLicenseText
++}
+diff --git a/android/paths.go b/android/paths.go
+index 6612d37..2b71e31 100644
+--- a/android/paths.go
++++ b/android/paths.go
+@@ -22,6 +22,7 @@ import (
+ 	"regexp"
+ 	"sort"
+ 	"strings"
++	"unique"
+ 
+ 	"github.com/google/blueprint"
+ 	"github.com/google/blueprint/gobtools"
+@@ -1297,6 +1298,25 @@ func safePathForSource(ctx PathContext, pathComponents ...string) (SourcePath, e
+ 	return ret, err
+ }
+ 
++func fastJoin(base, rel string) string {
++	if len(base) == 0 {
++		return unique.Make(rel).Value()
++	}
++	if len(rel) == 0 {
++		return unique.Make(base).Value()
++	}
++	if !hasRelativeSegments(base) && !hasRelativeSegments(rel) &&
++		base[len(base)-1] != '/' && rel[0] != '/' {
++		return unique.Make(base + "/" + rel).Value()
++	}
++	return unique.Make(filepath.Join(base, rel)).Value()
++}
++
++func hasRelativeSegments(s string) bool {
++	return strings.Contains(s, "..") || strings.Contains(s, "/./") ||
++		strings.HasPrefix(s, "./") || strings.HasSuffix(s, "/.") || s == "."
++}
++
+ // pathForSource creates a SourcePath from pathComponents, but does not check that it exists.
+ func pathForSource(ctx PathContext, pathComponents ...string) (SourcePath, error) {
+ 	p, err := validatePath(pathComponents...)
+@@ -1484,8 +1504,13 @@ func (p *OutputPath) GobDecode(data []byte) error {
+ }
+ 
+ func (p OutputPath) withRel(rel string) OutputPath {
+-	p.basePath = p.basePath.withRel(rel)
+-	p.fullPath = filepath.Join(p.fullPath, rel)
++	p.fullPath = fastJoin(p.fullPath, rel)
++	if strings.HasPrefix(p.fullPath, p.outDir+"/") {
++		p.path = p.fullPath[len(p.outDir)+1:]
++	} else {
++		p.path = fastJoin(p.path, rel)
++	}
++	p.rel = rel
+ 	return p
+ }
+ 
+@@ -1555,7 +1580,7 @@ func PathForOutput(ctx PathContext, pathComponents ...string) OutputPath {
+ 	if err != nil {
+ 		reportPathError(ctx, err)
+ 	}
+-	fullPath := filepath.Join(ctx.Config().soongOutDir, path)
++	fullPath := fastJoin(ctx.Config().soongOutDir, path)
+ 	path = fullPath[len(fullPath)-len(path):]
+ 	return OutputPath{basePath{path, ""}, ctx.Config().soongOutDir, fullPath}
+ }
+@@ -1984,8 +2009,13 @@ func (p InstallPath) Join(ctx PathContext, paths ...string) InstallPath {
+ }
+ 
+ func (p InstallPath) withRel(rel string) InstallPath {
+-	p.basePath = p.basePath.withRel(rel)
+-	p.fullPath = filepath.Join(p.fullPath, rel)
++	p.fullPath = fastJoin(p.fullPath, rel)
++	if strings.HasPrefix(p.fullPath, p.soongOutDir+"/") {
++		p.path = p.fullPath[len(p.soongOutDir)+1:]
++	} else {
++		p.path = fastJoin(p.path, rel)
++	}
++	p.rel = rel
+ 	return p
+ }
+ 
+diff --git a/compliance/notice.go b/compliance/notice.go
+index c5b0fbe..9cd8787 100644
+--- a/compliance/notice.go
++++ b/compliance/notice.go
+@@ -76,18 +76,22 @@ func (nx *NoticeXmlModule) GenerateAndroidBuildActions(ctx android.ModuleContext
+ 	implicits := []android.Path{buildFingerprintFile}
+ 
+ 	output := android.PathForModuleOut(ctx, "NOTICE.xml.gz")
+-	metadataDb := android.PathForOutput(ctx, "compliance-metadata", ctx.Config().DeviceProduct(), "compliance-metadata.db")
+-	ctx.Build(pctx, android.BuildParams{
+-		Rule:      genNoticeXmlRule,
+-		Input:     metadataDb,
+-		Implicits: implicits,
+-		Output:    output,
+-		Args: map[string]string{
+-			"productOut": filepath.Join(ctx.Config().OutDir(), "target", "product", ctx.Config().DeviceName()),
+-			"soongOut":   ctx.Config().SoongOutDir(),
+-			"partition":  nx.props.Partition_name,
+-		},
+-	})
++	if ctx.Config().IsEnvTrue("SOONG_DISABLE_LICENSE_METADATA") {
++		android.WriteFileRuleVerbatim(ctx, output, android.DefaultNoticeContent(output.String()))
++	} else {
++		metadataDb := android.PathForOutput(ctx, "compliance-metadata", ctx.Config().DeviceProduct(), "compliance-metadata.db")
++		ctx.Build(pctx, android.BuildParams{
++			Rule:      genNoticeXmlRule,
++			Input:     metadataDb,
++			Implicits: implicits,
++			Output:    output,
++			Args: map[string]string{
++				"productOut": filepath.Join(ctx.Config().OutDir(), "target", "product", ctx.Config().DeviceName()),
++				"soongOut":   ctx.Config().SoongOutDir(),
++				"partition":  nx.props.Partition_name,
++			},
++		})
++	}
+ 
+ 	nx.outputFile = output.OutputPath
+ 
+diff --git a/ui/build/soong.go b/ui/build/soong.go
+index 58334a9..986f6c4 100644
+--- a/ui/build/soong.go
++++ b/ui/build/soong.go
+@@ -214,6 +214,13 @@ func (pb PrimaryBuilderFactory) primaryBuilderInvocation(config Config) bootstra
+ 
+ 	commonArgs = append(commonArgs, "-l", filepath.Join(pb.config.FileListDir(), "Android.bp.list"))
+ 	invocationEnv := make(map[string]string)
++	// soong_build runs with an empty environment. Propagate the Go runtime
++	// memory limit so the analysis phase can be kept in check on low-RAM hosts.
++	for _, key := range []string{"GOMEMLIMIT", "GOGC"} {
++		if value := os.Getenv(key); value != "" {
++			invocationEnv[key] = value
++		}
++	}
+ 	if pb.debugPort != "" {
+ 		//debug mode
+ 		commonArgs = append(commonArgs, "--delve_listen", pb.debugPort,
