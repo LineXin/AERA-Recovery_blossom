@@ -71,6 +71,15 @@ jobs:
             -prune -exec rm -rf {} + || true
           df -h
 
+      - name: Apply low-RAM Soong patches
+        run: |
+          patch -p1 --forward --no-backup-if-mismatch -d build/soong \
+            < "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/patches/soong_lowram_aosp16.patch"
+          patch -p1 --forward --no-backup-if-mismatch -d build/blueprint \
+            < "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/patches/blueprint_lowram_aosp16.patch"
+          grep -q SOONG_DISABLE_LICENSE_METADATA build/soong/android/license_metadata.go
+          grep -q GOMEMLIMIT build/soong/ui/build/soong.go
+
       - name: Build recovery
         run: |
           set -eo pipefail
@@ -80,12 +89,14 @@ jobs:
           export MALLOC_ARENA_MAX=2
           export MAKEFLAGS="-j1"
           export NINJAFLAGS="-j1"
-          # Bound the Go toolchain: linking soong_build used ~14 GB and pushed
-          # the runner into swap. Lower GOGC and a soft memory limit make it
-          # collect garbage early instead.
+          # Bound the Go toolchain: soong_build analysis and the link used 13-20 GB
+          # and pushed the runner into swap. The patches also forward GOMEMLIMIT
+          # and GOGC into soong_build, which otherwise runs with an empty env.
           export GOMAXPROCS=2
           export GOGC=30
-          export GOMEMLIMIT=8GiB
+          export GOMEMLIMIT=10GiB
+          # Skip license/compliance metadata to cut soong_build analysis memory.
+          export SOONG_DISABLE_LICENSE_METADATA=true
           df -h
           free -h
           lunch twrp_blossom-bp2a-eng
