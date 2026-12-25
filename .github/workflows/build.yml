@@ -36,7 +36,7 @@ jobs:
         with:
           root-reserve-mb: 16384
           temp-reserve-mb: 100
-          swap-size-mb: 4096
+          swap-size-mb: 8192
           remove-dotnet: true
           remove-android: true
           remove-haskell: true
@@ -47,7 +47,7 @@ jobs:
         run: |
           set +e
           sudo modprobe zram
-          ZRAM_SIZE=$(( $(free -b | awk '/^Mem:/{print $2}') * 9 / 10 ))
+          ZRAM_SIZE=$(( $(free -b | awk '/^Mem:/{print $2}') * 7 / 10 ))
           sudo swapoff /dev/zram0 2>/dev/null
           sudo zramctl --find --size "$ZRAM_SIZE" || true
           if [ -b /dev/zram0 ]; then
@@ -80,7 +80,7 @@ jobs:
 
       - name: Build recovery
         run: |
-          set -o pipefail
+          set -eo pipefail
           source build/envsetup.sh
           export ALLOW_MISSING_DEPENDENCIES=true
           export USE_CCACHE=0
@@ -93,7 +93,19 @@ jobs:
           # Keep parallelism conservative on hosted runners to avoid Soong/linker OOM kills.
           BUILD_JOBS=1
           echo "Building with ${BUILD_JOBS} parallel jobs"
+          (
+            while true; do
+              echo "::notice::Recovery build heartbeat at $(date -u '+%H:%M:%S UTC')"
+              free -h
+              sleep 60
+            done
+          ) &
+          heartbeat_pid=$!
+          trap 'kill "$heartbeat_pid" 2>/dev/null || true; wait "$heartbeat_pid" 2>/dev/null || true' EXIT
           mka adbd recoveryimage -j"${BUILD_JOBS}" 2>&1 | tee build.log
+          kill "$heartbeat_pid" 2>/dev/null || true
+          wait "$heartbeat_pid" 2>/dev/null || true
+          trap - EXIT
           ls -lh out/target/product/blossom/recovery.img
 
       - name: Show build diagnostics
