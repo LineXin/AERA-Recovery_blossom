@@ -43,20 +43,13 @@ jobs:
           remove-codeql: true
           remove-docker-images: false
 
-      - name: Set up zram
+      - name: Tune swap
         run: |
-          set +e
-          sudo modprobe zram
-          ZRAM_SIZE=$(( $(free -b | awk '/^Mem:/{print $2}') * 7 / 10 ))
-          sudo swapoff /dev/zram0 2>/dev/null
-          sudo zramctl --find --size "$ZRAM_SIZE" || true
-          if [ -b /dev/zram0 ]; then
-            sudo mkswap /dev/zram0
-            sudo swapon -p 1000 /dev/zram0
-          fi
-          sudo sysctl -w vm.swappiness=100 || true
+          # zram swap lives in RAM; it made the soong_build link thrash until
+          # the runner died. Use only the disk swap file, and only when needed.
+          sudo swapoff /dev/zram0 2>/dev/null || true
+          sudo sysctl -w vm.swappiness=10 || true
           swapon --show || true
-          zramctl || true
 
       - name: Check out device tree
         uses: actions/checkout@v4
@@ -87,6 +80,12 @@ jobs:
           export MALLOC_ARENA_MAX=2
           export MAKEFLAGS="-j1"
           export NINJAFLAGS="-j1"
+          # Bound the Go toolchain: linking soong_build used ~14 GB and pushed
+          # the runner into swap. Lower GOGC and a soft memory limit make it
+          # collect garbage early instead.
+          export GOMAXPROCS=2
+          export GOGC=30
+          export GOMEMLIMIT=8GiB
           df -h
           free -h
           lunch twrp_blossom-bp2a-eng
@@ -115,6 +114,7 @@ jobs:
           free -h || true
           swapon --show || true
           sudo dmesg 2>/dev/null | grep -iE 'oom|killed process|out of memory' | tail -n 30 || true
+          ps -eo pid,rss,comm --sort=-rss 2>/dev/null | head -n 15 || true
           if [ -f build.log ]; then tail -n 100 build.log; fi
 
       - name: Prepare artifact
