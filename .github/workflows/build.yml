@@ -94,6 +94,17 @@ jobs:
             -not -path './build/*' -not -path './vendor/*' \
             -prune -exec rm -rf {} + || true
           df -h
+          # The trimmed tree has no external/conscrypt, so the hostdex-only
+          # conscrypt-host library in ART cannot get a dexpreopt jar. Disable it.
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("art/build/Android.bp")
+          s = p.read_text()
+          old = 'name: "conscrypt-host",\n    installable: true,'
+          new = 'name: "conscrypt-host",\n    enabled: false,\n    installable: true,'
+          assert old in s, "conscrypt-host block not found"
+          p.write_text(s.replace(old, new, 1))
+          PY
 
       - name: Apply low-RAM Soong patches
         run: |
