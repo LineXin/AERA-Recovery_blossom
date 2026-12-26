@@ -44,6 +44,8 @@ jobs:
           remove-docker-images: false
 
       - name: Tune swap
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # zram swap lives in RAM; it made the soong_build link thrash until
           # the runner died. Use only the disk swap file, and only when needed.
@@ -65,6 +67,7 @@ jobs:
               "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/ref/heads/ci-logs" >/dev/null; then
             curl -s -X POST -H "Authorization: Bearer ${GITHUB_TOKEN}" \
               -H "Accept: application/vnd.github+json" \
+              -H "Content-Type: application/json" \
               "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/refs" \
               -d "{\"ref\":\"refs/heads/ci-logs\",\"sha\":\"${GITHUB_SHA}\"}" >/dev/null || true
           fi
@@ -100,6 +103,8 @@ jobs:
           grep -q GOMAXPROCS build/soong/ui/build/soong.go
 
       - name: Build recovery
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -eo pipefail
           source build/envsetup.sh
@@ -145,6 +150,8 @@ jobs:
 
       - name: Show build diagnostics
         if: failure()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           df -h || true
           free -h || true
