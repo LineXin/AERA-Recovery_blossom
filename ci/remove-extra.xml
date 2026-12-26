@@ -18,7 +18,6 @@
     <remove-project name="platform/external/conscrypt" path="external/conscrypt" optional="true" />
     <remove-project name="platform/external/dng_sdk" path="external/dng_sdk" optional="true" />
     <remove-project name="platform/external/federated-compute" path="external/federated-compute" optional="true" />
-    <remove-project name="platform/external/googletest" path="external/googletest" optional="true" />
     <remove-project name="platform/external/gson" path="external/gson" optional="true" />
     <remove-project name="platform/external/guava" path="external/guava" optional="true" />
     <remove-project name="platform/external/icing" path="external/icing" optional="true" />
@@ -137,4 +136,7 @@
     <remove-project name="platform/tools/test/mobly_snippets" path="tools/test/mobly_snippets" optional="true" />
     <remove-project name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" optional="true" />
     <remove-project name="platform/tools/tradefederation" path="tools/tradefederation/core" optional="true" />
+    <remove-project name="platform/art" path="art" optional="true" />
+    <remove-project name="platform/libcore" path="libcore" optional="true" />
+    <remove-project name="platform/dalvik" path="dalvik" optional="true" />
 </manifest>
