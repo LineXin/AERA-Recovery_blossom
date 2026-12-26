@@ -1,0 +1,30 @@
+stage=failed time=2026-12-26T07:04:26Z
+--- uptime
+07:04:26 up 21 min,  0 users,  load average: 2.38, 2.31, 1.75
+--- free
+total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.2Gi       6.4Gi        39Mi       8.4Gi        14Gi
+Swap:           11Gi       114Mi        11Gi
+--- swap
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 114.3M   -1
+--- systemd-oomd
+inactive
+--- top processes (rss kB)
+PID    PPID   RSS COMMAND
+   1916    1911 101796 provjobd8639062
+   2001    1984 85716 Runner.Worker
+   1984    1863 55084 Runner.Listener
+   1253     981 24320 ExtHandler
+    981       1 24036 Daemon
+    918       1 23056 networkd-dispat
+  32160   32149 21844 python3
+      1       0 15608 systemd
+    165       1 15528 systemd-journal
+    980       1 13576 udisksd
+    221       1 13064 systemd-resolve
+   1199       1 12948 ModemManager
+   1863       1 12888 hosted-compute-
+   1165       1 12020 systemd
+--- oom messages
+
