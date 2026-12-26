@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-26T07:01:38Z
+stage=heartbeat time=2026-12-26T07:02:39Z
 --- uptime
-07:01:38 up 25 min,  0 users,  load average: 6.77, 5.61, 3.53
+07:02:39 up 26 min,  0 users,  load average: 5.19, 5.37, 3.58
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi         9Gi       479Mi        48Mi       5.6Gi       5.7Gi
+Mem:            15Gi        11Gi       190Mi        48Mi       4.7Gi       4.5Gi
 Swap:          8.0Gi        34Mi       8.0Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
@@ -12,18 +12,18 @@ NAME      TYPE      SIZE  USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  37626   37623 9359908 soong_build
-   1993    1977 127696 Runner.Worker
-   1716    1712 104376 provjobd3330202
-   1977    1622 83268 Runner.Listener
-  35881   35871 68760 soong_ui
+  37626   37623 10532420 soong_build
+   1993    1977 127772 Runner.Worker
+   1716    1712 105420 provjobd3330202
+   1977    1622 83460 Runner.Listener
+  35881   35871 68796 soong_ui
     915       1 25876 networkd-dispat
-   1249     981 25264 ExtHandler
+   1249     981 25564 ExtHandler
     981       1 23532 Daemon
-  37648   35867 21832 python3
+  37678   35867 21848 python3
    1622       1 17108 hosted-compute-
       1       0 16256 systemd
-  25558       1 13808 systemd-journal
+  25558       1 13868 systemd-journal
   25559       1 13408 systemd-resolve
     228       1 12720 systemd-udevd
 --- oom messages
