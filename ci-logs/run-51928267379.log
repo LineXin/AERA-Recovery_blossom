@@ -1,44 +1,34 @@
-stage=heartbeat time=2026-12-26T09:53:58Z
+stage=failed time=2026-12-26T09:54:05Z
 --- uptime
-09:53:58 up 32 min,  0 users,  load average: 5.08, 3.96, 2.41
+09:54:05 up 32 min,  0 users,  load average: 4.38, 3.85, 2.39
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       3.1Gi       9.8Gi        34Mi       3.1Gi        12Gi
+Mem:            15Gi       925Mi        11Gi        34Mi       3.1Gi        14Gi
 Swap:           11Gi       143Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 143.6M   -1
+/dev/dm-0 partition  12G 143.5M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35328   33425 2326840 ckati
-   2018    2014 101584 provjobd3345656
-   2249    2233 83644 Runner.Worker
+   2018    2014 100768 provjobd3345656
+   2249    2233 93512 Runner.Worker
    2233    1987 44728 Runner.Listener
-  33425   33414 33116 soong_ui
-   1508    1200 24912 ExtHandler
+   1508    1200 24952 ExtHandler
    1123       1 24908 networkd-dispat
-  35387   33413 21816 python3
+  35425   35412 22004 python3
       1       0 15688 systemd
-  25705       1 13220 systemd-journal
+  25705       1 13444 systemd-journal
   25711       1 13032 systemd-resolve
     235       1 12420 systemd-udevd
    1375       1 12144 systemd
   25713       1 10668 udisksd
+  25718       1 10432 systemd-network
+   1987       1 10428 hosted-compute-
 --- oom messages
 
---- build.log (258 lines), last 150:
-[ 16% 21/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-testprotos/pkg/github.com/google/go-cmp/cmp/internal/testprotos.a
-[ 16% 22/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a
-[ 17% 23/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-value/pkg/github.com/google/go-cmp/cmp/internal/value.a
-[ 18% 24/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp/pkg/github.com/google/go-cmp/cmp.a
-[ 19% 25/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/pkg/google.golang.org/protobuf/internal/detrand.a
-[ 20% 26/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-android/pkg/google.golang.org/protobuf/android.a
-[ 20% 27/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-errors/pkg/google.golang.org/protobuf/internal/errors.a
-[ 21% 28/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-protowire/pkg/google.golang.org/protobuf/encoding/protowire.a
-[ 22% 29/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-flags/pkg/google.golang.org/protobuf/internal/flags.a
-[ 23% 30/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-pragma/pkg/google.golang.org/protobuf/internal/pragma.a
+--- build.log (268 lines), last 150:
 [ 23% 31/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-set/pkg/google.golang.org/protobuf/internal/set.a
 [ 24% 32/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-version/pkg/google.golang.org/protobuf/internal/version.a
 [ 25% 33/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoreflect/pkg/google.golang.org/protobuf/reflect/protoreflect.a
@@ -179,3 +169,13 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       3.1Gi       9.8Gi        34Mi       3.1Gi        12Gi
 Swap:           11Gi       143Mi        11Gi
+[ 93% 133/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk ...
+FAILED: 
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk: error: conscrypt-host: Installable device module must have LOCAL_SOONG_DEX_JAR set 
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk:200064:
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk:649630:
+build/make/core/soong_java_prebuilt.mk:132: error: done.
+09:54:00 ckati failed with: exit status 1
+
+#### failed to build some targets (06:12 (mm:ss)) ####
+
