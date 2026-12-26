@@ -121,10 +121,8 @@
     <remove-project name="platform/prebuilts/vndk/v32" path="prebuilts/vndk/v32" optional="true" />
     <remove-project name="platform/prebuilts/vndk/v33" path="prebuilts/vndk/v33" optional="true" />
     <remove-project name="platform/prebuilts/vndk/v34" path="prebuilts/vndk/v34" optional="true" />
-    <remove-project name="platform/test/app_compat/csuite" path="test/app_compat/csuite" optional="true" />
     <remove-project name="platform/test/dittosuite" path="test/dittosuite" optional="true" />
     <remove-project name="platform/test/robolectric-extensions" path="test/robolectric-extensions" optional="true" />
-    <remove-project name="platform/test/suite_harness" path="test/suite_harness" optional="true" />
     <remove-project name="platform/test/vts" path="test/vts" optional="true" />
     <remove-project name="platform/test/vts-testcase/hal" path="test/vts-testcase/hal" optional="true" />
     <remove-project name="platform/tools/content_addressed_storage/prebuilts" path="tools/content_addressed_storage/prebuilts" optional="true" />
@@ -136,7 +134,4 @@
     <remove-project name="platform/tools/test/mobly_snippets" path="tools/test/mobly_snippets" optional="true" />
     <remove-project name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" optional="true" />
     <remove-project name="platform/tools/tradefederation" path="tools/tradefederation/core" optional="true" />
-    <remove-project name="platform/art" path="art" optional="true" />
-    <remove-project name="platform/libcore" path="libcore" optional="true" />
-    <remove-project name="platform/dalvik" path="dalvik" optional="true" />
 </manifest>
