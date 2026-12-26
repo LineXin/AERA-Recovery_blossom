@@ -1,0 +1,79 @@
+stage=failed time=2026-12-26T07:29:04Z
+--- uptime
+07:29:04 up 19 min,  0 users,  load average: 2.89, 1.63, 1.15
+--- free
+total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.1Gi       5.8Gi        39Mi       8.7Gi        14Gi
+Swap:           11Gi       140Mi        11Gi
+--- swap
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-1 partition  12G 140.1M   -1
+--- systemd-oomd
+inactive
+--- top processes (rss kB)
+PID    PPID   RSS COMMAND
+   1869    1865 101648 provjobd2014540
+   2158    2143 100116 Runner.Worker
+   2143    1778 50096 Runner.Listener
+   1213       1 23148 networkd-dispat
+  32423   32411 21832 python3
+   1778       1 13744 hosted-compute-
+    615       1 13524 systemd-journal
+   1240       1 12568 udisksd
+      1       0 12276 systemd
+    665       1 12252 systemd-resolve
+   1437       1 11856 ModemManager
+    668       1 11712 systemd-udevd
+   1423       1 10544 systemd
+   1096       1 10204 systemd-network
+--- oom messages
+
+--- build.log (48 lines), last 150:
+including device/xiaomi/blossom/vendorsetup.sh
+Detected build device: blossom
+Filesystem                   Size  Used Avail Use% Mounted on
+tmpfs                        3.1G  1.2M  3.1G   1% /run
+/dev/mapper/cow-root         145G  143G  2.0G  99% /
+tmpfs                        7.7G     0  7.7G   0% /dev/shm
+efivarfs                     128K  3.6K  120K   3% /sys/firmware/efi/efivars
+none                         1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                         1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p13              989M   98M  824M  11% /boot
+/dev/nvme0n1p15              105M  6.3M   99M   7% /boot/efi
+none                         1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+tmpfs                        1.6G  4.0K  1.6G   1% /run/user/1001
+none                         1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+none                         1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+/dev/mapper/buildvg-buildlv  125G   48G   77G  39% /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       873Mi       7.0Gi        38Mi       7.8Gi        14Gi
+Swap:           11Gi       140Mi        11Gi
+Failed to find deps of rbcrun/rbcrun: Error parsing directory "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/external/starlark-go/starlark": open /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/external/starlark-go/starlark: no such file or directory
+Device blossom not found. Attempting to retrieve device repository from TeamWin Github (http://github.com/TeamWin).
+Found repository: android_device_xiaomi_blossom
+Checking branch info
+Traceback (most recent call last):
+  File "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/vendor/twrp/build/tools/roomservice.py", line 317, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/vendor/twrp/build/tools/roomservice.py", line 296, in main
+    fallback_branch = detect_revision(repository)
+  File "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/vendor/twrp/build/tools/roomservice.py", line 234, in detect_revision
+    result = json.loads(urllib.request.urlopen(githubreq).read().decode())
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: rate limit exceeded
