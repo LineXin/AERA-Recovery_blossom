@@ -134,4 +134,5 @@
     <remove-project name="platform/tools/test/mobly_snippets" path="tools/test/mobly_snippets" optional="true" />
     <remove-project name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" optional="true" />
     <remove-project name="platform/tools/tradefederation" path="tools/tradefederation/core" optional="true" />
+    <remove-project name="android_cts" path="cts" optional="true" />
 </manifest>
