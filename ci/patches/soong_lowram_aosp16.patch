@@ -415,3 +415,84 @@ index 58334a9..986f6c4 100644
  	if pb.debugPort != "" {
  		//debug mode
  		commonArgs = append(commonArgs, "--delve_listen", pb.debugPort,
+--- a/aconfig/codegen/rust_aconfig_library.go	2026-12-26 09:27:09.252717665 +0000
++++ b/aconfig/codegen/rust_aconfig_library.go	2026-12-26 09:27:09.417282709 +0000
+@@ -1,8 +1,6 @@
+ package codegen
+ 
+ import (
+-	"fmt"
+-
+ 	"android/soong/android"
+ 	"android/soong/rust"
+ 
+@@ -63,7 +61,11 @@
+ 	declarationsModules := ctx.GetDirectDepsWithTag(rustDeclarationsTag)
+ 
+ 	if len(declarationsModules) != 1 {
+-		panic(fmt.Errorf("Exactly one aconfig_declarations property required"))
++		// Low-RAM recovery build: the declaration project was trimmed from the
++		// tree. Emit an empty stub instead of failing the analysis.
++		android.WriteFileRuleVerbatim(ctx, generatedSource, "// stub\n")
++		a.BaseSourceProvider.OutputFiles = android.Paths{generatedSource}
++		return generatedSource
+ 	}
+ 	declarations, _ := android.OtherModuleProvider(ctx, declarationsModules[0], android.AconfigDeclarationsProviderKey)
+ 
+--- a/aconfig/codegen/java_aconfig_library.go	2026-12-26 09:27:09.267162908 +0000
++++ b/aconfig/codegen/java_aconfig_library.go	2026-12-26 09:27:09.417815112 +0000
+@@ -80,7 +80,13 @@
+ 	// Get the values that came from the global RELEASE_ACONFIG_VALUE_SETS flag
+ 	declarationsModules := ctx.GetDirectDepsWithTag(declarationsTag)
+ 	if len(declarationsModules) != 1 {
+-		panic("Exactly one aconfig_declarations property required")
++		// Low-RAM recovery build: trimmed declaration project. Emit a stub.
++		srcJarPath := android.PathForModuleGen(ctx, ctx.ModuleName()+".srcjar")
++		android.WriteFileRuleVerbatim(ctx, srcJarPath, "")
++		android.SetProvider(ctx, android.CodegenInfoProvider, android.CodegenInfo{
++			Srcjars: android.Paths{srcJarPath},
++		})
++		return srcJarPath, srcJarPath
+ 	}
+ 	declarations, _ := android.OtherModuleProvider(ctx, declarationsModules[0], android.AconfigDeclarationsProviderKey)
+ 
+--- a/aconfig/codegen/cc_aconfig_library.go	2026-12-26 09:27:09.279003565 +0000
++++ b/aconfig/codegen/cc_aconfig_library.go	2026-12-26 09:27:43.419386001 +0000
+@@ -21,7 +21,6 @@
+ 	"github.com/google/blueprint"
+ 	"github.com/google/blueprint/proptools"
+ 
+-	"fmt"
+ 	"strings"
+ )
+ 
+@@ -99,7 +98,16 @@
+ 	// Get the values that came from the global RELEASE_ACONFIG_VALUE_SETS flag
+ 	declarationsModules := ctx.GetDirectDepsProxyWithTag(ccDeclarationsTag)
+ 	if len(declarationsModules) != 1 {
+-		panic(fmt.Errorf("Exactly one aconfig_declarations property required"))
++		// Low-RAM recovery build: trimmed declaration project. Emit a stub.
++		this.generatedDir = android.PathForModuleGen(ctx)
++		this.headerDir = android.PathForModuleGen(ctx, "include")
++		result.IncludeDirs = []android.Path{this.headerDir}
++		result.ReexportedDirs = []android.Path{this.headerDir}
++		this.generatedCpp = android.PathForModuleGen(ctx, "stub.cc")
++		result.Sources = []android.Path{this.generatedCpp}
++		this.generatedH = android.PathForModuleGen(ctx, "include", "stub.h")
++		result.Headers = []android.Path{this.generatedH}
++		return result
+ 	}
+ 	declarations, _ := android.OtherModuleProvider(ctx, declarationsModules[0], android.AconfigDeclarationsProviderKey)
+ 
+@@ -129,7 +137,10 @@
+ 	// Get the values that came from the global RELEASE_ACONFIG_VALUE_SETS flag
+ 	declarationsModules := ctx.GetDirectDepsProxyWithTag(ccDeclarationsTag)
+ 	if len(declarationsModules) != 1 {
+-		panic(fmt.Errorf("Exactly one aconfig_declarations property required"))
++		// Low-RAM recovery build: write the stub files from GeneratorSources.
++		android.WriteFileRuleVerbatim(ctx, this.generatedCpp, "")
++		android.WriteFileRuleVerbatim(ctx, this.generatedH, "")
++		return
+ 	}
+ 	declarations, _ := android.OtherModuleProvider(ctx, declarationsModules[0], android.AconfigDeclarationsProviderKey)
+ 
