@@ -1,62 +1,34 @@
-stage=heartbeat time=2026-12-26T09:48:49Z
+stage=heartbeat time=2026-12-26T09:49:51Z
 --- uptime
-09:48:49 up 26 min,  0 users,  load average: 2.23, 1.71, 1.33
+09:49:51 up 27 min,  0 users,  load average: 3.33, 2.10, 1.49
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.4Gi       5.3Gi        34Mi       9.2Gi        14Gi
+Mem:            15Gi       5.2Gi       583Mi        35Mi        10Gi        10Gi
 Swap:           11Gi       108Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 108.6M   -1
+/dev/dm-0 partition  12G 108.5M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34838   34837 245720 compile
-   2018    2014 105648 provjobd3345656
-   2249    2233 101120 Runner.Worker
-   2233    1987 62064 Runner.Listener
-   1508    1200 36372 ExtHandler
-  33425   33414 32708 soong_ui
+  35115   35112 4399664 soong_build
+   2018    2014 104564 provjobd3345656
+   2249    2233 102952 Runner.Worker
+   2233    1987 62144 Runner.Listener
+   1508    1200 38560 ExtHandler
+  33425   33414 33244 soong_ui
    1200       1 31904 Daemon
    1123       1 26036 networkd-dispat
-  34857   33413 21900 python3
+  35127   33413 21856 python3
       1       0 16212 systemd
   25711       1 13240 systemd-resolve
-   1987       1 12992 hosted-compute-
-  25705       1 12824 systemd-journal
+   1987       1 13048 hosted-compute-
+  25705       1 13040 systemd-journal
     235       1 12812 systemd-udevd
 --- oom messages
 
---- build.log (197 lines), last 150:
-SOONG_ONLY=false
-============================================
-Building with 1 parallel jobs
-::notice::Recovery build heartbeat at 09:47:48 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.1Gi       6.7Gi        34Mi       8.2Gi        14Gi
-Swap:           11Gi       108Mi        11Gi
-09:47:48 Build sandboxing disabled due to nsjail error.
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-09:47:49 ************************************************************
-09:47:49 You are building on a machine with 15.6GB of RAM
-09:47:49 
-09:47:49 The minimum required amount of free memory is around 16GB,
-09:47:49 and even with that, some configurations may not work.
-09:47:49 
-09:47:49 If you run into segfaults or other errors, try reducing your
-09:47:49 -j value.
-09:47:49 ************************************************************
-Running product configuration...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-============================================
-PLATFORM_VERSION_CODENAME=REL
-PLATFORM_VERSION=99.87.36
-TARGET_PRODUCT=twrp_blossom
-TARGET_BUILD_VARIANT=eng
-TARGET_ARCH=arm64
+--- build.log (225 lines), last 150:
 TARGET_ARCH_VARIANT=armv8-a
 TARGET_CPU_VARIANT=cortex-a53
 TARGET_2ND_ARCH=arm
@@ -178,4 +150,32 @@ Running globs...
 ::notice::Recovery build heartbeat at 09:48:49 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       1.4Gi       5.4Gi        34Mi       9.2Gi        14Gi
+Swap:           11Gi       108Mi        11Gi
+[ 81% 106/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-filesystem/pkg/android/soong/filesystem.a
+[ 82% 107/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fsgen/pkg/android/soong/fsgen.a
+[ 83% 108/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust/pkg/android/soong/rust.a
+[ 83% 109/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/aidl-soong-rules/pkg/android/soong/aidl.a
+[ 84% 110/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig-codegen/pkg/android/soong/aconfig/codegen.a
+[ 85% 111/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust-prebuilts/pkg/android/soong/prebuilts/rust/rustprebuilts.a
+[ 86% 112/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sh/pkg/android/soong/sh.a
+[ 86% 113/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
+[ 87% 114/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-art/pkg/android/soong/art.a
+[ 88% 115/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 89% 116/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-suite-harness/pkg/android/soong/tradefed/suite_harness.a
+[ 90% 117/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sysprop/pkg/android/soong/sysprop.a
+[ 90% 118/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
+[ 91% 119/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-systemfeatures/pkg/android/soong/systemfeatures.a
+[ 92% 120/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-tradefed-modules/pkg/android/soong/tradefed_modules.a
+[ 93% 121/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-twrp-generator/pkg/twrp/soong/generator.a
+[ 93% 122/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-vold_defaults/pkg/system/vold.a
+[ 94% 123/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-xml/pkg/android/soong/xml.a
+[ 95% 124/130] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/gen/plugin.go
+[ 96% 125/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
+[ 96% 126/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
+[ 97% 127/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 98% 128/130] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build
+[ 99% 129/130] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build
+::notice::Recovery build heartbeat at 09:49:51 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       5.1Gi       602Mi        35Mi        10Gi        10Gi
 Swap:           11Gi       108Mi        11Gi
