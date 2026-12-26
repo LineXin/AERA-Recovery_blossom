@@ -407,7 +407,7 @@ index 58334a9..986f6c4 100644
  	invocationEnv := make(map[string]string)
 +	// soong_build runs with an empty environment. Propagate the Go runtime
 +	// memory limit so the analysis phase can be kept in check on low-RAM hosts.
-+	for _, key := range []string{"GOMEMLIMIT", "GOGC"} {
++	for _, key := range []string{"GOMEMLIMIT", "GOGC", "GOMAXPROCS"} {
 +		if value := os.Getenv(key); value != "" {
 +			invocationEnv[key] = value
 +		}
