@@ -45,7 +45,6 @@
     <remove-project name="platform/external/rappor" path="external/rappor" optional="true" />
     <remove-project name="platform/external/skia" path="external/skia" optional="true" />
     <remove-project name="platform/external/spdx-tools" path="external/spdx-tools" optional="true" />
-    <remove-project name="platform/external/starlark-go" path="external/starlark-go" optional="true" />
     <remove-project name="platform/external/tflite-support" path="external/tflite-support" optional="true" />
     <remove-project name="platform/external/tink" path="external/tink" optional="true" />
     <remove-project name="trusty/external/trusted-firmware-a" path="external/trusty/arm-trusted-firmware" optional="true" />
