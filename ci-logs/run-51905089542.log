@@ -1,31 +1,31 @@
-stage=heartbeat time=2026-12-26T06:14:23Z
+stage=heartbeat time=2026-12-26T06:15:25Z
 --- uptime
-06:14:23 up 26 min,  0 users,  load average: 5.71, 5.56, 3.83
+06:15:25 up 27 min,  0 users,  load average: 5.55, 5.54, 3.94
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi        13Gi       192Mi        36Mi       2.7Gi       2.5Gi
-Swap:          8.0Gi       117Mi       7.9Gi
+Mem:            15Gi        13Gi       344Mi        34Mi       1.8Gi       1.7Gi
+Swap:          8.0Gi       129Mi       7.9Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition   8G 117.8M   -1
+/dev/dm-0 partition   8G 129.1M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  37400   37397 12766044 soong_build
-   1913    1908 104664 provjobd3588362
-   1981    1966 98260 Runner.Worker
-   1966    1865 66016 Runner.Listener
+  37400   37397 13582448 soong_build
+   1913    1908 98416 provjobd3588362
+   1981    1966 81056 Runner.Worker
+   1966    1865 46820 Runner.Listener
   35670   35660 41916 soong_ui
-   1230    1031 25844 ExtHandler
+   1230    1031 24856 ExtHandler
     925       1 24736 networkd-dispat
-  37543   35656 21708 python3
-      1       0 16212 systemd
-    165       1 16040 systemd-journal
-    227       1 14384 systemd-resolve
-   1026       1 14064 udisksd
-   1865       1 14012 hosted-compute-
-   1192       1 13392 ModemManager
+  37583   35656 21636 python3
+    165       1 15872 systemd-journal
+      1       0 15456 systemd
+    227       1 14244 systemd-resolve
+   1026       1 13984 udisksd
+   1865       1 13724 hosted-compute-
+   1192       1 13328 ModemManager
 --- oom messages
 
 --- build.log (164 lines), last 150:
