@@ -1,55 +1,34 @@
-stage=heartbeat time=2026-12-26T09:52:57Z
+stage=heartbeat time=2026-12-26T09:53:58Z
 --- uptime
-09:52:57 up 31 min,  0 users,  load average: 5.62, 3.68, 2.21
+09:53:58 up 32 min,  0 users,  load average: 5.08, 3.96, 2.41
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi        12Gi       160Mi        35Mi       3.1Gi       2.9Gi
-Swap:           11Gi       121Mi        11Gi
+Mem:            15Gi       3.1Gi       9.8Gi        34Mi       3.1Gi        12Gi
+Swap:           11Gi       143Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 122M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 143.6M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35115   35112 12354192 soong_build
-   2018    2014 102168 provjobd3345656
-   2249    2233 91212 Runner.Worker
-   2233    1987 48856 Runner.Listener
-   1508    1200 36064 ExtHandler
-  33425   33414 33244 soong_ui
-   1123       1 25692 networkd-dispat
-  35239   33413 21856 python3
-   1200       1 19856 Daemon
-      1       0 16064 systemd
-  25705       1 13960 systemd-journal
-  25711       1 13136 systemd-resolve
-   1987       1 13120 hosted-compute-
-    235       1 12812 systemd-udevd
+  35328   33425 2326840 ckati
+   2018    2014 101584 provjobd3345656
+   2249    2233 83644 Runner.Worker
+   2233    1987 44728 Runner.Listener
+  33425   33414 33116 soong_ui
+   1508    1200 24912 ExtHandler
+   1123       1 24908 networkd-dispat
+  35387   33413 21816 python3
+      1       0 15688 systemd
+  25705       1 13220 systemd-journal
+  25711       1 13032 systemd-resolve
+    235       1 12420 systemd-udevd
+   1375       1 12144 systemd
+  25713       1 10668 udisksd
 --- oom messages
 
---- build.log (237 lines), last 150:
-[100% 1/1] bootstrap blueprint
-Running globs...
-[  1% 2/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/androidmk-parser/pkg/android/soong/androidmk/parser.a
-[  2% 3/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/pkg/github.com/google/blueprint/deptools.a
-[  3% 4/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-gobtools/pkg/github.com/google/blueprint/gobtools.a
-[  3% 5/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-metrics/pkg/github.com/google/blueprint/metrics.a
-[  4% 6/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-optional/pkg/github.com/google/blueprint/optional.a
-[  5% 7/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-parser/pkg/github.com/google/blueprint/parser.a
-[  6% 8/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bpmodify/pkg/github.com/google/blueprint/bpmodify.a
-[  6% 9/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/pkg/github.com/google/blueprint/pathtools.a
-[  7% 10/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pool/pkg/github.com/google/blueprint/pool.a
-[  8% 11/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-proptools/pkg/github.com/google/blueprint/proptools.a
-[  9% 12/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-syncmap/pkg/github.com/google/blueprint/syncmap.a
-[ 10% 13/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-uniquelist/pkg/github.com/google/blueprint/uniquelist.a
-[ 10% 14/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint/pkg/github.com/google/blueprint.a
-[ 11% 15/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap-bpdoc/pkg/github.com/google/blueprint/bootstrap/bpdoc.a
-[ 12% 16/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap/pkg/github.com/google/blueprint/bootstrap.a
-[ 13% 17/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-depset/pkg/github.com/google/blueprint/depset.a
-[ 13% 18/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-flags/pkg/github.com/google/go-cmp/cmp/internal/flags.a
-[ 14% 19/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-diff/pkg/github.com/google/go-cmp/cmp/internal/diff.a
-[ 15% 20/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-function/pkg/github.com/google/go-cmp/cmp/internal/function.a
+--- build.log (258 lines), last 150:
 [ 16% 21/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-testprotos/pkg/github.com/google/go-cmp/cmp/internal/testprotos.a
 [ 16% 22/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a
 [ 17% 23/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-value/pkg/github.com/google/go-cmp/cmp/internal/value.a
@@ -179,3 +158,24 @@ Swap:           11Gi       114Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi        12Gi       169Mi        35Mi       3.1Gi       2.9Gi
 Swap:           11Gi       121Mi        11Gi
+[100% 130/130] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
+Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-cleanspec.ninja is missing, regenerating...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom.ninja is missing, regenerating...
+[100% 131/131] initializing legacy Make module parser ...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[ 92% 132/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
+::notice::Recovery build heartbeat at 09:53:58 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       3.1Gi       9.8Gi        34Mi       3.1Gi        12Gi
+Swap:           11Gi       143Mi        11Gi
