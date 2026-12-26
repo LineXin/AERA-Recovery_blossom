@@ -1,0 +1,32 @@
+stage=heartbeat time=2026-12-26T06:08:15Z
+--- uptime
+06:08:15 up 20 min,  0 users,  load average: 2.68, 2.68, 2.07
+--- free
+total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.1Gi       5.7Gi        38Mi       9.1Gi        14Gi
+Swap:          8.0Gi        84Mi       7.9Gi
+--- swap
+NAME      TYPE      SIZE USED PRIO
+/dev/dm-0 partition   8G  85M   -1
+--- systemd-oomd
+inactive
+--- top processes (rss kB)
+PID    PPID   RSS COMMAND
+   1913    1908 106980 provjobd3588362
+   1981    1966 91544 Runner.Worker
+   1966    1865 70136 Runner.Listener
+   1230    1031 34136 ExtHandler
+   1031       1 30284 Daemon
+    925       1 26156 networkd-dispat
+  35664   35656 21668 python3
+    165       1 16532 systemd-journal
+      1       0 16248 systemd
+    227       1 14600 systemd-resolve
+   1026       1 14068 udisksd
+   1865       1 13828 hosted-compute-
+   1192       1 13520 ModemManager
+    234       1 12832 systemd-udevd
+--- oom messages
+
+--- build.log (0 lines), last 150:
+
