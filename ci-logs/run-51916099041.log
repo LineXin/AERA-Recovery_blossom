@@ -1,43 +1,34 @@
-stage=heartbeat time=2026-12-26T07:51:56Z
+stage=failed time=2026-12-26T07:52:03Z
 --- uptime
-07:51:56 up 18 min,  0 users,  load average: 3.03, 2.82, 1.91
+07:52:03 up 18 min,  0 users,  load average: 2.86, 2.79, 1.90
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.3Gi       6.7Gi        39Mi       8.0Gi        14Gi
+Mem:            15Gi       1.2Gi       6.7Gi        39Mi       8.1Gi        14Gi
 Swap:           11Gi        98Mi        11Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
-/dev/dm-0 partition  12G 98.7M   -1
+/dev/dm-0 partition  12G 98.6M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34648   34645 360836 soong_build
-   1965    1950 107136 Runner.Worker
-   1904    1900 105288 provjobd1972228
+   1965    1950 108080 Runner.Worker
+   1904    1900 105940 provjobd1972228
    1950    1852 66260 Runner.Listener
-   1241     978 36488 ExtHandler
-  32986   32976 35160 soong_ui
+   1241     978 36504 ExtHandler
     978       1 31704 Daemon
     905       1 25836 networkd-dispat
-  34657   32974 21848 python3
-    166       1 16084 systemd-journal
+  34698   34683 22016 python3
+    166       1 16212 systemd-journal
       1       0 15996 systemd
     220       1 14184 systemd-resolve
    1852       1 13732 hosted-compute-
     962       1 13580 udisksd
+    235       1 12940 systemd-udevd
+   1180       1 12312 ModemManager
 --- oom messages
 
---- build.log (219 lines), last 150:
-PLATFORM_VERSION_CODENAME=REL
-PLATFORM_VERSION=99.87.36
-TARGET_PRODUCT=twrp_blossom
-TARGET_BUILD_VARIANT=eng
-TARGET_ARCH=arm64
-TARGET_ARCH_VARIANT=armv8-a
-TARGET_CPU_VARIANT=cortex-a53
-TARGET_2ND_ARCH=arm
-TARGET_2ND_ARCH_VARIANT=armv8-a
+--- build.log (228 lines), last 150:
 TARGET_2ND_CPU_VARIANT=cortex-a53
 HOST_OS=linux
 HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
@@ -179,3 +170,12 @@ Running globs...
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       1.3Gi       6.7Gi        39Mi       8.0Gi        14Gi
 Swap:           11Gi        98Mi        11Gi
+[100% 129/129] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+cd "$(dirname "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build")" && BUILDER="$PWD/$(basename "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build")" && cd / && env -i GOMEMLIMIT=13GiB GOGC=20 GOMAXPROCS=2  "$BUILDER"     --top "$TOP"     --soong_out "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong"     --out "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out"     --soong_variables /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/soong.twrp_blossom.variables -o /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja --kati_suffix -twrp_blossom -l /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/.module_paths/Android.bp.list --available_env /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/soong.environment.available --used_env /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/soong.environment.used.twrp_blossom.build Android.bp
+error: art/test/Android.bp:1407:1: unrecognized module type "csuite_test"
+ninja: build stopped: subcommand failed.
+07:51:58 soong bootstrap failed with: exit status 1
+
+#### failed to build some targets (01:03 (mm:ss)) ####
+
