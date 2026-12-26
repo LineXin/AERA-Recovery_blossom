@@ -84,7 +84,7 @@ jobs:
           # Drop more projects that recovery does not need, to cut Soong memory.
           mkdir -p .repo/local_manifests
           cp "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/remove-extra.xml" .repo/local_manifests/
-          repo sync -c --force-sync --no-clone-bundle --no-tags -j4
+          repo sync -c --force-sync --no-clone-bundle --no-tags -j4 2>&1 | tee build.log
 
       - name: Trim source tree
         run: |
