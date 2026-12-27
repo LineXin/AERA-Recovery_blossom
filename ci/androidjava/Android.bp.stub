@@ -40,3 +40,37 @@ aidl_interface {
         },
     },
 }
+
+aidl_interface {
+    name: "android.os.permissions_aidl",
+    unstable: true,
+    local_include_dir: ".",
+    srcs: ["android/os/IPermissionController.aidl"],
+    backend: {
+        cpp: {
+            enabled: true,
+        },
+        rust: {
+            enabled: true,
+        },
+    },
+}
+
+aidl_interface {
+    name: "android.security.rkp_aidl",
+    unstable: true,
+    srcs: ["android/security/rkp/*.aidl"],
+    backend: {
+        cpp: {
+            enabled: true,
+        },
+        rust: {
+            enabled: true,
+        },
+    },
+}
+
+rust_aconfig_library {
+    name: "libandroid_security_flags_rust",
+    crate_name: "android_security_flags",
+}
