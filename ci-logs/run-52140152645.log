@@ -1,38 +1,34 @@
-stage=heartbeat time=2026-12-27T17:14:12Z
+stage=heartbeat time=2026-12-27T17:15:14Z
 --- uptime
-17:14:12 up 26 min,  0 users,  load average: 4.27, 2.65, 1.80
+17:15:14 up 27 min,  0 users,  load average: 5.58, 3.32, 2.09
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       6.9Gi       372Mi        39Mi       8.7Gi       8.7Gi
+Mem:            15Gi       8.2Gi       259Mi        39Mi       7.5Gi       7.4Gi
 Swap:           11Gi       111Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 111.5M   -1
+/dev/dm-0 partition  12G 111.2M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34787   34784 6347340 soong_build
-   1912    1908 101284 provjobd2480954
-   1982    1966 92340 Runner.Worker
-   1966    1865 55352 Runner.Listener
-  33122   33112 31860 soong_ui
-   1285     994 29940 ExtHandler
+  34787   34784 7645756 soong_build
+   1912    1908 100936 provjobd2480954
+   1982    1966 95092 Runner.Worker
+   1966    1865 55340 Runner.Listener
+   1285     994 33172 ExtHandler
+  33122   33112 31844 soong_ui
     932       1 25320 networkd-dispat
-  34800   33110 21844 python3
+  34867   33110 21648 python3
     994       1 20132 Daemon
       1       0 16132 systemd
    1865       1 14040 hosted-compute-
-  25447       1 13480 systemd-journal
+  25447       1 13608 systemd-journal
   25440       1 13160 systemd-resolve
     232       1 12720 systemd-udevd
 --- oom messages
 
---- build.log (223 lines), last 150:
-TARGET_BUILD_VARIANT=eng
-TARGET_ARCH=arm64
-TARGET_ARCH_VARIANT=armv8-a
-TARGET_CPU_VARIANT=cortex-a53
+--- build.log (227 lines), last 150:
 TARGET_2ND_ARCH=arm
 TARGET_2ND_ARCH_VARIANT=armv8-a
 TARGET_2ND_CPU_VARIANT=cortex-a53
@@ -178,4 +174,8 @@ Swap:           11Gi       111Mi        11Gi
 ::notice::Recovery build heartbeat at 17:14:12 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       6.9Gi       378Mi        39Mi       8.7Gi       8.7Gi
+Swap:           11Gi       111Mi        11Gi
+::notice::Recovery build heartbeat at 17:15:14 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       8.2Gi       277Mi        39Mi       7.5Gi       7.4Gi
 Swap:           11Gi       111Mi        11Gi
