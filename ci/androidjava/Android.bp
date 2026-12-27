@@ -1,0 +1,31 @@
+// Minimal stand-in for the trimmed frameworks/base/core/java/Android.bp.
+// vold (libvold_binder) needs libincremental_aidl-cpp from this directory.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+filegroup {
+    name: "incremental_aidl",
+    srcs: [
+        "android/os/incremental/IIncrementalServiceConnector.aidl",
+        "android/os/incremental/IncrementalFileSystemControlParcel.aidl",
+    ],
+}
+
+cc_defaults {
+    name: "incremental_default",
+    shared_libs: [
+        "libbinder",
+        "libutils",
+    ],
+    aidl: {
+        include_dirs: ["frameworks/native/aidl/binder"],
+        export_aidl_headers: true,
+    },
+}
+
+cc_library {
+    name: "libincremental_aidl-cpp",
+    srcs: [":incremental_aidl"],
+    defaults: ["incremental_default"],
+}
