@@ -93,6 +93,10 @@ jobs:
           find . -mindepth 2 -name .git -type d \
             -not -path './build/*' -not -path './vendor/*' \
             -prune -exec rm -rf {} + || true
+          # tools/tradefederation is trimmed. Keep its path so
+          # core/tasks/prebuilt_tradefed.mk stays inactive and does not add an
+          # unbuildable non-phony dist goal named "tradefed".
+          mkdir -p tools/tradefederation/core
           df -h
 
       - name: Apply low-RAM Soong patches
