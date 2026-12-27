@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T19:50:02Z
+stage=heartbeat time=2026-12-27T19:51:04Z
 --- uptime
-19:50:02 up  1:08,  0 users,  load average: 1.27, 1.90, 1.80
+19:51:04 up  1:10,  0 users,  load average: 1.75, 1.89, 1.81
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       1.1Gi        39Mi        10Gi        11Gi
+Mem:            15Gi       4.3Gi       1.3Gi        39Mi        10Gi        11Gi
 Swap:           11Gi       103Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,94 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35710   33700 3183568 ninja
-   1976    1961 111140 Runner.Worker
-   1907    1902 103652 provjobd7322268
-  33700   33690 80060 soong_ui
-   1961    1859 58924 Runner.Listener
+  35710   33700 3183820 ninja
+   1976    1961 111164 Runner.Worker
+  96143   96142 111156 clang++.real
+   1907    1902 102116 provjobd7322268
+  33700   33690 80384 soong_ui
+   1961    1859 59020 Runner.Listener
    1255     976 41448 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
-  95617   33689 21792 python3
+  96151   33689 21680 python3
       1       0 16196 systemd
   26067       1 15624 systemd-journal
   26078       1 13240 systemd-resolve
-    234       1 12764 systemd-udevd
-   1859       1 12700 hosted-compute-
+   1859       1 12776 hosted-compute-
 --- oom messages
 
---- build.log (8436 lines), last 150:
-[ 26% 7786/29627] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringprintf.cc (priority: 22)
-[ 26% 7787/29627] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/structurally_valid.cc (priority: 22)
-[ 26% 7788/29627] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/strutil.cc (priority: 22)
-[ 26% 7789/29627] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/time.cc (priority: 22)
-[ 26% 7790/29627] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/wire_format_lite.cc (priority: 22)
-[ 26% 7791/29627] //system/keymaster:libpuresoftkeymasterdevice clang++ android_keymaster/keymaster_configuration.cpp (priority: 22)
-[ 26% 7792/29627] //system/keymaster:libpuresoftkeymasterdevice clang++ contexts/soft_attestation_context.cpp (priority: 22)
-[ 26% 7793/29627] //system/keymaster:libpuresoftkeymasterdevice clang++ contexts/pure_soft_keymaster_context.cpp (priority: 22)
-[ 26% 7794/29627] //system/keymaster:libpuresoftkeymasterdevice clang++ contexts/pure_soft_remote_provisioning_context.cpp (priority: 22)
-[ 26% 7795/29627] //system/keymaster:libpuresoftkeymasterdevice clang++ contexts/soft_keymaster_logger.cpp (priority: 22)
-[ 26% 7796/29627] //system/keymaster:libpuresoftkeymasterdevice clang++ km_openssl/soft_keymaster_enforcement.cpp (priority: 22)
-[ 26% 7797/29627] //external/selinux/libselinux:libselinux generate toc libselinux.so (priority: 22)
-[ 26% 7798/29627] //system/keymaster:libsoft_attestation_cert generate toc libsoft_attestation_cert.so (priority: 22)
-[ 26% 7799/29627] //system/keymaster:libsoft_attestation_cert strip libsoft_attestation_cert.so [arm] (priority: 22)
-[ 26% 7800/29627] //system/core/libsparse:libsparse strip libsparse.so [arm] (priority: 22)
-[ 26% 7801/29627] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp (priority: 22)
-[ 26% 7802/29627] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp (priority: 22)
-[ 26% 7803/29627] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp (priority: 22)
-[ 26% 7804/29627] //system/extras/squashfs_utils:libsquashfs_utils strip libsquashfs_utils.so [arm] (priority: 22)
-[ 26% 7805/29627] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c (priority: 22)
-[ 26% 7806/29627] //bionic/libc:libstdc++ link libstdc++.so (priority: 22)
-[ 26% 7807/29627] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs [arm] (priority: 22)
-[ 26% 7808/29627] //external/rust/android-crates-io/crates/zerovec:libzerovec rustc src/lib.rs (priority: 22)
-[ 26% 7809/29627] //external/selinux/secilc:secilc link secilc [linux_glibc] (priority: 22)
-[ 26% 7810/29627] //external/rust/android-crates-io/crates/libsqlite3-sys/android:sqlite3_bindgen_build clippy build.rs [linux_glibc] (priority: 22)
-[ 26% 7811/29627] //system/sepolicy/tools:version_policy link version_policy [linux_glibc] (priority: 22)
-[ 26% 7812/29627] host Prebuilt: aconfig (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/aconfig_intermediates/aconfig) (priority: 21)
-[ 26% 7813/29627] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libm.so (priority: 21)
-[ 26% 7814/29627] target Prebuilt: libc.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libc.recovery_intermediates/libc.recovery.so) (priority: 21)
-[ 26% 7815/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libdl.so (priority: 21)
-[ 26% 7816/29627] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libbase.so (priority: 21)
-[ 26% 7817/29627] target Prebuilt: liblog (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so) (priority: 21)
-[ 26% 7818/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libc++.so (priority: 21)
-[ 26% 7819/29627] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libcrypto.so (priority: 21)
-[ 26% 7820/29627] target Prebuilt: libcutils (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so) (priority: 21)
-[ 26% 7821/29627] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/bootstrap/libdl_android.so (priority: 21)
-[ 26% 7822/29627] target Strip: libcrecovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libcrecovery_intermediates/libcrecovery.so) (priority: 21)
-[ 26% 7823/29627] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/liblog.so (priority: 21)
-[ 26% 7824/29627] target Prebuilt: libc++_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libc++_intermediates/libc++.so) (priority: 21)
-[ 26% 7825/29627] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libm.so (priority: 21)
-[ 26% 7826/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/bootstrap/libm.so (priority: 21)
-[ 26% 7827/29627] target Prebuilt: libc_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libc_intermediates/libc.so) (priority: 21)
-[ 26% 7828/29627] target Prebuilt: libm_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libm_intermediates/libm.so) (priority: 21)
-[ 26% 7829/29627] target Prebuilt: libdl_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libdl_intermediates/libdl.so) (priority: 21)
-[ 26% 7830/29627] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libstdc++.so (priority: 21)
-[ 26% 7831/29627] host Prebuilt: secilc (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/secilc_intermediates/secilc) (priority: 21)
-[ 26% 7832/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/find_input_delta (priority: 21)
-[ 26% 7833/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_javac_wrapper (priority: 21)
-[ 26% 7834/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/bindgen (priority: 21)
-[ 26% 7835/29627] host Prebuilt: checkpolicy (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/checkpolicy_intermediates/checkpolicy) (priority: 21)
-[ 26% 7836/29627] host Prebuilt: version_policy (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/version_policy_intermediates/version_policy) (priority: 21)
-[ 26% 7837/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/sysprop_cpp (priority: 21)
-[ 26% 7838/29627] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk clang++ android/hardware/boot/IBootControl.cpp [arm] (priority: 21)
-[ 26% 7839/29627] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk clang++ android/hardware/boot/MergeStatus.cpp [arm] (priority: 21)
-[ 26% 7840/29627] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 generate toc android.hardware.boot@1.0.so (priority: 21)
-[ 26% 7841/29627] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/BootControlAll.cpp (priority: 21)
-[ 26% 7842/29627] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/types.cpp (priority: 21)
-[ 26% 7843/29627] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 generate toc android.hardware.boot@1.1.so [arm] (priority: 21)
-[ 26% 7844/29627] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/BootControlAll.cpp (priority: 21)
-[ 26% 7845/29627] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/types.cpp (priority: 21)
-[ 26% 7846/29627] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 clang++ android/hardware/boot/1.2/BootControlAll.cpp [arm] (priority: 21)
-[ 26% 7847/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/gatekeeper/aidl/android.hardware.gatekeeper-V1-ndk-source/gen/timestamp (priority: 21)
-[ 26% 7848/29627] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/gatekeeper/aidl/android.hardware.gatekeeper_interface/dump against hardware/interfaces/gatekeeper/aidl/aidl_api/android.hardware.gatekeeper/current (priority: 21)
-[ 26% 7849/29627] Verify hardware/interfaces/gatekeeper/aidl/aidl_api/android.hardware.gatekeeper/1 files have not been modified (priority: 21)
-[ 26% 7850/29627] AIDL CHECK API: hardware/interfaces/gatekeeper/aidl/aidl_api/android.hardware.gatekeeper/current against hardware/interfaces/gatekeeper/aidl/aidl_api/android.hardware.gatekeeper/1 (priority: 21)
-[ 26% 7851/29627]  (priority: 21)
-[ 26% 7852/29627] //hardware/interfaces/health/1.0:android.hardware.health@1.0 strip android.hardware.health@1.0.so (priority: 21)
-[ 26% 7853/29627] //hardware/interfaces/health/1.0:android.hardware.health@1.0 clang++ android/hardware/health/1.0/types.cpp [arm] (priority: 21)
-[ 26% 7854/29627] //hardware/interfaces/health/1.0:android.hardware.health@1.0 clang++ android/hardware/health/1.0/types.cpp (priority: 21)
-[ 26% 7855/29627]  (priority: 21)
-[ 26% 7856/29627]  (priority: 21)
+--- build.log (8507 lines), last 150:
 [ 26% 7857/29627] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 generate toc android.hardware.keymaster@4.0.so [arm] (priority: 21)
 [ 26% 7858/29627] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 link android.hardware.keymaster@4.1.so (priority: 21)
 [ 26% 7859/29627] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 clang++ android/hardware/keymaster/4.1/KeymasterDeviceAll.cpp [arm] (priority: 21)
@@ -179,3 +108,74 @@ Swap:           11Gi       103Mi        11Gi
 [ 26% 7929/29627] AIDL CHECK API: hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/current against hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/2 (priority: 21)
 [ 26% 7930/29627]  (priority: 21)
 [ 26% 7931/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/common/aidl/android.hardware.wifi.common-V2-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7932/29627] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/common/aidl/android.hardware.wifi.common_interface/dump against hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/current (priority: 21)
+[ 26% 7933/29627] Verify hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/1 files have not been modified (priority: 21)
+[ 26% 7934/29627] Verify hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/2 files have not been modified (priority: 21)
+[ 26% 7935/29627] AIDL CHECK API: hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/2 against hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/1 (priority: 21)
+[ 26% 7936/29627] AIDL CHECK API: hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/current against hardware/interfaces/wifi/common/aidl/aidl_api/android.hardware.wifi.common/2 (priority: 21)
+[ 26% 7937/29627]  (priority: 21)
+[ 26% 7938/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7939/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7940/29627] AIDL ndk system/security/keystore2/aidl/android/security/compat/IKeystoreCompatService.aidl (priority: 21)
+[ 26% 7941/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7942/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7943/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V4-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7944/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 21)
+[ 26% 7945/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 21)
+[ 26% 7946/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 21)
+[ 26% 7947/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Domain.cpp (priority: 21)
+[ 26% 7948/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 21)
+[ 26% 7949/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 21)
+[ 26% 7950/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 21)
+[ 26% 7951/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 21)
+[ 26% 7952/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 21)
+[ 26% 7953/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 21)
+[ 26% 7954/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyMetadata.cpp (priority: 21)
+[ 26% 7955/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 21)
+[ 26% 7956/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 21)
+[ 26% 7957/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 21)
+[ 26% 7958/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 21)
+[ 26% 7959/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2_interface export types for android.system.keystore2/5 (priority: 21)
+[ 26% 7960/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend-V1-ndk-source/gen/timestamp (priority: 21)
+[ 26% 7961/29627] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend_interface/dump against system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend/current (priority: 21)
+[ 26% 7962/29627] Verify system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend/1 files have not been modified (priority: 21)
+[ 26% 7963/29627] AIDL CHECK API: system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend/current against system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend/1 (priority: 21)
+[ 26% 7964/29627]  (priority: 21)
+[ 26% 7965/29627] //external/boringssl:bcm_object clang++ src/crypto/fipsmodule/bcm.cc (priority: 21)
+[ 26% 7966/29627] //system/sepolicy/build:build_sepolicy embedded python archive [linux_glibc] (priority: 21)
+[ 26% 7967/29627] //prebuilts/misc/common/commons-cli:commons-cli-1.2 combine local prebuilt implementation jars [linux_glibc common] (priority: 21)
+[ 26% 7968/29627] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crt_pad_segment/android_vendor_arm_armv8-a_cortex-a53/crt_pad_segment.o (priority: 21)
+[ 26% 7969/29627] //bionic/libc:crtbegin_so remove addrsig crtbegin_so.o [arm] (priority: 21)
+[ 26% 7970/29627] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crtend_so/android_vendor_arm_armv8-a_cortex-a53/crtend_so.o (priority: 21)
+[ 26% 7971/29627] //external/rust/cxx:cxx-bridge-header raw genrule.sbox.textproto (priority: 21)
+[ 26% 7972/29627] //external/rust/cxx/gen/cmd:cxxbridge rustc src/main.rs [linux_glibc] (priority: 21)
+[ 26% 7973/29627] //external/fmtlib:fmtlib static link fmtlib.a [arm] (priority: 21)
+[ 26% 7974/29627] //system/keymaster:lib_android_keymaster_keymint_utils link lib_android_keymaster_keymint_utils.so (priority: 21)
+[ 26% 7975/29627] //system/keymaster:lib_android_keymaster_keymint_utils clang++ ng/KeyMintUtils.cpp [arm] (priority: 21)
+[ 26% 7976/29627] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file rustc src/lib.rs (priority: 21)
+[ 26% 7977/29627] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos protoc [arm] (priority: 21)
+[ 26% 7978/29627] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos raw mod_aconfig_storage_protos.rs [arm] (priority: 21)
+[ 26% 7979/29627] //external/rust/android-crates-io/crates/aho-corasick:libaho_corasick rustc src/lib.rs (priority: 21)
+[ 26% 7980/29627] //external/rust/android-crates-io/crates/android_log-sys:libandroid_log_sys rustc src/lib.rs (priority: 21)
+[ 26% 7981/29627] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy static link libandroid_runtime_lazy.a (priority: 21)
+[ 26% 7982/29627] //external/icu/libandroidicu:libandroidicu generate toc libandroidicu.so (priority: 21)
+[ 26% 7983/29627] //external/icu/libandroidicu:libandroidicu clang stub.c [arm] (priority: 21)
+[ 26% 7984/29627] //external/icu/libandroidicuinit:libandroidicuinit clang++ IcuRegistration.cpp (priority: 21)
+[ 26% 7985/29627] //external/icu/libandroidicuinit:libandroidicuinit clang++ android_icu_init.cpp (priority: 21)
+[ 26% 7986/29627] //external/rust/android-crates-io/crates/anyhow:libanyhow rustc src/lib.rs [arm] (priority: 21)
+[ 26% 7987/29627] //external/avb:libavb static link libavb.a [arm] (priority: 21)
+[ 26% 7988/29627] //system/libbase:libbase clang++ abi_compatibility.cpp [arm] (priority: 21)
+[ 26% 7989/29627] //system/libbase:libbase clang++ chrono_utils.cpp [arm] (priority: 21)
+[ 26% 7990/29627] //system/libbase:libbase clang++ cmsg.cpp [arm] (priority: 21)
+[ 26% 7991/29627] //system/libbase:libbase clang++ file.cpp [arm] (priority: 21)
+[ 26% 7992/29627] //system/libbase:libbase clang++ hex.cpp [arm] (priority: 21)
+[ 26% 7993/29627] //system/libbase:libbase clang++ logging.cpp [arm] (priority: 21)
+[ 26% 7994/29627] //system/libbase:libbase clang++ mapped_file.cpp [arm] (priority: 21)
+[ 26% 7995/29627] //system/libbase:libbase clang++ parsebool.cpp [arm] (priority: 21)
+[ 26% 7996/29627] //system/libbase:libbase clang++ parsenetaddress.cpp [arm] (priority: 21)
+[ 26% 7997/29627] //system/libbase:libbase clang++ posix_strerror_r.cpp [arm] (priority: 21)
+[ 26% 7998/29627] //system/libbase:libbase clang++ process.cpp [arm] (priority: 21)
+::notice::Recovery build heartbeat at 19:51:04 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.3Gi       1.3Gi        39Mi        10Gi        11Gi
+Swap:           11Gi       103Mi        11Gi
