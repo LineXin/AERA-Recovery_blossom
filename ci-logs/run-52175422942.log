@@ -1,48 +1,34 @@
-stage=heartbeat time=2026-12-27T22:03:15Z
+stage=heartbeat time=2026-12-27T22:04:16Z
 --- uptime
-22:03:15 up 24 min,  0 users,  load average: 5.32, 4.05, 2.54
+22:04:16 up 25 min,  0 users,  load average: 6.43, 4.53, 2.79
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       9.5Gi       236Mi        35Mi       6.3Gi       6.1Gi
-Swap:           11Gi        93Mi        11Gi
+Mem:            15Gi       986Mi        11Gi        35Mi       3.1Gi        14Gi
+Swap:           11Gi       104Mi        11Gi
 --- swap
-NAME      TYPE      SIZE  USED PRIO
-/dev/dm-0 partition  12G 93.2M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 104.9M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34677   34674 8956800 soong_build
-   1874    1866 101280 provjobd1373818
-   2069    2051 93176 Runner.Worker
-   2051    1765 53336 Runner.Listener
-   1341    1024 44080 ExtHandler
-  33048   33038 37032 soong_ui
-   1024       1 33072 Daemon
-    930       1 26036 networkd-dispat
-  34752   33036 21812 python3
-    163       1 16664 systemd-journal
-      1       0 16192 systemd
+   1874    1866 98908 provjobd1373818
+   2069    2051 89104 Runner.Worker
+   2051    1765 48604 Runner.Listener
+   1341    1024 39352 ExtHandler
+  33048   33038 37328 soong_ui
+  34783   33048 30720 ckati
+   1024       1 25692 Daemon
+    930       1 25560 networkd-dispat
+  34802   33036 21768 python3
+    163       1 16628 systemd-journal
+      1       0 16160 systemd
     224       1 14292 systemd-resolve
-   1018       1 13944 udisksd
-   1189       1 13156 ModemManager
+   1018       1 13868 udisksd
+    229       1 12908 systemd-udevd
 --- oom messages
 
---- build.log (227 lines), last 150:
-TARGET_2ND_ARCH=arm
-TARGET_2ND_ARCH_VARIANT=armv8-a
-TARGET_2ND_CPU_VARIANT=cortex-a53
-HOST_OS=linux
-HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
-HOST_CROSS_OS=windows
-BUILD_ID=BP2A.250605.031.A2
-OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
-SOONG_ONLY=false
-============================================
-[100% 1/1] bootstrap blueprint
-Running globs...
-[  1% 2/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-gobtools/pkg/github.com/google/blueprint/gobtools.a
-[  2% 3/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/pkg/github.com/google/blueprint/deptools.a
+--- build.log (241 lines), last 150:
 [  3% 4/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-metrics/pkg/github.com/google/blueprint/metrics.a
 [  3% 5/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-optional/pkg/github.com/google/blueprint/optional.a
 [  4% 6/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pool/pkg/github.com/google/blueprint/pool.a
@@ -179,3 +165,17 @@ Swap:           11Gi        93Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       9.5Gi       244Mi        35Mi       6.3Gi       6.1Gi
 Swap:           11Gi        93Mi        11Gi
+[100% 128/128] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
+Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-cleanspec.ninja is missing, regenerating...
+::notice::Recovery build heartbeat at 22:04:16 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       975Mi        11Gi        35Mi       3.1Gi        14Gi
+Swap:           11Gi       104Mi        11Gi
