@@ -1,97 +1,34 @@
-stage=heartbeat time=2026-12-27T22:32:01Z
+stage=failed time=2026-12-27T22:32:31Z
 --- uptime
-22:32:01 up 53 min,  0 users,  load average: 5.85, 6.42, 5.88
+22:32:31 up 54 min,  0 users,  load average: 4.98, 6.18, 5.82
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.6Gi       552Mi        39Mi        10Gi        11Gi
+Mem:            15Gi       983Mi       4.1Gi        39Mi        10Gi        14Gi
 Swap:           11Gi       102Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 102.4M   -1
+/dev/dm-0 partition  12G 102.2M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35004   33048 3193316 ninja
- 114652  114647 261884 ld.lld
- 114672  114671 112668 clang++.real
-   2069    2051 102316 Runner.Worker
-   1874    1866 102224 provjobd1373818
- 114683  114682 100120 clang++.real
-  33048   33038 99276 soong_ui
- 114688  114687 65440 clang++.real
-   2051    1765 62092 Runner.Listener
+   2069    2051 104468 Runner.Worker
+   1874    1866 101712 provjobd1373818
+   2051    1765 62128 Runner.Listener
    1341    1024 41760 ExtHandler
- 114647  114646 30656 clang++.real
    1024       1 25692 Daemon
     930       1 25560 networkd-dispat
- 114694   33036 21844 python3
+ 115093  115079 22072 python3
+    163       1 16684 systemd-journal
+      1       0 16164 systemd
+    224       1 14292 systemd-resolve
+   1018       1 13872 udisksd
+    229       1 12908 systemd-udevd
+   1765       1 12812 hosted-compute-
+   1216       1 12504 systemd
 --- oom messages
 
---- build.log (11539 lines), last 150:
-[ 36% 10947/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang initialize.c [arm] (priority: 18)
-[ 36% 10948/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline.c [arm] (priority: 18)
-[ 36% 10949/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline_data.c [arm] (priority: 18)
-[ 36% 10950/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang io_manager.c [arm] (priority: 18)
-[ 36% 10951/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang ismounted.c [arm] (priority: 18)
-[ 36% 10952/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang llseek.c [arm] (priority: 18)
-[ 36% 10953/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang inode.c [arm] (priority: 18)
-[ 36% 10954/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang lookup.c [arm] (priority: 18)
-[ 36% 10955/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang mmp.c [arm] (priority: 18)
-[ 36% 10956/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkdir.c [arm] (priority: 18)
-[ 36% 10957/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang link.c [arm] (priority: 18)
-[ 36% 10958/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang namei.c [arm] (priority: 18)
-[ 36% 10959/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang native.c [arm] (priority: 18)
-[ 36% 10960/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkjournal.c [arm] (priority: 18)
-[ 36% 10961/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang newdir.c [arm] (priority: 18)
-[ 36% 10962/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang progress.c [arm] (priority: 18)
-[ 36% 10963/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang openfs.c [arm] (priority: 18)
-[ 36% 10964/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang nls_utf8.c [arm] (priority: 18)
-[ 37% 10965/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang punch.c [arm] (priority: 18)
-[ 37% 10966/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang qcow2.c [arm] (priority: 18)
-[ 37% 10967/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb.c [arm] (priority: 18)
-[ 37% 10968/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang rbtree.c [arm] (priority: 18)
-[ 37% 10969/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb_file.c [arm] (priority: 18)
-[ 37% 10970/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang res_gdt.c [arm] (priority: 18)
-[ 37% 10971/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha256.c [arm] (priority: 18)
-[ 37% 10972/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang rw_bitmaps.c [arm] (priority: 18)
-[ 37% 10973/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha512.c [arm] (priority: 18)
-[ 37% 10974/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang symlink.c [arm] (priority: 18)
-[ 37% 10975/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang swapfs.c [arm] (priority: 18)
-[ 37% 10976/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang unlink.c [arm] (priority: 18)
-[ 37% 10977/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang undo_io.c [arm] (priority: 18)
-[ 37% 10978/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang sparse_io.c [arm] (priority: 18)
-[ 37% 10979/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang valid_blk.c [arm] (priority: 18)
-[ 37% 10980/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang unix_io.c [arm] (priority: 18)
-[ 37% 10981/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang version.c [arm] (priority: 18)
-[ 37% 10982/29633] //system/extras/libfec:libfec generate toc libfec.so [arm] (priority: 18)
-[ 37% 10983/29633] //system/extras/f2fs_utils:libf2fs_sparseblock clang f2fs_sparseblock.c (priority: 18)
-[ 37% 10984/29633] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a [arm] (priority: 18)
-[ 37% 10985/29633] //external/e2fsprogs/lib/ext2fs:libext2fs clang test_io.c [arm] (priority: 18)
-[ 37% 10986/29633] //external/rust/android-crates-io/crates/foldhash:libfoldhash rustc src/lib.rs (priority: 18)
-[ 37% 10987/29633] //system/extras/libfec:libfec link libfec.so (priority: 18)
-[ 37% 10988/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ binder.cpp [arm] (priority: 18)
-[ 37% 10989/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ file_wait.cpp [arm] (priority: 18)
-[ 37% 10990/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ blockdev.cpp [arm] (priority: 18)
-[ 37% 10991/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_format.cpp [arm] (priority: 18)
-[ 37% 10992/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_dm_linear.cpp [arm] (priority: 18)
-[ 37% 10993/29633] //system/core/fs_mgr:libfs_mgr link libfs_mgr.so (priority: 18)
-[ 37% 10994/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_roots.cpp [arm] (priority: 18)
-[ 37% 10995/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr.cpp [arm] (priority: 18)
-[ 37% 10996/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_vendor_overlay.cpp [arm] (priority: 18)
-[ 37% 10997/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_overlayfs_control.cpp [arm] (priority: 18)
-[ 37% 10998/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fiemap_status.cpp [arm] (priority: 18)
-[ 37% 10999/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_overlayfs_mount.cpp [arm] (priority: 18)
-[ 37% 11000/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ fiemap_writer.cpp [arm] (priority: 18)
-[ 37% 11001/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ metadata.cpp [arm] (priority: 18)
-[ 37% 11002/29633] //system/extras/libfscrypt:libfscrypt static link libfscrypt.a [arm] (priority: 18)
-[ 37% 11003/29633] //system/core/fs_mgr/libfstab:libfstab static link libfstab.a [arm] (priority: 18)
-[ 37% 11004/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ image_manager.cpp [arm] (priority: 18)
-[ 37% 11005/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ utility.cpp [arm] (priority: 18)
-[ 37% 11006/29633] //system/core/gatekeeperd:libgatekeeper_aidl gen aidl [arm] (priority: 18)
-[ 37% 11007/29633] //system/gsid:libgsi static link libgsi.a [arm] (priority: 18)
-[ 37% 11008/29633] //system/gsid:libgsid static link libgsid.a [arm] (priority: 18)
-[ 37% 11009/29633] //external/rust/android-crates-io/crates/icu_provider_baked:libicu_provider_baked rustc src/lib.rs (priority: 18)
+--- build.log (11602 lines), last 150:
 [ 37% 11010/29633] //system/core/fs_mgr:libfs_mgr_binder clang++ split_fiemap_writer.cpp [arm] (priority: 18)
 [ 37% 11011/29633] //external/icu/icu4c/source/common:libicuuc strip libicuuc.so (priority: 18)
 [ 37% 11012/29633] //external/jsoncpp:libjsoncpp static link libjsoncpp.a (priority: 18)
@@ -179,3 +116,66 @@ PID    PPID   RSS COMMAND
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.5Gi       579Mi        39Mi        10Gi        11Gi
 Swap:           11Gi       102Mi        11Gi
+[ 37% 11093/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc [arm] (priority: 18)
+[ 37% 11094/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_enum_util.cc [arm] (priority: 18)
+[ 37% 11095/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_util.cc [arm] (priority: 18)
+[ 37% 11096/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/extension_set.cc [arm] (priority: 18)
+[ 37% 11097/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_tctable_lite.cc [arm] (priority: 18)
+[ 37% 11098/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/inlined_string_field.cc [arm] (priority: 18)
+[ 37% 11099/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/io_win32.cc [arm] (priority: 18)
+[ 37% 11100/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/implicit_weak_message.cc [arm] (priority: 18)
+[ 37% 11101/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/coded_stream.cc [arm] (priority: 18)
+[ 37% 11102/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream.cc [arm] (priority: 18)
+[ 37% 11103/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/strtod.cc [arm] (priority: 18)
+[ 37% 11104/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl.cc [arm] (priority: 18)
+[ 37% 11105/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc [arm] (priority: 18)
+[ 37% 11106/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/map.cc [arm] (priority: 18)
+[ 37% 11107/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/message_lite.cc [arm] (priority: 18)
+[ 37% 11108/29633] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full.so (priority: 18)
+[ 37% 11109/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/parse_context.cc [arm] (priority: 18)
+[ 37% 11110/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_ptr_field.cc [arm] (priority: 18)
+[ 37% 11111/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_field.cc [arm] (priority: 18)
+[ 37% 11112/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/bytestream.cc [arm] (priority: 18)
+[ 37% 11113/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/common.cc [arm] (priority: 18)
+[ 37% 11114/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/int128.cc [arm] (priority: 18)
+[ 37% 11115/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/statusor.cc [arm] (priority: 18)
+[ 37% 11116/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/status.cc [arm] (priority: 18)
+[ 37% 11117/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringpiece.cc [arm] (priority: 18)
+[ 37% 11118/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringprintf.cc [arm] (priority: 18)
+[ 37% 11119/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/structurally_valid.cc [arm] (priority: 18)
+[ 37% 11120/29633] //external/protobuf:libprotobuf-cpp-lite strip libprotobuf-cpp-lite.so (priority: 18)
+[ 37% 11121/29633] //system/keymaster:libpuresoftkeymasterdevice generate toc libpuresoftkeymasterdevice.so [arm] (priority: 18)
+[ 37% 11122/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/time.cc [arm] (priority: 18)
+[ 37% 11123/29633] //external/selinux/libselinux:libselinux generate toc libselinux.so [arm] (priority: 18)
+[ 37% 11124/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/strutil.cc [arm] (priority: 18)
+[ 37% 11125/29633] //external/selinux/libselinux:libselinux link libselinux.so (priority: 18)
+[ 37% 11126/29633] //external/sqlite/dist:libsqlite generate toc libsqlite.so (priority: 18)
+[ 37% 11127/29633] //external/sqlite/dist:libsqlite link libsqlite.so [arm] (priority: 18)
+[ 37% 11128/29633] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/wire_format_lite.cc [arm] (priority: 18)
+[ 37% 11129/29633] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp (priority: 18)
+[ 37% 11130/29633] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp (priority: 18)
+[ 37% 11131/29633] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp (priority: 18)
+[ 37% 11132/29633] //bionic/libc:libstdc++ strip libstdc++.so [arm] (priority: 18)
+[ 37% 11133/29633] //system/librustutils:libsystem_properties_bindgen_sys cp out (priority: 18)
+[ 37% 11134/29633] //external/rust/android-crates-io/crates/libsqlite3-sys:libsqlite3_bindgen sqlite3_bindgen_build wrapper.h (priority: 18)
+[ 37% 11135/29633] //external/rust/android-crates-io/crates/rustc-demangle:librustc_demangle rustc src/lib.rs (priority: 18)
+[ 37% 11136/29633] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp (priority: 18)
+[ 37% 11137/29633] //system/core/libsysutils:libsysutils clang++ src/FrameworkListener.cpp (priority: 18)
+[ 37% 11138/29633] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp (priority: 18)
+[ 37% 11139/29633] //system/core/libsysutils:libsysutils clang++ src/SocketListener.cpp (priority: 18)
+[ 37% 11140/29633] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp (priority: 18)
+[ 37% 11141/29633] //system/core/libusbhost:libusbhost clang usbhost.c (priority: 18)
+[ 37% 11142/29633] //system/core/libusbhost:libusbhost clang++ usbhost_jni.cpp (priority: 18)
+[ 37% 11143/29633] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp (priority: 18)
+[ 37% 11144/29633] //system/vold:libvold_binder gen aidl (priority: 18)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BnVold.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BnVoldListener.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BnVoldMountCallback.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BnVoldTaskListener.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BpVold.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BpVoldListener.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BpVoldMountCallback.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/BpVoldTaskListener.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVold.cpp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVold.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVoldListener.cpp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVoldListener.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVoldMountCallback.cpp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVoldMountCallback.h /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVoldTaskListener.cpp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/vold/libvold_binder/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IVoldTaskListener.h
+echo "module libvold_binder missing dependencies: libincremental_aidl-cpp" && false
+module libvold_binder missing dependencies: libincremental_aidl-cpp
+[ 37% 11145/29633] //system/core/libvndksupport:libvndksupport generate stubs libvndksupport.map.txt [arm] (priority: 18)
+[ 37% 11146/29633] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp (priority: 18)
+[ 37% 11147/29633] //system/core/fs_mgr/libsnapshot:libsnapshot link libsnapshot.so (priority: 18)
+ninja: build stopped: subcommand failed.
+22:32:25 ninja failed with: exit status 1
+
+#### failed to build some targets (32:15 (mm:ss)) ####
+
