@@ -97,6 +97,12 @@ jobs:
           # core/tasks/prebuilt_tradefed.mk stays inactive and does not add an
           # unbuildable non-phony dist goal named "tradefed".
           mkdir -p tools/tradefederation/core
+          # frameworks/base is trimmed, but recovery links libandroidfw.
+          # Fetch only that library from the AOSP 16 r1 tree.
+          mkdir -p frameworks/base/libs/androidfw
+          curl -sL "https://android.googlesource.com/platform/frameworks/base/+archive/refs/tags/android-16.0.0_r1/libs/androidfw.tar.gz" \
+            | tar -xz -C frameworks/base/libs/androidfw
+          test -f frameworks/base/libs/androidfw/Android.bp
           df -h
 
       - name: Apply low-RAM Soong patches
