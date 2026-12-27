@@ -103,6 +103,9 @@ jobs:
           curl -sL "https://android.googlesource.com/platform/frameworks/base/+archive/refs/tags/android-16.0.0_r1/libs/androidfw.tar.gz" \
             | tar -xz -C frameworks/base/libs/androidfw
           test -f frameworks/base/libs/androidfw/Android.bp
+          # gatekeeperd and vold list frameworks/base/core/java as an AIDL
+          # include dir; Soong fails when the directory is missing.
+          mkdir -p frameworks/base/core/java
           df -h
 
       - name: Apply low-RAM Soong patches
