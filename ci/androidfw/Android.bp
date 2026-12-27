@@ -1,0 +1,10 @@
+// Aconfig declaration used by frameworks/base/libs/androidfw.
+// frameworks/base is trimmed from the tree; libandroidfw and the flag
+// declaration it needs are added back by the workflow.
+
+aconfig_declarations {
+    name: "backup_flags",
+    package: "com.android.server.backup",
+    container: "system",
+    srcs: ["backup_flags.aconfig"],
+}
