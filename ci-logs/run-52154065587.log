@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T19:52:05Z
+stage=heartbeat time=2026-12-27T19:53:07Z
 --- uptime
-19:52:05 up  1:11,  0 users,  load average: 1.37, 1.76, 1.77
+19:53:07 up  1:12,  0 users,  load average: 4.52, 2.52, 2.02
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       1.0Gi        39Mi        10Gi        11Gi
+Mem:            15Gi       5.8Gi       308Mi        40Mi       9.9Gi       9.8Gi
 Swap:           11Gi       102Mi        11Gi
 --- swap
 NAME      TYPE      SIZE USED PRIO
@@ -13,86 +13,22 @@ inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
   35710   33700 3184248 ninja
-  97106   97105 306260 rustc
-   1976    1961 111296 Runner.Worker
-   1907    1902 103084 provjobd7322268
-  33700   33690 80968 soong_ui
-   1961    1859 59100 Runner.Listener
+  97534   97533 1872040 rustc
+   1976    1961 111268 Runner.Worker
+   1907    1902 103656 provjobd7322268
+  33700   33690 81504 soong_ui
+   1961    1859 59172 Runner.Listener
    1255     976 41452 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
-  97115   33689 21824 python3
+  97606   33689 21772 python3
       1       0 16196 systemd
   26067       1 15640 systemd-journal
   26078       1 13240 systemd-resolve
     234       1 12764 systemd-udevd
 --- oom messages
 
---- build.log (8633 lines), last 150:
-[ 26% 7979/29627] //external/rust/android-crates-io/crates/aho-corasick:libaho_corasick rustc src/lib.rs (priority: 21)
-[ 26% 7980/29627] //external/rust/android-crates-io/crates/android_log-sys:libandroid_log_sys rustc src/lib.rs (priority: 21)
-[ 26% 7981/29627] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy static link libandroid_runtime_lazy.a (priority: 21)
-[ 26% 7982/29627] //external/icu/libandroidicu:libandroidicu generate toc libandroidicu.so (priority: 21)
-[ 26% 7983/29627] //external/icu/libandroidicu:libandroidicu clang stub.c [arm] (priority: 21)
-[ 26% 7984/29627] //external/icu/libandroidicuinit:libandroidicuinit clang++ IcuRegistration.cpp (priority: 21)
-[ 26% 7985/29627] //external/icu/libandroidicuinit:libandroidicuinit clang++ android_icu_init.cpp (priority: 21)
-[ 26% 7986/29627] //external/rust/android-crates-io/crates/anyhow:libanyhow rustc src/lib.rs [arm] (priority: 21)
-[ 26% 7987/29627] //external/avb:libavb static link libavb.a [arm] (priority: 21)
-[ 26% 7988/29627] //system/libbase:libbase clang++ abi_compatibility.cpp [arm] (priority: 21)
-[ 26% 7989/29627] //system/libbase:libbase clang++ chrono_utils.cpp [arm] (priority: 21)
-[ 26% 7990/29627] //system/libbase:libbase clang++ cmsg.cpp [arm] (priority: 21)
-[ 26% 7991/29627] //system/libbase:libbase clang++ file.cpp [arm] (priority: 21)
-[ 26% 7992/29627] //system/libbase:libbase clang++ hex.cpp [arm] (priority: 21)
-[ 26% 7993/29627] //system/libbase:libbase clang++ logging.cpp [arm] (priority: 21)
-[ 26% 7994/29627] //system/libbase:libbase clang++ mapped_file.cpp [arm] (priority: 21)
-[ 26% 7995/29627] //system/libbase:libbase clang++ parsebool.cpp [arm] (priority: 21)
-[ 26% 7996/29627] //system/libbase:libbase clang++ parsenetaddress.cpp [arm] (priority: 21)
-[ 26% 7997/29627] //system/libbase:libbase clang++ posix_strerror_r.cpp [arm] (priority: 21)
-[ 26% 7998/29627] //system/libbase:libbase clang++ process.cpp [arm] (priority: 21)
-::notice::Recovery build heartbeat at 19:51:04 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.3Gi       1.3Gi        39Mi        10Gi        11Gi
-Swap:           11Gi       103Mi        11Gi
-[ 26% 7999/29627] //system/libbase:libbase clang++ properties.cpp [arm] (priority: 21)
-[ 27% 8000/29627] //system/libbase:libbase clang++ result.cpp [arm] (priority: 21)
-[ 27% 8001/29627] //system/libbase:libbase clang++ stringprintf.cpp [arm] (priority: 21)
-[ 27% 8002/29627] //system/libbase:libbase clang++ strings.cpp [arm] (priority: 21)
-[ 27% 8003/29627] //system/libbase:libbase clang++ threads.cpp [arm] (priority: 21)
-[ 27% 8004/29627] //system/libbase:libbase clang++ test_utils.cpp [arm] (priority: 21)
-[ 27% 8005/29627] //system/libbase:libbase clang++ errors_unix.cpp [arm] (priority: 21)
-[ 27% 8006/29627] //frameworks/native/libs/binder:libbinder generate toc libbinder.so (priority: 21)
-[ 27% 8007/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp (priority: 21)
-[ 27% 8008/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ libbinder.cpp (priority: 21)
-[ 27% 8009/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel.cpp (priority: 21)
-[ 27% 8010/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ stability.cpp (priority: 21)
-[ 27% 8011/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ status.cpp (priority: 21)
-[ 27% 8012/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder_jni.cpp (priority: 21)
-[ 27% 8013/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel_jni.cpp (priority: 21)
-[ 27% 8014/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ persistable_bundle.cpp (priority: 21)
-[ 27% 8015/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ process.cpp (priority: 21)
-[ 27% 8016/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ service_manager.cpp (priority: 21)
-[ 27% 8017/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ binder_rpc.cpp (priority: 21)
-[ 27% 8018/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk generate toc libbinder_ndk.so [arm] (priority: 21)
-[ 27% 8019/29627] //hardware/interfaces/boot/aidl/client:libboot_control_client link libboot_control_client.so (priority: 21)
-[ 27% 8020/29627] //bionic/libc:libc generate toc libc.so [arm] (priority: 21)
-[ 27% 8021/29627] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so [arm] (priority: 21)
-[ 27% 8022/29627] //external/rust/android-crates-io/crates/cfg-if:libcfg_if rustc src/lib.rs [arm] (priority: 21)
-[ 27% 8023/29627] //external/libchrome:libchrome link libchrome.so (priority: 21)
-[ 27% 8024/29627] //external/rust/android-crates-io/crates/clap_builder:libclap_builder rustc src/lib.rs [arm] (priority: 21)
-[ 27% 8025/29627] //system/core/libcrypto_utils:libcrypto_utils generate toc libcrypto_utils.so [arm] (priority: 21)
-[ 27% 8026/29627] //system/core/libcrypto_utils:libcrypto_utils link libcrypto_utils.so (priority: 21)
-[ 27% 8027/29627] //build/make/tools/aconfig/aconfig_storage_read_api:libcxx_aconfig_storage_read_api_bridge_code raw genrule.sbox.textproto (priority: 21)
-[ 27% 8028/29627] //build/make/tools/aconfig/aconfig_storage_read_api:libcxx_aconfig_storage_read_api_bridge_header raw genrule.sbox.textproto (priority: 21)
-[ 27% 8029/29627] //external/rust/cxx:libcxxbridge05 static link libcxxbridge05.a [arm] (priority: 21)
-[ 27% 8030/29627] //bionic/libdl:libdl generate toc libdl.so [arm] (priority: 21)
-[ 27% 8031/29627] //bionic/libdl:libdl_android strip libdl_android.so (priority: 21)
-[ 27% 8032/29627] //bionic/libdl:libdl_android link libdl_android.so [arm] (priority: 21)
-[ 27% 8033/29627] //external/libevent:libevent clang buffer.c [arm] (priority: 21)
-[ 27% 8034/29627] //external/libevent:libevent clang bufferevent.c [arm] (priority: 21)
-[ 27% 8035/29627] //external/libevent:libevent clang bufferevent_filter.c [arm] (priority: 21)
-[ 27% 8036/29627] //external/libevent:libevent clang bufferevent_pair.c [arm] (priority: 21)
-[ 27% 8037/29627] //external/libevent:libevent clang bufferevent_ratelim.c [arm] (priority: 21)
-[ 27% 8038/29627] //external/libevent:libevent clang bufferevent_sock.c [arm] (priority: 21)
+--- build.log (8697 lines), last 150:
 [ 27% 8039/29627] //external/libevent:libevent clang event.c [arm] (priority: 21)
 [ 27% 8040/29627] //external/libevent:libevent clang evmap.c [arm] (priority: 21)
 [ 27% 8041/29627] //external/libevent:libevent clang evthread.c [arm] (priority: 21)
@@ -179,3 +115,67 @@ Swap:           11Gi       103Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.4Gi       1.0Gi        39Mi        10Gi        11Gi
 Swap:           11Gi       103Mi        11Gi
+[ 27% 8121/29627] //external/rust/android-crates-io/crates/regex-syntax:libregex_syntax rustc src/lib.rs (priority: 21)
+[ 27% 8122/29627] //external/rust/android-crates-io/crates/rustix:librustix rustc src/lib.rs [arm] (priority: 21)
+[ 27% 8123/29627] //external/selinux/libselinux:libselinux clang src/android/android.c [arm] (priority: 21)
+[ 27% 8124/29627] //external/selinux/libselinux:libselinux clang src/android/android_seapp.c [arm] (priority: 21)
+[ 27% 8125/29627] //external/selinux/libselinux:libselinux clang src/avc.c [arm] (priority: 21)
+[ 27% 8126/29627] //external/selinux/libselinux:libselinux clang src/avc_internal.c [arm] (priority: 21)
+[ 27% 8127/29627] //external/selinux/libselinux:libselinux clang src/avc_sidtab.c [arm] (priority: 21)
+[ 27% 8128/29627] //external/selinux/libselinux:libselinux clang src/booleans.c [arm] (priority: 21)
+[ 27% 8129/29627] //external/selinux/libselinux:libselinux clang src/callbacks.c [arm] (priority: 21)
+[ 27% 8130/29627] //external/selinux/libselinux:libselinux clang src/canonicalize_context.c [arm] (priority: 21)
+[ 27% 8131/29627] //external/selinux/libselinux:libselinux clang src/checkAccess.c [arm] (priority: 21)
+[ 27% 8132/29627] //external/selinux/libselinux:libselinux clang src/check_context.c [arm] (priority: 21)
+[ 27% 8133/29627] //external/selinux/libselinux:libselinux clang src/compute_av.c [arm] (priority: 21)
+[ 27% 8134/29627] //external/selinux/libselinux:libselinux clang src/compute_create.c [arm] (priority: 21)
+[ 27% 8135/29627] //external/selinux/libselinux:libselinux clang src/compute_member.c [arm] (priority: 21)
+[ 27% 8136/29627] //external/selinux/libselinux:libselinux clang src/context.c [arm] (priority: 21)
+[ 27% 8137/29627] //external/selinux/libselinux:libselinux clang src/deny_unknown.c [arm] (priority: 21)
+[ 27% 8138/29627] //external/selinux/libselinux:libselinux clang src/disable.c [arm] (priority: 21)
+[ 27% 8139/29627] //external/selinux/libselinux:libselinux clang src/enabled.c [arm] (priority: 21)
+[ 27% 8140/29627] //external/selinux/libselinux:libselinux clang src/fgetfilecon.c [arm] (priority: 21)
+[ 27% 8141/29627] //external/selinux/libselinux:libselinux clang src/freecon.c [arm] (priority: 21)
+[ 27% 8142/29627] //external/selinux/libselinux:libselinux clang src/fsetfilecon.c [arm] (priority: 21)
+[ 27% 8143/29627] //external/selinux/libselinux:libselinux clang src/get_initial_context.c [arm] (priority: 21)
+[ 27% 8144/29627] //external/selinux/libselinux:libselinux clang src/getenforce.c [arm] (priority: 21)
+[ 27% 8145/29627] //external/selinux/libselinux:libselinux clang src/getfilecon.c [arm] (priority: 21)
+[ 27% 8146/29627] //external/selinux/libselinux:libselinux clang src/getpeercon.c [arm] (priority: 21)
+[ 27% 8147/29627] //external/selinux/libselinux:libselinux clang src/hashtab.c [arm] (priority: 21)
+[ 27% 8148/29627] //external/selinux/libselinux:libselinux clang src/init.c [arm] (priority: 21)
+[ 27% 8149/29627] //external/selinux/libselinux:libselinux clang src/label.c [arm] (priority: 21)
+[ 27% 8150/29627] //external/selinux/libselinux:libselinux clang src/label_backends_android.c [arm] (priority: 21)
+[ 27% 8151/29627] //external/selinux/libselinux:libselinux clang src/label_file.c [arm] (priority: 21)
+[ 27% 8152/29627] //external/selinux/libselinux:libselinux clang src/label_support.c [arm] (priority: 21)
+[ 27% 8153/29627] //external/selinux/libselinux:libselinux clang src/lgetfilecon.c [arm] (priority: 21)
+[ 27% 8154/29627] //external/selinux/libselinux:libselinux clang src/load_policy.c [arm] (priority: 21)
+[ 27% 8155/29627] //external/selinux/libselinux:libselinux clang src/lsetfilecon.c [arm] (priority: 21)
+[ 27% 8156/29627] //external/selinux/libselinux:libselinux clang src/mapping.c [arm] (priority: 21)
+[ 27% 8157/29627] //external/selinux/libselinux:libselinux clang src/matchpathcon.c [arm] (priority: 21)
+[ 27% 8158/29627] //external/selinux/libselinux:libselinux clang src/policyvers.c [arm] (priority: 21)
+[ 27% 8159/29627] //external/selinux/libselinux:libselinux clang src/procattr.c [arm] (priority: 21)
+[ 27% 8160/29627] //external/selinux/libselinux:libselinux clang src/regex.c [arm] (priority: 21)
+[ 27% 8161/29627] //external/selinux/libselinux:libselinux clang src/reject_unknown.c [arm] (priority: 21)
+[ 27% 8162/29627] //external/selinux/libselinux:libselinux clang src/selinux_internal.c [arm] (priority: 21)
+[ 27% 8163/29627] //external/selinux/libselinux:libselinux clang src/sestatus.c [arm] (priority: 21)
+[ 27% 8164/29627] //external/selinux/libselinux:libselinux clang src/setenforce.c [arm] (priority: 21)
+[ 27% 8165/29627] //external/selinux/libselinux:libselinux clang src/setfilecon.c [arm] (priority: 21)
+[ 27% 8166/29627] //external/selinux/libselinux:libselinux clang src/setrans_client.c [arm] (priority: 21)
+[ 27% 8167/29627] //external/selinux/libselinux:libselinux clang src/sha1.c [arm] (priority: 21)
+[ 27% 8168/29627] //external/selinux/libselinux:libselinux clang src/stringrep.c [arm] (priority: 21)
+[ 27% 8169/29627] //external/selinux/libselinux:libselinux clang src/android/android_device.c [arm] (priority: 21)
+[ 27% 8170/29627] //system/core/fs_mgr/libsnapshot:libsnapshot protoc android/snapshot/snapshot.proto (priority: 21)
+[ 27% 8171/29627] //system/keymaster:libsoft_attestation_cert generate toc libsoft_attestation_cert.so [arm] (priority: 21)
+[ 27% 8172/29627] //system/core/libsparse:libsparse generate toc libsparse.so [arm] (priority: 21)
+[ 27% 8173/29627] //external/sqlite/dist:libsqlite clang sqlite-autoconf-3440300/sqlite3.c (priority: 21)
+[ 27% 8174/29627] //external/sqlite/android:libsqlite3_android static link libsqlite3_android.a (priority: 21)
+[ 27% 8175/29627] //system/extras/squashfs_utils:libsquashfs_utils generate toc libsquashfs_utils.so [arm] (priority: 21)
+[ 27% 8176/29627] //system/extras/squashfs_utils:libsquashfs_utils link libsquashfs_utils.so (priority: 21)
+[ 27% 8177/29627] //bionic/libc:libstdc++ strip libstdc++.so (priority: 21)
+[ 27% 8178/29627] //bionic/libc:libstdc++.arm.map raw genrule.sbox.textproto (priority: 21)
+[ 27% 8179/29627] //external/rust/android-crates-io/crates/tinystr:libtinystr rustc src/lib.rs (priority: 21)
+[ 27% 8180/29627] //external/rust/android-crates-io/crates/writeable:libwriteable rustc src/lib.rs (priority: 21)
+::notice::Recovery build heartbeat at 19:53:07 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       5.8Gi       317Mi        40Mi       9.9Gi       9.8Gi
+Swap:           11Gi       102Mi        11Gi
