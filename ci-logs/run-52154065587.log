@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T19:20:20Z
+stage=heartbeat time=2026-12-27T19:21:22Z
 --- uptime
-19:20:20 up 39 min,  0 users,  load average: 1.29, 1.54, 1.98
+19:21:22 up 40 min,  0 users,  load average: 1.10, 1.44, 1.92
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       1.5Gi        38Mi        10Gi        11Gi
+Mem:            15Gi       5.3Gi       663Mi        38Mi        10Gi        10Gi
 Swap:           11Gi       104Mi        11Gi
 --- swap
 NAME      TYPE      SIZE USED PRIO
@@ -12,65 +12,23 @@ NAME      TYPE      SIZE USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35710   33700 3166992 ninja
-  45486   45485 190512 clang++.real
-   1907    1902 102332 provjobd7322268
-   1976    1961 101472 Runner.Worker
-   1961    1859 56108 Runner.Listener
-  33700   33690 44136 soong_ui
-   1255     976 38912 ExtHandler
+  35710   33700 3167252 ninja
+  45747   45746 1376380 rustc
+   1976    1961 101516 Runner.Worker
+   1907    1902 101428 provjobd7322268
+   1961    1859 56148 Runner.Listener
+  33700   33690 44356 soong_ui
+   1255     976 38924 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
-  45498   33689 21724 python3
+  45760   33689 21796 python3
       1       0 16196 systemd
-  26067       1 15416 systemd-journal
+  26067       1 15436 systemd-journal
   26078       1 13240 systemd-resolve
     234       1 12764 systemd-udevd
 --- oom messages
 
---- build.log (1919 lines), last 150:
-[  4% 1418/29627] //external/boringssl:libcrypto clang src/crypto/poly1305/poly1305_arm_asm.S [linux_glibc] (priority: 41)
-[  4% 1419/29627] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-apple.S [linux_glibc] (priority: 41)
-[  4% 1420/29627] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-linux.S [linux_glibc] (priority: 41)
-[  4% 1421/29627] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-apple.S [linux_glibc] (priority: 41)
-[  4% 1422/29627] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-linux.S [linux_glibc] (priority: 41)
-[  4% 1423/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-apple.S [linux_glibc] (priority: 41)
-[  4% 1424/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-linux.S [linux_glibc] (priority: 41)
-[  4% 1425/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-apple.S [linux_glibc] (priority: 41)
-[  4% 1426/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-linux.S [linux_glibc] (priority: 41)
-[  4% 1427/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-apple.S [linux_glibc] (priority: 41)
-[  4% 1428/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-linux.S [linux_glibc] (priority: 41)
-[  4% 1429/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv7-linux.S [linux_glibc] (priority: 41)
-[  4% 1430/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-apple.S [linux_glibc] (priority: 41)
-[  4% 1431/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-linux.S [linux_glibc] (priority: 41)
-[  4% 1432/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-win.S [linux_glibc] (priority: 41)
-[  4% 1433/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-apple.S [linux_glibc] (priority: 41)
-[  4% 1434/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-linux.S [linux_glibc] (priority: 41)
-[  4% 1435/29627] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-win.S [linux_glibc] (priority: 41)
-[  4% 1436/29627] //external/boringssl:libcrypto clang src/gen/bcm/armv4-mont-linux.S [linux_glibc] (priority: 41)
-[  4% 1437/29627] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-apple.S [linux_glibc] (priority: 41)
-[  4% 1438/29627] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-linux.S [linux_glibc] (priority: 41)
-[  4% 1439/29627] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-win.S [linux_glibc] (priority: 41)
-[  4% 1440/29627] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-apple.S [linux_glibc] (priority: 41)
-[  4% 1441/29627] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-linux.S [linux_glibc] (priority: 41)
-[  4% 1442/29627] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-apple.S [linux_glibc] (priority: 41)
-[  4% 1443/29627] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-linux.S [linux_glibc] (priority: 41)
-[  4% 1444/29627] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-win.S [linux_glibc] (priority: 41)
-[  4% 1445/29627] //external/boringssl:libcrypto clang src/gen/bcm/bsaes-armv7-linux.S [linux_glibc] (priority: 41)
-[  4% 1446/29627] //external/boringssl:libcrypto clang src/gen/bcm/co-586-apple.S [linux_glibc] (priority: 41)
-[  4% 1447/29627] //external/boringssl:libcrypto clang src/gen/bcm/co-586-linux.S [linux_glibc] (priority: 41)
-[  4% 1448/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-armv4-linux.S [linux_glibc] (priority: 41)
-[  4% 1449/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-apple.S [linux_glibc] (priority: 41)
-[  4% 1450/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-linux.S [linux_glibc] (priority: 41)
-[  4% 1451/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-win.S [linux_glibc] (priority: 41)
-[  4% 1452/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-apple.S [linux_glibc] (priority: 41)
-[  4% 1453/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-linux.S [linux_glibc] (priority: 41)
-[  4% 1454/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-apple.S [linux_glibc] (priority: 41)
-[  4% 1455/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-linux.S [linux_glibc] (priority: 41)
-[  4% 1456/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-apple.S [linux_glibc] (priority: 41)
-[  4% 1457/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-linux.S [linux_glibc] (priority: 41)
-[  4% 1458/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-apple.S [linux_glibc] (priority: 41)
-[  4% 1459/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-linux.S [linux_glibc] (priority: 41)
+--- build.log (1961 lines), last 150:
 [  4% 1460/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv7-linux.S [linux_glibc] (priority: 41)
 [  4% 1461/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-apple.S [linux_glibc] (priority: 41)
 [  4% 1462/29627] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-linux.S [linux_glibc] (priority: 41)
@@ -178,4 +136,46 @@ PID    PPID   RSS COMMAND
 ::notice::Recovery build heartbeat at 19:20:20 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.5Gi       1.5Gi        38Mi        10Gi        11Gi
+Swap:           11Gi       104Mi        11Gi
+[  5% 1564/29627] //system/tools/hidl:libhidl-gen clang++ EnumType.cpp [linux_glibc] (priority: 41)
+[  5% 1565/29627] //system/tools/hidl:libhidl-gen clang++ FmqType.cpp [linux_glibc] (priority: 41)
+[  5% 1566/29627] //system/tools/hidl:libhidl-gen clang++ HandleType.cpp [linux_glibc] (priority: 41)
+[  5% 1567/29627] //system/tools/hidl:libhidl-gen clang++ HidlTypeAssertion.cpp [linux_glibc] (priority: 41)
+[  5% 1568/29627] //system/tools/hidl:libhidl-gen clang++ Interface.cpp [linux_glibc] (priority: 41)
+[  5% 1569/29627] //system/tools/hidl:libhidl-gen clang++ Location.cpp [linux_glibc] (priority: 41)
+[  5% 1570/29627] //system/tools/hidl:libhidl-gen clang++ MemoryType.cpp [linux_glibc] (priority: 41)
+[  5% 1571/29627] //system/tools/hidl:libhidl-gen clang++ Method.cpp [linux_glibc] (priority: 41)
+[  5% 1572/29627] //system/tools/hidl:libhidl-gen clang++ NamedType.cpp [linux_glibc] (priority: 41)
+[  5% 1573/29627] //system/tools/hidl:libhidl-gen clang++ PointerType.cpp [linux_glibc] (priority: 41)
+[  5% 1574/29627] //system/tools/hidl:libhidl-gen clang++ ScalarType.cpp [linux_glibc] (priority: 41)
+[  5% 1575/29627] //system/tools/hidl:libhidl-gen clang++ Scope.cpp [linux_glibc] (priority: 41)
+[  5% 1576/29627] //system/tools/hidl:libhidl-gen clang++ StringType.cpp [linux_glibc] (priority: 41)
+[  5% 1577/29627] //system/tools/hidl:libhidl-gen clang++ Type.cpp [linux_glibc] (priority: 41)
+[  5% 1578/29627] //system/tools/hidl:libhidl-gen clang++ TypeDef.cpp [linux_glibc] (priority: 41)
+[  5% 1579/29627] //system/tools/hidl:libhidl-gen clang++ VectorType.cpp [linux_glibc] (priority: 41)
+[  5% 1580/29627] //system/tools/hidl:libhidl-gen-ast clang++ AST.cpp [linux_glibc] (priority: 41)
+[  5% 1581/29627] //system/tools/hidl:libhidl-gen-ast clang++ Coordinator.cpp [linux_glibc] (priority: 41)
+[  5% 1582/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateCpp.cpp [linux_glibc] (priority: 41)
+[  5% 1583/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateCppImpl.cpp [linux_glibc] (priority: 41)
+[  5% 1584/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateDependencies.cpp [linux_glibc] (priority: 41)
+[  5% 1585/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateFormattedHidl.cpp [linux_glibc] (priority: 41)
+[  5% 1586/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateInheritanceHierarchy.cpp [linux_glibc] (priority: 41)
+[  5% 1587/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateJava.cpp [linux_glibc] (priority: 41)
+[  5% 1588/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateJavaImpl.cpp [linux_glibc] (priority: 41)
+[  5% 1589/29627] //system/tools/hidl:libhidl-gen-ast clang++ generateVts.cpp [linux_glibc] (priority: 41)
+[  5% 1590/29627] //system/tools/hidl:libhidl-gen-ast clang++ lex/system/tools/hidl/hidl-gen_l.cpp [linux_glibc] (priority: 41)
+[  5% 1591/29627] //system/tools/hidl:libhidl-gen-ast clang++ yacc/system/tools/hidl/hidl-gen_y.cpp [linux_glibc] (priority: 41)
+[  5% 1592/29627] //system/tools/hidl/hashing:libhidl-gen-hash clang++ Hash.cpp [linux_glibc] (priority: 41)
+[  5% 1593/29627] //system/tools/hidl/host_utils:libhidl-gen-host-utils clang++ Formatter.cpp [linux_glibc] (priority: 41)
+[  5% 1594/29627] //system/tools/hidl/host_utils:libhidl-gen-host-utils clang++ StringHelper.cpp [linux_glibc] (priority: 41)
+[  5% 1595/29627] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp [linux_glibc] (priority: 41)
+[  5% 1596/29627] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp [linux_glibc] (priority: 41)
+[  5% 1597/29627] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [linux_glibc] (priority: 41)
+[  5% 1598/29627] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [linux_glibc] (priority: 41)
+[  5% 1599/29627] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [linux_glibc] (priority: 41)
+[  5% 1600/29627] //bionic/libm:libm clang stub.c (priority: 41)
+[  5% 1601/29627] //external/rust/android-crates-io/crates/once_cell:libonce_cell rustc src/lib.rs [arm] (priority: 41)
+::notice::Recovery build heartbeat at 19:21:22 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       5.2Gi       700Mi        38Mi        10Gi        10Gi
 Swap:           11Gi       104Mi        11Gi
