@@ -94,17 +94,6 @@ jobs:
             -not -path './build/*' -not -path './vendor/*' \
             -prune -exec rm -rf {} + || true
           df -h
-          # The trimmed tree has no external/conscrypt, so the hostdex-only
-          # conscrypt-host library in ART cannot get a dexpreopt jar. Disable it.
-          python3 - <<'PY'
-          from pathlib import Path
-          p = Path("art/build/Android.bp")
-          s = p.read_text()
-          old = 'name: "conscrypt-host",\n    installable: true,'
-          new = 'name: "conscrypt-host",\n    enabled: false,\n    installable: true,'
-          assert old in s, "conscrypt-host block not found"
-          p.write_text(s.replace(old, new, 1))
-          PY
 
       - name: Apply low-RAM Soong patches
         run: |
@@ -133,7 +122,7 @@ jobs:
           # patched soong_ui forwards GOMEMLIMIT, GOGC and GOMAXPROCS to it.
           export GOMAXPROCS=2
           export GOGC=20
-          export GOMEMLIMIT=13GiB
+          export GOMEMLIMIT=9GiB
           # Skip license/compliance metadata to cut soong_build analysis memory.
           export SOONG_DISABLE_LICENSE_METADATA=true
           # Keep the kernel OOM killer away from the runner agent.
