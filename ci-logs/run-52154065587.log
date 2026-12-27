@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T19:16:15Z
+stage=heartbeat time=2026-12-27T19:17:16Z
 --- uptime
-19:16:15 up 35 min,  0 users,  load average: 1.32, 1.57, 2.09
+19:17:16 up 36 min,  0 users,  load average: 1.97, 1.83, 2.16
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       2.2Gi        38Mi       9.4Gi        11Gi
+Mem:            15Gi       4.2Gi       2.1Gi        38Mi       9.7Gi        11Gi
 Swap:           11Gi       105Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,76 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35710   33700 3165036 ninja
-  41777   41776 423104 rustc
-   1907    1902 101900 provjobd7322268
-   1976    1961 101252 Runner.Worker
-   1961    1859 55352 Runner.Listener
-  33700   33690 41236 soong_ui
-   1255     976 38908 ExtHandler
+  35710   33700 3165288 ninja
+   1907    1902 102184 provjobd7322268
+   1976    1961 101260 Runner.Worker
+   1961    1859 55544 Runner.Listener
+  42217   42216 52984 clang++.real
+  33700   33690 41384 soong_ui
+   1255     976 38912 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
-  41791   33689 21788 python3
+  42224   33689 21760 python3
       1       0 16196 systemd
-  26067       1 15248 systemd-journal
+  26067       1 15324 systemd-journal
   26078       1 13240 systemd-resolve
     234       1 12764 systemd-udevd
 --- oom messages
 
---- build.log (1377 lines), last 150:
-[  3% 900/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/message.cc [linux_glibc] (priority: 46)
-[  3% 901/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/message_field.cc [linux_glibc] (priority: 46)
-[  3% 902/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/padding_optimizer.cc [linux_glibc] (priority: 46)
-[  3% 903/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/parse_function_generator.cc [linux_glibc] (priority: 46)
-[  3% 904/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/primitive_field.cc [linux_glibc] (priority: 46)
-[  3% 905/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/service.cc [linux_glibc] (priority: 46)
-[  3% 906/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/string_field.cc [linux_glibc] (priority: 46)
-[  3% 907/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_doc_comment.cc [linux_glibc] (priority: 46)
-[  3% 908/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_enum.cc [linux_glibc] (priority: 46)
-[  3% 909/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_enum_field.cc [linux_glibc] (priority: 46)
-[  3% 910/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_field_base.cc [linux_glibc] (priority: 46)
-[  3% 911/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_generator.cc [linux_glibc] (priority: 46)
-[  3% 912/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_helpers.cc [linux_glibc] (priority: 46)
-[  3% 913/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_map_field.cc [linux_glibc] (priority: 46)
-[  3% 914/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message.cc [linux_glibc] (priority: 46)
-::notice::Recovery build heartbeat at 19:14:11 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.2Gi       2.6Gi        37Mi       9.2Gi        11Gi
-Swap:           11Gi       105Mi        11Gi
-[  3% 915/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message_field.cc [linux_glibc] (priority: 46)
-[  3% 916/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_primitive_field.cc [linux_glibc] (priority: 46)
-[  3% 917/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_reflection_class.cc [linux_glibc] (priority: 46)
-[  3% 918/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_enum_field.cc [linux_glibc] (priority: 46)
-[  3% 919/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_message_field.cc [linux_glibc] (priority: 46)
-[  3% 920/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_primitive_field.cc [linux_glibc] (priority: 46)
-[  3% 921/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_source_generator_base.cc [linux_glibc] (priority: 46)
-[  3% 922/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_wrapper_field.cc [linux_glibc] (priority: 46)
-[  3% 923/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/context.cc [linux_glibc] (priority: 46)
-[  3% 924/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/doc_comment.cc [linux_glibc] (priority: 46)
-[  3% 925/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum.cc [linux_glibc] (priority: 46)
-[  3% 926/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_field.cc [linux_glibc] (priority: 46)
-[  3% 927/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_field_lite.cc [linux_glibc] (priority: 46)
-[  3% 928/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_lite.cc [linux_glibc] (priority: 46)
-[  3% 929/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/extension.cc [linux_glibc] (priority: 46)
-[  3% 930/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/extension_lite.cc [linux_glibc] (priority: 46)
-[  3% 931/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/field.cc [linux_glibc] (priority: 46)
-[  3% 932/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/file.cc [linux_glibc] (priority: 46)
-[  3% 933/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/generator.cc [linux_glibc] (priority: 46)
-[  3% 934/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/generator_factory.cc [linux_glibc] (priority: 46)
-[  3% 935/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/helpers.cc [linux_glibc] (priority: 46)
-[  3% 936/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/kotlin_generator.cc [linux_glibc] (priority: 46)
-[  3% 937/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/map_field.cc [linux_glibc] (priority: 46)
-[  3% 938/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/map_field_lite.cc [linux_glibc] (priority: 46)
-[  3% 939/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message.cc [linux_glibc] (priority: 46)
-[  3% 940/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder.cc [linux_glibc] (priority: 46)
-[  3% 941/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder_lite.cc [linux_glibc] (priority: 46)
-[  3% 942/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field.cc [linux_glibc] (priority: 46)
-[  3% 943/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field_lite.cc [linux_glibc] (priority: 46)
-[  3% 944/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_lite.cc [linux_glibc] (priority: 46)
-[  3% 945/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/name_resolver.cc [linux_glibc] (priority: 46)
-[  3% 946/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/primitive_field.cc [linux_glibc] (priority: 46)
-[  3% 947/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/primitive_field_lite.cc [linux_glibc] (priority: 46)
-[  3% 948/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/service.cc [linux_glibc] (priority: 46)
+--- build.log (1430 lines), last 150:
 [  3% 949/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/shared_code_generator.cc [linux_glibc] (priority: 46)
 [  3% 950/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/string_field.cc [linux_glibc] (priority: 46)
 [  3% 951/29627] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/string_field_lite.cc [linux_glibc] (priority: 46)
@@ -178,4 +125,57 @@ Swap:           11Gi       105Mi        11Gi
 ::notice::Recovery build heartbeat at 19:16:15 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.4Gi       2.2Gi        38Mi       9.4Gi        11Gi
+Swap:           11Gi       105Mi        11Gi
+[  3% 1038/29627] //prebuilts/rust:libstd rustc linux-x86/1.83.0/lib/rustlib/src/rust/library/std/src/lib.rs (priority: 44)
+[  3% 1039/29627] //prebuilts/rust:libstd_detect.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/library/stdarch/crates/std_detect/src/lib.rs [arm] (priority: 44)
+[  3% 1040/29627] //external/rust/android-crates-io/crates/protobuf-codegen:protoc-gen-rust rustc src/bin/protoc-gen-rust.rs [linux_glibc] (priority: 44)
+[  3% 1041/29627] host Prebuilt: dep_fixer (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/dep_fixer_intermediates/dep_fixer) (priority: 43)
+[  3% 1042/29627] host Prebuilt: aprotoc (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/aprotoc_intermediates/aprotoc) (priority: 43)
+[  3% 1043/29627] host Prebuilt: protoc-gen-rust (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/protoc-gen-rust_intermediates/protoc-gen-rust) (priority: 43)
+[  3% 1044/29627] //external/fmtlib:fmtlib static link fmtlib.a (priority: 43)
+[  3% 1045/29627] //external/fmtlib:fmtlib clang++ src/format.cc [arm] (priority: 43)
+[  3% 1046/29627] //system/tools/aidl:libaidl-common gen yacc [linux_glibc] (priority: 43)
+[  3% 1047/29627] //system/libbase:libbase clang++ abi_compatibility.cpp (priority: 43)
+[  3% 1048/29627] //system/libbase:libbase clang++ chrono_utils.cpp (priority: 43)
+[  3% 1049/29627] //system/libbase:libbase clang++ cmsg.cpp (priority: 43)
+[  3% 1050/29627] //system/libbase:libbase clang++ file.cpp (priority: 43)
+[  3% 1051/29627] //system/libbase:libbase clang++ hex.cpp (priority: 43)
+[  3% 1052/29627] //system/libbase:libbase clang++ logging.cpp (priority: 43)
+[  3% 1053/29627] //system/libbase:libbase clang++ mapped_file.cpp (priority: 43)
+[  3% 1054/29627] //system/libbase:libbase clang++ parsebool.cpp (priority: 43)
+[  3% 1055/29627] //system/libbase:libbase clang++ parsenetaddress.cpp (priority: 43)
+[  3% 1056/29627] //system/libbase:libbase clang++ posix_strerror_r.cpp (priority: 43)
+[  3% 1057/29627] //system/libbase:libbase clang++ process.cpp (priority: 43)
+[  3% 1058/29627] //system/libbase:libbase clang++ properties.cpp (priority: 43)
+[  3% 1059/29627] //system/libbase:libbase clang++ result.cpp (priority: 43)
+[  3% 1060/29627] //system/libbase:libbase clang++ stringprintf.cpp (priority: 43)
+[  3% 1061/29627] //system/libbase:libbase clang++ strings.cpp (priority: 43)
+[  3% 1062/29627] //system/libbase:libbase clang++ threads.cpp (priority: 43)
+[  3% 1063/29627] //system/libbase:libbase clang++ test_utils.cpp (priority: 43)
+[  3% 1064/29627] //system/libbase:libbase clang++ errors_unix.cpp (priority: 43)
+[  3% 1065/29627] //bionic/libdl:libdl_android generate stubs libdl_android.map.txt (priority: 43)
+[  3% 1066/29627] //system/tools/hidl:libhidl-gen-ast gen yacc [linux_glibc] (priority: 43)
+[  3% 1067/29627] //system/logging/liblog:liblog generate toc liblog.so (priority: 43)
+[  3% 1068/29627] //system/logging/liblog:liblog strip liblog.so [arm] (priority: 43)
+[  3% 1069/29627] //external/rust/android-crates-io/crates/serde:libserde rustc src/lib.rs (priority: 43)
+[  3% 1070/29627] //prebuilts/rust:libstd rustc linux-x86/1.83.0/lib/rustlib/src/rust/library/std/src/lib.rs [arm] (priority: 43)
+[  3% 1071/29627] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs (priority: 43)
+[  3% 1072/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/dep_fixer (priority: 42)
+[  3% 1073/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/aprotoc (priority: 42)
+[  3% 1074/29627] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/protoc-gen-rust (priority: 42)
+[  3% 1075/29627] //external/boringssl:bcm_object clang++ src/crypto/fipsmodule/bcm.cc [linux_glibc] (priority: 42)
+[  3% 1076/29627] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S (priority: 42)
+[  3% 1077/29627] //external/fmtlib:fmtlib static link fmtlib.a [arm] (priority: 42)
+[  3% 1078/29627] //system/tools/aidl:libaidl-common lex aidl_language_l.ll [linux_glibc] (priority: 42)
+[  3% 1079/29627] //system/libbase:libbase link libbase.so (priority: 42)
+[  3% 1080/29627] //system/libbase:libbase clang++ abi_compatibility.cpp [arm] (priority: 42)
+[  3% 1081/29627] //system/libbase:libbase clang++ chrono_utils.cpp [arm] (priority: 42)
+[  3% 1082/29627] //system/libbase:libbase clang++ cmsg.cpp [arm] (priority: 42)
+[  3% 1083/29627] //system/libbase:libbase clang++ file.cpp [arm] (priority: 42)
+[  3% 1084/29627] //system/libbase:libbase clang++ hex.cpp [arm] (priority: 42)
+[  3% 1085/29627] //system/libbase:libbase clang++ logging.cpp [arm] (priority: 42)
+[  3% 1086/29627] //system/libbase:libbase clang++ mapped_file.cpp [arm] (priority: 42)
+::notice::Recovery build heartbeat at 19:17:16 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.2Gi       2.1Gi        38Mi       9.7Gi        11Gi
 Swap:           11Gi       105Mi        11Gi
