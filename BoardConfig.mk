@@ -16,8 +16,10 @@ WITH_DEXPREOPT := false
 # The VTS/TVTS projects are trimmed from the tree, but kept modules still
 # declare compatibility_suites for them. Give those suites an output path
 # inside OUT_DIR so make can copy their host shared libraries.
-COMPATIBILITY_TESTCASES_OUT_vts := $(OUT_DIR)/host/linux-x86/vts
-COMPATIBILITY_TESTCASES_OUT_tvts := $(OUT_DIR)/host/linux-x86/tvts
+COMPATIBILITY_TESTCASES_OUT_vts := $(OUT_DIR)/host/linux-x86/vts/android-vts/testcases
+COMPATIBILITY_TESTCASES_OUT_INCLUDE_MODULE_FOLDER_vts := true
+COMPATIBILITY_TESTCASES_OUT_tvts := $(OUT_DIR)/host/linux-x86/tvts/android-tvts/testcases
+COMPATIBILITY_TESTCASES_OUT_INCLUDE_MODULE_FOLDER_tvts := true
 
 # Architecture
 TARGET_ARCH := arm64
