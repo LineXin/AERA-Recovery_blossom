@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T20:06:27Z
+stage=heartbeat time=2026-12-27T20:07:28Z
 --- uptime
-20:06:27 up  1:25,  0 users,  load average: 1.31, 1.30, 1.54
+20:07:28 up  1:26,  0 users,  load average: 1.11, 1.25, 1.51
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.2Gi       441Mi        40Mi        11Gi        11Gi
+Mem:            15Gi       4.3Gi       387Mi        40Mi        11Gi        11Gi
 Swap:           11Gi       102Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,121 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35710   33700 3190972 ninja
-   1976    1961 112924 Runner.Worker
-   1907    1902 103808 provjobd7322268
- 115119  115118 95520 clang++.real
-  33700   33690 93880 soong_ui
-   1961    1859 60224 Runner.Listener
+  35710   33700 3191672 ninja
+   1976    1961 112920 Runner.Worker
+   1907    1902 105020 provjobd7322268
+  33700   33690 94324 soong_ui
+ 115715  115714 82656 clang++.real
+   1961    1859 60280 Runner.Listener
    1255     976 41456 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
- 115126   33689 21828 python3
+ 115723   33689 21828 python3
       1       0 16196 systemd
   26067       1 15664 systemd-journal
   26078       1 13240 systemd-resolve
-   1859       1 12780 hosted-compute-
+   1859       1 12784 hosted-compute-
 --- oom messages
 
---- build.log (11244 lines), last 150:
-[ 35% 10522/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 18)
-[ 35% 10523/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 18)
-[ 35% 10524/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk generate toc android.system.keystore2-V5-ndk.so (priority: 18)
-[ 35% 10525/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk link android.system.keystore2-V5-ndk.so [arm] (priority: 18)
-[ 35% 10526/29627] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/ISystemSuspend.cpp (priority: 18)
-[ 35% 10527/29627] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/IWakeLock.cpp (priority: 18)
-[ 35% 10528/29627] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/WakeLockType.cpp (priority: 18)
-[ 35% 10529/29627] AIDL cpp system/hardware/interfaces/vold/aidl_api/android.system.vold/1/android/system/vold/CheckpointingState.aidl (priority: 18)
-[ 35% 10530/29627] AIDL cpp system/hardware/interfaces/vold/aidl_api/android.system.vold/1/android/system/vold/IVold.aidl (priority: 18)
-[ 35% 10531/29627] AIDL cpp system/hardware/interfaces/vold/aidl_api/android.system.vold/1/android/system/vold/IVoldCheckpointListener.aidl (priority: 18)
-[ 35% 10532/29627] //external/one-true-awk:awkgram.tab.h raw genrule.sbox.textproto (priority: 18)
-[ 35% 10533/29627] //device/xiaomi/blossom/ci/androidfw:backup_flags aconfig_declarations (priority: 18)
-[ 35% 10534/29627] //external/boringssl:bcm_object clang++ src/crypto/fipsmodule/bcm.cc [arm] (priority: 18)
-[ 35% 10535/29627] //external/libcap:cap_names.h generate cap_names.h (priority: 18)
-[ 35% 10536/29627] //system/sepolicy/tests:check_prop_prefix python library archive [linux_glibc] (priority: 18)
-[ 35% 10537/29627] //bionic/libc:crtbegin_dynamic link crtbegin_dynamic.o (priority: 18)
-[ 35% 10538/29627] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 18)
-[ 35% 10539/29627] //system/sepolicy/tests:fc_sort embedded python archive [linux_glibc] (priority: 18)
-[ 35% 10540/29627] //external/libdrm:generated_static_table_fourcc_h raw genrule.sbox.textproto (priority: 18)
-[ 35% 10541/29627] //system/core/init:generated_stub_builtin_function_map raw genrule.sbox.textproto (priority: 18)
-[ 35% 10542/29627] //system/gsid:gsi_aidl_interface-cpp static link gsi_aidl_interface-cpp.a [arm] (priority: 18)
-[ 35% 10543/29627] //system/tools/hidl/metadata:hidl_metadata_in_cpp generate metadata.cpp [linux_glibc] (priority: 18)
-[ 35% 10544/29627] //system/keymaster:lib_android_keymaster_keymint_utils generate toc lib_android_keymaster_keymint_utils.so [arm] (priority: 18)
-[ 35% 10545/29627] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file rustc src/lib.rs [arm] (priority: 18)
-[ 35% 10546/29627] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc rustc generated_rust_staticlib/librustlibs.rs (priority: 18)
-[ 35% 10547/29627] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage_read_api.cpp (priority: 18)
-[ 35% 10548/29627] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage/lib.rs.cc (priority: 18)
-[ 35% 10549/29627] //external/rust/android-crates-io/crates/android_logger:libandroid_logger rustc src/lib.rs (priority: 18)
-[ 35% 10550/29627] //external/icu/libandroidicu:libandroidicu link libandroidicu.so (priority: 18)
-[ 35% 10551/29627] //system/apex/libs/libapexsupport:libapexsupport clang stub.c (priority: 18)
-[ 35% 10552/29627] //bionic/libc/async_safe:libasync_safe header-abi-dumper async_safe_log.cpp (priority: 18)
-[ 35% 10553/29627] //bionic/libc/async_safe:libasync_safe static link libasync_safe.a [arm] (priority: 18)
-[ 35% 10554/29627] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp (priority: 18)
-[ 35% 10555/29627] //system/libbase:libbase generate toc libbase.so [arm] (priority: 18)
-[ 35% 10556/29627] //frameworks/native/libs/binder:libbinder gen aidl (priority: 18)
-[ 35% 10557/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk generate toc libbinder_ndk.so (priority: 18)
-[ 35% 10558/29627] //frameworks/native/libs/binder/rust:libbinder_ndk_sys rustc sys/lib.rs (priority: 18)
-[ 35% 10559/29627] //hardware/interfaces/boot/aidl/client:libboot_control_client clang++ BootControlClient.cpp [arm] (priority: 18)
-[ 35% 10560/29627] //bootable/recovery/bootloader_message:libbootloader_message clang++ bootloader_message.cpp (priority: 18)
-[ 35% 10561/29627] //external/libchrome:libchrome clang++ base/at_exit.cc [arm] (priority: 18)
-[ 35% 10562/29627] //external/libchrome:libchrome clang++ base/barrier_closure.cc [arm] (priority: 18)
-[ 35% 10563/29627] //external/libchrome:libchrome clang++ base/base64.cc [arm] (priority: 18)
-[ 35% 10564/29627] //external/libchrome:libchrome clang++ base/base64url.cc [arm] (priority: 18)
-[ 35% 10565/29627] //external/libchrome:libchrome clang++ base/base_paths.cc [arm] (priority: 18)
-[ 35% 10566/29627] //external/libchrome:libchrome clang++ base/base_paths_posix.cc [arm] (priority: 18)
-[ 35% 10567/29627] //external/libchrome:libchrome clang++ base/base_switches.cc [arm] (priority: 18)
-[ 35% 10568/29627] //external/libchrome:libchrome clang++ base/big_endian.cc [arm] (priority: 18)
-[ 35% 10569/29627] //external/libchrome:libchrome clang++ base/build_time.cc [arm] (priority: 18)
-[ 35% 10570/29627] //external/libchrome:libchrome clang++ base/callback_helpers.cc [arm] (priority: 18)
-[ 35% 10571/29627] //external/libchrome:libchrome clang++ base/callback_internal.cc [arm] (priority: 18)
-[ 35% 10572/29627] //external/libchrome:libchrome clang++ base/command_line.cc [arm] (priority: 18)
-[ 35% 10573/29627] //external/libchrome:libchrome clang++ base/cpu.cc [arm] (priority: 18)
-[ 35% 10574/29627] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc [arm] (priority: 18)
-[ 35% 10575/29627] //external/libchrome:libchrome clang++ base/debug/alias.cc [arm] (priority: 18)
-[ 35% 10576/29627] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc [arm] (priority: 18)
-[ 35% 10577/29627] //external/libchrome:libchrome clang++ base/debug/debugger.cc [arm] (priority: 18)
-[ 35% 10578/29627] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc [arm] (priority: 18)
-[ 35% 10579/29627] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc [arm] (priority: 18)
-[ 35% 10580/29627] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc [arm] (priority: 18)
-[ 35% 10581/29627] //external/libchrome:libchrome clang++ base/debug/profiler.cc [arm] (priority: 18)
-[ 35% 10582/29627] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc [arm] (priority: 18)
-::notice::Recovery build heartbeat at 20:05:25 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.3Gi       413Mi        40Mi        11Gi        11Gi
-Swap:           11Gi       102Mi        11Gi
-[ 35% 10583/29627] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc [arm] (priority: 18)
-[ 35% 10584/29627] //external/libchrome:libchrome clang++ base/environment.cc [arm] (priority: 18)
-[ 35% 10585/29627] //external/libchrome:libchrome clang++ base/feature_list.cc [arm] (priority: 18)
-[ 35% 10586/29627] //external/libchrome:libchrome clang++ base/files/file.cc [arm] (priority: 18)
-[ 35% 10587/29627] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc [arm] (priority: 18)
-[ 35% 10588/29627] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc [arm] (priority: 18)
-[ 35% 10589/29627] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc [arm] (priority: 18)
-[ 35% 10590/29627] //external/libchrome:libchrome clang++ base/files/file_path.cc [arm] (priority: 18)
-[ 35% 10591/29627] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc [arm] (priority: 18)
-[ 35% 10592/29627] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc [arm] (priority: 18)
-[ 35% 10593/29627] //external/libchrome:libchrome clang++ base/files/file_posix.cc [arm] (priority: 18)
-[ 35% 10594/29627] //external/libchrome:libchrome clang++ base/files/file_tracing.cc [arm] (priority: 18)
-[ 35% 10595/29627] //external/libchrome:libchrome clang++ base/files/file_util.cc [arm] (priority: 18)
-[ 35% 10596/29627] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc [arm] (priority: 18)
-[ 35% 10597/29627] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc [arm] (priority: 18)
-[ 35% 10598/29627] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc [arm] (priority: 18)
-[ 35% 10599/29627] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc [arm] (priority: 18)
-[ 35% 10600/29627] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm] (priority: 18)
-[ 35% 10601/29627] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm] (priority: 18)
-[ 35% 10602/29627] //external/libchrome:libchrome clang++ base/guid.cc [arm] (priority: 18)
-[ 35% 10603/29627] //external/libchrome:libchrome clang++ base/hash.cc [arm] (priority: 18)
-[ 35% 10604/29627] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm] (priority: 18)
-[ 35% 10605/29627] //external/libchrome:libchrome clang++ base/json/json_parser.cc [arm] (priority: 18)
-[ 35% 10606/29627] //external/libchrome:libchrome clang++ base/json/json_reader.cc [arm] (priority: 18)
-[ 35% 10607/29627] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc [arm] (priority: 18)
-[ 35% 10608/29627] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc [arm] (priority: 18)
-[ 35% 10609/29627] //external/libchrome:libchrome clang++ base/json/json_writer.cc [arm] (priority: 18)
-[ 35% 10610/29627] //external/libchrome:libchrome clang++ base/json/string_escape.cc [arm] (priority: 18)
-[ 35% 10611/29627] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc [arm] (priority: 18)
-[ 35% 10612/29627] //external/libchrome:libchrome clang++ base/location.cc [arm] (priority: 18)
-[ 35% 10613/29627] //external/libchrome:libchrome clang++ base/logging.cc [arm] (priority: 18)
-[ 35% 10614/29627] //external/libchrome:libchrome clang++ base/md5.cc [arm] (priority: 18)
-[ 35% 10615/29627] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc [arm] (priority: 18)
+--- build.log (11342 lines), last 150:
 [ 35% 10616/29627] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc [arm] (priority: 18)
 [ 35% 10617/29627] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc [arm] (priority: 18)
 [ 35% 10618/29627] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc [arm] (priority: 18)
@@ -178,4 +80,102 @@ Swap:           11Gi       102Mi        11Gi
 ::notice::Recovery build heartbeat at 20:06:27 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.2Gi       446Mi        40Mi        11Gi        11Gi
+Swap:           11Gi       102Mi        11Gi
+[ 35% 10664/29627] //external/libchrome:libchrome clang++ base/process/memory.cc [arm] (priority: 18)
+[ 35% 10665/29627] //external/libchrome:libchrome clang++ base/process/process_handle.cc [arm] (priority: 18)
+[ 36% 10666/29627] //external/libchrome:libchrome clang++ base/process/process_handle_posix.cc [arm] (priority: 18)
+[ 36% 10667/29627] //external/libchrome:libchrome clang++ base/process/process_iterator.cc [arm] (priority: 18)
+[ 36% 10668/29627] //external/libchrome:libchrome clang++ base/process/process_metrics.cc [arm] (priority: 18)
+[ 36% 10669/29627] //external/libchrome:libchrome clang++ base/process/process_metrics_posix.cc [arm] (priority: 18)
+[ 36% 10670/29627] //external/libchrome:libchrome clang++ base/process/process_posix.cc [arm] (priority: 18)
+[ 36% 10671/29627] //external/libchrome:libchrome clang++ base/rand_util.cc [arm] (priority: 18)
+[ 36% 10672/29627] //external/libchrome:libchrome clang++ base/rand_util_posix.cc [arm] (priority: 18)
+[ 36% 10673/29627] //external/libchrome:libchrome clang++ base/run_loop.cc [arm] (priority: 18)
+[ 36% 10674/29627] //external/libchrome:libchrome clang++ base/scoped_native_library.cc [arm] (priority: 18)
+[ 36% 10675/29627] //external/libchrome:libchrome clang++ base/sequence_checker_impl.cc [arm] (priority: 18)
+[ 36% 10676/29627] //external/libchrome:libchrome clang++ base/sequence_token.cc [arm] (priority: 18)
+[ 36% 10677/29627] //external/libchrome:libchrome clang++ base/sequenced_task_runner.cc [arm] (priority: 18)
+[ 36% 10678/29627] //external/libchrome:libchrome clang++ base/sha1.cc [arm] (priority: 18)
+[ 36% 10679/29627] //external/libchrome:libchrome clang++ base/strings/nullable_string16.cc [arm] (priority: 18)
+[ 36% 10680/29627] //external/libchrome:libchrome clang++ base/strings/pattern.cc [arm] (priority: 18)
+[ 36% 10681/29627] //external/libchrome:libchrome clang++ base/strings/safe_sprintf.cc [arm] (priority: 18)
+[ 36% 10682/29627] //external/libchrome:libchrome clang++ base/strings/strcat.cc [arm] (priority: 18)
+[ 36% 10683/29627] //external/libchrome:libchrome clang++ base/strings/string16.cc [arm] (priority: 18)
+[ 36% 10684/29627] //external/libchrome:libchrome clang++ base/strings/string_number_conversions.cc [arm] (priority: 18)
+[ 36% 10685/29627] //external/libchrome:libchrome clang++ base/strings/string_piece.cc [arm] (priority: 18)
+[ 36% 10686/29627] //external/libchrome:libchrome clang++ base/strings/string_split.cc [arm] (priority: 18)
+[ 36% 10687/29627] //external/libchrome:libchrome clang++ base/strings/string_util.cc [arm] (priority: 18)
+[ 36% 10688/29627] //external/libchrome:libchrome clang++ base/strings/string_util_constants.cc [arm] (priority: 18)
+[ 36% 10689/29627] //external/libchrome:libchrome clang++ base/strings/stringprintf.cc [arm] (priority: 18)
+[ 36% 10690/29627] //external/libchrome:libchrome clang++ base/strings/utf_string_conversion_utils.cc [arm] (priority: 18)
+[ 36% 10691/29627] //external/libchrome:libchrome clang++ base/strings/utf_string_conversions.cc [arm] (priority: 18)
+[ 36% 10692/29627] //external/libchrome:libchrome clang++ base/sync_socket_posix.cc [arm] (priority: 18)
+[ 36% 10693/29627] //external/libchrome:libchrome clang++ base/synchronization/atomic_flag.cc [arm] (priority: 18)
+[ 36% 10694/29627] //external/libchrome:libchrome clang++ base/synchronization/condition_variable_posix.cc [arm] (priority: 18)
+[ 36% 10695/29627] //external/libchrome:libchrome clang++ base/synchronization/lock.cc [arm] (priority: 18)
+[ 36% 10696/29627] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc [arm] (priority: 18)
+[ 36% 10697/29627] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc [arm] (priority: 18)
+[ 36% 10698/29627] //external/libchrome:libchrome clang++ base/sys_info.cc [arm] (priority: 18)
+[ 36% 10699/29627] //external/libchrome:libchrome clang++ base/sys_info_posix.cc [arm] (priority: 18)
+[ 36% 10700/29627] //external/libchrome:libchrome clang++ base/task/cancelable_task_tracker.cc [arm] (priority: 18)
+[ 36% 10701/29627] //external/libchrome:libchrome clang++ base/task_runner.cc [arm] (priority: 18)
+[ 36% 10702/29627] //external/libchrome:libchrome clang++ base/task_scheduler/scheduler_lock_impl.cc [arm] (priority: 18)
+[ 36% 10703/29627] //external/libchrome:libchrome clang++ base/task_scheduler/scoped_set_task_priority_for_current_thread.cc [arm] (priority: 18)
+[ 36% 10704/29627] //external/libchrome:libchrome clang++ base/task_scheduler/sequence.cc [arm] (priority: 18)
+[ 36% 10705/29627] //external/libchrome:libchrome clang++ base/task_scheduler/sequence_sort_key.cc [arm] (priority: 18)
+[ 36% 10706/29627] //external/libchrome:libchrome clang++ base/task_scheduler/task.cc [arm] (priority: 18)
+[ 36% 10707/29627] //external/libchrome:libchrome clang++ base/task_scheduler/task_traits.cc [arm] (priority: 18)
+[ 36% 10708/29627] //external/libchrome:libchrome clang base/third_party/dynamic_annotations/dynamic_annotations.c [arm] (priority: 18)
+[ 36% 10709/29627] //external/libchrome:libchrome clang++ base/third_party/icu/icu_utf.cc [arm] (priority: 18)
+[ 36% 10710/29627] //external/libchrome:libchrome clang++ base/third_party/nspr/prtime.cc [arm] (priority: 18)
+[ 36% 10711/29627] //external/libchrome:libchrome clang++ base/threading/platform_thread_posix.cc [arm] (priority: 18)
+[ 36% 10712/29627] //external/libchrome:libchrome clang++ base/threading/post_task_and_reply_impl.cc [arm] (priority: 18)
+[ 36% 10713/29627] //external/libchrome:libchrome clang++ base/threading/scoped_blocking_call.cc [arm] (priority: 18)
+[ 36% 10714/29627] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_map.cc [arm] (priority: 18)
+[ 36% 10715/29627] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_slot.cc [arm] (priority: 18)
+[ 36% 10716/29627] //external/libchrome:libchrome clang++ base/threading/sequenced_task_runner_handle.cc [arm] (priority: 18)
+[ 36% 10717/29627] //external/libchrome:libchrome clang++ base/threading/simple_thread.cc [arm] (priority: 18)
+[ 36% 10718/29627] //external/libchrome:libchrome clang++ base/threading/thread.cc [arm] (priority: 18)
+[ 36% 10719/29627] //external/libchrome:libchrome clang++ base/threading/thread_checker_impl.cc [arm] (priority: 18)
+[ 36% 10720/29627] //external/libchrome:libchrome clang++ base/threading/thread_collision_warner.cc [arm] (priority: 18)
+[ 36% 10721/29627] //external/libchrome:libchrome clang++ base/threading/thread_id_name_manager.cc [arm] (priority: 18)
+[ 36% 10722/29627] //external/libchrome:libchrome clang++ base/threading/thread_local_storage.cc [arm] (priority: 18)
+[ 36% 10723/29627] //external/libchrome:libchrome clang++ base/threading/thread_local_storage_posix.cc [arm] (priority: 18)
+[ 36% 10724/29627] //external/libchrome:libchrome clang++ base/threading/thread_restrictions.cc [arm] (priority: 18)
+[ 36% 10725/29627] //external/libchrome:libchrome clang++ base/threading/thread_task_runner_handle.cc [arm] (priority: 18)
+[ 36% 10726/29627] //external/libchrome:libchrome clang++ base/time/clock.cc [arm] (priority: 18)
+[ 36% 10727/29627] //external/libchrome:libchrome clang++ base/time/default_clock.cc [arm] (priority: 18)
+[ 36% 10728/29627] //external/libchrome:libchrome clang++ base/time/default_tick_clock.cc [arm] (priority: 18)
+[ 36% 10729/29627] //external/libchrome:libchrome clang++ base/time/tick_clock.cc [arm] (priority: 18)
+[ 36% 10730/29627] //external/libchrome:libchrome clang++ base/time/time.cc [arm] (priority: 18)
+[ 36% 10731/29627] //external/libchrome:libchrome clang++ base/time/time_conversion_posix.cc [arm] (priority: 18)
+[ 36% 10732/29627] //external/libchrome:libchrome clang++ base/time/time_exploded_posix.cc [arm] (priority: 18)
+[ 36% 10733/29627] //external/libchrome:libchrome clang++ base/time/time_now_posix.cc [arm] (priority: 18)
+[ 36% 10734/29627] //external/libchrome:libchrome clang++ base/time/time_override.cc [arm] (priority: 18)
+[ 36% 10735/29627] //external/libchrome:libchrome clang++ base/timer/elapsed_timer.cc [arm] (priority: 18)
+[ 36% 10736/29627] //external/libchrome:libchrome clang++ base/timer/timer.cc [arm] (priority: 18)
+[ 36% 10737/29627] //external/libchrome:libchrome clang++ base/token.cc [arm] (priority: 18)
+[ 36% 10738/29627] //external/libchrome:libchrome clang++ base/unguessable_token.cc [arm] (priority: 18)
+[ 36% 10739/29627] //external/libchrome:libchrome clang++ base/value_iterators.cc [arm] (priority: 18)
+[ 36% 10740/29627] //external/libchrome:libchrome clang++ base/values.cc [arm] (priority: 18)
+[ 36% 10741/29627] //external/libchrome:libchrome clang++ base/version.cc [arm] (priority: 18)
+[ 36% 10742/29627] //external/libchrome:libchrome clang++ base/vlog.cc [arm] (priority: 18)
+[ 36% 10743/29627] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_advertisement.cc [arm] (priority: 18)
+[ 36% 10744/29627] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_uuid.cc [arm] (priority: 18)
+[ 36% 10745/29627] //external/libchrome:libchrome clang++ device/bluetooth/bluez/bluetooth_service_attribute_value_bluez.cc [arm] (priority: 18)
+[ 36% 10746/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets.cc [arm] (priority: 18)
+[ 36% 10747/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets_f.cc [arm] (priority: 18)
+[ 36% 10748/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/point.cc [arm] (priority: 18)
+[ 36% 10749/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_conversions.cc [arm] (priority: 18)
+[ 36% 10750/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_f.cc [arm] (priority: 18)
+[ 36% 10751/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect.cc [arm] (priority: 18)
+[ 36% 10752/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect_f.cc [arm] (priority: 18)
+[ 36% 10753/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/size.cc [arm] (priority: 18)
+[ 36% 10754/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_conversions.cc [arm] (priority: 18)
+[ 36% 10755/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_f.cc [arm] (priority: 18)
+[ 36% 10756/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d.cc [arm] (priority: 18)
+[ 36% 10757/29627] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d_f.cc [arm] (priority: 18)
+::notice::Recovery build heartbeat at 20:07:28 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.3Gi       387Mi        40Mi        11Gi        11Gi
 Swap:           11Gi       102Mi        11Gi
