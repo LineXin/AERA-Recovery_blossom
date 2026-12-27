@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T20:05:25Z
+stage=heartbeat time=2026-12-27T20:06:27Z
 --- uptime
-20:05:25 up  1:24,  0 users,  load average: 1.16, 1.30, 1.56
+20:06:27 up  1:25,  0 users,  load average: 1.31, 1.30, 1.54
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.3Gi       413Mi        40Mi        11Gi        11Gi
+Mem:            15Gi       4.2Gi       441Mi        40Mi        11Gi        11Gi
 Swap:           11Gi       102Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,108 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35710   33700 3190472 ninja
-   1976    1961 112940 Runner.Worker
-   1907    1902 105376 provjobd7322268
- 114598  114597 96560 clang++.real
-  33700   33690 93312 soong_ui
-   1961    1859 60140 Runner.Listener
-   1255     976 41452 ExtHandler
+  35710   33700 3190972 ninja
+   1976    1961 112924 Runner.Worker
+   1907    1902 103808 provjobd7322268
+ 115119  115118 95520 clang++.real
+  33700   33690 93880 soong_ui
+   1961    1859 60224 Runner.Listener
+   1255     976 41456 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
- 114605   33689 21644 python3
+ 115126   33689 21828 python3
       1       0 16196 systemd
   26067       1 15664 systemd-journal
   26078       1 13240 systemd-resolve
-    234       1 12764 systemd-udevd
+   1859       1 12780 hosted-compute-
 --- oom messages
 
---- build.log (11159 lines), last 150:
-[ 35% 10441/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp [arm] (priority: 18)
-[ 35% 10442/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp [arm] (priority: 18)
-[ 35% 10443/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp [arm] (priority: 18)
-[ 35% 10444/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp [arm] (priority: 18)
-[ 35% 10445/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp [arm] (priority: 18)
-[ 35% 10446/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp [arm] (priority: 18)
-[ 35% 10447/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp [arm] (priority: 18)
-[ 35% 10448/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp [arm] (priority: 18)
-[ 35% 10449/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp [arm] (priority: 18)
-[ 35% 10450/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp [arm] (priority: 18)
-[ 35% 10451/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp [arm] (priority: 18)
-[ 35% 10452/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp [arm] (priority: 18)
-[ 35% 10453/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp [arm] (priority: 18)
-[ 35% 10454/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Tag.cpp [arm] (priority: 18)
-[ 35% 10455/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/TagType.cpp [arm] (priority: 18)
-[ 35% 10456/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk generate toc android.hardware.security.keymint-V3-ndk.so (priority: 18)
-[ 35% 10457/29627] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk link android.hardware.security.keymint-V3-ndk.so [arm] (priority: 18)
-[ 35% 10458/29627] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk generate toc android.hardware.security.rkp-V3-ndk.so [arm] (priority: 18)
-[ 35% 10459/29627] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk generate toc android.hardware.security.secureclock-V1-ndk.so [arm] (priority: 18)
-[ 35% 10460/29627] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk generate toc android.hardware.security.sharedsecret-V1-ndk.so [arm] (priority: 18)
-[ 35% 10461/29627] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp (priority: 18)
-[ 35% 10462/29627] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp (priority: 18)
-[ 35% 10463/29627] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp [arm] (priority: 18)
-[ 35% 10464/29627] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp [arm] (priority: 18)
-[ 35% 10465/29627] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/IWeaver.cpp (priority: 18)
-[ 35% 10466/29627] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverConfig.cpp (priority: 18)
-[ 35% 10467/29627] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverReadResponse.cpp (priority: 18)
-[ 35% 10468/29627] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverReadStatus.cpp (priority: 18)
-[ 35% 10469/29627] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 clang++ android/hardware/weaver/1.0/WeaverAll.cpp (priority: 18)
-[ 35% 10470/29627] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 clang++ android/hardware/weaver/1.0/types.cpp (priority: 18)
-[ 35% 10471/29627] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/DeauthenticationReasonCode.cpp (priority: 18)
-[ 35% 10472/29627] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/OuiKeyedData.cpp (priority: 18)
-[ 35% 10473/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/timestamp (priority: 18)
-[ 35% 10474/29627] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant_interface/dump against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/current (priority: 18)
-[ 35% 10475/29627] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/1 files have not been modified (priority: 18)
-[ 35% 10476/29627] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/2 files have not been modified (priority: 18)
-[ 35% 10477/29627] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/2 against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/1 (priority: 18)
-[ 35% 10478/29627] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/3 files have not been modified (priority: 18)
-[ 35% 10479/29627] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/3 against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/2 (priority: 18)
-[ 35% 10480/29627] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/4 files have not been modified (priority: 18)
-[ 35% 10481/29627] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/4 against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/3 (priority: 18)
-[ 35% 10482/29627] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/current against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/4 (priority: 18)
-[ 35% 10483/29627]  (priority: 18)
-[ 35% 10484/29627] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/IConfirmationCallback.cpp (priority: 18)
-[ 35% 10485/29627] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/IProtectedConfirmation.cpp (priority: 18)
-[ 35% 10486/29627] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/ResponseCode.cpp (priority: 18)
-[ 35% 10487/29627] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/AuthorizationTokens.cpp (priority: 18)
-[ 35% 10488/29627] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/IKeystoreAuthorization.cpp (priority: 18)
-[ 35% 10489/29627] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/ResponseCode.cpp (priority: 18)
-[ 35% 10490/29627] //system/security/keystore2/aidl:android.security.compat-ndk link android.security.compat-ndk.so (priority: 18)
-[ 35% 10491/29627] //system/security/keystore2/aidl:android.security.compat-ndk clang++ android/security/compat/IKeystoreCompatService.cpp [arm] (priority: 18)
-[ 35% 10492/29627] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/security/keystore2/aidl/android.security.legacykeystore-rust-source/gen/timestamp (priority: 18)
-[ 35% 10493/29627] //system/security/keystore2/aidl:android.security.maintenance-ndk clang++ android/security/maintenance/IKeystoreMaintenance.cpp (priority: 18)
-[ 35% 10494/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 18)
-[ 35% 10495/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 18)
-[ 35% 10496/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 18)
-[ 35% 10497/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Domain.cpp (priority: 18)
-[ 35% 10498/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 18)
-::notice::Recovery build heartbeat at 20:04:24 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       482Mi        40Mi        11Gi        11Gi
-Swap:           11Gi       102Mi        11Gi
-[ 35% 10499/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 18)
-[ 35% 10500/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 18)
-[ 35% 10501/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 18)
-[ 35% 10502/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 18)
-[ 35% 10503/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 18)
-[ 35% 10504/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyMetadata.cpp (priority: 18)
-[ 35% 10505/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 18)
-[ 35% 10506/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 18)
-[ 35% 10507/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 18)
-[ 35% 10508/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 18)
-[ 35% 10509/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 18)
-[ 35% 10510/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 18)
-[ 35% 10511/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 18)
-[ 35% 10512/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Domain.cpp (priority: 18)
-[ 35% 10513/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 18)
-[ 35% 10514/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 18)
-[ 35% 10515/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 18)
-[ 35% 10516/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 18)
-[ 35% 10517/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 18)
-[ 35% 10518/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 18)
-[ 35% 10519/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyMetadata.cpp (priority: 18)
-[ 35% 10520/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 18)
-[ 35% 10521/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 18)
+--- build.log (11244 lines), last 150:
 [ 35% 10522/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 18)
 [ 35% 10523/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 18)
 [ 35% 10524/29627] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk generate toc android.system.keystore2-V5-ndk.so (priority: 18)
@@ -178,4 +93,89 @@ Swap:           11Gi       102Mi        11Gi
 ::notice::Recovery build heartbeat at 20:05:25 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.3Gi       413Mi        40Mi        11Gi        11Gi
+Swap:           11Gi       102Mi        11Gi
+[ 35% 10583/29627] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc [arm] (priority: 18)
+[ 35% 10584/29627] //external/libchrome:libchrome clang++ base/environment.cc [arm] (priority: 18)
+[ 35% 10585/29627] //external/libchrome:libchrome clang++ base/feature_list.cc [arm] (priority: 18)
+[ 35% 10586/29627] //external/libchrome:libchrome clang++ base/files/file.cc [arm] (priority: 18)
+[ 35% 10587/29627] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc [arm] (priority: 18)
+[ 35% 10588/29627] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc [arm] (priority: 18)
+[ 35% 10589/29627] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc [arm] (priority: 18)
+[ 35% 10590/29627] //external/libchrome:libchrome clang++ base/files/file_path.cc [arm] (priority: 18)
+[ 35% 10591/29627] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc [arm] (priority: 18)
+[ 35% 10592/29627] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc [arm] (priority: 18)
+[ 35% 10593/29627] //external/libchrome:libchrome clang++ base/files/file_posix.cc [arm] (priority: 18)
+[ 35% 10594/29627] //external/libchrome:libchrome clang++ base/files/file_tracing.cc [arm] (priority: 18)
+[ 35% 10595/29627] //external/libchrome:libchrome clang++ base/files/file_util.cc [arm] (priority: 18)
+[ 35% 10596/29627] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc [arm] (priority: 18)
+[ 35% 10597/29627] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc [arm] (priority: 18)
+[ 35% 10598/29627] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc [arm] (priority: 18)
+[ 35% 10599/29627] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc [arm] (priority: 18)
+[ 35% 10600/29627] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm] (priority: 18)
+[ 35% 10601/29627] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm] (priority: 18)
+[ 35% 10602/29627] //external/libchrome:libchrome clang++ base/guid.cc [arm] (priority: 18)
+[ 35% 10603/29627] //external/libchrome:libchrome clang++ base/hash.cc [arm] (priority: 18)
+[ 35% 10604/29627] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm] (priority: 18)
+[ 35% 10605/29627] //external/libchrome:libchrome clang++ base/json/json_parser.cc [arm] (priority: 18)
+[ 35% 10606/29627] //external/libchrome:libchrome clang++ base/json/json_reader.cc [arm] (priority: 18)
+[ 35% 10607/29627] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc [arm] (priority: 18)
+[ 35% 10608/29627] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc [arm] (priority: 18)
+[ 35% 10609/29627] //external/libchrome:libchrome clang++ base/json/json_writer.cc [arm] (priority: 18)
+[ 35% 10610/29627] //external/libchrome:libchrome clang++ base/json/string_escape.cc [arm] (priority: 18)
+[ 35% 10611/29627] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc [arm] (priority: 18)
+[ 35% 10612/29627] //external/libchrome:libchrome clang++ base/location.cc [arm] (priority: 18)
+[ 35% 10613/29627] //external/libchrome:libchrome clang++ base/logging.cc [arm] (priority: 18)
+[ 35% 10614/29627] //external/libchrome:libchrome clang++ base/md5.cc [arm] (priority: 18)
+[ 35% 10615/29627] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc [arm] (priority: 18)
+[ 35% 10616/29627] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc [arm] (priority: 18)
+[ 35% 10617/29627] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc [arm] (priority: 18)
+[ 35% 10618/29627] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc [arm] (priority: 18)
+[ 35% 10619/29627] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc [arm] (priority: 18)
+[ 35% 10620/29627] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc [arm] (priority: 18)
+[ 35% 10621/29627] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc [arm] (priority: 18)
+[ 35% 10622/29627] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc [arm] (priority: 18)
+[ 35% 10623/29627] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc [arm] (priority: 18)
+[ 35% 10624/29627] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc [arm] (priority: 18)
+[ 35% 10625/29627] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc [arm] (priority: 18)
+[ 35% 10626/29627] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc [arm] (priority: 18)
+[ 35% 10627/29627] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc [arm] (priority: 18)
+[ 35% 10628/29627] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc [arm] (priority: 18)
+[ 35% 10629/29627] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc [arm] (priority: 18)
+[ 35% 10630/29627] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc [arm] (priority: 18)
+[ 35% 10631/29627] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc [arm] (priority: 18)
+[ 35% 10632/29627] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc [arm] (priority: 18)
+[ 35% 10633/29627] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc [arm] (priority: 18)
+[ 35% 10634/29627] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc [arm] (priority: 18)
+[ 35% 10635/29627] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc [arm] (priority: 18)
+[ 35% 10636/29627] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc [arm] (priority: 18)
+[ 35% 10637/29627] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc [arm] (priority: 18)
+[ 35% 10638/29627] //external/libchrome:libchrome clang++ base/metrics/histogram.cc [arm] (priority: 18)
+[ 35% 10639/29627] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc [arm] (priority: 18)
+[ 35% 10640/29627] //external/libchrome:libchrome clang++ base/metrics/histogram_functions.cc [arm] (priority: 18)
+[ 35% 10641/29627] //external/libchrome:libchrome clang++ base/metrics/histogram_samples.cc [arm] (priority: 18)
+[ 35% 10642/29627] //external/libchrome:libchrome clang++ base/metrics/histogram_snapshot_manager.cc [arm] (priority: 18)
+[ 35% 10643/29627] //external/libchrome:libchrome clang++ base/metrics/metrics_hashes.cc [arm] (priority: 18)
+[ 35% 10644/29627] //external/libchrome:libchrome clang++ base/metrics/persistent_histogram_allocator.cc [arm] (priority: 18)
+[ 35% 10645/29627] //external/libchrome:libchrome clang++ base/metrics/persistent_memory_allocator.cc [arm] (priority: 18)
+[ 35% 10646/29627] //external/libchrome:libchrome clang++ base/metrics/persistent_sample_map.cc [arm] (priority: 18)
+[ 35% 10647/29627] //external/libchrome:libchrome clang++ base/metrics/sample_map.cc [arm] (priority: 18)
+[ 35% 10648/29627] //external/libchrome:libchrome clang++ base/metrics/sample_vector.cc [arm] (priority: 18)
+[ 35% 10649/29627] //external/libchrome:libchrome clang++ base/metrics/sparse_histogram.cc [arm] (priority: 18)
+[ 35% 10650/29627] //external/libchrome:libchrome clang++ base/metrics/statistics_recorder.cc [arm] (priority: 18)
+[ 35% 10651/29627] //external/libchrome:libchrome clang++ base/native_library.cc [arm] (priority: 18)
+[ 35% 10652/29627] //external/libchrome:libchrome clang++ base/native_library_posix.cc [arm] (priority: 18)
+[ 35% 10653/29627] //external/libchrome:libchrome clang++ base/observer_list_threadsafe.cc [arm] (priority: 18)
+[ 35% 10654/29627] //external/libchrome:libchrome clang++ base/path_service.cc [arm] (priority: 18)
+[ 35% 10655/29627] //external/libchrome:libchrome clang++ base/pending_task.cc [arm] (priority: 18)
+[ 35% 10656/29627] //external/libchrome:libchrome clang++ base/pickle.cc [arm] (priority: 18)
+[ 35% 10657/29627] //external/libchrome:libchrome clang++ base/posix/file_descriptor_shuffle.cc [arm] (priority: 18)
+[ 35% 10658/29627] //external/libchrome:libchrome clang++ base/posix/global_descriptors.cc [arm] (priority: 18)
+[ 35% 10659/29627] //external/libchrome:libchrome clang++ base/posix/safe_strerror.cc [arm] (priority: 18)
+[ 35% 10660/29627] //external/libchrome:libchrome clang++ base/process/kill.cc [arm] (priority: 18)
+[ 35% 10661/29627] //external/libchrome:libchrome clang++ base/process/kill_posix.cc [arm] (priority: 18)
+[ 35% 10662/29627] //external/libchrome:libchrome clang++ base/process/launch.cc [arm] (priority: 18)
+[ 35% 10663/29627] //external/libchrome:libchrome clang++ base/process/launch_posix.cc [arm] (priority: 18)
+::notice::Recovery build heartbeat at 20:06:27 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.2Gi       446Mi        40Mi        11Gi        11Gi
 Swap:           11Gi       102Mi        11Gi
