@@ -29,3 +29,14 @@ cc_library {
     srcs: [":incremental_aidl"],
     defaults: ["incremental_default"],
 }
+
+aidl_interface {
+    name: "android.security.aaid_aidl",
+    srcs: ["android/security/keystore/*.aidl"],
+    unstable: true,
+    backend: {
+        cpp: {
+            enabled: true,
+        },
+    },
+}
