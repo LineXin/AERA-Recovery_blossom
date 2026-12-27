@@ -125,8 +125,10 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           export USE_CCACHE=0
           export MALLOC_ARENA_MAX=2
-          export MAKEFLAGS="-j1"
-          export NINJAFLAGS="-j1"
+          # Keep parallelism conservative on hosted runners to avoid Soong/linker OOM kills.
+          BUILD_JOBS=4
+          export MAKEFLAGS="-j${BUILD_JOBS}"
+          export NINJAFLAGS="-j${BUILD_JOBS}"
           # Bound the Go toolchain: soong_build analysis and the link used 13-20 GB
           # and pushed the runner into swap. soong_build starts with env -i; the
           # patched soong_ui forwards GOMEMLIMIT, GOGC and GOMAXPROCS to it.
@@ -142,8 +144,6 @@ jobs:
           df -h
           free -h
           lunch twrp_blossom-bp2a-eng
-          # Keep parallelism conservative on hosted runners to avoid Soong/linker OOM kills.
-          BUILD_JOBS=1
           echo "Building with ${BUILD_JOBS} parallel jobs"
           (
             while true; do
