@@ -10,6 +10,9 @@ DEVICE_PATH := device/xiaomi/blossom
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
 
+# Recovery is native-only; skip dexpreopt to cut Soong analysis memory.
+WITH_DEXPREOPT := false
+
 # Architecture
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
