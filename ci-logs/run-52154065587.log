@@ -1,139 +1,34 @@
-stage=heartbeat time=2026-12-27T19:29:33Z
+stage=heartbeat time=2026-12-27T19:30:34Z
 --- uptime
-19:29:33 up 48 min,  0 users,  load average: 1.26, 1.29, 1.64
+19:30:34 up 49 min,  0 users,  load average: 1.22, 1.29, 1.61
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.2Gi       302Mi        38Mi        11Gi        11Gi
-Swap:           11Gi       104Mi        11Gi
+Mem:            15Gi       4.2Gi       493Mi        39Mi        11Gi        11Gi
+Swap:           11Gi       103Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 104.8M   -1
+/dev/dm-0 partition  12G 103.5M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35710   33700 3172268 ninja
-   1976    1961 102348 Runner.Worker
-   1907    1902 102096 provjobd7322268
-   1961    1859 56836 Runner.Listener
-  33700   33690 51420 soong_ui
-  55415   55414 47416 clang++.real
-   1255     976 39216 ExtHandler
+  35710   33700 3172676 ninja
+  56263   56262 119652 clang++.real
+   1976    1961 105536 Runner.Worker
+   1907    1902 101892 provjobd7322268
+   1961    1859 56952 Runner.Listener
+  33700   33690 51920 soong_ui
+   1255     976 39392 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
-  55413   33689 21712 python3
+  56271   33689 21716 python3
       1       0 16196 systemd
-  26067       1 15504 systemd-journal
+  26067       1 15508 systemd-journal
   26078       1 13240 systemd-resolve
    1859       1 12932 hosted-compute-
 --- oom messages
 
---- build.log (3361 lines), last 150:
-[  9% 2824/29627] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp [arm] (priority: 33)
-[  9% 2825/29627] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp [arm] (priority: 33)
-[  9% 2826/29627] //frameworks/native/libs/binder:libbinder clang++ file.cpp [arm] (priority: 33)
-[  9% 2827/29627] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [arm] (priority: 33)
-[  9% 2828/29627] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp [arm] (priority: 33)
-[  9% 2829/29627] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [arm] (priority: 33)
-[  9% 2830/29627] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [arm] (priority: 33)
-[  9% 2831/29627] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [arm] (priority: 33)
-[  9% 2832/29627] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [arm] (priority: 33)
-[  9% 2833/29627] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp [arm] (priority: 33)
-[  9% 2834/29627] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp [arm] (priority: 33)
-[  9% 2835/29627] //bionic/libc:libc generate toc libc.so (priority: 33)
-[  9% 2836/29627] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so (priority: 33)
-[  9% 2837/29627] //system/libcppbor:libcppbor link libcppbor.so (priority: 33)
-[  9% 2838/29627] //system/libcppbor:libcppbor clang++ src/cppbor.cpp [arm] (priority: 33)
-[  9% 2839/29627] //system/libcppbor:libcppbor clang++ src/cppbor_parse.cpp [arm] (priority: 33)
-[  9% 2840/29627] //external/boringssl:libcrypto generate toc libcrypto.so [arm] (priority: 33)
-[  9% 2841/29627] //system/core/libcutils:libcutils clang++ config_utils.cpp (priority: 33)
-[  9% 2842/29627] //system/core/libcutils:libcutils clang++ iosched_policy.cpp (priority: 33)
-[  9% 2843/29627] //system/core/libcutils:libcutils clang++ load_file.cpp (priority: 33)
-[  9% 2844/29627] //system/core/libcutils:libcutils clang++ native_handle.cpp (priority: 33)
-[  9% 2845/29627] //system/core/libcutils:libcutils clang++ properties.cpp (priority: 33)
-[  9% 2846/29627] //system/core/libcutils:libcutils clang++ record_stream.cpp (priority: 33)
-[  9% 2847/29627] //system/core/libcutils:libcutils clang strlcpy.c (priority: 33)
-[  9% 2848/29627] //system/core/libcutils:libcutils clang++ canned_fs_config.cpp (priority: 33)
-[  9% 2849/29627] //system/core/libcutils:libcutils clang++ fs_config.cpp (priority: 33)
-[  9% 2850/29627] //system/core/libcutils:libcutils clang++ fs.cpp (priority: 33)
-[  9% 2851/29627] //system/core/libcutils:libcutils clang++ hashmap.cpp (priority: 33)
-[  9% 2852/29627] //system/core/libcutils:libcutils clang++ multiuser.cpp (priority: 33)
-[  9% 2853/29627] //system/core/libcutils:libcutils clang++ str_parms.cpp (priority: 33)
-[  9% 2854/29627] //system/core/libcutils:libcutils clang++ android_reboot.cpp (priority: 33)
-[  9% 2855/29627] //system/core/libcutils:libcutils clang++ ashmem-dev.cpp (priority: 33)
-[  9% 2856/29627] //system/core/libcutils:libcutils clang++ klog.cpp (priority: 33)
-[  9% 2857/29627] //system/core/libcutils:libcutils clang++ partition_utils.cpp (priority: 33)
-[  9% 2858/29627] //system/core/libcutils:libcutils clang++ qtaguid.cpp (priority: 33)
-[  9% 2859/29627] //system/core/libcutils:libcutils clang++ trace-dev.cpp (priority: 33)
-[  9% 2860/29627] //system/core/libcutils:libcutils clang++ uevent.cpp (priority: 33)
-[  9% 2861/29627] //system/core/libcutils:libcutils clang arch-arm64/android_memset.S (priority: 33)
-[  9% 2862/29627] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a (priority: 33)
-[  9% 2863/29627] //bionic/libdl:libdl generate toc libdl.so (priority: 33)
-[  9% 2864/29627] //bionic/libdl:libdl_android generate toc libdl_android.so (priority: 33)
-[  9% 2865/29627] //system/libhidl:libhidlbase link libhidlbase.so (priority: 33)
-[  9% 2866/29627] //external/rust/android-crates-io/crates/icu_provider:libicu_provider rustc src/lib.rs [arm] (priority: 33)
-[  9% 2867/29627] //external/rust/android-crates-io/crates/icu_provider_baked:libicu_provider_baked rustc src/lib.rs (priority: 33)
-[  9% 2868/29627] //external/rust/android-crates-io/crates/litemap:liblitemap rustc src/lib.rs (priority: 33)
-[  9% 2869/29627] //system/logging/liblog:liblog generate toc liblog.so (priority: 33)
-[  9% 2870/29627] //bionic/libm:libm generate toc libm.so (priority: 33)
-[  9% 2871/29627] //external/rust/android-crates-io/crates/potential_utf:libpotential_utf rustc src/lib.rs (priority: 33)
-[  9% 2872/29627] //external/rust/android-crates-io/crates/tinystr:libtinystr rustc src/lib.rs (priority: 33)
-[  9% 2873/29627] //system/core/libutils:libutils generate toc libutils.so [arm] (priority: 33)
-[  9% 2874/29627] //system/core/libvndksupport:libvndksupport clang++ linker.cpp (priority: 33)
-[  9% 2875/29627] //external/rust/android-crates-io/crates/writeable:libwriteable rustc src/lib.rs (priority: 33)
-[  9% 2876/29627] //external/rust/android-crates-io/crates/zerotrie:libzerotrie rustc src/lib.rs [arm] (priority: 33)
-[  9% 2877/29627]  (priority: 32)
-[  9% 2878/29627]  (priority: 32)
-[  9% 2879/29627] //external/fmtlib:fmtlib clang++ src/format.cc (priority: 32)
-[  9% 2880/29627] //build/make/tools/fs_config:fs_config_generator Precompile the python sources of fs_config_generator [linux_glibc] (priority: 32)
-[  9% 2881/29627] //bionic/libc/tools:gensyscalls python library archive [linux_glibc] (priority: 32)
-[  9% 2882/29627] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy clang++ android_runtime_lazy.cpp (priority: 32)
-[  9% 2883/29627] //external/rust/android-crates-io/crates/anstyle:libanstyle rustc src/lib.rs [linux_glibc] (priority: 32)
-[  9% 2884/29627] //system/libbase:libbase clang++ abi_compatibility.cpp (priority: 32)
-[  9% 2885/29627] //system/libbase:libbase clang++ chrono_utils.cpp (priority: 32)
-[  9% 2886/29627] //system/libbase:libbase clang++ cmsg.cpp (priority: 32)
-[  9% 2887/29627] //system/libbase:libbase clang++ file.cpp (priority: 32)
-[  9% 2888/29627] //system/libbase:libbase clang++ hex.cpp (priority: 32)
-[  9% 2889/29627] //system/libbase:libbase clang++ logging.cpp (priority: 32)
-[  9% 2890/29627] //system/libbase:libbase clang++ mapped_file.cpp (priority: 32)
-[  9% 2891/29627] //system/libbase:libbase clang++ parsebool.cpp (priority: 32)
-[  9% 2892/29627] //system/libbase:libbase clang++ parsenetaddress.cpp (priority: 32)
-[  9% 2893/29627] //system/libbase:libbase clang++ posix_strerror_r.cpp (priority: 32)
-[  9% 2894/29627] //system/libbase:libbase clang++ process.cpp (priority: 32)
-[  9% 2895/29627] //system/libbase:libbase clang++ properties.cpp (priority: 32)
-[  9% 2896/29627] //system/libbase:libbase clang++ result.cpp (priority: 32)
-[  9% 2897/29627] //system/libbase:libbase clang++ stringprintf.cpp (priority: 32)
-[  9% 2898/29627] //system/libbase:libbase clang++ strings.cpp (priority: 32)
-[  9% 2899/29627] //system/libbase:libbase clang++ threads.cpp (priority: 32)
-[  9% 2900/29627] //system/libbase:libbase clang++ test_utils.cpp (priority: 32)
-[  9% 2901/29627] //system/libbase:libbase clang++ errors_unix.cpp (priority: 32)
-[  9% 2902/29627] //system/libbase:libbase link libbase.so (priority: 32)
-[  9% 2903/29627] //frameworks/native/libs/binder:libbinder strip libbinder.so (priority: 32)
-[  9% 2904/29627] //frameworks/native/libs/binder:libbinder link libbinder.so [arm] (priority: 32)
-[  9% 2905/29627] //external/rust/android-crates-io/crates/clap_lex:libclap_lex rustc src/lib.rs [linux_glibc] (priority: 32)
-[  9% 2906/29627] //system/libcppbor:libcppbor strip libcppbor.so (priority: 32)
-[  9% 2907/29627] //system/libcppbor:libcppbor link libcppbor.so [arm] (priority: 32)
-[  9% 2908/29627] //system/core/libcutils:libcutils link libcutils.so (priority: 32)
-[  9% 2909/29627] //external/rust/android-crates-io/crates/heck:libheck rustc src/lib.rs [linux_glibc] (priority: 32)
-[  9% 2910/29627] //system/libhidl:libhidlbase strip libhidlbase.so (priority: 32)
-[  9% 2911/29627] //external/rust/android-crates-io/crates/icu_collections:libicu_collections rustc src/lib.rs (priority: 32)
-[  9% 2912/29627] //external/rust/android-crates-io/crates/icu_locale_core:libicu_locale_core rustc src/lib.rs (priority: 32)
-[  9% 2913/29627] //external/rust/android-crates-io/crates/icu_properties_data:libicu_properties_data rustc src/lib.rs (priority: 32)
-[  9% 2914/29627] //external/rust/android-crates-io/crates/icu_provider_baked:libicu_provider_baked rustc src/lib.rs [arm] (priority: 32)
-[  9% 2915/29627] //external/rust/android-crates-io/crates/itoa:libitoa rustc src/lib.rs [linux_glibc] (priority: 32)
-[  9% 2916/29627] //external/rust/android-crates-io/crates/potential_utf:libpotential_utf rustc src/lib.rs [arm] (priority: 32)
-[  9% 2917/29627] //external/rust/android-crates-io/crates/ryu:libryu rustc src/lib.rs [linux_glibc] (priority: 32)
-[  9% 2918/29627] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs [linux_glibc] (priority: 32)
-[  9% 2919/29627] //external/rust/android-crates-io/crates/unicode-bidi:libunicode_bidi rustc src/lib.rs (priority: 32)
-[  9% 2920/29627] //system/core/libvndksupport:libvndksupport link libvndksupport.so (priority: 32)
-[  9% 2921/29627] //external/zlib:libz clang adler32.c (priority: 32)
-[  9% 2922/29627] //external/zlib:libz clang adler32_simd.c (priority: 32)
-[  9% 2923/29627] //external/zlib:libz clang compress.c (priority: 32)
-[  9% 2924/29627] //external/zlib:libz clang cpu_features.c (priority: 32)
-[  9% 2925/29627] //external/zlib:libz clang crc32.c (priority: 32)
-[  9% 2926/29627] //external/zlib:libz clang crc32_simd.c (priority: 32)
-[  9% 2927/29627] //external/zlib:libz clang crc_folding.c (priority: 32)
-[  9% 2928/29627] //external/zlib:libz clang deflate.c (priority: 32)
+--- build.log (3466 lines), last 150:
 [  9% 2929/29627] //external/zlib:libz clang gzclose.c (priority: 32)
 [  9% 2930/29627] //external/zlib:libz clang gzlib.c (priority: 32)
 [  9% 2931/29627] //external/zlib:libz clang gzread.c (priority: 32)
@@ -179,3 +74,108 @@ PID    PPID   RSS COMMAND
 Mem:            15Gi       4.2Gi       287Mi        38Mi        11Gi        11Gi
 Swap:           11Gi       104Mi        11Gi
 [ 10% 2969/29627] //system/libbase:libbase clang++ process.cpp [arm] (priority: 31)
+[ 10% 2970/29627] //system/libbase:libbase clang++ properties.cpp [arm] (priority: 31)
+[ 10% 2971/29627] //system/libbase:libbase clang++ result.cpp [arm] (priority: 31)
+[ 10% 2972/29627] //system/libbase:libbase clang++ stringprintf.cpp [arm] (priority: 31)
+[ 10% 2973/29627] //system/libbase:libbase clang++ strings.cpp [arm] (priority: 31)
+[ 10% 2974/29627] //system/libbase:libbase clang++ threads.cpp [arm] (priority: 31)
+[ 10% 2975/29627] //system/libbase:libbase clang++ test_utils.cpp [arm] (priority: 31)
+[ 10% 2976/29627] //system/libbase:libbase clang++ errors_unix.cpp [arm] (priority: 31)
+[ 10% 2977/29627] //system/libbase:libbase strip libbase.so (priority: 31)
+[ 10% 2978/29627] //frameworks/native/libs/binder:libbinder generate toc libbinder.so (priority: 31)
+[ 10% 2979/29627] //frameworks/native/libs/binder:libbinder strip libbinder.so [arm] (priority: 31)
+[ 10% 2980/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp (priority: 31)
+[ 10% 2981/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ libbinder.cpp (priority: 31)
+[ 10% 2982/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel.cpp (priority: 31)
+[ 10% 2983/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ stability.cpp (priority: 31)
+[ 10% 2984/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ status.cpp (priority: 31)
+[ 10% 2985/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder_jni.cpp (priority: 31)
+[ 10% 2986/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel_jni.cpp (priority: 31)
+[ 10% 2987/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ persistable_bundle.cpp (priority: 31)
+[ 10% 2988/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ process.cpp (priority: 31)
+[ 10% 2989/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ service_manager.cpp (priority: 31)
+[ 10% 2990/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ binder_rpc.cpp (priority: 31)
+[ 10% 2991/29627] //external/rust/android-crates-io/crates/clap_builder:libclap_builder rustc src/lib.rs [linux_glibc] (priority: 31)
+[ 10% 2992/29627] //external/rust/android-crates-io/crates/clap_derive:libclap_derive rustc src/lib.rs [linux_glibc] (priority: 31)
+[ 10% 2993/29627] //system/libcppbor:libcppbor generate toc libcppbor.so (priority: 31)
+[ 10% 2994/29627] //system/libcppbor:libcppbor strip libcppbor.so [arm] (priority: 31)
+[ 10% 2995/29627] //system/keymaster:libcppcose_rkp clang++ cppcose/cppcose.cpp (priority: 31)
+[ 10% 2996/29627] //system/core/libcutils:libcutils strip libcutils.so (priority: 31)
+[ 10% 2997/29627] //system/core/libcutils:libcutils_sockets clang++ sockets.cpp (priority: 31)
+[ 10% 2998/29627] //system/core/libcutils:libcutils_sockets clang++ android_get_control_file.cpp (priority: 31)
+[ 10% 2999/29627] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp (priority: 31)
+[ 10% 3000/29627] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp (priority: 31)
+[ 10% 3001/29627] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp (priority: 31)
+[ 10% 3002/29627] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp (priority: 31)
+[ 10% 3003/29627] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp (priority: 31)
+[ 10% 3004/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c (priority: 31)
+[ 10% 3005/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c (priority: 31)
+[ 10% 3006/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c (priority: 31)
+[ 10% 3007/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c (priority: 31)
+[ 10% 3008/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c (priority: 31)
+[ 10% 3009/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c (priority: 31)
+[ 10% 3010/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c (priority: 31)
+[ 10% 3011/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c (priority: 31)
+[ 10% 3012/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c (priority: 31)
+[ 10% 3013/29627] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c (priority: 31)
+[ 10% 3014/29627] //system/libhidl:libhidlbase generate toc libhidlbase.so (priority: 31)
+[ 10% 3015/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp [arm] (priority: 31)
+[ 10% 3016/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp [arm] (priority: 31)
+[ 10% 3017/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp [arm] (priority: 31)
+[ 10% 3018/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp [arm] (priority: 31)
+[ 10% 3019/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp [arm] (priority: 31)
+[ 10% 3020/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp [arm] (priority: 31)
+[ 10% 3021/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp [arm] (priority: 31)
+[ 10% 3022/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp [arm] (priority: 31)
+[ 10% 3023/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp [arm] (priority: 31)
+[ 10% 3024/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp [arm] (priority: 31)
+[ 10% 3025/29627] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp [arm] (priority: 31)
+[ 10% 3026/29627] //external/rust/android-crates-io/crates/icu_casemap_data:libicu_casemap_data rustc src/lib.rs (priority: 31)
+[ 10% 3027/29627] //external/rust/android-crates-io/crates/icu_collections:libicu_collections rustc src/lib.rs [arm] (priority: 31)
+[ 10% 3028/29627] //external/rust/android-crates-io/crates/icu_properties:libicu_properties rustc src/lib.rs (priority: 31)
+[ 10% 3029/29627] //external/rust/android-crates-io/crates/icu_properties_data:libicu_properties_data rustc src/lib.rs [arm] (priority: 31)
+[ 10% 3030/29627] //external/rust/android-crates-io/crates/icu_provider:libicu_provider rustc src/lib.rs (priority: 31)
+[ 10% 3031/29627] //external/rust/android-crates-io/crates/serde_json:libserde_json rustc src/lib.rs [linux_glibc] (priority: 31)
+[ 10% 3032/29627] //external/rust/android-crates-io/crates/unicode-bidi:libunicode_bidi rustc src/lib.rs [arm] (priority: 31)
+[ 10% 3033/29627] //system/core/libutils/binder:libutils_binder clang++ Errors.cpp (priority: 31)
+[ 10% 3034/29627] //system/core/libutils/binder:libutils_binder clang++ RefBase.cpp (priority: 31)
+[ 10% 3035/29627] //system/core/libutils/binder:libutils_binder clang++ SharedBuffer.cpp (priority: 31)
+[ 10% 3036/29627] //system/core/libutils/binder:libutils_binder clang++ String16.cpp (priority: 31)
+[ 10% 3037/29627] //system/core/libutils/binder:libutils_binder clang++ String8.cpp (priority: 31)
+[ 10% 3038/29627] //system/core/libutils/binder:libutils_binder clang++ StrongPointer.cpp (priority: 31)
+[ 10% 3039/29627] //system/core/libutils/binder:libutils_binder clang++ Unicode.cpp (priority: 31)
+[ 10% 3040/29627] //system/core/libutils/binder:libutils_binder clang++ VectorImpl.cpp (priority: 31)
+[ 10% 3041/29627] //system/core/libvndksupport:libvndksupport strip libvndksupport.so (priority: 31)
+[ 10% 3042/29627] //external/zlib:libz link libz.so (priority: 31)
+[ 10% 3043/29627] //external/rust/android-crates-io/crates/zerotrie:libzerotrie rustc src/lib.rs (priority: 31)
+[ 10% 3044/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/symbols_map/linux_glibc_x86_64/obj/symbols_map.a (priority: 31)
+[ 10% 3045/29627] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 link android.hardware.boot@1.0.so (priority: 30)
+[ 10% 3046/29627] HIDL c++-sources: hardware/interfaces/boot/1.1/types.hal hardware/interfaces/boot/1.1/IBootControl.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/boot/1.1/android.hardware.boot@1.1_genc++/gen/android/hardware/boot/1.1/BootControlAll.cpp' (priority: 30)
+[ 10% 3047/29627] HIDL c++-headers: hardware/interfaces/boot/1.1/types.hal hardware/interfaces/boot/1.1/IBootControl.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/boot/1.1/android.hardware.boot@1.1_genc++_headers/gen/android/hardware/boot/1.1/IBootControl.h' (priority: 30)
+[ 10% 3048/29627] HIDL c++-sources: hardware/interfaces/keymaster/3.0/types.hal hardware/interfaces/keymaster/3.0/IKeymasterDevice.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/keymaster/3.0/android.hardware.keymaster@3.0_genc++/gen/android/hardware/keymaster/3.0/KeymasterDeviceAll.cpp' (priority: 30)
+[ 10% 3049/29627] HIDL c++-headers: hardware/interfaces/keymaster/3.0/types.hal hardware/interfaces/keymaster/3.0/IKeymasterDevice.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/keymaster/3.0/android.hardware.keymaster@3.0_genc++_headers/gen/android/hardware/keymaster/3.0/IKeymasterDevice.h' (priority: 30)
+[ 10% 3050/29627] AIDL ndk hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/ISecureClock.aidl (priority: 30)
+[ 10% 3051/29627] AIDL ndk hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/TimeStampToken.aidl (priority: 30)
+[ 10% 3052/29627] AIDL ndk hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/Timestamp.aidl (priority: 30)
+[ 10% 3053/29627] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock_interface export types for android.hardware.security.secureclock/1 (priority: 30)
+[ 10% 3054/29627] //bionic/tools:generate-version-script Precompile the python sources of generate-version-script [linux_glibc] (priority: 30)
+[ 10% 3055/29627] //bionic/libc:generated_android_ids generate generated_android_ids.h (priority: 30)
+[ 10% 3056/29627] //bionic/libc/tools:gensyscalls embedded python archive [linux_glibc] (priority: 30)
+[ 10% 3057/29627] //bionic/linker:ld-android link ld-android.so (priority: 30)
+[ 10% 3058/29627] //bionic/linker:ld-android clang++ ld_android.cpp [arm] (priority: 30)
+[ 10% 3059/29627] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy static link libandroid_runtime_lazy.a [arm] (priority: 30)
+[ 10% 3060/29627] //bionic/libc/async_safe:libasync_safe static link libasync_safe.a (priority: 30)
+[ 10% 3061/29627] //system/libbase:libbase static link libbase.a [arm] (priority: 30)
+[ 10% 3062/29627] //system/libbase:libbase generate toc libbase.so (priority: 30)
+[ 10% 3063/29627] //frameworks/native/libs/binder:libbinder generate toc libbinder.so [arm] (priority: 30)
+[ 10% 3064/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk link libbinder_ndk.so (priority: 30)
+[ 10% 3065/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp [arm] (priority: 30)
+[ 10% 3066/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ libbinder.cpp [arm] (priority: 30)
+[ 10% 3067/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel.cpp [arm] (priority: 30)
+[ 10% 3068/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ stability.cpp [arm] (priority: 30)
+[ 10% 3069/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ status.cpp [arm] (priority: 30)
+[ 10% 3070/29627] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder_jni.cpp [arm] (priority: 30)
+::notice::Recovery build heartbeat at 19:30:34 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.2Gi       497Mi        39Mi        11Gi        11Gi
+Swap:           11Gi       103Mi        11Gi
