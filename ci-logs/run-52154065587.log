@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-27T19:04:59Z
+stage=heartbeat time=2026-12-27T19:06:00Z
 --- uptime
-19:04:59 up 23 min,  0 users,  load average: 3.76, 4.65, 3.09
+19:06:00 up 24 min,  0 users,  load average: 2.09, 4.01, 2.97
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       6.6Gi       4.9Gi        36Mi       4.5Gi       9.0Gi
+Mem:            15Gi       4.1Gi       5.0Gi        36Mi       6.9Gi        11Gi
 Swap:           11Gi       106Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,161 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35551   33700 5908768 ckati
-   1907    1902 100456 provjobd7322268
-   1976    1961 95336 Runner.Worker
-   1961    1859 50776 Runner.Listener
-  33700   33690 36180 soong_ui
-   1255     976 36120 ExtHandler
+  35710   33700 3160448 ninja
+   1907    1902 100824 provjobd7322268
+   1976    1961 95332 Runner.Worker
+  36302   36301 72156 clang++.real
+   1961    1859 50944 Runner.Listener
+  33700   33690 36532 soong_ui
+   1255     976 36348 ExtHandler
     976       1 25948 Daemon
     901       1 25900 networkd-dispat
-  35676   33689 21804 python3
+  36310   33689 21732 python3
       1       0 16196 systemd
-  26067       1 13504 systemd-journal
+  26067       1 13624 systemd-journal
   26078       1 13236 systemd-resolve
     234       1 12764 systemd-udevd
-   1129       1 12480 systemd
 --- oom messages
 
---- build.log (395 lines), last 150:
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-[ 92% 130/140] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
-[ 93% 131/140] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk ...
-[ 94% 132/140] including build/make/target/board/android-info.mk ...
-[ 95% 133/140] including bootable/recovery/Android.mk ...
-bootable/recovery/aera_build.mk:782: warning: 'BOARD_BOOT_HEADER_VERSION' is not set. Defaulting to v1
-bootable/recovery/aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
-warning: Not a git repository. Use --no-index to compare two paths outside a working tree
-usage: git diff --no-index [<options>] <path> <path> [<pathspec>...]
-
-Diff output format options
-    -p, --patch           generate patch
-    -s, --no-patch        suppress diff output
-    -u                    generate patch
-    -U, --unified[=<n>]   generate diffs with <n> lines context
-    -W, --[no-]function-context
-                          generate diffs with <n> lines context
-    --raw                 generate the diff in raw format
-    --patch-with-raw      synonym for '-p --raw'
-    --patch-with-stat     synonym for '-p --stat'
-    --numstat             machine friendly --stat
-    --shortstat           output only the last line of --stat
-    -X, --dirstat[=<param1>,<param2>...]
-                          output the distribution of relative amount of changes for each sub-directory
-    --cumulative          synonym for --dirstat=cumulative
-    --dirstat-by-file[=<param1>,<param2>...]
-                          synonym for --dirstat=files,<param1>,<param2>...
-    --check               warn if changes introduce conflict markers or whitespace errors
-    --summary             condensed summary such as creations, renames and mode changes
-    --name-only           show only names of changed files
-    --name-status         show only names and status of changed files
-    --stat[=<width>[,<name-width>[,<count>]]]
-                          generate diffstat
-    --stat-width <width>  generate diffstat with a given width
-    --stat-name-width <width>
-                          generate diffstat with a given name width
-    --stat-graph-width <width>
-                          generate diffstat with a given graph width
-    --stat-count <count>  generate diffstat with limited lines
-    --[no-]compact-summary
-                          generate compact summary in diffstat
-    --binary              output a binary diff that can be applied
-    --[no-]full-index     show full pre- and post-image object names on the "index" lines
-    --[no-]color[=<when>] show colored diff
-    --ws-error-highlight <kind>
-                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
-    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
-    --[no-]abbrev[=<n>]   use <n> digits to display object names
-    --src-prefix <prefix> show the given source prefix instead of "a/"
-    --dst-prefix <prefix> show the given destination prefix instead of "b/"
-    --line-prefix <prefix>
-                          prepend an additional prefix to every line of output
-    --no-prefix           do not show any source or destination prefix
-    --default-prefix      use default prefixes a/ and b/
-    --inter-hunk-context <n>
-                          show context between diff hunks up to the specified number of lines
-    --output-indicator-new <char>
-                          specify the character to indicate a new line instead of '+'
-    --output-indicator-old <char>
-                          specify the character to indicate an old line instead of '-'
-    --output-indicator-context <char>
-                          specify the character to indicate a context instead of ' '
-
-Diff rename options
-    -B, --break-rewrites[=<n>[/<m>]]
-                          break complete rewrite changes into pairs of delete and create
-    -M, --find-renames[=<n>]
-                          detect renames
-    -D, --irreversible-delete
-                          omit the preimage for deletes
-    -C, --find-copies[=<n>]
-                          detect copies
-    --[no-]find-copies-harder
-                          use unmodified files as source to find copies
-    --no-renames          disable rename detection
-    --[no-]rename-empty   use empty blobs as rename source
-    --[no-]follow         continue listing the history of a file beyond renames
-    -l <n>                limit to cheap rename/copy detection if the number of rename/copy targets exceeds this value
-
-Diff algorithm options
-    --minimal             produce the smallest possible diff
-    -w, --ignore-all-space
-                          ignore whitespace when comparing lines
-    -b, --ignore-space-change
-                          ignore changes in amount of whitespace
-    --ignore-space-at-eol ignore changes in whitespace at EOL
-    --ignore-cr-at-eol    ignore carrier-return at the end of line
-    --ignore-blank-lines  ignore changes whose lines are all blank
-    -I, --[no-]ignore-matching-lines <regex>
-                          ignore changes whose all lines match <regex>
-    --[no-]indent-heuristic
-                          heuristic to shift diff hunk boundaries for easy reading
-    --patience            generate diff using the "patience diff" algorithm
-    --histogram           generate diff using the "histogram diff" algorithm
-    --diff-algorithm <algorithm>
-                          choose a diff algorithm
-    --anchored <text>     generate diff using the "anchored diff" algorithm
-    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
-    --word-diff-regex <regex>
-                          use <regex> to decide what a word is
-    --color-words[=<regex>]
-                          equivalent to --word-diff=color --word-diff-regex=<regex>
-    --[no-]color-moved[=<mode>]
-                          moved lines of code are colored differently
-    --[no-]color-moved-ws <mode>
-                          how white spaces are ignored in --color-moved
-
-Other diff options
-    --[no-]relative[=<prefix>]
-                          when run from subdir, exclude changes outside and show relative paths
-    -a, --[no-]text       treat all files as text
-    -R                    swap two inputs, reverse the diff
-    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
-    --[no-]quiet          disable all output of the program
-    --[no-]ext-diff       allow an external diff helper to be executed
-    --[no-]textconv       run external text conversion filters when comparing binary files
-    --ignore-submodules[=<when>]
-                          ignore changes to submodules in the diff generation
-    --submodule[=<format>]
-                          specify how differences in submodules are shown
-    --ita-invisible-in-index
-                          hide 'git add -N' entries from the index
-    --ita-visible-in-index
-                          treat 'git add -N' entries as real in the index
-    -S <string>           look for differences that change the number of occurrences of the specified string
-    -G <regex>            look for differences that change the number of occurrences of the specified regex
-    --pickaxe-all         show all changes in the changeset with -S or -G
-    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
-    -O <file>             control the order in which files appear in the output
-    --rotate-to <path>    show the change in the specified path first
-    --skip-to <path>      skip the output to the specified path
-    --find-object <object-id>
-                          look for differences that change the number of occurrences of the specified object
-    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
-                          select files by diff type
-    --max-depth <depth>   maximum tree depth to recurse
-    --output <file>       output to a specific file
-
+--- build.log (533 lines), last 150:
 bootable/recovery/prebuilt/Android.mk:486: warning: vendor_hw:  bootable/recovery/prebuilt/relink.sh /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/bin/hw 
 bootable/recovery/orscmd/../aera_build.mk:782: warning: 'BOARD_BOOT_HEADER_VERSION' is not set. Defaulting to v1
 bootable/recovery/orscmd/../aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
@@ -178,4 +40,142 @@ bootable/recovery/orscmd/../aera_build.mk:919: warning: The wlan features will b
 ::notice::Recovery build heartbeat at 19:04:59 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       6.6Gi       4.9Gi        36Mi       4.5Gi       9.0Gi
+Swap:           11Gi       106Mi        11Gi
+[ 99% 139/140] finishing legacy Make module parsing ...
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/catbox-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-report-lib.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/csuite-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/csuite-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/csuite-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/cts-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/cts-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/cts-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/ats_console_deploy.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/ats_olc_server_local_mode_deploy.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/vts-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/vts-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/vts-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+find: 'frameworks/base/core/res/res': No such file or directory
+find: 'frameworks/base/packages/overlays/*/res/': No such file or directory
+[100% 140/140] writing legacy Make module rules ...
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-package.ninja is missing, regenerating...
+[ 98% 141/143] initializing packaging system ...
+[ 99% 142/143] including distdir.mk ...
+[100% 143/143] writing packaging rules ...
+Starting ninja...
+[  0% 144/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/android-archive-zip/linux_glibc_x86_64/pkg/android/soong/third_party/zip.a (priority: 68)
+[  0% 145/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/linux_glibc_x86_64/pkg/github.com/google/blueprint/deptools.a (priority: 68)
+[  0% 146/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/linux_glibc_x86_64/pkg/github.com/google/blueprint/pathtools.a (priority: 67)
+[  0% 147/29627] //external/icu/libandroidicuinit:libandroidicuinit clang++ IcuRegistration.cpp [linux_glibc] (priority: 67)
+[  0% 148/29627] //external/icu/libandroidicuinit:libandroidicuinit clang++ android_icu_init.cpp [linux_glibc] (priority: 67)
+[  0% 149/29627] //prebuilts/clang/host/linux-x86:libc++ prebuilt shared library [linux_glibc] (priority: 67)
+[  0% 150/29627] //external/icu/icu4c/source:libicuuc_stubdata clang++ stubdata/stubdata.cpp [linux_glibc] (priority: 67)
+[  0% 151/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-jar/linux_glibc_x86_64/pkg/android/soong/jar.a (priority: 67)
+[  0% 152/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-response/linux_glibc_x86_64/pkg/android/soong/response.a (priority: 67)
+[  0% 153/29627] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/linux_glibc_x86_64/pkg/google.golang.org/protobuf/internal/detrand.a (priority: 66)
+[  0% 154/29627] //external/icu/libandroidicuinit:libandroidicuinit static link libandroidicuinit.a [linux_glibc] (priority: 66)
+[  0% 155/29627] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so [linux_glibc] (priority: 66)
+[  0% 156/29627] //external/icu/icu4c/source/common:libicuuc clang++ appendable.cpp [linux_glibc] (priority: 66)
+[  0% 157/29627] //external/icu/icu4c/source/common:libicuuc clang++ bmpset.cpp [linux_glibc] (priority: 66)
+[  0% 158/29627] //external/icu/icu4c/source/common:libicuuc clang++ brkeng.cpp [linux_glibc] (priority: 66)
+[  0% 159/29627] //external/icu/icu4c/source/common:libicuuc clang++ brkiter.cpp [linux_glibc] (priority: 66)
+[  0% 160/29627] //external/icu/icu4c/source/common:libicuuc clang++ bytesinkutil.cpp [linux_glibc] (priority: 66)
+[  0% 161/29627] //external/icu/icu4c/source/common:libicuuc clang++ bytestream.cpp [linux_glibc] (priority: 66)
+[  0% 162/29627] //external/icu/icu4c/source/common:libicuuc clang++ bytestrie.cpp [linux_glibc] (priority: 66)
+[  0% 163/29627] //external/icu/icu4c/source/common:libicuuc clang++ bytestriebuilder.cpp [linux_glibc] (priority: 66)
+[  0% 164/29627] //external/icu/icu4c/source/common:libicuuc clang++ bytestrieiterator.cpp [linux_glibc] (priority: 66)
+[  0% 165/29627] //external/icu/icu4c/source/common:libicuuc clang++ caniter.cpp [linux_glibc] (priority: 66)
+[  0% 166/29627] //external/icu/icu4c/source/common:libicuuc clang++ characterproperties.cpp [linux_glibc] (priority: 66)
+[  0% 167/29627] //external/icu/icu4c/source/common:libicuuc clang++ chariter.cpp [linux_glibc] (priority: 66)
+[  0% 168/29627] //external/icu/icu4c/source/common:libicuuc clang++ charstr.cpp [linux_glibc] (priority: 66)
+[  0% 169/29627] //external/icu/icu4c/source/common:libicuuc clang++ cmemory.cpp [linux_glibc] (priority: 66)
+[  0% 170/29627] //external/icu/icu4c/source/common:libicuuc clang++ cstr.cpp [linux_glibc] (priority: 66)
+[  0% 171/29627] //external/icu/icu4c/source/common:libicuuc clang++ cstring.cpp [linux_glibc] (priority: 66)
+[  0% 172/29627] //external/icu/icu4c/source/common:libicuuc clang++ cwchar.cpp [linux_glibc] (priority: 66)
+[  0% 173/29627] //external/icu/icu4c/source/common:libicuuc clang++ dictbe.cpp [linux_glibc] (priority: 66)
+[  0% 174/29627] //external/icu/icu4c/source/common:libicuuc clang++ dictionarydata.cpp [linux_glibc] (priority: 66)
+[  0% 175/29627] //external/icu/icu4c/source/common:libicuuc clang++ dtintrv.cpp [linux_glibc] (priority: 66)
+[  0% 176/29627] //external/icu/icu4c/source/common:libicuuc clang++ edits.cpp [linux_glibc] (priority: 66)
+[  0% 177/29627] //external/icu/icu4c/source/common:libicuuc clang++ emojiprops.cpp [linux_glibc] (priority: 66)
+[  0% 178/29627] //external/icu/icu4c/source/common:libicuuc clang++ errorcode.cpp [linux_glibc] (priority: 66)
+[  0% 179/29627] //external/icu/icu4c/source/common:libicuuc clang++ filteredbrk.cpp [linux_glibc] (priority: 66)
+[  0% 180/29627] //external/icu/icu4c/source/common:libicuuc clang++ filterednormalizer2.cpp [linux_glibc] (priority: 66)
+[  0% 181/29627] //external/icu/icu4c/source/common:libicuuc clang++ icudataver.cpp [linux_glibc] (priority: 66)
+[  0% 182/29627] //external/icu/icu4c/source/common:libicuuc clang++ icuplug.cpp [linux_glibc] (priority: 66)
+[  0% 183/29627] //external/icu/icu4c/source/common:libicuuc clang++ loadednormalizer2impl.cpp [linux_glibc] (priority: 66)
+[  0% 184/29627] //external/icu/icu4c/source/common:libicuuc clang++ localebuilder.cpp [linux_glibc] (priority: 66)
+[  0% 185/29627] //external/icu/icu4c/source/common:libicuuc clang++ localematcher.cpp [linux_glibc] (priority: 66)
+[  0% 186/29627] //external/icu/icu4c/source/common:libicuuc clang++ localeprioritylist.cpp [linux_glibc] (priority: 66)
+[  0% 187/29627] //external/icu/icu4c/source/common:libicuuc clang++ locavailable.cpp [linux_glibc] (priority: 66)
+[  0% 188/29627] //external/icu/icu4c/source/common:libicuuc clang++ locbased.cpp [linux_glibc] (priority: 66)
+[  0% 189/29627] //external/icu/icu4c/source/common:libicuuc clang++ locdispnames.cpp [linux_glibc] (priority: 66)
+[  0% 190/29627] //external/icu/icu4c/source/common:libicuuc clang++ locdistance.cpp [linux_glibc] (priority: 66)
+[  0% 191/29627] //external/icu/icu4c/source/common:libicuuc clang++ locdspnm.cpp [linux_glibc] (priority: 66)
+[  0% 192/29627] //external/icu/icu4c/source/common:libicuuc clang++ locid.cpp [linux_glibc] (priority: 66)
+[  0% 193/29627] //external/icu/icu4c/source/common:libicuuc clang++ loclikely.cpp [linux_glibc] (priority: 66)
+[  0% 194/29627] //external/icu/icu4c/source/common:libicuuc clang++ loclikelysubtags.cpp [linux_glibc] (priority: 66)
+[  0% 195/29627] //external/icu/icu4c/source/common:libicuuc clang++ locmap.cpp [linux_glibc] (priority: 66)
+[  0% 196/29627] //external/icu/icu4c/source/common:libicuuc clang++ locresdata.cpp [linux_glibc] (priority: 66)
+[  0% 197/29627] //external/icu/icu4c/source/common:libicuuc clang++ locutil.cpp [linux_glibc] (priority: 66)
+[  0% 198/29627] //external/icu/icu4c/source/common:libicuuc clang++ lsr.cpp [linux_glibc] (priority: 66)
+[  0% 199/29627] //external/icu/icu4c/source/common:libicuuc clang++ lstmbe.cpp [linux_glibc] (priority: 66)
+[  0% 200/29627] //external/icu/icu4c/source/common:libicuuc clang++ messagepattern.cpp [linux_glibc] (priority: 66)
+[  0% 201/29627] //external/icu/icu4c/source/common:libicuuc clang++ mlbe.cpp [linux_glibc] (priority: 66)
+[  0% 202/29627] //external/icu/icu4c/source/common:libicuuc clang++ normalizer2.cpp [linux_glibc] (priority: 66)
+[  0% 203/29627] //external/icu/icu4c/source/common:libicuuc clang++ normalizer2impl.cpp [linux_glibc] (priority: 66)
+[  0% 204/29627] //external/icu/icu4c/source/common:libicuuc clang++ normlzr.cpp [linux_glibc] (priority: 66)
+[  0% 205/29627] //external/icu/icu4c/source/common:libicuuc clang++ parsepos.cpp [linux_glibc] (priority: 66)
+[  0% 206/29627] //external/icu/icu4c/source/common:libicuuc clang++ patternprops.cpp [linux_glibc] (priority: 66)
+[  0% 207/29627] //external/icu/icu4c/source/common:libicuuc clang++ pluralmap.cpp [linux_glibc] (priority: 66)
+[  0% 208/29627] //external/icu/icu4c/source/common:libicuuc clang++ propname.cpp [linux_glibc] (priority: 66)
+[  0% 209/29627] //external/icu/icu4c/source/common:libicuuc clang++ propsvec.cpp [linux_glibc] (priority: 66)
+[  0% 210/29627] //external/icu/icu4c/source/common:libicuuc clang++ punycode.cpp [linux_glibc] (priority: 66)
+[  0% 211/29627] //external/icu/icu4c/source/common:libicuuc clang++ putil.cpp [linux_glibc] (priority: 66)
+[  0% 212/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbi.cpp [linux_glibc] (priority: 66)
+[  0% 213/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbi_cache.cpp [linux_glibc] (priority: 66)
+[  0% 214/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbidata.cpp [linux_glibc] (priority: 66)
+[  0% 215/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbinode.cpp [linux_glibc] (priority: 66)
+[  0% 216/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbirb.cpp [linux_glibc] (priority: 66)
+[  0% 217/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbiscan.cpp [linux_glibc] (priority: 66)
+[  0% 218/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbisetb.cpp [linux_glibc] (priority: 66)
+[  0% 219/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbistbl.cpp [linux_glibc] (priority: 66)
+[  0% 220/29627] //external/icu/icu4c/source/common:libicuuc clang++ rbbitblb.cpp [linux_glibc] (priority: 66)
+[  0% 221/29627] //external/icu/icu4c/source/common:libicuuc clang++ resbund.cpp [linux_glibc] (priority: 66)
+[  0% 222/29627] //external/icu/icu4c/source/common:libicuuc clang++ resbund_cnv.cpp [linux_glibc] (priority: 66)
+[  0% 223/29627] //external/icu/icu4c/source/common:libicuuc clang++ resource.cpp [linux_glibc] (priority: 66)
+[  0% 224/29627] //external/icu/icu4c/source/common:libicuuc clang++ restrace.cpp [linux_glibc] (priority: 66)
+[  0% 225/29627] //external/icu/icu4c/source/common:libicuuc clang++ ruleiter.cpp [linux_glibc] (priority: 66)
+[  0% 226/29627] //external/icu/icu4c/source/common:libicuuc clang++ schriter.cpp [linux_glibc] (priority: 66)
+[  0% 227/29627] //external/icu/icu4c/source/common:libicuuc clang++ serv.cpp [linux_glibc] (priority: 66)
+[  0% 228/29627] //external/icu/icu4c/source/common:libicuuc clang++ servlk.cpp [linux_glibc] (priority: 66)
+[  0% 229/29627] //external/icu/icu4c/source/common:libicuuc clang++ servlkf.cpp [linux_glibc] (priority: 66)
+[  0% 230/29627] //external/icu/icu4c/source/common:libicuuc clang++ servls.cpp [linux_glibc] (priority: 66)
+[  0% 231/29627] //external/icu/icu4c/source/common:libicuuc clang++ servnotf.cpp [linux_glibc] (priority: 66)
+[  0% 232/29627] //external/icu/icu4c/source/common:libicuuc clang++ servrbf.cpp [linux_glibc] (priority: 66)
+[  0% 233/29627] //external/icu/icu4c/source/common:libicuuc clang++ servslkf.cpp [linux_glibc] (priority: 66)
+::notice::Recovery build heartbeat at 19:06:00 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.1Gi       5.0Gi        36Mi       6.9Gi        11Gi
 Swap:           11Gi       106Mi        11Gi
