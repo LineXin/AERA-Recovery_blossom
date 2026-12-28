@@ -1,0 +1,40 @@
+stage=failed time=2026-12-28T17:02:36Z
+--- uptime
+17:02:36 up 18 min,  0 users,  load average: 2.77, 2.27, 1.66
+--- free
+total        used        free      shared  buff/cache   available
+Mem:            15Gi       868Mi       4.5Gi        33Mi        10Gi        14Gi
+Swap:           11Gi       129Mi        11Gi
+--- swap
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 129.4M   -1
+--- systemd-oomd
+inactive
+--- top processes (rss kB)
+PID    PPID   RSS COMMAND
+   1905    1901 98768 provjobd3666671
+   1982    1967 80312 Runner.Worker
+   1967    1875 47204 Runner.Listener
+    909       1 26456 networkd-dispat
+   1252     996 24152 ExtHandler
+  30961   30949 21888 python3
+      1       0 16080 systemd
+    166       1 16044 systemd-journal
+    996       1 14600 Daemon
+    995       1 13968 udisksd
+    221       1 13756 systemd-resolve
+   1158       1 12708 ModemManager
+   1137       1 12468 systemd
+    233       1 12384 systemd-udevd
+--- oom messages
+
+--- build.log (9 lines), last 150:
+
+... A new version of repo (2.75) is available.
+... New version is available at: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/.repo/repo/repo
+... The launcher is run from: /usr/bin/repo
+!!! The launcher is not writable.  Please talk to your sysadmin or distro
+!!! to get an update installed.
+
+Finalizing sync state...
+repo sync has finished successfully.
