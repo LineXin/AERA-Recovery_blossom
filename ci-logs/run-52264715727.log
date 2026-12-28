@@ -1,109 +1,34 @@
-stage=heartbeat time=2026-12-28T10:12:59Z
+stage=failed time=2026-12-28T10:13:13Z
 --- uptime
-10:12:59 up 54 min,  0 users,  load average: 5.23, 5.51, 5.50
+10:13:13 up 54 min,  0 users,  load average: 4.93, 5.43, 5.47
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.4Gi        39Mi       9.8Gi        10Gi
+Mem:            15Gi       1.1Gi       5.0Gi        39Mi       9.8Gi        14Gi
 Swap:           11Gi       181Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 181.5M   -1
+/dev/dm-0 partition  12G 181.4M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35579   33639 3210260 ninja
- 143582  143581 247900 clang++.real
-   2443    2427 182848 Runner.Worker
- 143623  143622 174456 clang++.real
-  33639   33629 118500 soong_ui
-   2380    2376 107972 provjobd3044302
- 143697  143696 98544 clang++.real
-   2427    2350 71960 Runner.Listener
- 143706  143705 56236 clang++.real
+   2443    2427 183112 Runner.Worker
+   2380    2376 109580 provjobd3044302
+   2427    2350 71984 Runner.Listener
    1292    1012 30544 ExtHandler
     910       1 24832 networkd-dispat
- 143704   33628 21768 python3
+ 144162  144145 22040 python3
    1012       1 17744 Daemon
       1       0 16248 systemd
+  25994       1 15808 systemd-journal
+    237       1 12912 systemd-udevd
+   2350       1 12616 hosted-compute-
+   1156       1 12408 systemd
+  25995       1 11044 systemd-resolve
+  26001       1 10840 udisksd
 --- oom messages
 
---- build.log (15375 lines), last 150:
-[ 48% 14549/29885] //external/ntfs-3g:libntfs-3g clang libntfs-3g/xattrs.c (priority: 15)
-[ 48% 14550/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerInterface.cpp (priority: 15)
-[ 48% 14551/29885] //external/ntfs-3g:libntfs-3g clang libntfs-3g/volume.c (priority: 15)
-[ 48% 14552/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerProxy.cpp (priority: 15)
-[ 48% 14553/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/load_store.cpp (priority: 15)
-[ 48% 14554/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/GGLAssembler.cpp (priority: 15)
-[ 48% 14555/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/blending.cpp (priority: 15)
-[ 48% 14556/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ format.cpp (priority: 15)
-[ 48% 14557/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/texturing.cpp (priority: 15)
-[ 48% 14558/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ clear.cpp (priority: 15)
-[ 48% 14559/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ raster.cpp (priority: 15)
-[ 48% 14560/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ buffer.cpp (priority: 15)
-[ 48% 14561/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Disassembler.cpp (priority: 15)
-[ 48% 14562/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/col32cb16blend.S (priority: 15)
-[ 48% 14563/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/t32cb16blend.S (priority: 15)
-[ 48% 14564/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp (priority: 15)
-[ 48% 14565/29885] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp (priority: 15)
-[ 48% 14566/29885] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp (priority: 15)
-[ 48% 14567/29885] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp (priority: 15)
-[ 48% 14568/29885] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Assembler.cpp (priority: 15)
-[ 48% 14569/29885] //external/libpng:libpng generate toc libpng.so [arm] (priority: 15)
-[ 48% 14570/29885] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp (priority: 15)
-[ 48% 14571/29885] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp (priority: 15)
-[ 48% 14572/29885] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp (priority: 15)
-[ 48% 14573/29885] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp (priority: 15)
-[ 48% 14574/29885] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so (priority: 15)
-[ 48% 14575/29885] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so [linux_glibc] (priority: 15)
-[ 48% 14576/29885] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp (priority: 15)
-[ 48% 14577/29885] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a (priority: 15)
-[ 48% 14578/29885] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a [linux_glibc] (priority: 15)
-[ 48% 14579/29885] //system/core/libprocessgroup/setup:libprocessgroup_setup link libprocessgroup_setup.so (priority: 15)
-[ 48% 14580/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any_lite.cc [arm] (priority: 15)
-[ 48% 14581/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arena.cc [arm] (priority: 15)
-[ 48% 14582/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenaz_sampler.cc [arm] (priority: 15)
-[ 48% 14583/29885] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp (priority: 15)
-[ 48% 14584/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenastring.cc [arm] (priority: 15)
-[ 48% 14585/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_enum_util.cc [arm] (priority: 15)
-[ 48% 14586/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_util.cc [arm] (priority: 15)
-[ 48% 14587/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set.cc [arm] (priority: 15)
-[ 48% 14588/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/implicit_weak_message.cc [arm] (priority: 15)
-[ 48% 14589/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_lite.cc [arm] (priority: 15)
-[ 48% 14590/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/io_win32.cc [arm] (priority: 15)
-[ 48% 14591/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/inlined_string_field.cc [arm] (priority: 15)
-[ 48% 14592/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/strtod.cc [arm] (priority: 15)
-[ 48% 14593/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/coded_stream.cc [arm] (priority: 15)
-[ 48% 14594/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream.cc [arm] (priority: 15)
-[ 48% 14595/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream_impl.cc [arm] (priority: 15)
-[ 48% 14596/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc [arm] (priority: 15)
-[ 48% 14597/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/map.cc [arm] (priority: 15)
-[ 48% 14598/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/message_lite.cc [arm] (priority: 15)
-[ 48% 14599/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/parse_context.cc [arm] (priority: 15)
-[ 48% 14600/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/repeated_ptr_field.cc [arm] (priority: 15)
-[ 48% 14601/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/bytestream.cc [arm] (priority: 15)
-[ 48% 14602/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/repeated_field.cc [arm] (priority: 15)
-[ 48% 14603/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/common.cc [arm] (priority: 15)
-[ 48% 14604/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/status.cc [arm] (priority: 15)
-[ 48% 14605/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/int128.cc [arm] (priority: 15)
-[ 48% 14606/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/statusor.cc [arm] (priority: 15)
-[ 48% 14607/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringpiece.cc [arm] (priority: 15)
-[ 48% 14608/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringprintf.cc [arm] (priority: 15)
-[ 48% 14609/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/structurally_valid.cc [arm] (priority: 15)
-[ 48% 14610/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/time.cc [arm] (priority: 15)
-[ 48% 14611/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/strutil.cc [arm] (priority: 15)
-[ 48% 14612/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format_lite.cc [arm] (priority: 15)
-[ 48% 14613/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [arm] (priority: 15)
-[ 48% 14614/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [arm] (priority: 15)
-[ 48% 14615/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [arm] (priority: 15)
-[ 48% 14616/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [arm] (priority: 15)
-[ 48% 14617/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc [arm] (priority: 15)
-[ 48% 14618/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.pb.cc [arm] (priority: 15)
-[ 48% 14619/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor_database.cc [arm] (priority: 15)
-[ 48% 14620/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/duration.pb.cc [arm] (priority: 15)
-[ 48% 14621/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/empty.pb.cc [arm] (priority: 15)
-[ 48% 14622/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/dynamic_message.cc [arm] (priority: 15)
-[ 48% 14623/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/field_mask.pb.cc [arm] (priority: 15)
+--- build.log (15450 lines), last 150:
 [ 48% 14624/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set_heavy.cc [arm] (priority: 15)
 [ 48% 14625/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_bases.cc [arm] (priority: 15)
 [ 48% 14626/29885] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.cc [arm] (priority: 15)
@@ -179,3 +104,78 @@ PID    PPID   RSS COMMAND
 Mem:            15Gi       4.8Gi       1.4Gi        39Mi       9.8Gi        10Gi
 Swap:           11Gi       181Mi        11Gi
 [ 49% 14694/29885] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ utility.cpp [arm] (priority: 15)
+[ 49% 14695/29885] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ scratch_super.cpp [arm] (priority: 15)
+[ 49% 14696/29885] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc (priority: 15)
+[ 49% 14697/29885] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot.cpp [arm] (priority: 15)
+[ 49% 14698/29885] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc (priority: 15)
+[ 49% 14699/29885] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc (priority: 15)
+[ 49% 14700/29885] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc (priority: 15)
+[ 49% 14701/29885] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc (priority: 15)
+[ 49% 14702/29885] //external/boringssl:libssl clang++ src/ssl/encrypted_client_hello.cc (priority: 15)
+[ 49% 14703/29885] //external/boringssl:libssl clang++ src/ssl/handoff.cc (priority: 15)
+[ 49% 14704/29885] //external/boringssl:libssl clang++ src/ssl/handshake.cc (priority: 15)
+[ 49% 14705/29885] //external/boringssl:libssl clang++ src/ssl/extensions.cc (priority: 15)
+[ 49% 14706/29885] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc (priority: 15)
+[ 49% 14707/29885] //external/boringssl:libssl clang++ src/ssl/s3_both.cc (priority: 15)
+[ 49% 14708/29885] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc (priority: 15)
+[ 49% 14709/29885] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc (priority: 15)
+[ 49% 14710/29885] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc (priority: 15)
+[ 49% 14711/29885] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc (priority: 15)
+[ 49% 14712/29885] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc (priority: 15)
+[ 49% 14713/29885] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc (priority: 15)
+[ 49% 14714/29885] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc (priority: 15)
+[ 49% 14715/29885] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc (priority: 15)
+[ 49% 14716/29885] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc (priority: 15)
+[ 49% 14717/29885] //external/boringssl:libssl clang++ src/ssl/ssl_credential.cc (priority: 15)
+[ 49% 14718/29885] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc (priority: 15)
+[ 49% 14719/29885] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc (priority: 15)
+[ 49% 14720/29885] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc (priority: 15)
+[ 49% 14721/29885] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc (priority: 15)
+[ 49% 14722/29885] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc (priority: 15)
+[ 49% 14723/29885] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc (priority: 15)
+[ 49% 14724/29885] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc (priority: 15)
+[ 49% 14725/29885] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc (priority: 15)
+[ 49% 14726/29885] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc (priority: 15)
+[ 49% 14727/29885] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc (priority: 15)
+[ 49% 14728/29885] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc (priority: 15)
+[ 49% 14729/29885] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc (priority: 15)
+[ 49% 14730/29885] //system/core/libsync:libsync strip libsync.so (priority: 15)
+[ 49% 14731/29885] //system/core/libsync:libsync clang sync.c (priority: 15)
+[ 49% 14732/29885] //system/core/libsync:libsync clang sync.c [arm] (priority: 15)
+[ 49% 14733/29885] //system/core/libsysutils:libsysutils generate toc libsysutils.so (priority: 15)
+[ 49% 14734/29885] //system/core/libsysutils:libsysutils link libsysutils.so [arm] (priority: 15)
+[ 49% 14735/29885] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc (priority: 15)
+[ 49% 14736/29885] //external/tinyxml2:libtinyxml2 strip libtinyxml2.so (priority: 15)
+[ 49% 14737/29885] //system/core/debuggerd/proto:libtombstone_proto protoc tombstone.proto (priority: 15)
+[ 49% 14738/29885] //bootable/recovery/twrpinstall:libtwrpinstall static link libtwrpinstall.a (priority: 15)
+[ 49% 14739/29885] //external/boringssl:libssl clang++ src/ssl/tls_method.cc (priority: 15)
+[ 49% 14740/29885] //system/core/libusbhost:libusbhost generate toc libusbhost.so (priority: 15)
+[ 49% 14741/29885] //system/core/libusbhost:libusbhost link libusbhost.so [arm] (priority: 15)
+[ 49% 14742/29885] //system/core/libutils:libutils header-abi-diff libutils.so.opt0.abidiff (priority: 15)
+[ 49% 14743/29885] //system/core/libutils:libutils clang++ FileMap.cpp [arm] (priority: 15)
+[ 49% 14744/29885] //system/core/libutils:libutils clang++ JenkinsHash.cpp [arm] (priority: 15)
+[ 49% 14745/29885] //external/boringssl:libssl clang++ src/ssl/tls_record.cc (priority: 15)
+[ 49% 14746/29885] //external/tinyxml2:libtinyxml2 clang++ tinyxml2.cpp [arm] (priority: 15)
+[ 49% 14747/29885] //system/core/libutils:libutils clang++ LightRefBase.cpp [arm] (priority: 15)
+[ 49% 14748/29885] //system/core/libutils:libutils clang++ StopWatch.cpp [arm] (priority: 15)
+[ 49% 14749/29885] //system/core/libutils:libutils clang++ SystemClock.cpp [arm] (priority: 15)
+[ 49% 14750/29885] //system/core/libutils:libutils clang++ Printer.cpp [arm] (priority: 15)
+[ 49% 14751/29885] //system/core/libutils:libutils clang++ Threads.cpp [arm] (priority: 15)
+[ 49% 14752/29885] //system/core/libutils:libutils clang++ Timers.cpp [arm] (priority: 15)
+[ 49% 14753/29885] //system/core/libutils:libutils clang++ NativeHandle.cpp [arm] (priority: 15)
+[ 49% 14754/29885] //system/core/libutils:libutils clang++ misc.cpp [arm] (priority: 15)
+[ 49% 14755/29885] //system/core/libutils:libutils clang++ Tokenizer.cpp [arm] (priority: 15)
+[ 49% 14756/29885] //system/core/libutils:libutils clang++ Trace.cpp [arm] (priority: 15)
+[ 49% 14757/29885] //system/core/libutils/binder:libutils_binder static link libutils_binder.a [arm] (priority: 15)
+[ 49% 14758/29885] //system/libvintf:libvintf link libvintf.so [linux_glibc] (priority: 15)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/libvintf/libvintf/linux_glibc_x86_64_shared/libvintf.so
+echo "module libvintf missing dependencies: libkver" && false
+module libvintf missing dependencies: libkver
+[ 49% 14759/29885] //system/core/libvendorsupport:libvendorsupport link libvendorsupport.so (priority: 15)
+[ 49% 14760/29885] //system/core/libutils:libutils clang++ Looper.cpp [arm] (priority: 15)
+[ 49% 14761/29885] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so (priority: 15)
+ninja: build stopped: subcommand failed.
+10:13:07 ninja failed with: exit status 1
+
+#### failed to build some targets (34:11 (mm:ss)) ####
+
