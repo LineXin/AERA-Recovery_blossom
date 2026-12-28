@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-28T11:50:37Z
+stage=heartbeat time=2026-12-28T11:51:38Z
 --- uptime
-11:50:37 up  1:09,  0 users,  load average: 5.10, 5.78, 6.03
+11:51:38 up  1:10,  0 users,  load average: 5.62, 5.81, 6.02
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.3Gi       674Mi        40Mi        10Gi        11Gi
+Mem:            15Gi       4.4Gi       682Mi        40Mi        10Gi        11Gi
 Swap:           11Gi       135Mi        11Gi
 --- swap
-NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 135.6M   -1
+NAME      TYPE      SIZE USED PRIO
+/dev/dm-0 partition  12G 135M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35305   33332 3209128 ninja
-  33332   33323 110636 soong_ui
-   2166    2149 104548 Runner.Worker
-   2096    2092 101876 provjobd2426350
- 135705  135704 92944 clang++.real
- 135712  135711 92196 clang++.real
- 135719  135718 85876 clang++.real
-   2149    2052 55656 Runner.Listener
- 135736  135734 43936 clang++.real
+  35305   33332 3209736 ninja
+  33332   33323 112408 soong_ui
+ 138010  138009 112136 clang++.real
+   2166    2149 102760 Runner.Worker
+   2096    2092 101568 provjobd2426350
+ 138017  138016 83852 clang++.real
+ 138023  138022 73016 clang++.real
+ 138029  138028 69524 clang++.real
+   2149    2052 55748 Runner.Listener
    1437    1189 34376 ExtHandler
    1103       1 24412 networkd-dispat
- 135727   33321 21812 python3
+ 138036   33321 21908 python3
       1       0 16320 systemd
   25642       1 15452 systemd-journal
 --- oom messages
 
---- build.log (14137 lines), last 150:
-[ 43% 13379/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp [arm] (priority: 16)
-[ 43% 13380/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v2.cpp [arm] (priority: 16)
-[ 43% 13381/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp [arm] (priority: 16)
-[ 43% 13382/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp [arm] (priority: 16)
-[ 43% 13383/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_init protoc android/snapshot/snapshot.proto (priority: 16)
-[ 43% 13384/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp [arm] (priority: 16)
-[ 43% 13385/30445] //external/sqlite/dist:libsqlite generate toc libsqlite.so [arm] (priority: 16)
-[ 43% 13386/30445] //external/sqlite/dist:libsqlite link libsqlite.so (priority: 16)
-[ 43% 13387/30445] //system/core/fs_mgr/libsnapshot/snapuserd:libsnapuserd_client clang++ snapuserd_client.cpp [arm] (priority: 16)
-[ 43% 13388/30445] //system/core/libsync:libsync link libsync.so (priority: 16)
-[ 43% 13389/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp [arm] (priority: 16)
-[ 43% 13390/30445] //system/core/libsysutils:libsysutils strip libsysutils.so (priority: 16)
-[ 43% 13391/30445] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v3.cpp [arm] (priority: 16)
-[ 43% 13392/30445] //system/core/libsysutils:libsysutils clang++ src/FrameworkListener.cpp [arm] (priority: 16)
-[ 43% 13393/30445] //external/boringssl:libssl link libssl.so (priority: 16)
-[ 43% 13394/30445] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp [arm] (priority: 16)
-[ 43% 13395/30445] //system/core/libsysutils:libsysutils clang++ src/SocketListener.cpp [arm] (priority: 16)
-[ 44% 13396/30445] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp [arm] (priority: 16)
-[ 44% 13397/30445] //external/tinyxml2:libtinyxml2 strip libtinyxml2.so (priority: 16)
-[ 44% 13398/30445] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp [arm] (priority: 16)
-[ 44% 13399/30445] //external/tinyxml2:libtinyxml2 generate toc libtinyxml2.so [linux_glibc] (priority: 16)
-[ 44% 13400/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ asn1_decoder.cpp (priority: 16)
-[ 44% 13401/30445] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp [arm] (priority: 16)
-[ 44% 13402/30445] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp [arm] (priority: 16)
-[ 44% 13403/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ installcommand.cpp (priority: 16)
-[ 44% 13404/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ tw_atomic.cpp (priority: 16)
-[ 44% 13405/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ package.cpp (priority: 16)
-[ 44% 13406/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ adb_install.cpp (priority: 16)
-[ 44% 13407/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ install.cpp (priority: 16)
-::notice::Recovery build heartbeat at 11:49:35 UTC
+--- build.log (14547 lines), last 150:
+[ 45% 13770/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp [arm] (priority: 15)
+[ 45% 13771/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp [arm] (priority: 15)
+[ 45% 13772/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp [arm] (priority: 15)
+[ 45% 13773/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Algorithm.cpp (priority: 15)
+[ 45% 13774/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp (priority: 15)
+[ 45% 13775/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp (priority: 15)
+[ 45% 13776/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BlockMode.cpp (priority: 15)
+[ 45% 13777/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp (priority: 15)
+[ 45% 13778/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Digest.cpp (priority: 15)
+[ 45% 13779/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/EcCurve.cpp (priority: 15)
+[ 45% 13780/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp (priority: 15)
+[ 45% 13781/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp (priority: 15)
+[ 45% 13782/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp (priority: 15)
+[ 45% 13783/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Certificate.cpp (priority: 15)
+[ 45% 13784/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BeginResult.cpp (priority: 15)
+[ 45% 13785/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp (priority: 15)
+[ 45% 13786/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp (priority: 15)
+[ 45% 13787/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp (priority: 15)
+[ 45% 13788/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp (priority: 15)
+[ 45% 13789/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp (priority: 15)
+[ 45% 13790/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp (priority: 15)
+[ 45% 13791/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp (priority: 15)
+[ 45% 13792/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp (priority: 15)
+[ 45% 13793/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp (priority: 15)
+[ 45% 13794/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp (priority: 15)
+[ 45% 13795/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Tag.cpp (priority: 15)
+[ 45% 13796/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/TagType.cpp (priority: 15)
+[ 45% 13797/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Algorithm.cpp [arm] (priority: 15)
+[ 45% 13798/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp (priority: 15)
+[ 45% 13799/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp (priority: 15)
+[ 45% 13800/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BlockMode.cpp [arm] (priority: 15)
+[ 45% 13801/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp (priority: 15)
+[ 45% 13802/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Digest.cpp [arm] (priority: 15)
+[ 45% 13803/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/EcCurve.cpp [arm] (priority: 15)
+[ 45% 13804/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp [arm] (priority: 15)
+[ 45% 13805/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp [arm] (priority: 15)
+[ 45% 13806/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp [arm] (priority: 15)
+[ 45% 13807/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BeginResult.cpp [arm] (priority: 15)
+[ 45% 13808/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Certificate.cpp [arm] (priority: 15)
+[ 45% 13809/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp [arm] (priority: 15)
+[ 45% 13810/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp [arm] (priority: 15)
+[ 45% 13811/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp [arm] (priority: 15)
+[ 45% 13812/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp [arm] (priority: 15)
+[ 45% 13813/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp [arm] (priority: 15)
+[ 45% 13814/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp [arm] (priority: 15)
+[ 45% 13815/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp [arm] (priority: 15)
+[ 45% 13816/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp [arm] (priority: 15)
+[ 45% 13817/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp [arm] (priority: 15)
+[ 45% 13818/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp [arm] (priority: 15)
+[ 45% 13819/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Tag.cpp [arm] (priority: 15)
+[ 45% 13820/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/TagType.cpp [arm] (priority: 15)
+[ 45% 13821/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so [arm] (priority: 15)
+[ 45% 13822/30445] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V1-cpp-source/gen/timestamp (priority: 15)
+[ 45% 13823/30445] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V1-ndk-source/gen/timestamp (priority: 15)
+[ 45% 13824/30445] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-cpp-source/gen/timestamp (priority: 15)
+[ 45% 13825/30445] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-ndk-source/gen/timestamp (priority: 15)
+[ 45% 13826/30445] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 generate toc android.hardware.vibrator@1.0.so (priority: 15)
+[ 45% 13827/30445] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 generate toc android.hardware.vibrator@1.0.so [arm] (priority: 15)
+[ 45% 13828/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp [arm] (priority: 15)
+[ 45% 13829/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp [arm] (priority: 15)
+[ 45% 13830/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp [arm] (priority: 15)
+[ 45% 13831/30445] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp (priority: 15)
+[ 45% 13832/30445] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator_interface/dump against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current (priority: 15)
+[ 45% 13833/30445] Verify hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1 files have not been modified (priority: 15)
+[ 45% 13834/30445] Verify hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2 files have not been modified (priority: 15)
+[ 45% 13835/30445] AIDL CHECK API: hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2 against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1 (priority: 15)
+[ 45% 13836/30445] Verify hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/3 files have not been modified (priority: 15)
+[ 45% 13837/30445] AIDL CHECK API: hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/3 against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2 (priority: 15)
+[ 45% 13838/30445] AIDL CHECK API: hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/3 (priority: 15)
+[ 45% 13839/30445]  (priority: 15)
+[ 45% 13840/30445] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk generate toc android.hardware.weaver-V2-ndk.so (priority: 15)
+[ 45% 13841/30445] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk link android.hardware.weaver-V2-ndk.so [arm] (priority: 15)
+[ 45% 13842/30445] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 generate toc android.hardware.weaver@1.0.so (priority: 15)
+[ 45% 13843/30445] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 link android.hardware.weaver@1.0.so [arm] (priority: 15)
+[ 45% 13844/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/DeauthenticationReasonCode.cpp (priority: 15)
+[ 45% 13845/30445] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp [arm] (priority: 15)
+[ 45% 13846/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/DeauthenticationReasonCode.cpp [arm] (priority: 15)
+[ 45% 13847/30445] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp (priority: 15)
+[ 45% 13848/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so (priority: 15)
+[ 45% 13849/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/OuiKeyedData.cpp (priority: 15)
+[ 45% 13850/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpInfoId.cpp (priority: 15)
+[ 45% 13851/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/OuiKeyedData.cpp [arm] (priority: 15)
+[ 45% 13852/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuthAlgMask.cpp (priority: 15)
+[ 45% 13853/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpData.cpp (priority: 15)
+[ 45% 13854/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuxiliarySupplicantEventCode.cpp (priority: 15)
+[ 45% 13855/30445] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp [arm] (priority: 15)
+[ 45% 13856/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmDataFlagsMask.cpp (priority: 15)
+[ 45% 13857/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmStatusCode.cpp (priority: 15)
+[ 45% 13858/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssidChangeReason.cpp (priority: 15)
+[ 45% 13859/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BtCoexistenceMode.cpp (priority: 15)
+[ 45% 13860/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AssociationRejectionData.cpp (priority: 15)
+[ 45% 13861/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DebugLevel.cpp (priority: 15)
+[ 45% 13862/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppAkm.cpp (priority: 15)
+[ 45% 13863/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BandMask.cpp (priority: 15)
+[ 45% 13864/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmData.cpp (priority: 15)
+[ 45% 13865/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppCurve.cpp (priority: 15)
+[ 45% 13866/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppEventType.cpp (priority: 15)
+[ 45% 13867/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppFailureCode.cpp (priority: 15)
+[ 45% 13868/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppNetRole.cpp (priority: 15)
+[ 45% 13869/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppProgressCode.cpp (priority: 15)
+[ 45% 13870/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ConnectionCapabilities.cpp (priority: 15)
+[ 45% 13871/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppStatusErrorCode.cpp (priority: 15)
+[ 45% 13872/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapErrorCode.cpp (priority: 15)
+[ 45% 13873/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapMethod.cpp (priority: 15)
+[ 45% 13874/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapPhase2Method.cpp (priority: 15)
+[ 45% 13875/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ExtRadioWorkDefaults.cpp (priority: 15)
+[ 45% 13876/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConfigurationData.cpp (priority: 15)
+[ 45% 13877/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupCipherMask.cpp (priority: 15)
+[ 45% 13878/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupMgmtCipherMask.cpp (priority: 15)
+[ 45% 13879/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConnectionKeys.cpp (priority: 15)
+[ 45% 13880/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppResponderBootstrapInfo.cpp (priority: 15)
+[ 45% 13881/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpSubtypes.cpp (priority: 15)
+[ 45% 13882/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/FreqRange.cpp (priority: 15)
+[ 45% 13883/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GsmRand.cpp (priority: 15)
+[ 45% 13884/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpData.cpp (priority: 15)
+[ 45% 13885/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/INonStandardCertCallback.cpp (priority: 15)
+[ 45% 13886/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantCallback.cpp (priority: 15)
+[ 45% 13887/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicant.cpp (priority: 15)
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicant.cpp:9:
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicant.h:15:
+In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
+      |                                                                      ^
+frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
+      |                                                                                    ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
+   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
+      |                                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+1 warning generated.
+[ 45% 13888/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIfaceCallback.cpp (priority: 15)
+[ 45% 13889/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIface.cpp (priority: 15)
+[ 45% 13890/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pNetwork.cpp (priority: 15)
+::notice::Recovery build heartbeat at 11:51:38 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       449Mi        40Mi        11Gi        11Gi
+Mem:            15Gi       4.3Gi       697Mi        40Mi        10Gi        11Gi
 Swap:           11Gi       135Mi        11Gi
-[ 44% 13408/30445] //system/unwinding/libunwindstack:libunwindstack rustc generated_rust_staticlib/librustlibs.rs (priority: 16)
-[ 44% 13409/30445] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp (priority: 16)
-[ 44% 13410/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp (priority: 16)
-[ 44% 13411/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp (priority: 16)
-[ 44% 13412/30445] //bootable/recovery/twrpinstall:libtwrpinstall clang++ twinstall.cpp (priority: 16)
-[ 44% 13413/30445] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp (priority: 16)
-[ 44% 13414/30445] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp (priority: 16)
-[ 44% 13415/30445] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp (priority: 16)
-[ 44% 13416/30445] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp (priority: 16)
-[ 44% 13417/30445] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp (priority: 16)
-[ 44% 13418/30445] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp (priority: 16)
-[ 44% 13419/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp (priority: 16)
-[ 44% 13420/30445] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp (priority: 16)
-[ 44% 13421/30445] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp (priority: 16)
-[ 44% 13422/30445] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp (priority: 16)
-[ 44% 13423/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp (priority: 16)
-[ 44% 13424/30445] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp (priority: 16)
-[ 44% 13425/30445] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp (priority: 16)
-[ 44% 13426/30445] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp (priority: 16)
-[ 44% 13427/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp (priority: 16)
-[ 44% 13428/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp (priority: 16)
-[ 44% 13429/30445] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp (priority: 16)
-[ 44% 13430/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp (priority: 16)
-[ 44% 13431/30445] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp (priority: 16)
-[ 44% 13432/30445] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp (priority: 16)
-[ 44% 13433/30445] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp (priority: 16)
-[ 44% 13434/30445] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp (priority: 16)
-[ 44% 13435/30445] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp (priority: 16)
-[ 44% 13436/30445] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp (priority: 16)
-[ 44% 13437/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp (priority: 16)
-[ 44% 13438/30445] //system/core/libusbhost:libusbhost strip libusbhost.so (priority: 16)
-[ 44% 13439/30445] //system/core/libusbhost:libusbhost clang usbhost.c [arm] (priority: 16)
-[ 44% 13440/30445] //system/core/libusbhost:libusbhost clang++ usbhost_jni.cpp [arm] (priority: 16)
-[ 44% 13441/30445] //system/core/libutils:libutils header-abi-linker libutils.so.lsdump (priority: 16)
-[ 44% 13442/30445] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp (priority: 16)
-[ 44% 13443/30445] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp (priority: 16)
-[ 44% 13444/30445] //system/core/libutils/binder:libutils_binder clang++ SharedBuffer.cpp [arm] (priority: 16)
-[ 44% 13445/30445] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp (priority: 16)
-[ 44% 13446/30445] //system/core/libutils/binder:libutils_binder clang++ Errors.cpp [arm] (priority: 16)
-[ 44% 13447/30445] //system/core/libutils/binder:libutils_binder clang++ StrongPointer.cpp [arm] (priority: 16)
-[ 44% 13448/30445] //system/core/libutils/binder:libutils_binder clang++ Unicode.cpp [arm] (priority: 16)
-[ 44% 13449/30445] //system/core/libutils/binder:libutils_binder clang++ RefBase.cpp [arm] (priority: 16)
-[ 44% 13450/30445] //system/core/libutils/binder:libutils_binder clang++ String16.cpp [arm] (priority: 16)
-[ 44% 13451/30445] //system/core/libutils/binder:libutils_binder clang++ VectorImpl.cpp [arm] (priority: 16)
-[ 44% 13452/30445] //system/core/libutils/binder:libutils_binder clang++ String8.cpp [arm] (priority: 16)
-[ 44% 13453/30445] //system/core/libvendorsupport:libvendorsupport clang++ version_props.cpp (priority: 16)
-[ 44% 13454/30445] //system/libvintf:libvintf clang++ parse_string.cpp [linux_glibc] (priority: 16)
-[ 44% 13455/30445] //system/libvintf:libvintf clang++ Apex.cpp [linux_glibc] (priority: 16)
-[ 44% 13456/30445] //system/libvintf:libvintf clang++ FileSystem.cpp [linux_glibc] (priority: 16)
-[ 44% 13457/30445] //system/libvintf:libvintf clang++ FQName.cpp [linux_glibc] (priority: 16)
-[ 44% 13458/30445] //system/libvintf:libvintf clang++ CompatibilityMatrix.cpp [linux_glibc] (priority: 16)
-[ 44% 13459/30445] //system/libvintf:libvintf clang++ FqInstance.cpp [linux_glibc] (priority: 16)
-[ 44% 13460/30445] //system/libvintf:libvintf clang++ HalInterface.cpp [linux_glibc] (priority: 16)
-[ 44% 13461/30445] //system/libvintf:libvintf clang++ KernelConfigTypedValue.cpp [linux_glibc] (priority: 16)
-[ 44% 13462/30445] //system/libvintf:libvintf clang++ parse_xml.cpp [linux_glibc] (priority: 16)
-[ 44% 13463/30445] //system/libvintf:libvintf clang++ KernelInfo.cpp [linux_glibc] (priority: 16)
-[ 44% 13464/30445] //system/libvintf:libvintf clang++ RuntimeInfo.cpp [linux_glibc] (priority: 16)
-[ 44% 13465/30445] //system/libvintf:libvintf clang++ ManifestHal.cpp [linux_glibc] (priority: 16)
-[ 44% 13466/30445] //system/libvintf:libvintf clang++ ManifestInstance.cpp [linux_glibc] (priority: 16)
-[ 44% 13467/30445] //system/libvintf:libvintf clang++ HalManifest.cpp [linux_glibc] (priority: 16)
-[ 44% 13468/30445] //system/libvintf:libvintf clang++ MatrixHal.cpp [linux_glibc] (priority: 16)
-[ 44% 13469/30445] //system/libvintf:libvintf clang++ MatrixKernel.cpp [linux_glibc] (priority: 16)
-[ 44% 13470/30445] //system/libvintf:libvintf clang++ MatrixInstance.cpp [linux_glibc] (priority: 16)
-[ 44% 13471/30445] //system/libvintf:libvintf clang++ Regex.cpp [linux_glibc] (priority: 16)
-[ 44% 13472/30445] //system/libvintf:libvintf clang++ PropertyFetcher.cpp [linux_glibc] (priority: 16)
-[ 44% 13473/30445] //system/libvintf:libvintf clang++ SystemSdk.cpp [linux_glibc] (priority: 16)
-[ 44% 13474/30445] //system/libvintf:libvintf clang++ XmlFile.cpp [linux_glibc] (priority: 16)
-[ 44% 13475/30445] //system/libvintf:libvintf clang++ TransportArch.cpp [linux_glibc] (priority: 16)
-[ 44% 13476/30445] //system/libvintf:libvintf clang++ utils.cpp [linux_glibc] (priority: 16)
-[ 44% 13477/30445] //system/libvintf:libvintf clang++ RuntimeInfo-host.cpp [linux_glibc] (priority: 16)
-[ 44% 13478/30445] //system/libvintf:libvintf clang++ cpp/com_android_apex_enums.cpp [linux_glibc] (priority: 16)
-[ 44% 13479/30445] //system/core/libvndksupport:libvndksupport link libvndksupport.so [arm] (priority: 16)
-[ 44% 13480/30445] //system/libvintf:libvintf clang++ cpp/com_android_apex.cpp [linux_glibc] (priority: 16)
-[ 44% 13481/30445] //system/libvintf:libvintf clang++ VintfObjectRecovery.cpp [linux_glibc] (priority: 16)
-[ 44% 13482/30445] //system/vold:libvold clang++ AppFuseUtil.cpp (priority: 16)
-[ 44% 13483/30445] //system/vold:libvold clang++ cryptfs.cpp (priority: 16)
-[ 44% 13484/30445] //system/vold:libvold clang++ Checkpoint.cpp (priority: 16)
-[ 44% 13485/30445] //system/libvintf:libvintf clang++ VintfObject.cpp [linux_glibc] (priority: 16)
-[ 44% 13486/30445] //system/vold:libvold clang++ CryptoType.cpp (priority: 16)
-[ 44% 13487/30445] //system/vold:libvold clang++ EncryptInplace.cpp (priority: 16)
-[ 44% 13488/30445] //system/vold:libvold clang++ FileDeviceUtils.cpp (priority: 16)
-[ 44% 13489/30445] //system/vold:libvold clang++ fscrypt_policy.cpp (priority: 16)
-[ 44% 13490/30445] //system/vold:libvold clang++ Benchmark.cpp (priority: 16)
-[ 44% 13491/30445] //system/vold:libvold clang++ HashPassword.cpp (priority: 16)
-[ 44% 13492/30445] //system/vold:libvold clang++ KeyBuffer.cpp (priority: 16)
-[ 44% 13493/30445] //system/vold:libvold clang++ Decrypt.cpp (priority: 16)
-[ 44% 13494/30445] //system/vold:libvold clang++ FsCrypt.cpp (priority: 16)
-[ 44% 13495/30445] //system/vold:libvold clang++ IdleMaint.cpp (priority: 16)
-[ 44% 13496/30445] //system/vold:libvold clang++ KeyUtil.cpp (priority: 16)
-[ 44% 13497/30445] //system/vold:libvold clang++ Loop.cpp (priority: 16)
-[ 44% 13498/30445] //system/vold:libvold clang++ Keystore.cpp (priority: 16)
-[ 44% 13499/30445] //system/vold:libvold clang++ KeyStorage.cpp (priority: 16)
-[ 44% 13500/30445] //system/vold:libvold clang++ MoveStorage.cpp (priority: 16)
-[ 44% 13501/30445] //system/vold:libvold clang++ MetadataCrypt.cpp (priority: 16)
-[ 44% 13502/30445] //system/vold:libvold clang++ NetlinkHandler.cpp (priority: 16)
-[ 44% 13503/30445] //system/vold:libvold clang++ NetlinkManager.cpp (priority: 16)
-[ 44% 13504/30445] //system/vold:libvold clang++ Process.cpp (priority: 16)
-[ 44% 13505/30445] //system/vold:libvold clang++ VendorVoldNativeService.cpp (priority: 16)
-[ 44% 13506/30445] //system/vold:libvold clang++ Utils.cpp (priority: 16)
-[ 44% 13507/30445] //system/vold:libvold clang++ VoldNativeServiceValidation.cpp (priority: 16)
-[ 44% 13508/30445] //system/vold:libvold clang++ VoldUtil.cpp (priority: 16)
-[ 44% 13509/30445] //system/vold:libvold clang++ VoldNativeService.cpp (priority: 16)
-[ 44% 13510/30445] //system/vold:libvold clang++ WriteBooster.cpp (priority: 16)
-[ 44% 13511/30445] //system/vold:libvold clang++ Weaver1.cpp (priority: 16)
-[ 44% 13512/30445] //system/vold:libvold clang++ fs/Exfat.cpp (priority: 16)
-[ 44% 13513/30445] //system/vold:libvold clang++ VolumeManager.cpp (priority: 16)
-[ 44% 13514/30445] //system/vold:libvold clang++ fs/Ext4.cpp (priority: 16)
-[ 44% 13515/30445] //system/vold:libvold clang++ fs/F2fs.cpp (priority: 16)
-[ 44% 13516/30445] //system/vold:libvold clang++ fs/Vfat.cpp (priority: 16)
-[ 44% 13517/30445] //system/vold:libvold clang++ model/Disk.cpp (priority: 16)
-[ 44% 13518/30445] //system/vold:libvold clang++ model/EmulatedVolume.cpp (priority: 16)
-[ 44% 13519/30445] //system/vold:libvold clang++ model/ObbVolume.cpp (priority: 16)
-::notice::Recovery build heartbeat at 11:50:36 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       613Mi        40Mi        10Gi        11Gi
-Swap:           11Gi       135Mi        11Gi
-[ 44% 13520/30445] //system/vold:libvold clang++ model/PrivateVolume.cpp (priority: 16)
