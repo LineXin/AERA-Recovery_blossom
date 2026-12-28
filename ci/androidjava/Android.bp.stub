@@ -1,4 +1,10 @@
 // Minimal stand-in for the trimmed frameworks/base/core/java/Android.bp.
+// Preserve the AIDL dependency required by media bufferpool.
+aidl_library {
+    name: "HardwareBuffer_aidl",
+    hdrs: ["android/hardware/HardwareBuffer.aidl"],
+}
+
 // vold (libvold_binder) needs libincremental_aidl-cpp from this directory.
 package {
     default_applicable_licenses: ["Android-Apache-2.0"],
