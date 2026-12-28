@@ -1,45 +1,34 @@
-stage=heartbeat time=2026-12-28T20:05:03Z
+stage=heartbeat time=2026-12-28T20:06:05Z
 --- uptime
-20:05:03 up 25 min,  0 users,  load average: 9.63, 3.63, 1.86
+20:06:05 up 26 min,  0 users,  load average: 7.12, 3.98, 2.09
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.5Gi       3.8Gi        39Mi        10Gi        14Gi
-Swap:           11Gi        90Mi        11Gi
+Mem:            15Gi       7.5Gi       174Mi        39Mi       8.4Gi       8.1Gi
+Swap:           11Gi        89Mi        11Gi
 --- swap
-NAME      TYPE      SIZE  USED PRIO
-/dev/dm-0 partition  12G 90.1M   -1
+NAME      TYPE      SIZE USED PRIO
+/dev/dm-0 partition  12G  90M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34946   34945 342372 compile
-   2205    2189 106356 Runner.Worker
-   2107    2103 104300 provjobd3222797
-   2189    2071 67860 Runner.Listener
-   1636    1191 43544 ExtHandler
-  33439   33428 34472 soong_ui
+  35081   35078 6855276 soong_build
+   2205    2189 108516 Runner.Worker
+   2107    2103 104544 provjobd3222797
+   2189    2071 68144 Runner.Listener
+   1636    1191 43760 ExtHandler
+  33439   33428 34724 soong_ui
    1191       1 32556 Daemon
    1104       1 26016 networkd-dispat
-  35012   35011 25300 compile
-  35008   33426 21820 python3
+  35097   33426 21848 python3
       1       0 16324 systemd
-  25667       1 13864 systemd-journal
-   2071       1 13808 hosted-compute-
+   2071       1 13984 hosted-compute-
+  25667       1 13928 systemd-journal
   25676       1 13500 systemd-resolve
+    236       1 12804 systemd-udevd
 --- oom messages
 
---- build.log (214 lines), last 150:
-20:04:03 -j value.
-20:04:03 ************************************************************
-Running product configuration...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-============================================
-PLATFORM_VERSION_CODENAME=REL
-PLATFORM_VERSION=99.87.36
-TARGET_PRODUCT=twrp_blossom
-TARGET_BUILD_VARIANT=eng
-TARGET_ARCH=arm64
+--- build.log (225 lines), last 150:
 TARGET_ARCH_VARIANT=armv8-a
 TARGET_CPU_VARIANT=cortex-a53
 TARGET_2ND_ARCH=arm
@@ -179,3 +168,14 @@ Running globs...
 Mem:            15Gi       1.6Gi       3.7Gi        39Mi        10Gi        13Gi
 Swap:           11Gi        90Mi        11Gi
 [ 93% 122/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
+[ 94% 123/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
+[ 95% 124/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
+[ 96% 125/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-art/pkg/android/soong/art.a
+[ 96% 126/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 97% 127/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 98% 128/130] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build
+[ 99% 129/130] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build
+::notice::Recovery build heartbeat at 20:06:04 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       7.5Gi       179Mi        39Mi       8.4Gi       8.2Gi
+Swap:           11Gi        89Mi        11Gi
