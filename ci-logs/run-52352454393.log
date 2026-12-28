@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T19:25:48Z
+stage=heartbeat time=2026-12-28T19:26:50Z
 --- uptime
-19:25:48 up  1:30,  0 users,  load average: 6.07, 5.83, 5.90
+19:26:50 up  1:31,  0 users,  load average: 6.11, 5.89, 5.92
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       800Mi        45Mi        10Gi        10Gi
+Mem:            15Gi       4.6Gi       609Mi        45Mi        10Gi        10Gi
 Swap:           11Gi        84Mi        11Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE  USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35168   33222 3238260 ninja
- 187192  187191 180820 clang++.real
-  33222   33212 160984 soong_ui
- 187205  187204 131208 clang++.real
-   2180    2164 127340 Runner.Worker
- 187162  187161 122052 clang++.real
-   2092    2087 107304 provjobd3370287
-   2164    2043 92552 Runner.Listener
- 187212  187211 87068 clang++.real
-   1474    1196 44660 ExtHandler
+  35168   33222 3239004 ninja
+ 188444  188443 208264 clang++.real
+ 188438  188437 192280 clang++.real
+  33222   33212 161588 soong_ui
+   2180    2164 127356 Runner.Worker
+   2092    2087 108124 provjobd3370287
+   2164    2043 92568 Runner.Listener
+ 188600  188599 48544 clang++.real
+ 188591  188590 47900 clang++.real
+   1474    1196 44672 ExtHandler
    1196       1 27604 Daemon
    1101       1 25992 networkd-dispat
- 187219   33210 21752 python3
+ 188563   33210 21784 python3
     164       1 16956 systemd-journal
 --- oom messages
 
---- build.log (24807 lines), last 150:
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 67% 21125/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBufferStream.cpp [arm] (priority: 12)
-[ 67% 21126/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ ChunkIterator.cpp [arm] (priority: 12)
-[ 67% 21127/31226] //bootable/recovery/aeraui:libaeraui clang++ scenes/tool_scene.cpp (priority: 12)
-[ 67% 21128/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager2.cpp [arm] (priority: 12)
-In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 67% 21129/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ ConfigDescription.cpp [arm] (priority: 12)
-[ 67% 21130/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ FileStream.cpp [arm] (priority: 12)
-[ 67% 21131/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleData.cpp [arm] (priority: 12)
-[ 67% 21132/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ Idmap.cpp [arm] (priority: 12)
-[ 67% 21133/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ Locale.cpp [arm] (priority: 12)
-[ 67% 21134/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ misc.cpp [arm] (priority: 12)
-[ 67% 21135/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ ObbFile.cpp [arm] (priority: 12)
-[ 67% 21136/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ NinePatch.cpp [arm] (priority: 12)
-[ 67% 21137/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ LoadedArsc.cpp [arm] (priority: 12)
-In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
-In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
-In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 67% 21138/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ PosixUtils.cpp [arm] (priority: 12)
-[ 67% 21139/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ PngChunkFilter.cpp [arm] (priority: 12)
-::notice::Recovery build heartbeat at 19:25:48 UTC
+--- build.log (25136 lines), last 150:
+[ 68% 21256/31226] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a (priority: 12)
+[ 68% 21257/31226] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a (priority: 12)
+[ 68% 21258/31226] //external/e2fsprogs/lib/support:libext2_profile clang profile.c [arm] (priority: 12)
+[ 68% 21259/31226] //external/freetype:libft2 generate toc libft2.so [arm] (priority: 12)
+[ 68% 21260/31226] //external/ntfs-3g:libfuse-lite generate toc libfuse-lite.so (priority: 12)
+[ 68% 21261/31226] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a (priority: 12)
+[ 68% 21262/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_loop.c [arm] (priority: 12)
+[ 68% 21263/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_kern_chan.c [arm] (priority: 12)
+[ 68% 21264/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_opt.c [arm] (priority: 12)
+[ 68% 21265/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_session.c [arm] (priority: 12)
+[ 68% 21266/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_lowlevel.c [arm] (priority: 12)
+[ 68% 21267/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_signals.c [arm] (priority: 12)
+[ 68% 21268/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/helper.c [arm] (priority: 12)
+[ 68% 21269/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/mount.c [arm] (priority: 12)
+[ 68% 21270/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fusermount.c [arm] (priority: 12)
+[ 68% 21271/31226] //bootable/recovery/fuse_sideload:libfusesideload generate toc libfusesideload.so [arm] (priority: 12)
+[ 68% 21272/31226] //system/libcppbor:libcppbor_external clang++ src/cppbor_parse.cpp [arm] (priority: 12)
+[ 68% 21273/31226] //bootable/recovery/fuse_sideload:libfusesideload static link libfusesideload.a (priority: 12)
+[ 68% 21274/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/mount_util.c [arm] (priority: 12)
+[ 68% 21275/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse.c [arm] (priority: 12)
+[ 68% 21276/31226] //system/gatekeeper:libgatekeeper clang++ gatekeeper.cpp (priority: 12)
+[ 68% 21277/31226] //packages/modules/Gki/sysprop:libgkiprops static link libgkiprops.a (priority: 12)
+[ 68% 21278/31226] //system/gatekeeper:libgatekeeper clang++ gatekeeper_messages.cpp (priority: 12)
+[ 68% 21279/31226] //external/gptfdisk:libgptf static link libgptf.a (priority: 12)
+[ 68% 21280/31226] //system/gsid:libgsi generate toc libgsi.so (priority: 12)
+[ 68% 21281/31226] //system/gatekeeper:libgatekeeper clang++ gatekeeper_messages.cpp [arm] (priority: 12)
+[ 68% 21282/31226] //system/gsid:libgsi static link libgsi.a (priority: 12)
+[ 68% 21283/31226] //hardware/libhardware:libhardware generate toc libhardware.so (priority: 12)
+[ 68% 21284/31226] //hardware/libhardware_legacy:libhardware_legacy generate toc libhardware_legacy.so (priority: 12)
+[ 68% 21285/31226] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
+[ 68% 21286/31226] //system/gatekeeper:libgatekeeper clang++ gatekeeper.cpp [arm] (priority: 12)
+[ 68% 21287/31226] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c [arm] (priority: 12)
+[ 68% 21288/31226] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp [arm] (priority: 12)
+[ 68% 21289/31226] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
+[ 68% 21290/31226] //system/core/healthd:libhealthd_charger static link libhealthd_charger.a (priority: 12)
+[ 68% 21291/31226] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a (priority: 12)
+[ 68% 21292/31226] //system/core/healthd:libhealthd_charger_ui static link libhealthd_charger_ui.a (priority: 12)
+[ 68% 21293/31226] //system/core/healthd:libhealthd_draw static link libhealthd_draw.a (priority: 12)
+[ 68% 21294/31226] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 12)
+[ 68% 21295/31226] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a (priority: 12)
+[ 68% 21296/31226] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
+[ 68% 21297/31226] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 12)
+[ 68% 21298/31226] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 12)
+[ 68% 21299/31226] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 12)
+[ 68% 21300/31226] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
+[ 68% 21301/31226] //hardware/interfaces/health/utils/libhealthshim:libhealthshim static link libhealthshim.a (priority: 12)
+[ 68% 21302/31226] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [arm] (priority: 12)
+[ 68% 21303/31226] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [arm] (priority: 12)
+[ 68% 21304/31226] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a (priority: 12)
+[ 68% 21305/31226] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so [arm] (priority: 12)
+[ 68% 21306/31226] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a [arm] (priority: 12)
+[ 68% 21307/31226] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 12)
+[ 68% 21308/31226] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 12)
+[ 68% 21309/31226] //system/core/init:libinit clang++ action.cpp (priority: 12)
+[ 68% 21310/31226] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 12)
+hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
+  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
+      |                                                                   ^
+1 warning generated.
+[ 68% 21311/31226] //system/core/init:libinit clang++ action_manager.cpp (priority: 12)
+[ 68% 21312/31226] //system/core/init:libinit clang++ action_parser.cpp (priority: 12)
+[ 68% 21313/31226] //system/core/init:libinit clang++ capabilities.cpp (priority: 12)
+[ 68% 21314/31226] //system/core/init:libinit clang++ epoll.cpp (priority: 12)
+[ 68% 21315/31226] //system/core/init:libinit clang++ import_parser.cpp (priority: 12)
+[ 68% 21316/31226] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 12)
+[ 68% 21317/31226] //system/core/init:libinit clang++ property_type.cpp (priority: 12)
+[ 68% 21318/31226] //system/core/init:libinit clang++ keychords.cpp (priority: 12)
+[ 68% 21319/31226] //system/core/init:libinit clang++ parser.cpp (priority: 12)
+[ 68% 21320/31226] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 12)
+[ 68% 21321/31226] //system/core/init:libinit clang++ service_list.cpp (priority: 12)
+[ 68% 21322/31226] //system/core/init:libinit clang++ service.cpp (priority: 12)
+system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
+  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
+      |              ^
+system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
+   82 | [[deprecated("Unsupported in memcg v2")]]
+      |   ^
+1 warning generated.
+[ 68% 21323/31226] //system/core/init:libinit clang++ service_utils.cpp (priority: 12)
+[ 68% 21324/31226] //system/core/init:libinit clang++ tokenizer.cpp (priority: 12)
+[ 68% 21325/31226] //system/core/init:libinit clang++ service_parser.cpp (priority: 12)
+[ 68% 21326/31226] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 12)
+[ 68% 21327/31226] //system/core/init:libinit clang++ subcontext.cpp (priority: 12)
+[ 68% 21328/31226] //system/core/init:libinit clang++ util.cpp (priority: 12)
+[ 68% 21329/31226] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 12)
+[ 68% 21330/31226] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 12)
+[ 68% 21331/31226] //system/core/init:libinit clang++ bootchart.cpp (priority: 12)
+[ 68% 21332/31226] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 12)
+[ 68% 21333/31226] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 12)
+[ 68% 21334/31226] //system/core/init:libinit clang++ devices.cpp (priority: 12)
+[ 68% 21335/31226] //system/core/init:libinit clang++ builtins.cpp (priority: 12)
+[ 68% 21336/31226] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 12)
+[ 68% 21337/31226] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 12)
+[ 68% 21338/31226] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 12)
+[ 68% 21339/31226] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 12)
+[ 68% 21340/31226] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 12)
+[ 68% 21341/31226] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 12)
+[ 68% 21342/31226] //system/core/init:libinit clang++ mount_handler.cpp (priority: 12)
+[ 68% 21343/31226] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 12)
+[ 68% 21344/31226] //system/core/init:libinit clang++ init.cpp (priority: 12)
+[ 68% 21345/31226] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 12)
+[ 68% 21346/31226] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 12)
+[ 68% 21347/31226] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 12)
+[ 68% 21348/31226] //system/core/init:libinit clang++ property_service.cpp (priority: 12)
+[ 68% 21349/31226] //system/core/init:libinit clang++ security.cpp (priority: 12)
+[ 68% 21350/31226] //system/core/init:libinit clang++ reboot.cpp (priority: 12)
+[ 68% 21351/31226] //system/core/init:libinit clang++ selabel.cpp (priority: 12)
+[ 68% 21352/31226] //system/core/init:libinit clang++ switch_root.cpp (priority: 12)
+[ 68% 21353/31226] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 12)
+[ 68% 21354/31226] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 12)
+[ 68% 21355/31226] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 12)
+[ 68% 21356/31226] //system/core/init:libinit clang++ selinux.cpp (priority: 12)
+[ 68% 21357/31226] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 12)
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 68% 21358/31226] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp (priority: 12)
+[ 68% 21359/31226] //bootable/recovery/install:libinstall static link libinstall.a [arm] (priority: 12)
+[ 68% 21360/31226] //external/libjpeg-turbo:libjpeg generate toc libjpeg.so [arm] (priority: 12)
+[ 68% 21361/31226] //external/json-c:libjson-c clang arraylist.c (priority: 12)
+[ 68% 21362/31226] //external/json-c:libjson-c clang debug.c (priority: 12)
+[ 68% 21363/31226] //system/core/init:libinit clang++ cpp/com_android_apex.cpp (priority: 12)
+[ 68% 21364/31226] //external/json-c:libjson-c clang json_c_version.c (priority: 12)
+[ 68% 21365/31226] //external/json-c:libjson-c clang json_object_iterator.c (priority: 12)
+[ 68% 21366/31226] //external/json-c:libjson-c clang json_object.c (priority: 12)
+[ 68% 21367/31226] //external/json-c:libjson-c clang json_tokener.c (priority: 12)
+[ 68% 21368/31226] //external/json-c:libjson-c clang json_util.c (priority: 12)
+[ 68% 21369/31226] //external/json-c:libjson-c clang json_visit.c (priority: 12)
+[ 68% 21370/31226] //external/json-c:libjson-c clang linkhash.c (priority: 12)
+[ 68% 21371/31226] //external/json-c:libjson-c clang printbuf.c (priority: 12)
+[ 68% 21372/31226] //external/json-c:libjson-c clang strerror_override.c (priority: 12)
+[ 68% 21373/31226] //external/json-c:libjson-c clang random_seed.c (priority: 12)
+::notice::Recovery build heartbeat at 19:26:50 UTC
+[ 68% 21374/31226] //external/json-c:libjson-c clang json_pointer.c (priority: 12)
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       801Mi        45Mi        10Gi        10Gi
+Mem:            15Gi       4.6Gi       618Mi        45Mi        10Gi        10Gi
 Swap:           11Gi        84Mi        11Gi
+[ 68% 21375/31226] //external/json-c:libjson-c clang json_patch.c (priority: 12)
+[ 68% 21376/31226] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so (priority: 12)
+[ 68% 21377/31226] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm] (priority: 12)
+[ 68% 21378/31226] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a [arm] (priority: 12)
+[ 68% 21379/31226] //system/libvintf:libkernelconfigs static link libkernelconfigs.a [arm] (priority: 12)
+[ 68% 21380/31226] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so [arm] (priority: 12)
