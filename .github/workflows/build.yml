@@ -113,6 +113,9 @@ jobs:
           # so consumers (libunwindstack/debuggerd) can link.
           mkdir -p art/libdexfile
           cp -r "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/art/." art/libdexfile/
+          # ci/art is stored as .stub so Soong does not scan it in the device tree;
+          # rename it to Android.bp in the destination.
+          mv art/libdexfile/Android.bp.stub art/libdexfile/Android.bp
           df -h
 
       - name: Apply low-RAM Soong patches
