@@ -76,7 +76,6 @@
     <remove-project name="platform/packages/modules/CrashRecovery" path="packages/modules/CrashRecovery" optional="true" />
     <remove-project name="platform/packages/modules/DeviceLock" path="packages/modules/DeviceLock" optional="true" />
     <remove-project name="platform/packages/modules/DnsResolver" path="packages/modules/DnsResolver" optional="true" />
-    <remove-project name="platform/packages/modules/Gki" path="packages/modules/Gki" optional="true" />
     <remove-project name="platform/packages/modules/HealthFitness" path="packages/modules/HealthFitness" optional="true" />
     <remove-project name="platform/packages/modules/IPsec" path="packages/modules/IPsec" optional="true" />
     <remove-project name="platform/packages/modules/ImsMedia" path="packages/modules/ImsMedia" optional="true" />
