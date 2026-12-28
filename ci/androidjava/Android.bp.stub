@@ -73,6 +73,18 @@ aidl_interface {
 rust_aconfig_library {
     name: "libandroid_security_flags_rust",
     crate_name: "android_security_flags",
+    aconfig_declarations: "android.security.flags-aconfig",
+}
+
+aconfig_declarations {
+    name: "android.security.flags-aconfig",
+    package: "android.security",
+    exportable: true,
+    container: "system",
+    srcs: [
+        "android/security/flags.aconfig",
+        "android/security/responsible_apis_flags.aconfig",
+    ],
 }
 
 aconfig_declarations {
