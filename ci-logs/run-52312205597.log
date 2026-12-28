@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T14:34:20Z
+stage=heartbeat time=2026-12-28T14:35:21Z
 --- uptime
-14:34:20 up 23 min,  0 users,  load average: 6.85, 2.89, 1.66
+14:35:21 up 24 min,  0 users,  load average: 5.88, 3.31, 1.88
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.8Gi       3.3Gi        39Mi        10Gi        13Gi
+Mem:            15Gi       6.9Gi       189Mi        39Mi       8.9Gi       8.7Gi
 Swap:           11Gi        89Mi        11Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
@@ -12,35 +12,23 @@ NAME      TYPE      SIZE  USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34848   34847 344572 compile
-  34887   34886 193988 compile
-  34905   34904 130736 compile
-   2096    2088 105260 provjobd1011641
-   2158    2143 101932 Runner.Worker
-   2143    2042 72016 Runner.Listener
-   1416    1168 38176 ExtHandler
-  33349   33339 33068 soong_ui
+  34980   34977 6311884 soong_build
+   2096    2088 107220 provjobd1011641
+   2158    2143 102256 Runner.Worker
+   2143    2042 72140 Runner.Listener
+   1416    1168 38412 ExtHandler
+  33349   33339 33248 soong_ui
    1168       1 30452 Daemon
    1103       1 25744 networkd-dispat
-  34914   33337 21884 python3
+  34994   33337 21932 python3
       1       0 16336 systemd
-  25631       1 14616 systemd-journal
-   2042       1 13428 hosted-compute-
+  25631       1 14736 systemd-journal
+   2042       1 13540 hosted-compute-
+  25645       1 13404 systemd-resolve
+    234       1 12936 systemd-udevd
 --- oom messages
 
---- build.log (211 lines), last 150:
-14:33:19 and even with that, some configurations may not work.
-14:33:19 
-14:33:19 If you run into segfaults or other errors, try reducing your
-14:33:19 -j value.
-14:33:19 ************************************************************
-Running product configuration...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-============================================
-PLATFORM_VERSION_CODENAME=REL
-PLATFORM_VERSION=99.87.36
-TARGET_PRODUCT=twrp_blossom
+--- build.log (223 lines), last 150:
 TARGET_BUILD_VARIANT=eng
 TARGET_ARCH=arm64
 TARGET_ARCH_VARIANT=armv8-a
@@ -178,4 +166,16 @@ Running globs...
 ::notice::Recovery build heartbeat at 14:34:19 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       1.7Gi       3.3Gi        39Mi        10Gi        13Gi
+Swap:           11Gi        89Mi        11Gi
+[ 93% 120/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
+[ 94% 121/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
+[ 95% 122/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
+[ 96% 123/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
+[ 96% 124/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 97% 125/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 98% 126/128] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build
+[ 99% 127/128] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build
+::notice::Recovery build heartbeat at 14:35:21 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       6.9Gi       196Mi        39Mi       8.9Gi       8.7Gi
 Swap:           11Gi        89Mi        11Gi
