@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-28T11:18:56Z
+stage=heartbeat time=2026-12-28T11:19:58Z
 --- uptime
-11:18:56 up 37 min,  0 users,  load average: 5.94, 6.19, 4.64
+11:19:58 up 39 min,  0 users,  load average: 5.77, 6.07, 4.70
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       1.2Gi        38Mi        10Gi        10Gi
+Mem:            15Gi       4.6Gi       1.2Gi        38Mi        10Gi        11Gi
 Swap:           11Gi       163Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 163M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 163.6M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35029   33096 3187948 ninja
-  82217   82216 237456 clang++.real
-   1977    1962 172732 Runner.Worker
-  82234   82233 123484 clang++.real
-   1887    1880 107164 provjobd4276725
-  82241   82240 81440 clang++.real
-  33096   33087 73768 soong_ui
-   1962    1784 64496 Runner.Listener
-  82258   82256 41072 clang++.real
-   1298     979 30648 ExtHandler
+  35029   33096 3189600 ninja
+  86574   86573 234276 rustc
+  86673   86672 216364 rustc
+   1977    1962 172728 Runner.Worker
+  86697   86696 158072 clang++.real
+   1887    1880 107172 provjobd4276725
+  33096   33087 78240 soong_ui
+   1962    1784 64532 Runner.Listener
+  86706   86705 48400 clang++.real
+   1298     979 30404 ExtHandler
     915       1 24632 networkd-dispat
-    979       1 24052 Daemon
-  82248   33085 21788 python3
+    979       1 23732 Daemon
+  86704   33085 21828 python3
       1       0 16164 systemd
 --- oom messages
 
---- build.log (6824 lines), last 150:
-[ 20% 6309/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/open_wmemstream.c (priority: 25)
-[ 20% 6310/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/ungetwc.c (priority: 25)
-[ 20% 6311/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/setvbuf.c (priority: 25)
-[ 20% 6312/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/ungetc.c (priority: 25)
-[ 20% 6313/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vasprintf.c (priority: 25)
-[ 20% 6314/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vsscanf.c (priority: 25)
-[ 20% 6315/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vdprintf.c (priority: 25)
-[ 20% 6316/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vswprintf.c (priority: 25)
-[ 20% 6317/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vswscanf.c (priority: 25)
-[ 20% 6318/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/wsetup.c (priority: 25)
-[ 20% 6319/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/wbuf.c (priority: 25)
-[ 20% 6320/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/abs.c (priority: 25)
-[ 20% 6321/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/div.c (priority: 25)
-[ 20% 6322/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/imaxabs.c (priority: 25)
-[ 20% 6323/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/insque.c (priority: 25)
-[ 20% 6324/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/getsubopt.c (priority: 25)
-[ 20% 6325/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/getenv.c (priority: 25)
-[ 20% 6326/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/imaxdiv.c (priority: 25)
-[ 20% 6327/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/labs.c (priority: 25)
-[ 20% 6328/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/ldiv.c (priority: 25)
-[ 20% 6329/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/llabs.c (priority: 25)
-[ 20% 6330/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/lldiv.c (priority: 25)
-[ 20% 6331/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/lsearch.c (priority: 25)
-[ 20% 6332/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/remque.c (priority: 25)
-[ 20% 6333/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/recallocarray.c (priority: 25)
-[ 20% 6334/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/tfind.c (priority: 25)
-[ 20% 6335/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/memccpy.c (priority: 25)
-[ 20% 6336/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/setenv.c (priority: 25)
-[ 20% 6337/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/tsearch.c (priority: 25)
-[ 20% 6338/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcasecmp.c (priority: 25)
-[ 20% 6339/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcoll.c (priority: 25)
-[ 20% 6340/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcasestr.c (priority: 25)
-[ 20% 6341/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcspn.c (priority: 25)
-[ 20% 6342/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strndup.c (priority: 25)
-[ 20% 6343/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strdup.c (priority: 25)
-[ 20% 6344/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strpbrk.c (priority: 25)
-[ 20% 6345/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strsep.c (priority: 25)
-[ 20% 6346/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strspn.c (priority: 25)
-[ 20% 6347/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strxfrm.c (priority: 25)
-[ 20% 6348/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strtok.c (priority: 25)
-[ 20% 6349/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcslcpy.c (priority: 25)
-[ 20% 6350/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcswidth.c (priority: 25)
-[ 20% 6351/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcat.c (priority: 25)
-[ 20% 6352/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/stpncpy.c (priority: 25)
-[ 20% 6353/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncat.c (priority: 25)
-[ 20% 6354/30445] //bionic/libc:libc_openbsd clang bionic/fts.c (priority: 25)
-[ 20% 6355/30445] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncpy.c (priority: 25)
-[ 20% 6356/30445] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/memmem.c (priority: 25)
-[ 20% 6357/30445] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/strstr.c (priority: 25)
-[ 20% 6358/30445] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 25)
-[ 20% 6359/30445] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 25)
-[ 20% 6360/30445] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 25)
-[ 20% 6361/30445] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 25)
-[ 20% 6362/30445] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 25)
-[ 20% 6363/30445] //bionic/libc:libc_openbsd clang++ stdio/vfprintf.cpp (priority: 25)
-[ 20% 6364/30445] //bionic/libc:libc_openbsd clang++ stdio/vfwprintf.cpp (priority: 25)
-[ 20% 6365/30445] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 25)
-[ 20% 6366/30445] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 25)
-[ 20% 6367/30445] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 25)
-[ 20% 6368/30445] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 25)
-[ 20% 6369/30445] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 25)
-[ 20% 6370/30445] //system/core/libcrypto_utils:libcrypto_utils generate toc libcrypto_utils.so (priority: 25)
-[ 20% 6371/30445] //external/libchrome:libchrome-include merge shards (priority: 25)
-[ 20% 6372/30445] //bionic/libdl:libdl strip libdl.so [arm] (priority: 25)
-[ 20% 6373/30445] //bionic/libdl:libdl_android clang++ libdl_android.cpp (priority: 25)
-[ 20% 6374/30445] //bionic/libdl:libdl_static static link libdl_static.a (priority: 25)
-[ 20% 6375/30445] //external/rust/android-crates-io/crates/errno:liberrno rustc src/lib.rs (priority: 25)
-[ 20% 6376/30445] //external/rust/android-crates-io/crates/clap_lex:libclap_lex rustc src/lib.rs (priority: 25)
-[ 20% 6377/30445] //external/libevent:libevent clang buffer.c (priority: 25)
-[ 20% 6378/30445] //external/libevent:libevent clang bufferevent.c (priority: 25)
-[ 20% 6379/30445] //external/libevent:libevent clang bufferevent_filter.c (priority: 25)
-[ 20% 6380/30445] //external/libevent:libevent clang bufferevent_pair.c (priority: 25)
-[ 20% 6381/30445] //external/libevent:libevent clang bufferevent_ratelim.c (priority: 25)
-[ 20% 6382/30445] //external/libevent:libevent clang bufferevent_sock.c (priority: 25)
-[ 20% 6383/30445] //external/libevent:libevent clang evmap.c (priority: 25)
-[ 20% 6384/30445] //external/libevent:libevent clang event.c (priority: 25)
-[ 20% 6385/30445] //external/libevent:libevent clang evthread.c (priority: 25)
-[ 20% 6386/30445] //external/libevent:libevent clang evthread_pthread.c (priority: 25)
-[ 20% 6387/30445] //external/libevent:libevent clang evutil_rand.c (priority: 25)
-[ 20% 6388/30445] //external/libevent:libevent clang evutil.c (priority: 25)
-[ 20% 6389/30445] //external/libevent:libevent clang evutil_time.c (priority: 25)
-[ 20% 6390/30445] //external/libevent:libevent clang log.c (priority: 25)
-[ 20% 6391/30445] //external/libevent:libevent clang listener.c (priority: 25)
-[ 20% 6392/30445] //external/libevent:libevent clang strlcpy.c (priority: 25)
-[ 20% 6393/30445] //external/libevent:libevent clang signal.c (priority: 25)
-[ 21% 6394/30445] //external/libevent:libevent clang event_tagging.c (priority: 25)
-[ 21% 6395/30445] //external/libevent:libevent clang evrpc.c (priority: 25)
-[ 21% 6396/30445] //external/libevent:libevent clang evdns.c (priority: 25)
-[ 21% 6397/30445] //external/libevent:libevent clang poll.c (priority: 25)
-[ 21% 6398/30445] //external/libevent:libevent clang select.c (priority: 25)
-[ 21% 6399/30445] //external/libevent:libevent clang epoll.c (priority: 25)
-[ 21% 6400/30445] //external/rust/cxx:libcxxbridge05 clang++ src/cxx.cc (priority: 25)
-[ 21% 6401/30445] //external/e2fsprogs/lib/blkid:libext2_blkid link libext2_blkid.so (priority: 25)
-[ 21% 6402/30445] //external/libevent:libevent clang http.c (priority: 25)
-[ 21% 6403/30445] //external/e2fsprogs/lib/uuid:libext2_uuid strip libext2_uuid.so [arm] (priority: 25)
-[ 21% 6404/30445] //external/e2fsprogs/lib/et:libext2_com_err strip libext2_com_err.so (priority: 25)
-[ 21% 6405/30445] //external/e2fsprogs/lib/uuid:libext2_uuid strip libext2_uuid.so (priority: 25)
-[ 21% 6406/30445] //system/extras/ext4_utils:libext4_utils generate toc libext4_utils.so (priority: 25)
-[ 21% 6407/30445] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 25)
-[ 21% 6408/30445] //system/extras/libfec:libfec clang++ fec_read.cpp (priority: 25)
-[ 21% 6409/30445] //external/e2fsprogs/lib/ext2fs:libext2fs link libext2fs.so (priority: 25)
-[ 21% 6410/30445] //external/boringssl:libcrypto link libcrypto.so (priority: 25)
-[ 21% 6411/30445] //external/fec:libfec_rs static link libfec_rs.a (priority: 25)
-[ 21% 6412/30445] //system/libhidl:libhidlbase strip libhidlbase.so (priority: 25)
-[ 21% 6413/30445] //system/extras/libfec:libfec clang++ fec_verity.cpp (priority: 25)
-[ 21% 6414/30445] //system/extras/libfec:libfec clang++ fec_process.cpp (priority: 25)
-[ 21% 6415/30445] //system/extras/libfec:libfec clang++ avb_utils.cpp (priority: 25)
-[ 21% 6416/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp (priority: 25)
-[ 21% 6417/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp (priority: 25)
-[ 21% 6418/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp (priority: 25)
-[ 21% 6419/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp (priority: 25)
-[ 21% 6420/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp (priority: 25)
-[ 21% 6421/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp (priority: 25)
-[ 21% 6422/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp (priority: 25)
-[ 21% 6423/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp (priority: 25)
-[ 21% 6424/30445] //bionic/libc:libicu4x_bionic rustc bionic/icu4x.rs (priority: 25)
-[ 21% 6425/30445] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support generate toc libkeymaster4_1support.so (priority: 25)
-[ 21% 6426/30445] //system/keymaster:libkeymaster_portable strip libkeymaster_portable.so [arm] (priority: 25)
-[ 21% 6427/30445] //system/keymaster:libkeymint generate toc libkeymint.so (priority: 25)
-[ 21% 6428/30445] //hardware/interfaces/security/keymint/support:libkeymint_support generate toc libkeymint_support.so (priority: 25)
-[ 21% 6429/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp (priority: 25)
-[ 21% 6430/30445] //system/security/keystore2/src/crypto:libkeystore2_crypto generate toc libkeystore2_crypto.so (priority: 25)
-[ 21% 6431/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp (priority: 25)
-[ 21% 6432/30445] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp (priority: 25)
-[ 21% 6433/30445] //system/security/keystore:libkeystore-attestation-application-id clang++ keystore_attestation_id.cpp (priority: 25)
-system/security/keystore/keystore_attestation_id.cpp:229:14: warning: 'sk_push' is deprecated [-Wdeprecated-declarations]
-  229 |         if (!sk_push(attestation_pinfo_stack, attestation_package_info.get())) {
-      |              ^
-external/boringssl/src/include/openssl/stack.h:301:16: note: 'sk_push' has been explicitly marked deprecated here
-  301 | OPENSSL_EXPORT OPENSSL_DEPRECATED size_t sk_push(OPENSSL_STACK *sk, void *p);
-      |                ^
-external/boringssl/src/include/openssl/base.h:110:43: note: expanded from macro 'OPENSSL_DEPRECATED'
-  110 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
-      |                                           ^
-system/security/keystore/keystore_attestation_id.cpp:258:14: warning: 'sk_push' is deprecated [-Wdeprecated-declarations]
-  258 |         if (!sk_push(signature_digest_stack, asn1_item.get())) {
-      |              ^
-external/boringssl/src/include/openssl/stack.h:301:16: note: 'sk_push' has been explicitly marked deprecated here
-  301 | OPENSSL_EXPORT OPENSSL_DEPRECATED size_t sk_push(OPENSSL_STACK *sk, void *p);
-      |                ^
-external/boringssl/src/include/openssl/base.h:110:43: note: expanded from macro 'OPENSSL_DEPRECATED'
-  110 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
-      |                                           ^
-2 warnings generated.
-[ 21% 6434/30445] //system/core/fs_mgr/liblp:liblp clang++ super_layout_builder.cpp (priority: 25)
-::notice::Recovery build heartbeat at 11:18:56 UTC
+--- build.log (7526 lines), last 150:
+[ 22% 6988/30445] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp (priority: 24)
+[ 22% 6989/30445] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp (priority: 24)
+[ 22% 6990/30445] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp (priority: 24)
+[ 22% 6991/30445] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp (priority: 24)
+[ 22% 6992/30445] //system/libhidl:libhidlbase clang++ transport/Static.cpp (priority: 24)
+[ 22% 6993/30445] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp (priority: 24)
+[ 22% 6994/30445] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp (priority: 24)
+[ 22% 6995/30445] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp (priority: 24)
+[ 22% 6996/30445] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp (priority: 24)
+[ 22% 6997/30445] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp (priority: 24)
+[ 22% 6998/30445] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp (priority: 24)
+[ 22% 6999/30445] //system/libhwbinder:libhwbinder-impl-internal static link libhwbinder-impl-internal.a (priority: 24)
+[ 22% 7000/30445] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp (priority: 24)
+[ 22% 7001/30445] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_utils.cpp [arm] (priority: 24)
+[ 22% 7002/30445] //system/keymaster:libkeymaster_messages clang++ android_keymaster/authorization_set.cpp [arm] (priority: 24)
+[ 23% 7003/30445] //system/keymaster:libkeymaster_messages clang++ android_keymaster/keymaster_tags.cpp [arm] (priority: 24)
+[ 23% 7004/30445] //system/keymaster:libkeymaster_messages clang++ android_keymaster/logger.cpp [arm] (priority: 24)
+[ 23% 7005/30445] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_messages.cpp [arm] (priority: 24)
+[ 23% 7006/30445] //system/keymaster:libkeymaster_portable generate toc libkeymaster_portable.so [arm] (priority: 24)
+[ 23% 7007/30445] //system/security/keystore:libkeystore-attestation-application-id link libkeystore-attestation-application-id.so (priority: 24)
+[ 23% 7008/30445] //system/keymaster:libkeymaster_messages clang++ android_keymaster/serializable.cpp [arm] (priority: 24)
+[ 23% 7009/30445] //system/logging/liblog:liblog generate stubs liblog.map.txt [arm] (priority: 24)
+[ 23% 7010/30445] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp (priority: 24)
+[ 23% 7011/30445] //external/rust/android-crates-io/crates/log:liblog_rust rustc src/lib.rs (priority: 24)
+[ 23% 7012/30445] //bionic/libm:libm strip libm.so (priority: 24)
+[ 23% 7013/30445] //bionic/libm:libm link libm.so [arm] (priority: 24)
+[ 23% 7014/30445] //bionic/libm:libm generate stubs libm.map.txt [arm] (priority: 24)
+[ 23% 7015/30445] //system/core/fs_mgr/liblp:liblp link liblp.so (priority: 24)
+[ 23% 7016/30445] //external/libchrome:libmojo_jni_registration_headers generate libmojo_jni_registrations.h (priority: 24)
+[ 23% 7017/30445] //external/rust/android-crates-io/crates/clap_builder:libclap_builder rustc src/lib.rs (priority: 24)
+[ 23% 7018/30445] //external/pcre:libpcre2 clang src/pcre2_auto_possess.c [arm] (priority: 24)
+[ 23% 7019/30445] //system/security/keystore2/src/km_compat:libkm_compat link libkm_compat.so (priority: 24)
+[ 23% 7020/30445] //system/core/libpackagelistparser:libpackagelistparser clang++ packagelistparser.cpp [arm] (priority: 24)
+[ 23% 7021/30445] //external/rust/android-crates-io/crates/memchr:libmemchr rustc src/lib.rs (priority: 24)
+[ 23% 7022/30445] //external/pcre:libpcre2 clang src/pcre2_chartables.c [arm] (priority: 24)
+[ 23% 7023/30445] //external/pcre:libpcre2 clang src/pcre2_chkdint.c [arm] (priority: 24)
+[ 23% 7024/30445] //external/pcre:libpcre2 clang src/pcre2_config.c [arm] (priority: 24)
+[ 23% 7025/30445] //external/pcre:libpcre2 clang src/pcre2_context.c [arm] (priority: 24)
+[ 23% 7026/30445] //external/pcre:libpcre2 clang src/pcre2_error.c [arm] (priority: 24)
+[ 23% 7027/30445] //external/pcre:libpcre2 clang src/pcre2_extuni.c [arm] (priority: 24)
+[ 23% 7028/30445] //external/pcre:libpcre2 clang src/pcre2_find_bracket.c [arm] (priority: 24)
+[ 23% 7029/30445] //external/pcre:libpcre2 clang src/pcre2_jit_compile.c [arm] (priority: 24)
+[ 23% 7030/30445] //external/pcre:libpcre2 clang src/pcre2_maketables.c [arm] (priority: 24)
+[ 23% 7031/30445] //external/pcre:libpcre2 clang src/pcre2_convert.c [arm] (priority: 24)
+[ 23% 7032/30445] //external/pcre:libpcre2 clang src/pcre2_match_data.c [arm] (priority: 24)
+[ 23% 7033/30445] //external/pcre:libpcre2 clang src/pcre2_newline.c [arm] (priority: 24)
+[ 23% 7034/30445] //external/pcre:libpcre2 clang src/pcre2_ord2utf.c [arm] (priority: 24)
+[ 23% 7035/30445] //external/pcre:libpcre2 clang src/pcre2_pattern_info.c [arm] (priority: 24)
+[ 23% 7036/30445] //external/pcre:libpcre2 clang src/pcre2_script_run.c [arm] (priority: 24)
+[ 23% 7037/30445] //external/pcre:libpcre2 clang src/pcre2_serialize.c [arm] (priority: 24)
+[ 23% 7038/30445] //external/pcre:libpcre2 clang src/pcre2_string_utils.c [arm] (priority: 24)
+[ 23% 7039/30445] //external/pcre:libpcre2 clang src/pcre2_dfa_match.c [arm] (priority: 24)
+[ 23% 7040/30445] //external/pcre:libpcre2 clang src/pcre2_study.c [arm] (priority: 24)
+[ 23% 7041/30445] //external/pcre:libpcre2 clang src/pcre2_substring.c [arm] (priority: 24)
+[ 23% 7042/30445] //external/pcre:libpcre2 clang src/pcre2_substitute.c [arm] (priority: 24)
+[ 23% 7043/30445] //external/pcre:libpcre2 clang src/pcre2_tables.c [arm] (priority: 24)
+[ 23% 7044/30445] //external/pcre:libpcre2 clang src/pcre2_valid_utf.c [arm] (priority: 24)
+[ 23% 7045/30445] //external/pcre:libpcre2 clang src/pcre2_ucd.c [arm] (priority: 24)
+[ 23% 7046/30445] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer static link libpropertyinfoserializer.a [linux_glibc] (priority: 24)
+[ 23% 7047/30445] //external/pcre:libpcre2 clang src/pcre2_xclass.c [arm] (priority: 24)
+[ 23% 7048/30445] //external/protobuf:libprotobuf-cpp-full generate toc libprotobuf-cpp-full.so [linux_glibc] (priority: 24)
+[ 23% 7049/30445] //external/scudo:libscudo static link libscudo.a (priority: 24)
+[ 23% 7050/30445] //external/pcre:libpcre2 clang src/pcre2_compile.c [arm] (priority: 24)
+[ 23% 7051/30445] //external/selinux/libsepol:libsepol clang src/assertion.c [linux_glibc] (priority: 24)
+[ 23% 7052/30445] //external/selinux/libsepol:libsepol clang src/avrule_block.c [linux_glibc] (priority: 24)
+[ 23% 7053/30445] //external/selinux/libselinux:libselinux link libselinux.so (priority: 24)
+[ 23% 7054/30445] //external/selinux/libsepol:libsepol clang src/boolean_record.c [linux_glibc] (priority: 24)
+[ 23% 7055/30445] //external/selinux/libsepol:libsepol clang src/avtab.c [linux_glibc] (priority: 24)
+[ 23% 7056/30445] //external/selinux/libsepol:libsepol clang src/booleans.c [linux_glibc] (priority: 24)
+[ 23% 7057/30445] //external/selinux/libsepol:libsepol clang src/constraint.c [linux_glibc] (priority: 24)
+[ 23% 7058/30445] //external/selinux/libsepol:libsepol clang src/context.c [linux_glibc] (priority: 24)
+[ 23% 7059/30445] //external/selinux/libsepol:libsepol clang src/conditional.c [linux_glibc] (priority: 24)
+[ 23% 7060/30445] //external/selinux/libsepol:libsepol clang src/debug.c [linux_glibc] (priority: 24)
+[ 23% 7061/30445] //external/selinux/libsepol:libsepol clang src/context_record.c [linux_glibc] (priority: 24)
+[ 23% 7062/30445] //external/selinux/libsepol:libsepol clang src/ebitmap.c [linux_glibc] (priority: 24)
+[ 23% 7063/30445] //external/selinux/libsepol:libsepol clang src/handle.c [linux_glibc] (priority: 24)
+[ 23% 7064/30445] //external/selinux/libsepol:libsepol clang src/hashtab.c [linux_glibc] (priority: 24)
+[ 23% 7065/30445] //external/selinux/libsepol:libsepol clang src/hierarchy.c [linux_glibc] (priority: 24)
+[ 23% 7066/30445] //external/selinux/libsepol:libsepol clang src/iface_record.c [linux_glibc] (priority: 24)
+[ 23% 7067/30445] //external/selinux/libsepol:libsepol clang src/interfaces.c [linux_glibc] (priority: 24)
+[ 23% 7068/30445] //external/selinux/libsepol:libsepol clang src/expand.c [linux_glibc] (priority: 24)
+[ 23% 7069/30445] //external/selinux/libsepol:libsepol clang src/kernel_to_common.c [linux_glibc] (priority: 24)
+[ 23% 7070/30445] //external/pcre:libpcre2 clang src/pcre2_match.c [arm] (priority: 24)
+[ 23% 7071/30445] //external/selinux/libsepol:libsepol clang src/kernel_to_cil.c [linux_glibc] (priority: 24)
+[ 23% 7072/30445] //external/selinux/libsepol:libsepol clang src/mls.c [linux_glibc] (priority: 24)
+[ 23% 7073/30445] //external/selinux/libsepol:libsepol clang src/link.c [linux_glibc] (priority: 24)
+[ 23% 7074/30445] //external/selinux/libsepol:libsepol clang src/kernel_to_conf.c [linux_glibc] (priority: 24)
+[ 23% 7075/30445] //external/selinux/libsepol:libsepol clang src/module.c [linux_glibc] (priority: 24)
+[ 23% 7076/30445] //external/selinux/libsepol:libsepol clang src/node_record.c [linux_glibc] (priority: 24)
+[ 23% 7077/30445] //external/selinux/libsepol:libsepol clang src/nodes.c [linux_glibc] (priority: 24)
+[ 23% 7078/30445] //external/selinux/libsepol:libsepol clang src/polcaps.c [linux_glibc] (priority: 24)
+[ 23% 7079/30445] //external/selinux/libsepol:libsepol clang src/optimize.c [linux_glibc] (priority: 24)
+[ 23% 7080/30445] //external/selinux/libsepol:libsepol clang src/policydb_convert.c [linux_glibc] (priority: 24)
+[ 23% 7081/30445] //external/selinux/libsepol:libsepol clang src/policydb_public.c [linux_glibc] (priority: 24)
+[ 23% 7082/30445] //external/selinux/libsepol:libsepol clang src/module_to_cil.c [linux_glibc] (priority: 24)
+[ 23% 7083/30445] //external/selinux/libsepol:libsepol clang src/policydb_validate.c [linux_glibc] (priority: 24)
+[ 23% 7084/30445] //external/selinux/libsepol:libsepol clang src/policydb.c [linux_glibc] (priority: 24)
+[ 23% 7085/30445] //external/selinux/libsepol:libsepol clang src/port_record.c [linux_glibc] (priority: 24)
+[ 23% 7086/30445] //external/selinux/libsepol:libsepol clang src/ports.c [linux_glibc] (priority: 24)
+[ 23% 7087/30445] //external/selinux/libsepol:libsepol clang src/sidtab.c [linux_glibc] (priority: 24)
+[ 23% 7088/30445] //external/selinux/libsepol:libsepol clang src/symtab.c [linux_glibc] (priority: 24)
+[ 23% 7089/30445] //external/selinux/libsepol:libsepol clang src/users.c [linux_glibc] (priority: 24)
+[ 23% 7090/30445] //external/selinux/libsepol:libsepol clang src/user_record.c [linux_glibc] (priority: 24)
+[ 23% 7091/30445] //external/selinux/libsepol:libsepol clang src/util.c [linux_glibc] (priority: 24)
+[ 23% 7092/30445] //external/selinux/libsepol:libsepol clang src/services.c [linux_glibc] (priority: 24)
+[ 23% 7093/30445] //external/selinux/libsepol:libsepol clang cil/src/android.c [linux_glibc] (priority: 24)
+[ 23% 7094/30445] //external/selinux/libsepol:libsepol clang src/write.c [linux_glibc] (priority: 24)
+[ 23% 7095/30445] //external/selinux/libsepol:libsepol clang cil/src/cil.c [linux_glibc] (priority: 24)
+[ 23% 7096/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_build_ast.c [linux_glibc] (priority: 24)
+[ 23% 7097/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_binary.c [linux_glibc] (priority: 24)
+[ 23% 7098/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_copy_ast.c [linux_glibc] (priority: 24)
+[ 23% 7099/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_fqn.c [linux_glibc] (priority: 24)
+[ 23% 7100/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_find.c [linux_glibc] (priority: 24)
+[ 23% 7101/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_list.c [linux_glibc] (priority: 24)
+[ 23% 7102/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_deny.c [linux_glibc] (priority: 24)
+[ 23% 7103/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_log.c [linux_glibc] (priority: 24)
+[ 23% 7104/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_mem.c [linux_glibc] (priority: 24)
+[ 23% 7105/30445] //external/selinux/libsepol:libsepol clang lex/external/selinux/libsepol/cil/src/cil_lexer.c [linux_glibc] (priority: 24)
+[ 23% 7106/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_parser.c [linux_glibc] (priority: 24)
+[ 23% 7107/30445] //external/rust/android-crates-io/crates/rustix:librustix rustc src/lib.rs (priority: 24)
+[ 23% 7108/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_reset_ast.c [linux_glibc] (priority: 24)
+[ 23% 7109/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_stack.c [linux_glibc] (priority: 24)
+[ 23% 7110/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_strpool.c [linux_glibc] (priority: 24)
+[ 23% 7111/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_post.c [linux_glibc] (priority: 24)
+[ 23% 7112/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_policy.c [linux_glibc] (priority: 24)
+[ 23% 7113/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_symtab.c [linux_glibc] (priority: 24)
+[ 23% 7114/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_tree.c [linux_glibc] (priority: 24)
+[ 23% 7115/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_verify.c [linux_glibc] (priority: 24)
+[ 23% 7116/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_write_ast.c [linux_glibc] (priority: 24)
+[ 23% 7117/30445] //system/core/libsparse:libsparse clang++ backed_block.cpp [arm] (priority: 24)
+[ 23% 7118/30445] //external/selinux/libsepol:libsepol clang cil/src/cil_resolve_ast.c [linux_glibc] (priority: 24)
+[ 23% 7119/30445] //system/core/libsparse:libsparse clang++ sparse.cpp [arm] (priority: 24)
+[ 23% 7120/30445] //system/core/libsparse:libsparse clang++ sparse_crc32.cpp [arm] (priority: 24)
+[ 23% 7121/30445] //system/keymaster:libsoft_attestation_cert clang++ contexts/soft_attestation_cert.cpp [arm] (priority: 24)
+[ 23% 7122/30445] //system/core/libsparse:libsparse clang++ sparse_err.cpp [arm] (priority: 24)
+[ 23% 7123/30445] //system/core/libsparse:libsparse generate toc libsparse.so (priority: 24)
+[ 23% 7124/30445] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c [arm] (priority: 24)
+[ 23% 7125/30445] //external/rust/android-crates-io/crates/stable_deref_trait:libstable_deref_trait rustc src/lib.rs (priority: 24)
+[ 23% 7126/30445] //bionic/libc:libstdc++.arm64.map raw genrule.sbox.textproto (priority: 24)
+[ 23% 7127/30445] //system/core/libutils:libutils generate toc libutils.so (priority: 24)
+[ 23% 7128/30445] //external/zlib:libz generate toc libz.so [arm] (priority: 24)
+[ 23% 7129/30445] //system/core/libsparse:libsparse clang++ output_file.cpp [arm] (priority: 24)
+[ 23% 7130/30445] //external/rust/android-crates-io/crates/zerofrom:libzerofrom rustc src/lib.rs (priority: 24)
+[ 23% 7131/30445] //external/rust/android-crates-io/crates/libsqlite3-sys/android:sqlite3_bindgen_build clippy build.rs [linux_glibc] (priority: 24)
+[ 23% 7132/30445] //system/core/libsparse:libsparse clang++ sparse_read.cpp [arm] (priority: 24)
+::notice::Recovery build heartbeat at 11:19:58 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       1.2Gi        38Mi        10Gi        10Gi
+Mem:            15Gi       4.5Gi       1.3Gi        38Mi        10Gi        11Gi
 Swap:           11Gi       163Mi        11Gi
-[ 21% 6435/30445] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp (priority: 25)
+[ 23% 7133/30445] //system/tools/sysprop:sysprop_cpp clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc] (priority: 24)
