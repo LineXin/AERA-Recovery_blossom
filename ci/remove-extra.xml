@@ -53,7 +53,6 @@
     <remove-project name="trusty/external/musl" path="external/trusty/musl" optional="true" />
     <remove-project name="platform/external/uwb" path="external/uwb" optional="true" />
     <remove-project name="platform/frameworks/av" path="frameworks/av" optional="true" />
-    <remove-project name="platform/frameworks/base" path="frameworks/base" optional="true" />
     <remove-project name="platform/frameworks/libs/binary_translation" path="frameworks/libs/binary_translation" optional="true" />
     <remove-project name="platform/frameworks/libs/gsma_services" path="frameworks/libs/gsma_services" optional="true" />
     <remove-project name="platform/frameworks/opt/net/ims" path="frameworks/opt/net/ims" optional="true" />
