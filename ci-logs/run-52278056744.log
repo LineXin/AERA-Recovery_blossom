@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T11:52:40Z
+stage=heartbeat time=2026-12-28T11:53:42Z
 --- uptime
-11:52:40 up  1:11,  0 users,  load average: 6.19, 5.94, 6.05
+11:53:42 up  1:12,  0 users,  load average: 5.78, 5.88, 6.02
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       353Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       5.0Gi       238Mi        40Mi        10Gi        10Gi
 Swap:           11Gi       135Mi        11Gi
 --- swap
 NAME      TYPE      SIZE USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35305   33332 3210848 ninja
- 139099  139098 504632 rustc
- 139242  139237 157180 ld.lld
-  33332   33323 112852 soong_ui
-   2096    2092 103356 provjobd2426350
-   2166    2149 102780 Runner.Worker
- 139262  139261 98968 clang++.real
- 139290  139289 63336 clang++.real
-   2149    2052 55828 Runner.Listener
+  35305   33332 3211872 ninja
+ 140713  140712 789944 rustc
+  33332   33323 117056 soong_ui
+   2096    2092 103236 provjobd2426350
+   2166    2149 102800 Runner.Worker
+ 142898  142897 81388 clang++.real
+ 142909  142908 71396 clang++.real
+   2149    2052 55892 Runner.Listener
+ 142915  142914 54132 clang++.real
    1437    1189 34380 ExtHandler
- 139237  139236 30512 clang++.real
    1103       1 24412 networkd-dispat
- 139297   33321 21872 python3
+ 142921   33321 21888 python3
       1       0 16320 systemd
+  25642       1 15480 systemd-journal
 --- oom messages
 
---- build.log (14827 lines), last 150:
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 45% 13954/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyStatusCode.cpp (priority: 15)
-[ 45% 13955/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/RxFilterType.cpp (priority: 15)
-[ 45% 13956/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SaeH2eMode.cpp (priority: 15)
-[ 45% 13957/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsRequestStatus.cpp (priority: 15)
-[ 45% 13958/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/StaIfaceCallbackState.cpp (priority: 15)
-[ 45% 13959/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/StaIfaceReasonCode.cpp (priority: 15)
-[ 45% 13960/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/StaIfaceStatusCode.cpp (priority: 15)
-[ 45% 13961/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsResponseStatus.cpp (priority: 15)
-[ 45% 13962/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SupplicantStatusCode.cpp (priority: 15)
-[ 45% 13963/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/TlsVersion.cpp (priority: 15)
-[ 45% 13964/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/TransitionDisableIndication.cpp (priority: 15)
-[ 45% 13965/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyStatus.cpp (priority: 15)
-[ 45% 13966/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SignalPollResult.cpp (priority: 15)
-[ 45% 13967/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SupplicantStateChangeData.cpp (priority: 15)
-[ 45% 13968/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdBaseConfig.cpp (priority: 15)
-[ 45% 13969/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdPublishTransmissionType.cpp (priority: 15)
-[ 45% 13970/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdMessageInfo.cpp (priority: 15)
-[ 45% 13971/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdServiceProtoType.cpp (priority: 15)
-[ 45% 13972/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdCapabilities.cpp (priority: 15)
-[ 45% 13973/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdTerminateReasonCode.cpp (priority: 15)
-[ 45% 13974/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WifiChannelWidthInMhz.cpp (priority: 15)
-[ 45% 13975/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WifiTechnology.cpp (priority: 15)
-[ 45% 13976/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpaDriverCapabilitiesMask.cpp (priority: 15)
-[ 45% 13977/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsConfigError.cpp (priority: 15)
-[ 45% 13978/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsConfigMethods.cpp (priority: 15)
-[ 45% 13979/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsDevPasswordId.cpp (priority: 15)
-[ 45% 13980/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsErrorIndication.cpp (priority: 15)
-[ 45% 13981/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsProvisionMethod.cpp (priority: 15)
-[ 45% 13982/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdPublishConfig.cpp (priority: 15)
-[ 45% 13983/30445] //system/security/keystore2/aidl:android.security.apc-ndk generate toc android.security.apc-ndk.so (priority: 15)
-[ 45% 13984/30445] //system/security/keystore2/aidl:android.security.apc-ndk link android.security.apc-ndk.so [arm] (priority: 15)
-[ 45% 13985/30445] //system/security/keystore2/aidl:android.security.authorization-ndk generate toc android.security.authorization-ndk.so (priority: 15)
-[ 45% 13986/30445] //system/security/keystore2/aidl:android.security.authorization-ndk link android.security.authorization-ndk.so [arm] (priority: 15)
-[ 45% 13987/30445] //system/security/keystore2/aidl:android.security.compat-ndk generate toc android.security.compat-ndk.so [arm] (priority: 15)
-[ 45% 13988/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdServiceDiscoveryInfo.cpp (priority: 15)
-[ 45% 13989/30445] //system/security/keystore2/aidl:android.security.maintenance-ndk generate toc android.security.maintenance-ndk.so (priority: 15)
-[ 45% 13990/30445] //system/security/keystore2/aidl:android.security.maintenance-ndk link android.security.maintenance-ndk.so [arm] (priority: 15)
-[ 45% 13991/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk generate toc android.system.keystore2-V1-ndk.so (priority: 15)
-[ 45% 13992/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdSubscribeConfig.cpp (priority: 15)
-[ 45% 13993/30445] //system/security/keystore2/aidl:android.security.legacykeystore-rust rustc android_security_legacykeystore.rs (priority: 15)
-[ 45% 13994/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 15)
-[ 45% 13995/30445] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp (priority: 15)
-[ 45% 13996/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 15)
-[ 45% 13997/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 15)
-[ 45% 13998/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 15)
-[ 45% 13999/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 15)
-[ 45% 14000/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 15)
-[ 45% 14001/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 15)
-[ 45% 14002/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 15)
-[ 45% 14003/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 15)
-[ 45% 14004/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 15)
-[ 46% 14005/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 15)
-[ 46% 14006/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 15)
-[ 46% 14007/30445] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V3-ndk-source/gen/timestamp (priority: 15)
-[ 46% 14008/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk generate toc android.system.keystore2-V4-ndk.so (priority: 15)
-[ 46% 14009/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk link android.system.keystore2-V4-ndk.so [arm] (priority: 15)
-[ 46% 14010/30445] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk generate toc android.system.suspend-V1-ndk.so (priority: 15)
-[ 46% 14011/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 15)
-[ 46% 14012/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 15)
-[ 46% 14013/30445] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/WakeLockType.cpp [arm] (priority: 15)
-[ 46% 14014/30445] //system/apex/apexd:apex-info-list raw cpp.sbox.textproto (priority: 15)
-[ 46% 14015/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 15)
-[ 46% 14016/30445] //external/one-true-awk:awk-maketab clang maketab.c [linux_glibc] (priority: 15)
-[ 46% 14017/30445] //frameworks/base/libs/androidfw:backup_flags_cc_lib cc_aconfig_library [arm] (priority: 15)
-[ 46% 14018/30445] //external/bc:bc-version.h raw genrule.sbox.textproto (priority: 15)
-[ 46% 14019/30445] //system/sepolicy/tools:checkfc clang checkfc.c [linux_glibc] (priority: 15)
-[ 46% 14020/30445] //bionic/libc:crtbegin_dynamic remove addrsig crtbegin_dynamic.o (priority: 15)
-[ 46% 14021/30445] //bionic/libc:crtbegin_dynamic clang arch-common/bionic/crtbegin.c (priority: 15)
-[ 46% 14022/30445] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S (priority: 15)
-[ 46% 14023/30445] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crtend_android/android_recovery_arm64_armv8-a_cortex-a53/crtend_android.o (priority: 15)
-[ 46% 14024/30445] //external/e2fsprogs/misc:e2freefrag strip e2freefrag (priority: 15)
-[ 46% 14025/30445] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid (priority: 15)
-[ 46% 14026/30445] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/ISystemSuspend.cpp [arm] (priority: 15)
-[ 46% 14027/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang e2fsdroid.c (priority: 15)
-[ 46% 14028/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_range.c (priority: 15)
-[ 46% 14029/30445] //frameworks/base/libs/androidfw:backup_flags_cc_lib clang++ com_android_server_backup.cc (priority: 15)
-[ 46% 14030/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_list.c (priority: 15)
-[ 46% 14031/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang fsmap.c (priority: 15)
-[ 46% 14032/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang base_fs.c (priority: 15)
-[ 46% 14033/30445] //system/sepolicy:file_contexts.device.tmp raw genrule.sbox.textproto [common] (priority: 15)
-[ 46% 14034/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang perms.c (priority: 15)
-[ 46% 14035/30445] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang basefs_allocator.c (priority: 15)
-[ 46% 14036/30445] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/IWakeLock.cpp [arm] (priority: 15)
-[ 46% 14037/30445] //system/core/init:host_init_verifier clang++ host_import_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 14038/30445] //system/core/init:host_init_verifier clang++ interface_utils.cpp [linux_glibc] (priority: 15)
-[ 46% 14039/30445] //system/core/init:host_init_verifier clang++ host_init_verifier.cpp [linux_glibc] (priority: 15)
-system/core/init/host_init_verifier.cpp:108:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'pw_dir' will be initialized after field 'pw_uid' [-Wreorder-init-list]
-  108 |         .pw_uid = 0,
-      |         ~~~~~~~~~~^
-system/core/init/host_init_verifier.cpp:107:19: note: previous initialization for field 'pw_dir' is here
-  107 |         .pw_dir = static_dir,
-      |                   ^~~~~~~~~~
-1 warning generated.
-[ 46% 14040/30445] //system/core/init:host_init_verifier clang++ check_builtins.cpp [linux_glibc] (priority: 15)
-[ 46% 14041/30445] //system/core/init:host_init_verifier clang++ capabilities.cpp [linux_glibc] (priority: 15)
-[ 46% 14042/30445] //system/core/init:host_init_verifier clang++ action.cpp [linux_glibc] (priority: 15)
-[ 46% 14043/30445] //system/core/init:host_init_verifier clang++ action_manager.cpp [linux_glibc] (priority: 15)
-[ 46% 14044/30445] //system/core/init:host_init_verifier clang++ action_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 14045/30445] //system/core/init:host_init_verifier clang++ import_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 14046/30445] //system/core/init:host_init_verifier clang++ epoll.cpp [linux_glibc] (priority: 15)
-[ 46% 14047/30445] //system/core/init:host_init_verifier clang++ interprocess_fifo.cpp [linux_glibc] (priority: 15)
-[ 46% 14048/30445] //system/core/init:host_init_verifier clang++ property_type.cpp [linux_glibc] (priority: 15)
-[ 46% 14049/30445] //system/core/init:host_init_verifier clang++ keychords.cpp [linux_glibc] (priority: 15)
-[ 46% 14050/30445] //system/core/init:host_init_verifier clang++ rlimit_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 14051/30445] //system/core/init:host_init_verifier clang++ parser.cpp [linux_glibc] (priority: 15)
-[ 46% 14052/30445] //system/core/init:host_init_verifier clang++ service_list.cpp [linux_glibc] (priority: 15)
-[ 46% 14053/30445] //system/core/init:host_init_verifier clang++ service.cpp [linux_glibc] (priority: 15)
-system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
-  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
-      |              ^
-system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
-   82 | [[deprecated("Unsupported in memcg v2")]]
-      |   ^
-1 warning generated.
-[ 46% 14054/30445] //system/core/init:host_init_verifier clang++ service_utils.cpp [linux_glibc] (priority: 15)
-[ 46% 14055/30445] //system/core/init:host_init_verifier clang++ tokenizer.cpp [linux_glibc] (priority: 15)
-[ 46% 14056/30445] //system/core/init:host_init_verifier clang++ proto/system/core/init/subcontext.pb.cc [linux_glibc] (priority: 15)
-[ 46% 14057/30445] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto (priority: 15)
-[ 46% 14058/30445] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so (priority: 15)
-[ 46% 14059/30445] //system/core/init:host_init_verifier clang++ service_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 14060/30445] //system/core/init:host_init_verifier clang++ subcontext.cpp [linux_glibc] (priority: 15)
-[ 46% 14061/30445] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage/lib.rs.cc [arm] (priority: 15)
-[ 46% 14062/30445] //packages/modules/adb/proto:libadb_protos strip libadb_protos.so (priority: 15)
-[ 46% 14063/30445] //packages/modules/adb:libadb_sysdeps strip libadb_sysdeps.so (priority: 15)
-[ 46% 14064/30445] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage_read_api.cpp [arm] (priority: 15)
-[ 46% 14065/30445] //packages/modules/adb/libs/libadbd_fs:libadbd_fs clang++ adbd_fs.cpp (priority: 15)
-[ 46% 14066/30445] //system/core/init:host_init_verifier clang++ util.cpp [linux_glibc] (priority: 15)
-[ 46% 14067/30445] //external/icu/libandroidicu/static_shim:libandroidicu_static clang++ shim.cpp (priority: 15)
-[ 46% 14068/30445] //frameworks/base/libs/androidfw:libandroidfw_pathutils clang++ PathUtils.cpp (priority: 15)
-[ 46% 14069/30445] //system/core/libasyncio:libasyncio generate toc libasyncio.so (priority: 15)
-[ 46% 14070/30445] //system/core/libasyncio:libasyncio link libasyncio.so [arm] (priority: 15)
-[ 46% 14071/30445] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp (priority: 15)
-[ 46% 14072/30445] //system/libbase:libbase static link libbase.a [arm] (priority: 15)
-[ 46% 14073/30445] //frameworks/native/libs/adbd_auth:libadbd_auth clang++ adbd_auth.cpp (priority: 15)
-[ 46% 14074/30445] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so [arm] (priority: 15)
-[ 46% 14075/30445] //packages/modules/adb/proto:libapp_processes_protos_lite clang++ proto/packages/modules/adb/proto/app_processes.pb.cc (priority: 15)
-[ 46% 14076/30445] //bootable/recovery/bootloader_message:libbootloader_message generate toc libbootloader_message.so (priority: 15)
-[ 46% 14077/30445] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so [arm] (priority: 15)
-::notice::Recovery build heartbeat at 11:52:40 UTC
+--- build.log (15391 lines), last 150:
+[ 47% 14492/30445] //external/libncurses:libncurses clang ncurses/tty/lib_tstp.c (priority: 15)
+[ 47% 14493/30445] //external/libncurses:libncurses clang ncurses/tty/lib_twait.c (priority: 15)
+[ 47% 14494/30445] //external/libncurses:libncurses clang ncurses/tty/lib_mvcur.c (priority: 15)
+[ 47% 14495/30445] //external/libncurses:libncurses clang ncurses/tty/lib_vidattr.c (priority: 15)
+[ 47% 14496/30445] //external/libncurses:libncurses clang ncurses/widechar/charable.c (priority: 15)
+[ 47% 14497/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_box_set.c (priority: 15)
+[ 47% 14498/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_add_wch.c (priority: 15)
+[ 47% 14499/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_cchar.c (priority: 15)
+[ 47% 14500/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_erasewchar.c (priority: 15)
+[ 47% 14501/30445] //external/libncurses:libncurses clang ncurses/tty/tty_update.c (priority: 15)
+[ 47% 14502/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wch.c (priority: 15)
+[ 47% 14503/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wstr.c (priority: 15)
+[ 47% 14504/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_hline_set.c (priority: 15)
+[ 47% 14505/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wch.c (priority: 15)
+[ 47% 14506/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wchnstr.c (priority: 15)
+[ 47% 14507/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_ins_wch.c (priority: 15)
+[ 47% 14508/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_inwstr.c (priority: 15)
+[ 47% 14509/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_key_name.c (priority: 15)
+[ 47% 14510/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_pecho_wchar.c (priority: 15)
+[ 47% 14511/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_slk_wset.c (priority: 15)
+[ 47% 14512/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_unget_wch.c (priority: 15)
+[ 47% 14513/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_vid_attr.c (priority: 15)
+[ 47% 14514/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_vline_set.c (priority: 15)
+[ 47% 14515/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_wacs.c (priority: 15)
+[ 47% 14516/30445] //external/libncurses:libncurses clang ncurses/widechar/widechars.c (priority: 15)
+[ 47% 14517/30445] //external/libncurses:libncurses clang ncurses/widechar/lib_wunctrl.c (priority: 15)
+[ 47% 14518/30445] //external/libncurses:libncurses clang ncurses/codes.c (priority: 15)
+[ 47% 14519/30445] //external/libncurses:libncurses clang ncurses/comp_captab.c (priority: 15)
+[ 47% 14520/30445] //external/libncurses:libncurses clang ncurses/comp_userdefs.c (priority: 15)
+[ 47% 14521/30445] //external/libncurses:libncurses clang ncurses/expanded.c (priority: 15)
+[ 47% 14522/30445] //external/libncurses:libncurses clang ncurses/fallback.c (priority: 15)
+[ 47% 14523/30445] //external/libncurses:libncurses clang ncurses/lib_keyname.c (priority: 15)
+[ 47% 14524/30445] //external/libncurses:libncurses clang ncurses/names.c (priority: 15)
+[ 47% 14525/30445] //external/libncurses:libncurses clang ncurses/lib_gen.c (priority: 15)
+[ 47% 14526/30445] //external/libncurses:libncurses clang ncurses/unctrl.c (priority: 15)
+[ 47% 14527/30445] //external/libnl:libnl clang lib/attr.c (priority: 15)
+[ 47% 14528/30445] //external/libnl:libnl clang lib/addr.c (priority: 15)
+[ 47% 14529/30445] //external/libnl:libnl clang lib/cache.c (priority: 15)
+[ 47% 14530/30445] //external/libnl:libnl clang lib/cache_mngt.c (priority: 15)
+[ 47% 14531/30445] //external/libnl:libnl clang lib/cache_mngr.c (priority: 15)
+[ 47% 14532/30445] //external/libnl:libnl clang lib/data.c (priority: 15)
+[ 47% 14533/30445] //external/libnl:libnl clang lib/error.c (priority: 15)
+[ 47% 14534/30445] //external/libnl:libnl clang lib/handlers.c (priority: 15)
+[ 47% 14535/30445] //external/libnl:libnl clang lib/hashtable.c (priority: 15)
+[ 47% 14536/30445] //external/libnl:libnl clang lib/hash.c (priority: 15)
+[ 47% 14537/30445] //external/libnl:libnl clang lib/mpls.c (priority: 15)
+[ 47% 14538/30445] //external/libnl:libnl clang lib/object.c (priority: 15)
+[ 47% 14539/30445] //external/libnl:libnl clang lib/nl.c (priority: 15)
+[ 47% 14540/30445] //external/libnl:libnl clang lib/msg.c (priority: 15)
+[ 47% 14541/30445] //external/libnl:libnl clang lib/version.c (priority: 15)
+[ 47% 14542/30445] //external/libnl:libnl clang lib/socket.c (priority: 15)
+[ 47% 14543/30445] //external/libnl:libnl clang lib/utils.c (priority: 15)
+[ 47% 14544/30445] //external/libnl:libnl clang lib/fib_lookup/lookup.c (priority: 15)
+[ 47% 14545/30445] //external/libnl:libnl clang lib/fib_lookup/request.c (priority: 15)
+[ 47% 14546/30445] //external/libnl:libnl clang lib/genl/family.c (priority: 15)
+[ 47% 14547/30445] //external/libnl:libnl clang lib/genl/ctrl.c (priority: 15)
+[ 47% 14548/30445] //external/libnl:libnl clang lib/genl/genl.c (priority: 15)
+[ 47% 14549/30445] //external/libnl:libnl clang lib/netfilter/nfnl.c (priority: 15)
+[ 47% 14550/30445] //external/libnl:libnl clang lib/genl/mngt.c (priority: 15)
+[ 47% 14551/30445] //external/libnl:libnl clang lib/route/addr.c (priority: 15)
+[ 47% 14552/30445] //external/libnl:libnl clang lib/route/link/api.c (priority: 15)
+[ 47% 14553/30445] //external/libnl:libnl clang lib/route/link.c (priority: 15)
+[ 47% 14554/30445] //external/libnl:libnl clang lib/route/link/macsec.c (priority: 15)
+[ 47% 14555/30445] //external/libnl:libnl clang lib/route/link/sriov.c (priority: 15)
+[ 47% 14556/30445] //external/libnl:libnl clang lib/route/link/vlan.c (priority: 15)
+[ 47% 14557/30445] //external/libnl:libnl clang lib/route/nexthop.c (priority: 15)
+[ 47% 14558/30445] //external/libnl:libnl clang lib/route/nexthop_encap.c (priority: 15)
+[ 47% 14559/30445] //external/libnl:libnl clang lib/route/nh_encap_mpls.c (priority: 15)
+[ 47% 14560/30445] //external/libnl:libnl clang lib/route/route.c (priority: 15)
+[ 47% 14561/30445] //external/libnl:libnl clang lib/route/route_utils.c (priority: 15)
+[ 47% 14562/30445] //external/libnl:libnl clang lib/route/rtnl.c (priority: 15)
+[ 47% 14563/30445] //external/libnl:libnl clang lib/route/route_obj.c (priority: 15)
+[ 47% 14564/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrlist.c (priority: 15)
+[ 47% 14565/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/acls.c (priority: 15)
+[ 47% 14566/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bitmap.c (priority: 15)
+[ 47% 14567/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bootsect.c (priority: 15)
+[ 47% 14568/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/collate.c (priority: 15)
+[ 47% 14569/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/cache.c (priority: 15)
+[ 47% 14570/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compat.c (priority: 15)
+[ 47% 14571/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/debug.c (priority: 15)
+[ 47% 14572/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/device.c (priority: 15)
+[ 47% 14573/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compress.c (priority: 15)
+[ 47% 14574/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrib.c (priority: 15)
+[ 47% 14575/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ea.c (priority: 15)
+[ 47% 14576/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/efs.c (priority: 15)
+[ 47% 14577/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/dir.c (priority: 15)
+[ 47% 14578/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/inode.c (priority: 15)
+[ 47% 14579/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/index.c (priority: 15)
+[ 47% 14580/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ioctl.c (priority: 15)
+[ 47% 14581/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/lcnalloc.c (priority: 15)
+[ 47% 14582/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logfile.c (priority: 15)
+[ 47% 14583/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logging.c (priority: 15)
+[ 47% 14584/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/misc.c (priority: 15)
+[ 47% 14585/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mst.c (priority: 15)
+[ 47% 14586/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/realpath.c (priority: 15)
+[ 47% 14587/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/object_id.c (priority: 15)
+[ 47% 14588/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mft.c (priority: 15)
+[ 47% 14589/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/reparse.c (priority: 15)
+[ 47% 14590/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/runlist.c (priority: 15)
+[ 47% 14591/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unix_io.c (priority: 15)
+[ 47% 14592/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unistr.c (priority: 15)
+[ 47% 14593/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/security.c (priority: 15)
+[ 47% 14594/30445] //bootable/recovery/otautil:libotautil static link libotautil.a [arm] (priority: 15)
+[ 47% 14595/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerInterface.cpp (priority: 15)
+[ 47% 14596/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/xattrs.c (priority: 15)
+[ 47% 14597/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerProxy.cpp (priority: 15)
+[ 47% 14598/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/volume.c (priority: 15)
+[ 47% 14599/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/load_store.cpp (priority: 15)
+[ 47% 14600/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/GGLAssembler.cpp (priority: 15)
+[ 47% 14601/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/blending.cpp (priority: 15)
+[ 47% 14602/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ format.cpp (priority: 15)
+[ 47% 14603/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/texturing.cpp (priority: 15)
+[ 47% 14604/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ clear.cpp (priority: 15)
+[ 47% 14605/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ raster.cpp (priority: 15)
+[ 47% 14606/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ buffer.cpp (priority: 15)
+[ 47% 14607/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Disassembler.cpp (priority: 15)
+[ 47% 14608/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/col32cb16blend.S (priority: 15)
+[ 47% 14609/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp (priority: 15)
+[ 47% 14610/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/t32cb16blend.S (priority: 15)
+[ 47% 14611/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp (priority: 15)
+[ 47% 14612/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp (priority: 15)
+[ 47% 14613/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp (priority: 15)
+[ 48% 14614/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Assembler.cpp (priority: 15)
+[ 48% 14615/30445] //external/libpng:libpng generate toc libpng.so [arm] (priority: 15)
+[ 48% 14616/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp (priority: 15)
+[ 48% 14617/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp (priority: 15)
+[ 48% 14618/30445] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp (priority: 15)
+[ 48% 14619/30445] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp (priority: 15)
+[ 48% 14620/30445] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so (priority: 15)
+[ 48% 14621/30445] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so [linux_glibc] (priority: 15)
+[ 48% 14622/30445] //system/core/libprocessgroup/setup:libprocessgroup_setup link libprocessgroup_setup.so (priority: 15)
+[ 48% 14623/30445] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a (priority: 15)
+[ 48% 14624/30445] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a [linux_glibc] (priority: 15)
+[ 48% 14625/30445] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp (priority: 15)
+[ 48% 14626/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any_lite.cc [arm] (priority: 15)
+[ 48% 14627/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arena.cc [arm] (priority: 15)
+[ 48% 14628/30445] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp (priority: 15)
+[ 48% 14629/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenaz_sampler.cc [arm] (priority: 15)
+[ 48% 14630/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenastring.cc [arm] (priority: 15)
+[ 48% 14631/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_enum_util.cc [arm] (priority: 15)
+[ 48% 14632/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_util.cc [arm] (priority: 15)
+[ 48% 14633/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set.cc [arm] (priority: 15)
+[ 48% 14634/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/implicit_weak_message.cc [arm] (priority: 15)
+[ 48% 14635/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_lite.cc [arm] (priority: 15)
+[ 48% 14636/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/io_win32.cc [arm] (priority: 15)
+[ 48% 14637/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/inlined_string_field.cc [arm] (priority: 15)
+::notice::Recovery build heartbeat at 11:53:42 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.6Gi       373Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       5.0Gi       250Mi        40Mi        10Gi        10Gi
 Swap:           11Gi       135Mi        11Gi
