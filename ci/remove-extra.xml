@@ -19,7 +19,6 @@
     <remove-project name="platform/external/dng_sdk" path="external/dng_sdk" optional="true" />
     <remove-project name="platform/external/federated-compute" path="external/federated-compute" optional="true" />
     <remove-project name="platform/external/gson" path="external/gson" optional="true" />
-    <remove-project name="platform/external/guava" path="external/guava" optional="true" />
     <remove-project name="platform/external/icing" path="external/icing" optional="true" />
     <remove-project name="platform/external/jacoco" path="external/jacoco" optional="true" />
     <remove-project name="platform/external/kotlin-compose-compiler" path="external/kotlin-compose-compiler" optional="true" />
