@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T19:09:20Z
+stage=heartbeat time=2026-12-28T19:10:21Z
 --- uptime
-19:09:20 up  1:13,  0 users,  load average: 6.11, 5.97, 5.99
+19:10:21 up  1:14,  0 users,  load average: 6.15, 6.00, 6.00
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       1.5Gi        44Mi        10Gi        11Gi
+Mem:            15Gi       4.5Gi       1.1Gi        44Mi        10Gi        11Gi
 Swap:           11Gi        85Mi        11Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE  USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35168   33222 3221400 ninja
- 152704  152703 133848 clang++.real
-  33222   33212 130480 soong_ui
-   2180    2164 128208 Runner.Worker
-   2092    2087 108252 provjobd3370287
- 152710  152709 101120 clang++.real
- 152716  152715 98248 clang++.real
- 152722  152721 88932 clang++.real
-   2164    2043 78856 Runner.Listener
-   1474    1196 44632 ExtHandler
+  35168   33222 3222364 ninja
+ 156907  156906 158796 clang++.real
+  33222   33212 132260 soong_ui
+   2180    2164 128216 Runner.Worker
+   2092    2087 108296 provjobd3370287
+ 156912  156911 95236 clang++.real
+   2164    2043 78972 Runner.Listener
+ 156918  156917 78148 clang++.real
+ 156924  156923 70500 clang++.real
+   1474    1196 44648 ExtHandler
    1196       1 27604 Daemon
    1101       1 25992 networkd-dispat
- 152728   33210 21848 python3
+ 156931   33210 21748 python3
     164       1 16892 systemd-journal
 --- oom messages
 
---- build.log (16796 lines), last 150:
-[ 50% 15881/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/iso9660.c (priority: 14)
-[ 50% 15882/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/luks.c (priority: 14)
-[ 50% 15883/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/lsi_raid.c (priority: 14)
-[ 50% 15884/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/linux_raid.c (priority: 14)
-[ 50% 15885/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/netware.c (priority: 14)
-[ 50% 15886/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/lvm.c (priority: 14)
-[ 50% 15887/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/minix.c (priority: 14)
-[ 50% 15888/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/nilfs.c (priority: 14)
-[ 50% 15889/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/nvidia_raid.c (priority: 14)
-[ 50% 15890/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/ntfs.c (priority: 14)
-[ 50% 15891/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/ocfs.c (priority: 14)
-[ 50% 15892/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/promise_raid.c (priority: 14)
-[ 50% 15893/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/refs.c (priority: 14)
-[ 50% 15894/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/romfs.c (priority: 14)
-[ 50% 15895/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/reiserfs.c (priority: 14)
-[ 50% 15896/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/silicon_raid.c (priority: 14)
-[ 50% 15897/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/squashfs.c (priority: 14)
-[ 50% 15898/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/sysv.c (priority: 14)
-[ 50% 15899/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/swap.c (priority: 14)
-[ 50% 15900/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/ubifs.c (priority: 14)
-[ 50% 15901/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/superblocks.c (priority: 14)
-[ 50% 15902/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/ufs.c (priority: 14)
-[ 50% 15903/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/udf.c (priority: 14)
-[ 50% 15904/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/vfat.c (priority: 14)
-[ 50% 15905/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/vxfs.c (priority: 14)
-[ 50% 15906/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/via_raid.c (priority: 14)
-[ 50% 15907/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/vmfs.c (priority: 14)
-[ 50% 15908/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/evms.c (priority: 14)
-[ 50% 15909/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/xfs.c (priority: 14)
-[ 50% 15910/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/dm.c (priority: 14)
-[ 50% 15911/31226] target  C: libblkid <= bootable/recovery/libblkid/src/superblocks/zfs.c (priority: 14)
-[ 50% 15912/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/ioctl.c (priority: 14)
-[ 50% 15913/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/lvm.c (priority: 14)
-[ 50% 15914/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/md.c (priority: 14)
-[ 50% 15915/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/sysfs.c (priority: 14)
-[ 50% 15916/31226] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libutil-linux_intermediates/libutil-linux.so.toc (priority: 14)
-[ 50% 15917/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libbmlutils.so (priority: 14)
-[ 50% 15918/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libutil-linux.so (priority: 14)
-[ 50% 15919/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libchrome.so (priority: 14)
-[ 50% 15920/31226] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libcppcose_rkp.so (priority: 14)
-[ 50% 15921/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libf2fs_sparseblock.so (priority: 14)
-[ 50% 15922/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libmtdutils.so (priority: 14)
-[ 50% 15923/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libmmcutils.so (priority: 14)
-[ 50% 15924/31226] target  C: libblkid <= bootable/recovery/libblkid/src/topology/topology.c (priority: 14)
-[ 50% 15925/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libfscrypt.so (priority: 14)
-[ 51% 15926/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libgatekeeper_aidl.so (priority: 14)
-[ 51% 15927/31226] target SharedLib: libexfat_twrp (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libexfat_twrp_intermediates/LINKED/libexfat_twrp.so) (priority: 14)
-[ 51% 15928/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libhwbinder.so (priority: 14)
-[ 51% 15929/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeymaster4_1support.so (priority: 14)
-[ 51% 15930/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeymaster4support.so (priority: 14)
-[ 51% 15931/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeymaster_messages.so (priority: 14)
-[ 51% 15932/31226] target  C: libgpt_twrp <= bootable/recovery/gpt/gptcrc32.c (priority: 14)
-[ 51% 15933/31226] target Prebuilt: libkeymaster_portable_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeymaster_portable_intermediates/libkeymaster_portable.so) (priority: 14)
-[ 51% 15934/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libsoft_attestation_cert.so (priority: 14)
-[ 51% 15935/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeymint_support.so (priority: 14)
-[ 51% 15936/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeystore-attestation-application-id.so (priority: 14)
-[ 51% 15937/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib/libc++.so (priority: 14)
-[ 51% 15938/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libboot_control_client.so (priority: 14)
-[ 51% 15939/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeyutils.so (priority: 14)
-[ 51% 15940/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/android.hardware.boot-V1-ndk.so (priority: 14)
-[ 51% 15941/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libsysutils.so (priority: 14)
-[ 51% 15942/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libprotobuf-cpp-lite.so (priority: 14)
-[ 51% 15943/31226] target  C: libgpt_twrp <= bootable/recovery/gpt/gpt.c (priority: 14)
-[ 51% 15944/31226] target  C: libtar <= bootable/recovery/libtar/decode.c (priority: 14)
-[ 51% 15945/31226] target  C: libtar <= bootable/recovery/libtar/block.c (priority: 14)
-[ 51% 15946/31226] target  C: libtar <= bootable/recovery/libtar/append.c (priority: 14)
-bootable/recovery/libtar/append.c:123:3: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
-  123 |                 security_context_t selinux_context = NULL;
-      |                 ^
+--- build.log (17384 lines), last 150:
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 16221/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp (priority: 14)
+[ 51% 16222/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp (priority: 14)
+[ 51% 16223/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp (priority: 14)
+[ 51% 16224/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp (priority: 14)
+[ 51% 16225/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp (priority: 14)
+[ 51% 16226/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp (priority: 14)
+[ 51% 16227/31226] //frameworks/base/libs/androidfw:libandroidfw_pathutils static link libandroidfw_pathutils.a (priority: 14)
+[ 51% 16228/31226] //external/icu/libandroidicu/static_shim:libandroidicu_static static link libandroidicu_static.a (priority: 14)
+[ 51% 16229/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp (priority: 14)
+[ 51% 16230/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp (priority: 14)
+[ 51% 16231/31226] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp (priority: 14)
+[ 51% 16232/31226] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp (priority: 14)
+[ 51% 16233/31226] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp (priority: 14)
+[ 51% 16234/31226] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp (priority: 14)
+[ 51% 16235/31226] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp (priority: 14)
+[ 51% 16236/31226] //bootable/recovery:libaosprecovery clang++ install/wipe_device.cpp (priority: 14)
+[ 51% 16237/31226] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a (priority: 14)
+[ 52% 16238/31226] //bionic/libc/async_safe:libasync_safe header-abi-dumper async_safe_log.cpp [arm] (priority: 14)
+[ 52% 16239/31226] //bootable/recovery:libaosprecovery clang++ install/install.cpp (priority: 14)
+[ 52% 16240/31226] //system/core/libasyncio:libasyncio strip libasyncio.so [arm] (priority: 14)
+[ 52% 16241/31226] //system/core/libasyncio:libasyncio link libasyncio.so (priority: 14)
+[ 52% 16242/31226] //frameworks/native/libs/binder:libbinder strip libbinder.so (priority: 14)
+[ 52% 16243/31226] //bootable/recovery/bootloader_message:libbootloader_message strip libbootloader_message.so [arm] (priority: 14)
+[ 52% 16244/31226] //hardware/interfaces/boot/aidl/client:libboot_control_client link libboot_control_client.so (priority: 14)
+[ 52% 16245/31226] //external/brotli:libbrotli clang c/common/constants.c (priority: 14)
+[ 52% 16246/31226] //external/brotli:libbrotli clang c/common/context.c (priority: 14)
+[ 52% 16247/31226] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp (priority: 14)
+[ 52% 16248/31226] //external/brotli:libbrotli clang c/common/platform.c (priority: 14)
+[ 52% 16249/31226] //external/brotli:libbrotli clang c/common/dictionary.c (priority: 14)
+[ 52% 16250/31226] //external/brotli:libbrotli clang c/common/transform.c (priority: 14)
+[ 52% 16251/31226] //external/brotli:libbrotli clang c/dec/bit_reader.c (priority: 14)
+[ 52% 16252/31226] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp (priority: 14)
+bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
+   40 | static security_context_t selinux_context;
+      |        ^
 external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
    19 | __attribute__ ((deprecated))
       |                 ^
 1 warning generated.
-[ 51% 15947/31226] target  C: libtar <= bootable/recovery/libtar/encode.c (priority: 14)
-[ 51% 15948/31226] target  C: libtar <= bootable/recovery/libtar/handle.c (priority: 14)
-[ 51% 15949/31226] target  C: libtar <= bootable/recovery/libtar/output.c (priority: 14)
-[ 51% 15950/31226] target  C: libtar <= bootable/recovery/libtar/extract.c (priority: 14)
-[ 51% 15951/31226] target  C: libtar <= bootable/recovery/libtar/util.c (priority: 14)
-[ 51% 15952/31226] target  C: libtar <= bootable/recovery/libtar/basename.c (priority: 14)
-[ 51% 15953/31226] target  C: libtar <= bootable/recovery/libtar/strmode.c (priority: 14)
-[ 51% 15954/31226] target  C: libtar <= bootable/recovery/libtar/wrapper.c (priority: 14)
-[ 51% 15955/31226] target  C: libtar <= bootable/recovery/libtar/dirname.c (priority: 14)
-[ 51% 15956/31226] target  C: libtar <= bootable/recovery/libtar/libtar_hash.c (priority: 14)
-[ 51% 15957/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libselinux_intermediates/libselinux.so.toc (priority: 14)
-[ 51% 15958/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.boot@1.0_intermediates/android.hardware.boot@1.0.so.toc (priority: 14)
-[ 51% 15959/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.boot-V1-ndk_intermediates/android.hardware.boot-V1-ndk.so.toc (priority: 14)
-[ 51% 15960/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.confirmationui@1.0_intermediates/android.hardware.confirmationui@1.0.so.toc (priority: 14)
-[ 51% 15961/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.gatekeeper-V1-ndk_intermediates/android.hardware.gatekeeper-V1-ndk.so.toc (priority: 14)
-[ 51% 15962/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/lib_android_keymaster_keymint_utils_intermediates/lib_android_keymaster_keymint_utils.so.toc (priority: 14)
-[ 51% 15963/31226] target  C: libtar <= bootable/recovery/libtar/libtar_list.c (priority: 14)
-[ 51% 15964/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.keymaster@3.0_intermediates/android.hardware.keymaster@3.0.so.toc (priority: 14)
-[ 51% 15965/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.gatekeeper@1.0_intermediates/android.hardware.gatekeeper@1.0.so.toc (priority: 14)
-[ 51% 15966/31226] target  C: libtar <= bootable/recovery/libtar/android_utils.c (priority: 14)
-[ 51% 15967/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.keymaster@4.0_intermediates/android.hardware.keymaster@4.0.so.toc (priority: 14)
-[ 51% 15968/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.keymaster@4.1_intermediates/android.hardware.keymaster@4.1.so.toc (priority: 14)
-[ 51% 15969/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.weaver@1.0_intermediates/android.hardware.weaver@1.0.so.toc (priority: 14)
-[ 51% 15970/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.weaver-V2-ndk_intermediates/android.hardware.weaver-V2-ndk.so.toc (priority: 14)
-[ 51% 15971/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.system.keystore2-V4-ndk_intermediates/android.system.keystore2-V4-ndk.so.toc (priority: 14)
-[ 51% 15972/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.security.apc-ndk_intermediates/android.security.apc-ndk.so.toc (priority: 14)
-[ 51% 15973/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.security.authorization-ndk_intermediates/android.security.authorization-ndk.so.toc (priority: 14)
-[ 51% 15974/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libbinder_ndk_intermediates/libbinder_ndk.so.toc (priority: 14)
-[ 51% 15975/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.security.maintenance-ndk_intermediates/android.security.maintenance-ndk.so.toc (priority: 14)
-[ 51% 15976/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libext4_utils_intermediates/libext4_utils.so.toc (priority: 14)
-[ 51% 15977/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libboot_control_client_intermediates/libboot_control_client.so.toc (priority: 14)
-[ 51% 15978/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libf2fs_sparseblock_intermediates/libf2fs_sparseblock.so.toc (priority: 14)
-[ 51% 15979/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libbase_intermediates/libbase.so.toc (priority: 14)
-[ 51% 15980/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeymaster_messages_intermediates/libkeymaster_messages.so.toc (priority: 14)
-[ 51% 15981/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeymint_support_intermediates/libkeymint_support.so.toc (priority: 14)
-[ 51% 15982/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeystoreinfo_intermediates/libkeystoreinfo.so.toc (priority: 14)
-[ 51% 15983/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeystore-attestation-application-id_intermediates/libkeystore-attestation-application-id.so.toc (priority: 14)
-[ 51% 15984/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libprotobuf-cpp-lite_intermediates/libprotobuf-cpp-lite.so.toc (priority: 14)
-[ 51% 15985/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libhardware_intermediates/libhardware.so.toc (priority: 14)
-[ 51% 15986/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libfscrypt_intermediates/libfscrypt.so.toc (priority: 14)
-[ 51% 15987/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libhidlbase_intermediates/libhidlbase.so.toc (priority: 14)
-[ 51% 15988/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.so.toc (priority: 14)
-[ 51% 15989/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc (priority: 14)
-[ 51% 15990/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.so.toc (priority: 14)
-[ 51% 15991/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeymaster4support_intermediates/libkeymaster4support.so.toc (priority: 14)
-[ 51% 15992/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeymaster4_1support_intermediates/libkeymaster4_1support.so.toc (priority: 14)
-[ 51% 15993/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeyutils_intermediates/libkeyutils.so.toc (priority: 14)
-[ 51% 15994/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libhwbinder_intermediates/libhwbinder.so.toc (priority: 14)
-[ 51% 15995/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libchrome_intermediates/libchrome.so.toc (priority: 14)
-[ 51% 15996/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libbootloader_message_intermediates/libbootloader_message.so.toc (priority: 14)
-[ 51% 15997/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libgatekeeper_aidl_intermediates/libgatekeeper_aidl.so.toc (priority: 14)
-[ 51% 15998/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libsysutils_intermediates/libsysutils.so.toc (priority: 14)
-[ 51% 15999/31226] target Prebuilt: libscrypt_static (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/STATIC_LIBRARIES/libscrypt_static_intermediates/libscrypt_static.a) (priority: 14)
-[ 51% 16000/31226] target Prebuilt: libasync_safe (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/STATIC_LIBRARIES/libasync_safe_intermediates/libasync_safe.a) (priority: 14)
-[ 51% 16001/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeystoreinfo.so (priority: 14)
-[ 51% 16002/31226] target Prebuilt: libvold (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/STATIC_LIBRARIES/libvold_intermediates/libvold.a) (priority: 14)
-[ 51% 16003/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libtwrpdigest.so (priority: 14)
-[ 51% 16004/31226] target SharedLib: libtwadbbu (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libtwadbbu_intermediates/LINKED/libtwadbbu.so) (priority: 14)
-[ 51% 16005/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDebug.cpp (priority: 14)
-[ 51% 16006/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDevHandle.cpp (priority: 14)
-[ 51% 16007/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDevice.cpp (priority: 14)
-bootable/recovery/mtp/ffs/MtpDevice.cpp:162:38: warning: variable 'ep_ss_ep_comp_desc' set but not used [-Wunused-but-set-variable]
-  162 |                         struct usb_ss_ep_comp_descriptor *ep_ss_ep_comp_desc = NULL;
-      |                                                           ^
-1 warning generated.
-[ 51% 16008/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDataPacket.cpp (priority: 14)
-[ 51% 16009/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDeviceInfo.cpp (priority: 14)
-[ 51% 16010/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpEventPacket.cpp (priority: 14)
-[ 51% 16011/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpObjectInfo.cpp (priority: 14)
-[ 51% 16012/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpPacket.cpp (priority: 14)
-[ 51% 16013/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpRequestPacket.cpp (priority: 14)
-[ 51% 16014/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpResponsePacket.cpp (priority: 14)
-[ 51% 16015/31226] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpProperty.cpp (priority: 14)
-::notice::Recovery build heartbeat at 19:09:20 UTC
+[ 52% 16253/31226] //external/brotli:libbrotli clang c/dec/state.c (priority: 14)
+[ 52% 16254/31226] //external/brotli:libbrotli clang c/dec/huffman.c (priority: 14)
+[ 52% 16255/31226] //external/brotli:libbrotli clang c/dec/decode.c (priority: 14)
+[ 52% 16256/31226] //external/brotli:libbrotli clang c/enc/backward_references_hq.c (priority: 14)
+[ 52% 16257/31226] //external/brotli:libbrotli clang c/enc/bit_cost.c (priority: 14)
+[ 52% 16258/31226] //external/brotli:libbrotli clang c/enc/backward_references.c (priority: 14)
+[ 52% 16259/31226] //external/brotli:libbrotli clang c/enc/block_splitter.c (priority: 14)
+[ 52% 16260/31226] //external/brotli:libbrotli clang c/enc/brotli_bit_stream.c (priority: 14)
+[ 52% 16261/31226] //external/brotli:libbrotli clang c/enc/cluster.c (priority: 14)
+[ 52% 16262/31226] //external/brotli:libbrotli clang c/enc/command.c (priority: 14)
+[ 52% 16263/31226] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so (priority: 14)
+[ 52% 16264/31226] //external/brotli:libbrotli clang c/enc/dictionary_hash.c (priority: 14)
+[ 52% 16265/31226] //external/brotli:libbrotli clang c/enc/compress_fragment.c (priority: 14)
+[ 52% 16266/31226] //external/brotli:libbrotli clang c/enc/entropy_encode.c (priority: 14)
+[ 52% 16267/31226] //external/brotli:libbrotli clang c/enc/fast_log.c (priority: 14)
+[ 52% 16268/31226] //external/brotli:libbrotli clang c/enc/compress_fragment_two_pass.c (priority: 14)
+[ 52% 16269/31226] //external/brotli:libbrotli clang c/enc/encoder_dict.c (priority: 14)
+[ 52% 16270/31226] //external/brotli:libbrotli clang c/enc/literal_cost.c (priority: 14)
+[ 52% 16271/31226] //external/brotli:libbrotli clang c/enc/memory.c (priority: 14)
+[ 52% 16272/31226] //external/brotli:libbrotli clang c/enc/histogram.c (priority: 14)
+[ 52% 16273/31226] //external/brotli:libbrotli clang c/enc/utf8_util.c (priority: 14)
+[ 52% 16274/31226] //external/brotli:libbrotli clang c/enc/encode.c (priority: 14)
+[ 52% 16275/31226] //external/libcap:libcap link libcap.so [arm] (priority: 14)
+[ 52% 16276/31226] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 14)
+[ 52% 16277/31226] //external/brotli:libbrotli clang c/enc/static_dict.c (priority: 14)
+[ 52% 16278/31226] //external/libcap:libcap link libcap.so (priority: 14)
+[ 52% 16279/31226] //external/libcap:libcap clang libcap/cap_extint.c (priority: 14)
+[ 52% 16280/31226] //external/brotli:libbrotli clang c/enc/metablock.c (priority: 14)
+[ 52% 16281/31226] //external/libcap:libcap clang libcap/cap_file.c (priority: 14)
+[ 52% 16282/31226] //external/boringssl:libcrypto inject crypto hash [arm] (priority: 14)
+[ 52% 16283/31226] //external/libcap:libcap clang libcap/cap_flag.c (priority: 14)
+[ 52% 16284/31226] //system/core/libcutils:libcutils header-abi-dumper config_utils.cpp [arm] (priority: 14)
+[ 52% 16285/31226] //external/libcap:libcap clang libcap/cap_proc.c (priority: 14)
+[ 52% 16286/31226] //system/core/libcutils:libcutils header-abi-dumper iosched_policy.cpp [arm] (priority: 14)
+[ 52% 16287/31226] //external/libcap:libcap clang libcap/cap_text.c (priority: 14)
+[ 52% 16288/31226] //system/core/libcutils:libcutils header-abi-dumper load_file.cpp [arm] (priority: 14)
+[ 52% 16289/31226] //system/core/libcutils:libcutils header-abi-dumper native_handle.cpp [arm] (priority: 14)
+[ 52% 16290/31226] //system/core/libcutils:libcutils header-abi-dumper record_stream.cpp [arm] (priority: 14)
+[ 52% 16291/31226] //system/core/libcutils:libcutils header-abi-dumper strlcpy.c [arm] (priority: 14)
+[ 52% 16292/31226] //system/core/libcutils:libcutils header-abi-dumper fs.cpp [arm] (priority: 14)
+[ 52% 16293/31226] //system/core/libcutils:libcutils header-abi-dumper hashmap.cpp [arm] (priority: 14)
+[ 52% 16294/31226] //system/core/libcutils:libcutils header-abi-dumper multiuser.cpp [arm] (priority: 14)
+[ 52% 16295/31226] //system/core/libcutils:libcutils header-abi-dumper str_parms.cpp [arm] (priority: 14)
+[ 52% 16296/31226] //system/core/libcutils:libcutils header-abi-dumper android_reboot.cpp [arm] (priority: 14)
+[ 52% 16297/31226] //system/core/libcutils:libcutils header-abi-dumper fs_config.cpp [arm] (priority: 14)
+[ 52% 16298/31226] //system/core/libcutils:libcutils header-abi-dumper properties.cpp [arm] (priority: 14)
+[ 52% 16299/31226] //system/core/libcutils:libcutils header-abi-dumper klog.cpp [arm] (priority: 14)
+[ 52% 16300/31226] //system/core/libcutils:libcutils header-abi-dumper canned_fs_config.cpp [arm] (priority: 14)
+[ 52% 16301/31226] //system/core/libcutils:libcutils header-abi-dumper partition_utils.cpp [arm] (priority: 14)
+[ 52% 16302/31226] //system/core/libcutils:libcutils header-abi-dumper uevent.cpp [arm] (priority: 14)
+[ 52% 16303/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper sockets.cpp [arm] (priority: 14)
+[ 52% 16304/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper socket_inaddr_any_server_unix.cpp [arm] (priority: 14)
+[ 52% 16305/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper socket_local_client_unix.cpp [arm] (priority: 14)
+[ 52% 16306/31226] //system/core/libcutils:libcutils header-abi-dumper trace-dev.cpp [arm] (priority: 14)
+[ 52% 16307/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper socket_local_server_unix.cpp [arm] (priority: 14)
+[ 52% 16308/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper socket_network_client_unix.cpp [arm] (priority: 14)
+[ 52% 16309/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper sockets_unix.cpp [arm] (priority: 14)
+[ 52% 16310/31226] //external/libdrm:libdrm static link libdrm.a (priority: 14)
+[ 52% 16311/31226] //external/e2fsprogs/lib/e2p:libext2_e2p strip libext2_e2p.so (priority: 14)
+[ 52% 16312/31226] //external/e2fsprogs/lib/support:libext2_quota link libext2_quota.so [arm] (priority: 14)
+[ 52% 16313/31226] //system/core/libcutils:libcutils header-abi-dumper ashmem-dev.cpp [arm] (priority: 14)
+[ 52% 16314/31226] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp (priority: 14)
+[ 52% 16315/31226] //external/f2fs-tools:libf2fs_fmt static link libf2fs_fmt.a (priority: 14)
+[ 52% 16316/31226] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp (priority: 14)
+[ 52% 16317/31226] //system/extras/f2fs_utils:libf2fs_sparseblock strip libf2fs_sparseblock.so [arm] (priority: 14)
+[ 52% 16318/31226] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so [arm] (priority: 14)
+[ 52% 16319/31226] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so (priority: 14)
+[ 52% 16320/31226] //external/freetype:libft2 generate toc libft2.so (priority: 14)
+[ 52% 16321/31226] //system/extras/libfscrypt:libfscrypt strip libfscrypt.so [arm] (priority: 14)
+[ 52% 16322/31226] //external/freetype:libft2 link libft2.so [arm] (priority: 14)
+[ 52% 16323/31226] //bootable/recovery/fuse_sideload:libfusesideload generate toc libfusesideload.so (priority: 14)
+[ 52% 16324/31226] //system/core/libcutils:libcutils_sockets header-abi-dumper android_get_control_file.cpp [arm] (priority: 14)
+[ 52% 16325/31226] //bootable/recovery/fuse_sideload:libfusesideload link libfusesideload.so [arm] (priority: 14)
+[ 52% 16326/31226] //system/core/gatekeeperd:libgatekeeper_aidl strip libgatekeeper_aidl.so [arm] (priority: 14)
+[ 52% 16327/31226] //packages/modules/Gki/sysprop:libgkiprops sysprop android/sysprop/GkiProperties.sysprop (priority: 14)
+[ 52% 16328/31226] //system/gsid:libgsi link libgsi.so (priority: 14)
+[ 52% 16329/31226] //system/sepolicy/compat/libgenfslabelsversion:libgenfslabelsversion.ffi rustc src/lib.rs (priority: 14)
+[ 52% 16330/31226] //system/gsid:libgsi strip libgsi.so (priority: 14)
+[ 52% 16331/31226] //external/ntfs-3g:libfuse-lite link libfuse-lite.so (priority: 14)
+[ 52% 16332/31226] //hardware/libhardware:libhardware link libhardware.so (priority: 14)
+[ 52% 16333/31226] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a (priority: 14)
+[ 52% 16334/31226] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so (priority: 14)
+[ 52% 16335/31226] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp (priority: 14)
+[ 52% 16336/31226] //system/tools/hidl/utils:libhidl-gen-utils link libhidl-gen-utils.so [arm] (priority: 14)
+[ 52% 16337/31226] //system/libhwbinder:libhwbinder strip libhwbinder.so [arm] (priority: 14)
+[ 52% 16338/31226] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so (priority: 14)
+[ 52% 16339/31226] //bionic/libc:libicu4x_bionic clippy bionic/icu4x.rs (priority: 14)
+[ 52% 16340/31226] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a (priority: 14)
+[ 52% 16341/31226] //hardware/libhardware_legacy:libhardware_legacy link libhardware_legacy.so (priority: 14)
+[ 52% 16342/31226] //system/core/init:libinit protoc persistent_properties.proto (priority: 14)
+[ 52% 16343/31226] //system/core/init:libinit protoc subcontext.proto (priority: 14)
+[ 52% 16344/31226] //system/core/init:libinit protoc property_service.proto (priority: 14)
+[ 52% 16345/31226] //external/icu/icu4c/source/i18n:libicui18n generate toc libicui18n.so (priority: 14)
+[ 52% 16346/31226] //system/incremental_delivery/incfs:libincfs link libincfs.so [arm] (priority: 14)
+[ 52% 16347/31226] //system/core/init:libinit clang++ capabilities.cpp (priority: 14)
+[ 52% 16348/31226] //system/core/init:libinit clang++ action_parser.cpp (priority: 14)
+[ 52% 16349/31226] //system/core/init:libinit clang++ action.cpp (priority: 14)
+[ 52% 16350/31226] //system/core/init:libinit clang++ action_manager.cpp (priority: 14)
+::notice::Recovery build heartbeat at 19:10:21 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       1.6Gi        44Mi        10Gi        11Gi
+Mem:            15Gi       4.5Gi       1.1Gi        44Mi        10Gi        11Gi
 Swap:           11Gi        85Mi        11Gi
