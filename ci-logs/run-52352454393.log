@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T19:20:39Z
+stage=heartbeat time=2026-12-28T19:21:41Z
 --- uptime
-19:20:39 up  1:25,  0 users,  load average: 5.46, 5.80, 5.91
+19:21:41 up  1:26,  0 users,  load average: 6.08, 5.93, 5.95
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       974Mi        44Mi        10Gi        11Gi
+Mem:            15Gi       4.6Gi       574Mi        44Mi        10Gi        11Gi
 Swap:           11Gi        85Mi        11Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE  USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35168   33222 3233676 ninja
-  33222   33212 157848 soong_ui
+  35168   33222 3234564 ninja
+  33222   33212 160284 soong_ui
+ 182021  182020 144336 clang++.real
    2180    2164 130956 Runner.Worker
-   2092    2087 108848 provjobd3370287
- 180420  180419 101336 clang++.real
- 180426  180425 92444 clang++.real
- 180437  180436 85604 clang++.real
- 180432  180431 85308 clang++.real
-   2164    2043 79692 Runner.Listener
+ 182032  182031 124888 clang++.real
+ 182038  182037 122376 clang++.real
+ 182027  182026 118148 clang++.real
+   2092    2087 108060 provjobd3370287
+   2164    2043 79764 Runner.Listener
    1474    1196 44656 ExtHandler
    1196       1 27604 Daemon
    1101       1 25992 networkd-dispat
- 180445   33210 21908 python3
+ 182045   33210 21884 python3
     164       1 16956 systemd-journal
 --- oom messages
 
---- build.log (21334 lines), last 150:
-[ 63% 19941/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/via_raid.c (priority: 12)
-[ 63% 19942/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/vmfs.c (priority: 12)
-[ 63% 19943/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/vxfs.c (priority: 12)
-[ 63% 19944/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/xfs.c (priority: 12)
-[ 63% 19945/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/zfs.c (priority: 12)
-[ 63% 19946/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/dm.c (priority: 12)
-[ 63% 19947/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/evms.c (priority: 12)
-[ 63% 19948/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/ioctl.c (priority: 12)
-[ 63% 19949/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/lvm.c (priority: 12)
-[ 63% 19950/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/md.c (priority: 12)
-[ 63% 19951/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/sysfs.c (priority: 12)
-[ 63% 19952/31226] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libutil-linux_intermediates/libutil-linux.so.toc (priority: 12)
-[ 63% 19953/31226] target Prebuilt: libevent_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libevent_intermediates/libevent.so) (priority: 12)
-[ 63% 19954/31226] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/topology.c (priority: 12)
-[ 63% 19955/31226] target Strip: libexfat_twrp (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libexfat_twrp_intermediates/libexfat_twrp.so) (priority: 12)
-[ 63% 19956/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/log.c (priority: 12)
-[ 63% 19957/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/io.c (priority: 12)
-[ 63% 19958/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/lookup.c (priority: 12)
-[ 63% 19959/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/cluster.c (priority: 12)
-[ 63% 19960/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/mount.c (priority: 12)
-[ 63% 19961/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/repair.c (priority: 12)
-[ 63% 19962/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/time.c (priority: 12)
-[ 63% 19963/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/liblog_intermediates/liblog.so.toc (priority: 12)
-[ 63% 19964/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libext2_blkid.so (priority: 12)
-[ 63% 19965/31226] target Prebuilt: libext2_com_err_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libext2_com_err_intermediates/libext2_com_err.so) (priority: 12)
-[ 63% 19966/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libext2fs.so (priority: 12)
-[ 63% 19967/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/utf.c (priority: 12)
-[ 63% 19968/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/utils.c (priority: 12)
-[ 63% 19969/31226] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libmtdutils_intermediates/libmtdutils.so.toc (priority: 12)
-[ 63% 19970/31226] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libmmcutils_intermediates/libmmcutils.so.toc (priority: 12)
-[ 63% 19971/31226] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbmlutils_intermediates/libbmlutils.so.toc (priority: 12)
-[ 63% 19972/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/liblogwrap.so (priority: 12)
-[ 63% 19973/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libft2.so (priority: 12)
-[ 63% 19974/31226] target thumb C: libflashutils_32 <= bootable/recovery/flashutils/flashutils.c (priority: 12)
-[ 63% 19975/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libpng.so (priority: 12)
-[ 63% 19976/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libgpt_twrp.so (priority: 12)
-[ 63% 19977/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libjpeg.so (priority: 12)
-[ 63% 19978/31226] target Prebuilt: libpuresoftkeymasterdevice_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libpuresoftkeymasterdevice_intermediates/libpuresoftkeymasterdevice.so) (priority: 12)
-[ 63% 19979/31226] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libkeymaster_messages.so (priority: 12)
-[ 63% 19980/31226] target thumb C: libgpt_twrp_32 <= bootable/recovery/gpt/gptcrc32.c (priority: 12)
-[ 63% 19981/31226] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/node.c (priority: 12)
-[ 63% 19982/31226] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libsoft_attestation_cert.so (priority: 12)
-[ 63% 19983/31226] target Prebuilt: android.hardware.security.secureclock-V1-ndk.vendor_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.security.secureclock-V1-ndk.vendor_intermediates/android.hardware.security.secureclock-V1-ndk.vendor.so) (priority: 12)
-[ 63% 19984/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeymint.so (priority: 12)
-[ 64% 19985/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib/android.hardware.security.keymint-V1-ndk.so (priority: 12)
-[ 64% 19986/31226] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/vendor/lib/libc++.so (priority: 12)
-[ 64% 19987/31226] target Prebuilt: libbase.vendor_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbase.vendor_intermediates/libbase.vendor.so) (priority: 12)
-[ 64% 19988/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib/libcutils.so (priority: 12)
-[ 64% 19989/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeystore2_crypto.so (priority: 12)
-[ 64% 19990/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libfs_mgr_binder.so (priority: 12)
-[ 64% 19991/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libminuitwrp.so (priority: 12)
-[ 64% 19992/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libtar.so (priority: 12)
-[ 64% 19993/31226] target thumb C: libgpt_twrp_32 <= bootable/recovery/gpt/gpt.c (priority: 12)
-[ 64% 19994/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/decode.c (priority: 12)
-[ 64% 19995/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/append.c (priority: 12)
-bootable/recovery/libtar/append.c:123:3: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
-  123 |                 security_context_t selinux_context = NULL;
-      |                 ^
-external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
-   19 | __attribute__ ((deprecated))
-      |                 ^
+--- build.log (21650 lines), last 150:
+[ 64% 20183/31226] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/StorageAll.cpp [arm] (priority: 12)
+[ 64% 20184/31226] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so (priority: 12)
+[ 64% 20185/31226] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so [arm] (priority: 12)
+[ 64% 20186/31226] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service clang++ service.cpp (priority: 12)
+[ 64% 20187/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 12)
+[ 64% 20188/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
+[ 64% 20189/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 64% 20190/31226] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp [arm] (priority: 12)
+[ 64% 20191/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 64% 20192/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 64% 20193/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 64% 20194/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 64% 20195/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 64% 20196/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 64% 20197/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 64% 20198/31226] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/OemLockAll.cpp [arm] (priority: 12)
+[ 64% 20199/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 12)
+[ 64% 20200/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
+[ 64% 20201/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 64% 20202/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 64% 20203/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 64% 20204/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 64% 20205/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 64% 20206/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 64% 20207/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 64% 20208/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 64% 20209/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 64% 20210/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 64% 20211/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp (priority: 12)
+[ 64% 20212/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp (priority: 12)
+[ 64% 20213/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 64% 20214/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 64% 20215/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 12)
+[ 64% 20216/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
+[ 64% 20217/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 64% 20218/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
+[ 64% 20219/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 64% 20220/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 64% 20221/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
+[ 64% 20222/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
+[ 64% 20223/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 64% 20224/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
+[ 64% 20225/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 64% 20226/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 64% 20227/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 64% 20228/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
+[ 64% 20229/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
+[ 64% 20230/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 64% 20231/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 64% 20232/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
+[ 64% 20233/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 64% 20234/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp (priority: 12)
+[ 64% 20235/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
+[ 64% 20236/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 12)
+[ 64% 20237/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
+[ 64% 20238/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 64% 20239/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp (priority: 12)
+[ 64% 20240/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 64% 20241/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
+[ 64% 20242/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 64% 20243/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 64% 20244/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
+[ 64% 20245/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
+[ 64% 20246/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
+[ 64% 20247/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 64% 20248/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 64% 20249/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 64% 20250/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
+[ 64% 20251/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
+[ 64% 20252/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 64% 20253/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 64% 20254/31226] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so (priority: 12)
+[ 64% 20255/31226] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm] (priority: 12)
+[ 64% 20256/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 64% 20257/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
+[ 64% 20258/31226] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
+[ 64% 20259/31226] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp (priority: 12)
+[ 64% 20260/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so (priority: 12)
+[ 64% 20261/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so [arm] (priority: 12)
+[ 64% 20262/31226] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm] (priority: 12)
+[ 64% 20263/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpInfoId.cpp (priority: 12)
+[ 64% 20264/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpData.cpp (priority: 12)
+[ 64% 20265/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuthAlgMask.cpp (priority: 12)
+[ 64% 20266/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuxiliarySupplicantEventCode.cpp (priority: 12)
+[ 64% 20267/31226] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp (priority: 12)
+[ 64% 20268/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AssociationRejectionData.cpp (priority: 12)
+[ 64% 20269/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmDataFlagsMask.cpp (priority: 12)
+[ 64% 20270/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmStatusCode.cpp (priority: 12)
+[ 64% 20271/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssidChangeReason.cpp (priority: 12)
+[ 64% 20272/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BtCoexistenceMode.cpp (priority: 12)
+[ 64% 20273/31226] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 12)
+[ 64% 20274/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DebugLevel.cpp (priority: 12)
+[ 64% 20275/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppAkm.cpp (priority: 12)
+[ 64% 20276/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BandMask.cpp (priority: 12)
+[ 64% 20277/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmData.cpp (priority: 12)
+[ 64% 20278/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppCurve.cpp (priority: 12)
+[ 64% 20279/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppEventType.cpp (priority: 12)
+[ 64% 20280/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppFailureCode.cpp (priority: 12)
+[ 64% 20281/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppNetRole.cpp (priority: 12)
+[ 64% 20282/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppProgressCode.cpp (priority: 12)
+[ 64% 20283/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ConnectionCapabilities.cpp (priority: 12)
+[ 64% 20284/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppStatusErrorCode.cpp (priority: 12)
+[ 64% 20285/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapErrorCode.cpp (priority: 12)
+[ 64% 20286/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapMethod.cpp (priority: 12)
+[ 64% 20287/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapPhase2Method.cpp (priority: 12)
+[ 64% 20288/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ExtRadioWorkDefaults.cpp (priority: 12)
+[ 64% 20289/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConfigurationData.cpp (priority: 12)
+[ 64% 20290/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupCipherMask.cpp (priority: 12)
+[ 64% 20291/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupMgmtCipherMask.cpp (priority: 12)
+[ 64% 20292/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConnectionKeys.cpp (priority: 12)
+[ 64% 20293/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppResponderBootstrapInfo.cpp (priority: 12)
+[ 64% 20294/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpSubtypes.cpp (priority: 12)
+[ 64% 20295/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/FreqRange.cpp (priority: 12)
+[ 64% 20296/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GsmRand.cpp (priority: 12)
+[ 65% 20297/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpData.cpp (priority: 12)
+[ 65% 20298/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/INonStandardCertCallback.cpp (priority: 12)
+[ 65% 20299/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantCallback.cpp (priority: 12)
+[ 65% 20300/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIfaceCallback.cpp (priority: 12)
+[ 65% 20301/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pNetwork.cpp (priority: 12)
+[ 65% 20302/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIface.cpp (priority: 12)
+[ 65% 20303/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicant.cpp (priority: 12)
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicant.cpp:9:
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicant.h:15:
+In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
+      |                                                                      ^
+frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
+      |                                                                                    ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
+   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
+      |                                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
 1 warning generated.
-[ 64% 19996/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/block.c (priority: 12)
-[ 64% 19997/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/encode.c (priority: 12)
-[ 64% 19998/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/handle.c (priority: 12)
-[ 64% 19999/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/output.c (priority: 12)
-[ 64% 20000/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/extract.c (priority: 12)
-[ 64% 20001/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/util.c (priority: 12)
-[ 64% 20002/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/basename.c (priority: 12)
-[ 64% 20003/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/strmode.c (priority: 12)
-[ 64% 20004/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/wrapper.c (priority: 12)
-[ 64% 20005/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/libtar_hash.c (priority: 12)
-[ 64% 20006/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libz_intermediates/libz.so.toc (priority: 12)
-[ 64% 20007/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libselinux_intermediates/libselinux.so.toc (priority: 12)
-[ 64% 20008/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/dirname.c (priority: 12)
-[ 64% 20009/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.boot@1.0_intermediates/android.hardware.boot@1.0.so.toc (priority: 12)
-[ 64% 20010/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.boot-V1-ndk_intermediates/android.hardware.boot-V1-ndk.so.toc (priority: 12)
-[ 64% 20011/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.confirmationui@1.0_intermediates/android.hardware.confirmationui@1.0.so.toc (priority: 12)
-[ 64% 20012/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/lib_android_keymaster_keymint_utils_intermediates/lib_android_keymaster_keymint_utils.so.toc (priority: 12)
-[ 64% 20013/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.gatekeeper-V1-ndk_intermediates/android.hardware.gatekeeper-V1-ndk.so.toc (priority: 12)
-[ 64% 20014/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/libtar_list.c (priority: 12)
-[ 64% 20015/31226] target thumb C: libtar_32 <= bootable/recovery/libtar/android_utils.c (priority: 12)
-[ 64% 20016/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.gatekeeper@1.0_intermediates/android.hardware.gatekeeper@1.0.so.toc (priority: 12)
-[ 64% 20017/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.keymaster@3.0_intermediates/android.hardware.keymaster@3.0.so.toc (priority: 12)
-[ 64% 20018/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.keymaster@4.0_intermediates/android.hardware.keymaster@4.0.so.toc (priority: 12)
-[ 64% 20019/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.keymaster@4.1_intermediates/android.hardware.keymaster@4.1.so.toc (priority: 12)
-[ 64% 20020/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.weaver@1.0_intermediates/android.hardware.weaver@1.0.so.toc (priority: 12)
-[ 64% 20021/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.hardware.weaver-V2-ndk_intermediates/android.hardware.weaver-V2-ndk.so.toc (priority: 12)
-[ 64% 20022/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.security.apc-ndk_intermediates/android.security.apc-ndk.so.toc (priority: 12)
-[ 64% 20023/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.security.authorization-ndk_intermediates/android.security.authorization-ndk.so.toc (priority: 12)
-[ 64% 20024/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.system.keystore2-V4-ndk_intermediates/android.system.keystore2-V4-ndk.so.toc (priority: 12)
-[ 64% 20025/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/android.security.maintenance-ndk_intermediates/android.security.maintenance-ndk.so.toc (priority: 12)
-[ 64% 20026/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbinder_ndk_intermediates/libbinder_ndk.so.toc (priority: 12)
-[ 64% 20027/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libboot_control_client_intermediates/libboot_control_client.so.toc (priority: 12)
-[ 64% 20028/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libext4_utils_intermediates/libext4_utils.so.toc (priority: 12)
-[ 64% 20029/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbase_intermediates/libbase.so.toc (priority: 12)
-[ 64% 20030/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libf2fs_sparseblock_intermediates/libf2fs_sparseblock.so.toc (priority: 12)
-[ 64% 20031/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeymint_support_intermediates/libkeymint_support.so.toc (priority: 12)
-[ 64% 20032/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeymaster_messages_intermediates/libkeymaster_messages.so.toc (priority: 12)
-[ 64% 20033/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeystoreinfo_intermediates/libkeystoreinfo.so.toc (priority: 12)
-[ 64% 20034/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeystore-attestation-application-id_intermediates/libkeystore-attestation-application-id.so.toc (priority: 12)
-[ 64% 20035/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libhardware_intermediates/libhardware.so.toc (priority: 12)
-[ 64% 20036/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libprotobuf-cpp-lite_intermediates/libprotobuf-cpp-lite.so.toc (priority: 12)
-[ 64% 20037/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libfscrypt_intermediates/libfscrypt.so.toc (priority: 12)
-[ 64% 20038/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libhidlbase_intermediates/libhidlbase.so.toc (priority: 12)
-[ 64% 20039/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc (priority: 12)
-[ 64% 20040/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libutils_intermediates/libutils.so.toc (priority: 12)
-[ 64% 20041/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.so.toc (priority: 12)
-[ 64% 20042/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeymaster4support_intermediates/libkeymaster4support.so.toc (priority: 12)
-[ 64% 20043/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeymaster4_1support_intermediates/libkeymaster4_1support.so.toc (priority: 12)
-[ 64% 20044/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libkeyutils_intermediates/libkeyutils.so.toc (priority: 12)
-[ 64% 20045/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libchrome_intermediates/libchrome.so.toc (priority: 12)
-[ 64% 20046/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libhwbinder_intermediates/libhwbinder.so.toc (priority: 12)
-[ 64% 20047/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbootloader_message_intermediates/libbootloader_message.so.toc (priority: 12)
-[ 64% 20048/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libgatekeeper_aidl_intermediates/libgatekeeper_aidl.so.toc (priority: 12)
-[ 64% 20049/31226] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libsysutils_intermediates/libsysutils.so.toc (priority: 12)
-[ 64% 20050/31226] target Prebuilt: libasync_safe_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/STATIC_LIBRARIES/libasync_safe_intermediates/libasync_safe.a) (priority: 12)
-[ 64% 20051/31226] target Prebuilt: libscrypt_static_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/STATIC_LIBRARIES/libscrypt_static_intermediates/libscrypt_static.a) (priority: 12)
-[ 64% 20052/31226] target Prebuilt: libvold_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/STATIC_LIBRARIES/libvold_intermediates/libvold.a) (priority: 12)
-[ 64% 20053/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libsqlite.so (priority: 12)
-[ 64% 20054/31226] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libtwrpdigest_intermediates/libtwrpdigest.so.toc (priority: 12)
-[ 64% 20055/31226] target Strip: libtwadbbu (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libtwadbbu_intermediates/libtwadbbu.so) (priority: 12)
-[ 64% 20056/31226] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libtwrpmtp-ffs.so (priority: 12)
-[ 64% 20057/31226] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDebug.cpp (priority: 12)
-[ 64% 20058/31226] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDataPacket.cpp (priority: 12)
-[ 64% 20059/31226] target thumb C++: libtwadbbu_32 <= bootable/recovery/adbbu/libtwadbbu.cpp (priority: 12)
-bootable/recovery/adbbu/libtwadbbu.cpp:43:6: warning: variable 'bytes' set but not used [-Wunused-but-set-variable]
-   43 |         int bytes;
-      |             ^
-1 warning generated.
-[ 64% 20060/31226] target thumb C++: libtwadbbu_32 <= bootable/recovery/adbbu/twrpback.cpp (priority: 12)
-bootable/recovery/adbbu/twrpback.cpp:513:7: warning: variable 'compressed' set but not used [-Wunused-but-set-variable]
-  513 |         bool compressed, tweofrcvd, extraData;
-      |              ^
-bootable/recovery/adbbu/twrpback.cpp:513:30: warning: variable 'extraData' set but not used [-Wunused-but-set-variable]
-  513 |         bool compressed, tweofrcvd, extraData;
-      |                                     ^
-2 warnings generated.
-[ 64% 20061/31226] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDevice.cpp (priority: 12)
-bootable/recovery/mtp/ffs/MtpDevice.cpp:162:38: warning: variable 'ep_ss_ep_comp_desc' set but not used [-Wunused-but-set-variable]
-  162 |                         struct usb_ss_ep_comp_descriptor *ep_ss_ep_comp_desc = NULL;
-      |                                                           ^
-1 warning generated.
-[ 64% 20062/31226] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDeviceInfo.cpp (priority: 12)
-[ 64% 20063/31226] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDevHandle.cpp (priority: 12)
-[ 64% 20064/31226] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpEventPacket.cpp (priority: 12)
-::notice::Recovery build heartbeat at 19:20:39 UTC
+::notice::Recovery build heartbeat at 19:21:41 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       992Mi        44Mi        10Gi        11Gi
+Mem:            15Gi       4.6Gi       591Mi        44Mi        10Gi        11Gi
 Swap:           11Gi        85Mi        11Gi
