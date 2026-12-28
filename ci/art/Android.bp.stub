@@ -12,6 +12,7 @@ cc_library {
     recovery_available: true,
     ramdisk_available: true,
     vendor_ramdisk_available: true,
+    apex_available: ["com.android.runtime"],
     visibility: ["//visibility:public"],
 }
 
@@ -22,5 +23,6 @@ cc_library_static {
     recovery_available: true,
     ramdisk_available: true,
     vendor_ramdisk_available: true,
+    apex_available: ["com.android.runtime"],
     visibility: ["//visibility:public"],
 }
