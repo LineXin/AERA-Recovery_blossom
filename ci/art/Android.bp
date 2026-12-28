@@ -1,0 +1,26 @@
+// Minimal stand-in for the trimmed art/libdexfile/Android.bp.
+// Recovery build disables dexfile support in libunwindstack/debuggerd,
+// so these modules only need to exist for link/runtime resolution.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+cc_library {
+    name: "libdexfile",
+    vendor_available: true,
+    product_available: true,
+    recovery_available: true,
+    ramdisk_available: true,
+    vendor_ramdisk_available: true,
+    visibility: ["//visibility:public"],
+}
+
+cc_library_static {
+    name: "libdexfile_support",
+    vendor_available: true,
+    product_available: true,
+    recovery_available: true,
+    ramdisk_available: true,
+    vendor_ramdisk_available: true,
+    visibility: ["//visibility:public"],
+}
