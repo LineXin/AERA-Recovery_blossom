@@ -1,30 +1,19 @@
 --- a/system/unwinding/libunwindstack/Android.bp
 +++ b/system/unwinding/libunwindstack/Android.bp
-@@ -170,10 +170,13 @@ cc_library {
- 		native_bridge : {
- 		cflags : [ "-UDEXFILE_SUPPORT" ],
- 		exclude_srcs : [ "DexFile.cpp" ],
- 		exclude_static_libs : [ "libdexfile_support" ],
- 		exclude_runtime_libs : [ "libdexfile" ],
- 		},
- 		android : {
--		runtime_libs : [ "libdexfile" ], // libdexfile_support dependency
-+		cflags : [ "-UDEXFILE_SUPPORT" ],
-+		exclude_srcs : [ "DexFile.cpp" ],
-+		exclude_static_libs : [ "libdexfile_support" ],
-+		exclude_runtime_libs : [ "libdexfile" ],
- 		},
- 		linux : {
-@@ -230,13 +233,8 @@ cc_library_static {
- 		android : {
--		srcs : [
--		"AndroidLogStdout.cpp" ,
--		"DexFile.cpp" ,
--		],
--		cflags : [ "-DDEXFILE_SUPPORT" ],
--		whole_static_libs : [ "libdexfile_support" ],
-+		srcs : [
-+		"AndroidLogStdout.cpp" ,
-+		],
- 		},
- 		},
+@@ -197,3 +197,6 @@
+         android: {
+-            runtime_libs: ["libdexfile"], // libdexfile_support dependency
++            cflags: ["-UDEXFILE_SUPPORT"],
++            exclude_srcs: ["DexFile.cpp"],
++            exclude_static_libs: ["libdexfile_support"],
++            exclude_runtime_libs: ["libdexfile"],
+         },
+@@ -243,8 +243,5 @@
+         android: {
+             srcs: [
+                 "AndroidLogStdout.cpp",
+-                "DexFile.cpp",
+             ],
+-            cflags: ["-DDEXFILE_SUPPORT"],
+-            whole_static_libs: ["libdexfile_support"],
+         },
