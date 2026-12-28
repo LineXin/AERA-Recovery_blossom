@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T00:58:52Z
+stage=heartbeat time=2026-12-28T00:59:54Z
 --- uptime
-00:58:52 up 22 min,  0 users,  load average: 3.84, 3.74, 2.31
+00:59:54 up 23 min,  0 users,  load average: 4.68, 3.99, 2.49
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.2Gi       4.0Gi        34Mi       7.8Gi        11Gi
+Mem:            15Gi       4.1Gi       3.8Gi        34Mi       8.0Gi        11Gi
 Swap:           11Gi       127Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34864   32954 3166764 ninja
-   1883    1874 105284 provjobd4221739
-  35014   35013 96124 clang++.real
-   1964    1948 82568 Runner.Worker
-  35020   35019 77516 clang++.real
-  35026   35025 73960 clang++.real
-  35033   35027 64924 clang++.real
-   1948    1776 45608 Runner.Listener
-  32954   32945 34028 soong_ui
-   1291     972 26332 ExtHandler
+  34864   32954 3168620 ninja
+   1883    1874 102624 provjobd4221739
+   1964    1948 85768 Runner.Worker
+  37841   37840 57720 clang++.real
+   1948    1776 45716 Runner.Listener
+  37873   37871 43628 clang++.real
+  37864   37863 43124 clang++.real
+  32954   32945 37048 soong_ui
+  37833   37832 30372 clang++.real
+   1291     972 26592 ExtHandler
     903       1 24804 networkd-dispat
-  35040   32943 21724 python3
+  37854   32943 21840 python3
       1       0 16228 systemd
-    972       1 15640 Daemon
+    166       1 15644 systemd-journal
 --- oom messages
 
---- build.log (454 lines), last 150:
-Diff rename options
-    -B, --break-rewrites[=<n>[/<m>]]
-                          break complete rewrite changes into pairs of delete and create
-    -M, --find-renames[=<n>]
-                          detect renames
-    -D, --irreversible-delete
-                          omit the preimage for deletes
-    -C, --find-copies[=<n>]
-                          detect copies
-    --[no-]find-copies-harder
-                          use unmodified files as source to find copies
-    --no-renames          disable rename detection
-    --[no-]rename-empty   use empty blobs as rename source
-    --[no-]follow         continue listing the history of a file beyond renames
-    -l <n>                limit to cheap rename/copy detection if the number of rename/copy targets exceeds this value
-
-Diff algorithm options
-    --minimal             produce the smallest possible diff
-    -w, --ignore-all-space
-                          ignore whitespace when comparing lines
-    -b, --ignore-space-change
-                          ignore changes in amount of whitespace
-    --ignore-space-at-eol ignore changes in whitespace at EOL
-    --ignore-cr-at-eol    ignore carrier-return at the end of line
-    --ignore-blank-lines  ignore changes whose lines are all blank
-    -I, --[no-]ignore-matching-lines <regex>
-                          ignore changes whose all lines match <regex>
-    --[no-]indent-heuristic
-                          heuristic to shift diff hunk boundaries for easy reading
-    --patience            generate diff using the "patience diff" algorithm
-    --histogram           generate diff using the "histogram diff" algorithm
-    --diff-algorithm <algorithm>
-                          choose a diff algorithm
-    --anchored <text>     generate diff using the "anchored diff" algorithm
-    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
-    --word-diff-regex <regex>
-                          use <regex> to decide what a word is
-    --color-words[=<regex>]
-                          equivalent to --word-diff=color --word-diff-regex=<regex>
-    --[no-]color-moved[=<mode>]
-                          moved lines of code are colored differently
-    --[no-]color-moved-ws <mode>
-                          how white spaces are ignored in --color-moved
-
-Other diff options
-    --[no-]relative[=<prefix>]
-                          when run from subdir, exclude changes outside and show relative paths
-    -a, --[no-]text       treat all files as text
-    -R                    swap two inputs, reverse the diff
-    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
-    --[no-]quiet          disable all output of the program
-    --[no-]ext-diff       allow an external diff helper to be executed
-    --[no-]textconv       run external text conversion filters when comparing binary files
-    --ignore-submodules[=<when>]
-                          ignore changes to submodules in the diff generation
-    --submodule[=<format>]
-                          specify how differences in submodules are shown
-    --ita-invisible-in-index
-                          hide 'git add -N' entries from the index
-    --ita-visible-in-index
-                          treat 'git add -N' entries as real in the index
-    -S <string>           look for differences that change the number of occurrences of the specified string
-    -G <regex>            look for differences that change the number of occurrences of the specified regex
-    --pickaxe-all         show all changes in the changeset with -S or -G
-    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
-    -O <file>             control the order in which files appear in the output
-    --rotate-to <path>    show the change in the specified path first
-    --skip-to <path>      skip the output to the specified path
-    --find-object <object-id>
-                          look for differences that change the number of occurrences of the specified object
-    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
-                          select files by diff type
-    --max-depth <depth>   maximum tree depth to recurse
-    --output <file>       output to a specific file
-
-bootable/recovery/prebuilt/Android.mk:486: warning: vendor_hw:  bootable/recovery/prebuilt/relink.sh /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/bin/hw 
-bootable/recovery/orscmd/../aera_build.mk:782: warning: 'BOARD_BOOT_HEADER_VERSION' is not set. Defaulting to v1
-bootable/recovery/orscmd/../aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
-[ 95% 134/140] including device/qcom/twrp-common/Android.mk ...
-[ 96% 135/140] including device/xiaomi/blossom/Android.mk ...
-[ 97% 136/140] including external/magisk-prebuilt/Android.mk ...
-[ 97% 137/140] including vendor/twrp/Android.mk ...
-[ 98% 138/140] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/late-twrp_blossom.mk ...
-[ 99% 139/140] finishing legacy Make module parsing ...
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-tradefed-tests.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/catbox-tradefed has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-report-lib.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/csuite-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/csuite-tradefed-tests.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/csuite-tradefed has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/cts-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/cts-tradefed-tests.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/cts-tradefed has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/ats_console_deploy.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/ats_olc_server_local_mode_deploy.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/vts-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/vts-tradefed-tests.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/vts-tradefed has no license metadata
-build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
-find: 'frameworks/base/core/res/res': No such file or directory
-find: 'frameworks/base/packages/overlays/*/res/': No such file or directory
-[100% 140/140] writing legacy Make module rules ...
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-package.ninja is missing, regenerating...
-[ 98% 141/143] initializing packaging system ...
-[ 99% 142/143] including distdir.mk ...
-[100% 143/143] writing packaging rules ...
-Starting ninja...
-[  0% 144/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/linux_glibc_x86_64/pkg/github.com/google/blueprint/deptools.a (priority: 77)
-[  0% 145/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/android-archive-zip/linux_glibc_x86_64/pkg/android/soong/third_party/zip.a (priority: 77)
-[  0% 146/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/linux_glibc_x86_64/pkg/github.com/google/blueprint/pathtools.a (priority: 76)
-[  0% 147/29883] //prebuilts/clang/host/linux-x86:libc++ prebuilt shared library [linux_glibc] (priority: 76)
-[  0% 148/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-jar/linux_glibc_x86_64/pkg/android/soong/jar.a (priority: 76)
-[  0% 149/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-response/linux_glibc_x86_64/pkg/android/soong/response.a (priority: 76)
-[  0% 150/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/linux_glibc_x86_64/pkg/google.golang.org/protobuf/internal/detrand.a (priority: 75)
-[  0% 151/29883] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so [linux_glibc] (priority: 75)
-[  0% 152/29883] //external/icu/icu4c/source/common:libicuuc clang++ appendable.cpp [linux_glibc] (priority: 75)
-[  0% 153/29883] //external/icu/icu4c/source:libicuuc_stubdata clang++ stubdata/stubdata.cpp [linux_glibc] (priority: 76)
-[  0% 154/29883] //external/icu/libandroidicuinit:libandroidicuinit clang++ android_icu_init.cpp [linux_glibc] (priority: 76)
-[  0% 155/29883] //external/icu/libandroidicuinit:libandroidicuinit clang++ IcuRegistration.cpp [linux_glibc] (priority: 76)
-[  0% 156/29883] //external/icu/libandroidicuinit:libandroidicuinit static link libandroidicuinit.a [linux_glibc] (priority: 75)
-[  0% 157/29883] //external/icu/icu4c/source/common:libicuuc clang++ bmpset.cpp [linux_glibc] (priority: 75)
-[  0% 158/29883] //external/icu/icu4c/source/common:libicuuc clang++ brkeng.cpp [linux_glibc] (priority: 75)
-[  0% 159/29883] //external/icu/icu4c/source/common:libicuuc clang++ brkiter.cpp [linux_glibc] (priority: 75)
-[  0% 160/29883] //external/icu/icu4c/source/common:libicuuc clang++ bytestream.cpp [linux_glibc] (priority: 75)
-[  0% 161/29883] //external/icu/icu4c/source/common:libicuuc clang++ bytesinkutil.cpp [linux_glibc] (priority: 75)
-::notice::Recovery build heartbeat at 00:58:52 UTC
+--- build.log (925 lines), last 150:
+[  1% 484/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_decimfmtprops.cpp [linux_glibc] (priority: 73)
+[  1% 485/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_decimalquantity.cpp [linux_glibc] (priority: 73)
+[  1% 486/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_fluent.cpp [linux_glibc] (priority: 73)
+[  1% 487/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_formatimpl.cpp [linux_glibc] (priority: 73)
+[  1% 488/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_grouping.cpp [linux_glibc] (priority: 73)
+[  1% 489/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_integerwidth.cpp [linux_glibc] (priority: 73)
+[  1% 490/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_modifiers.cpp [linux_glibc] (priority: 73)
+[  1% 491/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_mapper.cpp [linux_glibc] (priority: 73)
+[  1% 492/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_multiplier.cpp [linux_glibc] (priority: 73)
+[  1% 493/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_longnames.cpp [linux_glibc] (priority: 73)
+[  1% 494/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_notation.cpp [linux_glibc] (priority: 73)
+[  1% 495/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_padding.cpp [linux_glibc] (priority: 73)
+[  1% 496/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_output.cpp [linux_glibc] (priority: 73)
+[  1% 497/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_patternmodifier.cpp [linux_glibc] (priority: 73)
+[  1% 498/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_scientific.cpp [linux_glibc] (priority: 73)
+[  1% 499/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_rounding.cpp [linux_glibc] (priority: 73)
+[  1% 500/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_patternstring.cpp [linux_glibc] (priority: 73)
+[  1% 501/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_simple.cpp [linux_glibc] (priority: 73)
+[  1% 502/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_symbolswrapper.cpp [linux_glibc] (priority: 73)
+[  1% 503/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_usageprefs.cpp [linux_glibc] (priority: 73)
+[  1% 504/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_skeletons.cpp [linux_glibc] (priority: 73)
+[  1% 505/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ number_utils.cpp [linux_glibc] (priority: 73)
+[  1% 506/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numfmt.cpp [linux_glibc] (priority: 73)
+[  1% 507/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_affixes.cpp [linux_glibc] (priority: 73)
+[  1% 508/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_compositions.cpp [linux_glibc] (priority: 73)
+[  1% 509/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_currency.cpp [linux_glibc] (priority: 73)
+[  1% 510/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_decimal.cpp [linux_glibc] (priority: 73)
+[  1% 511/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_parsednumber.cpp [linux_glibc] (priority: 73)
+[  1% 512/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_impl.cpp [linux_glibc] (priority: 73)
+[  1% 513/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_scientific.cpp [linux_glibc] (priority: 73)
+[  1% 514/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_symbols.cpp [linux_glibc] (priority: 73)
+[  1% 515/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_validators.cpp [linux_glibc] (priority: 73)
+[  1% 516/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_capi.cpp [linux_glibc] (priority: 73)
+[  1% 517/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_fluent.cpp [linux_glibc] (priority: 73)
+[  1% 518/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numsys.cpp [linux_glibc] (priority: 73)
+[  1% 519/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_impl.cpp [linux_glibc] (priority: 73)
+[  1% 520/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ persncal.cpp [linux_glibc] (priority: 73)
+[  1% 521/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ olsontz.cpp [linux_glibc] (priority: 73)
+[  1% 522/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ pluralranges.cpp [linux_glibc] (priority: 73)
+[  1% 523/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ plurfmt.cpp [linux_glibc] (priority: 73)
+[  1% 524/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ quant.cpp [linux_glibc] (priority: 73)
+[  1% 525/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ quantityformatter.cpp [linux_glibc] (priority: 73)
+[  1% 526/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ plurrule.cpp [linux_glibc] (priority: 73)
+[  1% 527/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt.cpp [linux_glibc] (priority: 73)
+[  1% 528/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_data.cpp [linux_glibc] (priority: 73)
+[  1% 529/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbnf.cpp [linux_glibc] (priority: 73)
+[  1% 530/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_rule.cpp [linux_glibc] (priority: 73)
+[  1% 531/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_pars.cpp [linux_glibc] (priority: 73)
+[  1% 532/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_set.cpp [linux_glibc] (priority: 73)
+[  1% 533/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rbtz.cpp [linux_glibc] (priority: 73)
+[  1% 534/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ regeximp.cpp [linux_glibc] (priority: 73)
+[  1% 535/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ regexst.cpp [linux_glibc] (priority: 73)
+[  1% 536/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ regextxt.cpp [linux_glibc] (priority: 73)
+[  1% 537/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ regexcmp.cpp [linux_glibc] (priority: 73)
+[  1% 538/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ region.cpp [linux_glibc] (priority: 73)
+[  1% 539/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ reldtfmt.cpp [linux_glibc] (priority: 73)
+[  1% 540/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ remtrans.cpp [linux_glibc] (priority: 73)
+[  1% 541/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ reldatefmt.cpp [linux_glibc] (priority: 73)
+[  1% 542/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ repattrn.cpp [linux_glibc] (priority: 73)
+[  1% 543/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rematch.cpp [linux_glibc] (priority: 73)
+[  1% 544/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ scientificnumberformatter.cpp [linux_glibc] (priority: 73)
+[  1% 545/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ scriptset.cpp [linux_glibc] (priority: 73)
+[  1% 546/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ rulebasedcollator.cpp [linux_glibc] (priority: 73)
+[  1% 547/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ selfmt.cpp [linux_glibc] (priority: 73)
+[  1% 548/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ search.cpp [linux_glibc] (priority: 73)
+[  1% 549/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ sharedbreakiterator.cpp [linux_glibc] (priority: 73)
+[  1% 550/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ smpdtfst.cpp [linux_glibc] (priority: 73)
+[  1% 551/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ simpletz.cpp [linux_glibc] (priority: 73)
+[  1% 552/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ sortkey.cpp [linux_glibc] (priority: 73)
+[  1% 553/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ standardplural.cpp [linux_glibc] (priority: 73)
+[  1% 554/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ string_segment.cpp [linux_glibc] (priority: 73)
+[  1% 555/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ smpdtfmt.cpp [linux_glibc] (priority: 73)
+[  1% 556/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ strmatch.cpp [linux_glibc] (priority: 73)
+[  1% 557/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ strrepl.cpp [linux_glibc] (priority: 73)
+[  1% 558/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ taiwncal.cpp [linux_glibc] (priority: 73)
+[  1% 559/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ stsearch.cpp [linux_glibc] (priority: 73)
+[  1% 560/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ titletrn.cpp [linux_glibc] (priority: 73)
+[  1% 561/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ timezone.cpp [linux_glibc] (priority: 73)
+[  1% 562/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tmunit.cpp [linux_glibc] (priority: 73)
+[  1% 563/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tmutamt.cpp [linux_glibc] (priority: 73)
+[  1% 564/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tolowtrn.cpp [linux_glibc] (priority: 73)
+[  1% 565/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ toupptrn.cpp [linux_glibc] (priority: 73)
+[  1% 566/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tmutfmt.cpp [linux_glibc] (priority: 73)
+[  1% 567/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ translit.cpp [linux_glibc] (priority: 73)
+[  1% 568/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ transreg.cpp [linux_glibc] (priority: 73)
+[  1% 569/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tridpars.cpp [linux_glibc] (priority: 73)
+[  1% 570/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tzgnames.cpp [linux_glibc] (priority: 73)
+[  1% 571/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tzfmt.cpp [linux_glibc] (priority: 73)
+[  1% 572/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tznames.cpp [linux_glibc] (priority: 73)
+[  1% 573/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tznames_impl.cpp [linux_glibc] (priority: 73)
+[  1% 574/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tzrule.cpp [linux_glibc] (priority: 73)
+[  1% 575/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ tztrans.cpp [linux_glibc] (priority: 73)
+[  1% 576/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucal.cpp [linux_glibc] (priority: 73)
+[  1% 577/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucln_in.cpp [linux_glibc] (priority: 73)
+[  1% 578/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucol.cpp [linux_glibc] (priority: 73)
+[  1% 579/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucol_res.cpp [linux_glibc] (priority: 73)
+[  1% 580/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucol_sit.cpp [linux_glibc] (priority: 73)
+[  1% 581/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucsdet.cpp [linux_glibc] (priority: 73)
+[  1% 582/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ucoleitr.cpp [linux_glibc] (priority: 73)
+[  1% 583/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ufieldpositer.cpp [linux_glibc] (priority: 73)
+[  1% 584/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ udatpg.cpp [linux_glibc] (priority: 73)
+[  1% 585/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ udateintervalformat.cpp [linux_glibc] (priority: 73)
+[  1% 586/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ udat.cpp [linux_glibc] (priority: 73)
+[  1% 587/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ulistformatter.cpp [linux_glibc] (priority: 73)
+[  1% 588/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ulocdata.cpp [linux_glibc] (priority: 73)
+[  1% 589/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ umsg.cpp [linux_glibc] (priority: 73)
+[  1% 590/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uitercollationiterator.cpp [linux_glibc] (priority: 73)
+[  1% 591/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ unesctrn.cpp [linux_glibc] (priority: 73)
+[  1% 592/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uni2name.cpp [linux_glibc] (priority: 73)
+[  1% 593/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ units_complexconverter.cpp [linux_glibc] (priority: 73)
+[  1% 594/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ units_converter.cpp [linux_glibc] (priority: 73)
+[  1% 595/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ units_router.cpp [linux_glibc] (priority: 73)
+[  1% 596/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ unumsys.cpp [linux_glibc] (priority: 73)
+[  1% 597/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ units_data.cpp [linux_glibc] (priority: 73)
+[  2% 598/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ unum.cpp [linux_glibc] (priority: 73)
+[  2% 599/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uregexc.cpp [linux_glibc] (priority: 73)
+[  2% 600/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ upluralrules.cpp [linux_glibc] (priority: 73)
+[  2% 601/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uregion.cpp [linux_glibc] (priority: 73)
+[  2% 602/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uregex.cpp [linux_glibc] (priority: 73)
+[  2% 603/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof_build.cpp [linux_glibc] (priority: 73)
+[  2% 604/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof.cpp [linux_glibc] (priority: 73)
+[  2% 605/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof_conf.cpp [linux_glibc] (priority: 73)
+[  2% 606/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ usearch.cpp [linux_glibc] (priority: 73)
+[  2% 607/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ utmscale.cpp [linux_glibc] (priority: 73)
+[  2% 608/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof_impl.cpp [linux_glibc] (priority: 73)
+[  2% 609/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ utrans.cpp [linux_glibc] (priority: 73)
+[  2% 610/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ utf16collationiterator.cpp [linux_glibc] (priority: 73)
+[  2% 611/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ windtfmt.cpp [linux_glibc] (priority: 73)
+[  2% 612/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ winnmfmt.cpp [linux_glibc] (priority: 73)
+[  2% 613/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ wintzimpl.cpp [linux_glibc] (priority: 73)
+[  2% 614/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ utf8collationiterator.cpp [linux_glibc] (priority: 73)
+[  2% 615/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ vzone.cpp [linux_glibc] (priority: 73)
+[  2% 616/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ zrule.cpp [linux_glibc] (priority: 73)
+[  2% 617/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ ztrans.cpp [linux_glibc] (priority: 73)
+[  2% 618/29883] //external/icu/icu4c/source/common:libicuuc generate toc libicuuc-host.so [linux_glibc] (priority: 73)
+[  2% 619/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-diff/linux_glibc_x86_64/pkg/github.com/google/go-cmp/cmp/internal/diff.a (priority: 72)
+[  2% 620/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-function/linux_glibc_x86_64/pkg/github.com/google/go-cmp/cmp/internal/function.a (priority: 72)
+[  2% 621/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ vtzone.cpp [linux_glibc] (priority: 73)
+[  2% 622/29883] //external/icu/icu4c/source/i18n:libicui18n clang++ zonemeta.cpp [linux_glibc] (priority: 73)
+[  2% 623/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-flags/linux_glibc_x86_64/pkg/google.golang.org/protobuf/internal/flags.a (priority: 72)
+[  2% 624/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-value/linux_glibc_x86_64/pkg/github.com/google/go-cmp/cmp/internal/value.a (priority: 72)
+[  2% 625/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/linux_glibc_x86_64/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a (priority: 72)
+::notice::Recovery build heartbeat at 00:59:53 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.2Gi       4.1Gi        34Mi       7.8Gi        11Gi
+Mem:            15Gi       4.1Gi       3.8Gi        34Mi       8.0Gi        11Gi
 Swap:           11Gi       127Mi        11Gi
-[  0% 162/29883] //external/icu/icu4c/source/common:libicuuc clang++ bytestrie.cpp [linux_glibc] (priority: 75)
+[  2% 626/29883] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_zip/linux_glibc_x86_64/obj/soong_zip (priority: 73)
+[  2% 627/29883] host Prebuilt: soong_zip (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/soong_zip_intermediates/soong_zip) (priority: 72)
+[  2% 628/29883] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoreflect/linux_glibc_x86_64/pkg/google.golang.org/protobuf/reflect/protoreflect.a (priority: 72)
+[  2% 629/29883] //external/icu/icu4c/source/i18n:libicui18n link libicui18n-host.so [linux_glibc] (priority: 72)
