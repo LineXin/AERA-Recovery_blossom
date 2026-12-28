@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-28T11:36:24Z
+stage=failed time=2026-12-28T11:37:24Z
 --- uptime
-11:36:24 up 55 min,  0 users,  load average: 6.22, 6.09, 5.70
+11:37:24 up 56 min,  0 users,  load average: 5.15, 5.90, 5.66
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.6Gi       1.6Gi        40Mi       9.8Gi        11Gi
+Mem:            15Gi       1.2Gi       4.5Gi        40Mi        10Gi        14Gi
 Swap:           11Gi       170Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 171M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 170.9M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35029   33096 3212212 ninja
-   1977    1962 185908 Runner.Worker
- 143190  143189 159960 clang++.real
-  33096   33087 121136 soong_ui
- 143204  143203 117408 clang++.real
-   1887    1880 111908 provjobd4276725
- 143210  143209 104648 clang++.real
-   1962    1784 65872 Runner.Listener
+   1977    1962 186920 Runner.Worker
+   1887    1880 127012 provjobd4276725
+   1962    1784 65908 Runner.Listener
    1298     979 30740 ExtHandler
- 143230  143229 25156 clang++.real
     915       1 24632 networkd-dispat
- 143219   33085 21864 python3
+ 148742  148730 22060 python3
       1       0 16164 systemd
-  25417       1 15028 systemd-journal
+  25417       1 15044 systemd-journal
+    979       1 14756 Daemon
+   1784       1 14324 hosted-compute-
+    242       1 12468 systemd-udevd
+   1139       1 12368 systemd
+  25428       1 11396 udisksd
+  25424       1 10776 systemd-resolve
 --- oom messages
 
---- build.log (15379 lines), last 150:
-[ 47% 14549/30445] //external/libnl:libnl clang lib/netfilter/nfnl.c (priority: 15)
-[ 47% 14550/30445] //external/libnl:libnl clang lib/genl/mngt.c (priority: 15)
-[ 47% 14551/30445] //external/libnl:libnl clang lib/route/addr.c (priority: 15)
-[ 47% 14552/30445] //external/libnl:libnl clang lib/route/link/api.c (priority: 15)
-[ 47% 14553/30445] //external/libnl:libnl clang lib/route/link/macsec.c (priority: 15)
-[ 47% 14554/30445] //external/libnl:libnl clang lib/route/link.c (priority: 15)
-[ 47% 14555/30445] //external/libnl:libnl clang lib/route/link/sriov.c (priority: 15)
-[ 47% 14556/30445] //external/libnl:libnl clang lib/route/link/vlan.c (priority: 15)
-[ 47% 14557/30445] //external/libnl:libnl clang lib/route/nexthop.c (priority: 15)
-[ 47% 14558/30445] //external/libnl:libnl clang lib/route/nexthop_encap.c (priority: 15)
-[ 47% 14559/30445] //external/libnl:libnl clang lib/route/nh_encap_mpls.c (priority: 15)
-[ 47% 14560/30445] //external/libnl:libnl clang lib/route/route.c (priority: 15)
-[ 47% 14561/30445] //external/libnl:libnl clang lib/route/route_utils.c (priority: 15)
-[ 47% 14562/30445] //external/libnl:libnl clang lib/route/rtnl.c (priority: 15)
-[ 47% 14563/30445] //external/libnl:libnl clang lib/route/route_obj.c (priority: 15)
-[ 47% 14564/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrlist.c (priority: 15)
-[ 47% 14565/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/acls.c (priority: 15)
-[ 47% 14566/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bitmap.c (priority: 15)
-[ 47% 14567/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bootsect.c (priority: 15)
-[ 47% 14568/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/collate.c (priority: 15)
-[ 47% 14569/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compat.c (priority: 15)
-[ 47% 14570/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/cache.c (priority: 15)
-[ 47% 14571/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/debug.c (priority: 15)
-[ 47% 14572/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/device.c (priority: 15)
-[ 47% 14573/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compress.c (priority: 15)
-[ 47% 14574/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrib.c (priority: 15)
-[ 47% 14575/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/efs.c (priority: 15)
-[ 47% 14576/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ea.c (priority: 15)
-[ 47% 14577/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/dir.c (priority: 15)
-[ 47% 14578/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/inode.c (priority: 15)
-[ 47% 14579/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ioctl.c (priority: 15)
-[ 47% 14580/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/index.c (priority: 15)
-[ 47% 14581/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/lcnalloc.c (priority: 15)
-[ 47% 14582/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logfile.c (priority: 15)
-[ 47% 14583/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logging.c (priority: 15)
-[ 47% 14584/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/misc.c (priority: 15)
-[ 47% 14585/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mst.c (priority: 15)
-[ 47% 14586/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/realpath.c (priority: 15)
-[ 47% 14587/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/object_id.c (priority: 15)
-[ 47% 14588/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mft.c (priority: 15)
-[ 47% 14589/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/reparse.c (priority: 15)
-[ 47% 14590/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/runlist.c (priority: 15)
-[ 47% 14591/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unix_io.c (priority: 15)
-[ 47% 14592/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/security.c (priority: 15)
-[ 47% 14593/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unistr.c (priority: 15)
-[ 47% 14594/30445] //bootable/recovery/otautil:libotautil static link libotautil.a [arm] (priority: 15)
-[ 47% 14595/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/xattrs.c (priority: 15)
-[ 47% 14596/30445] //external/ntfs-3g:libntfs-3g clang libntfs-3g/volume.c (priority: 15)
-[ 47% 14597/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerInterface.cpp (priority: 15)
-[ 47% 14598/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerProxy.cpp (priority: 15)
-[ 47% 14599/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/load_store.cpp (priority: 15)
-[ 47% 14600/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/GGLAssembler.cpp (priority: 15)
-[ 47% 14601/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/blending.cpp (priority: 15)
-[ 47% 14602/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ format.cpp (priority: 15)
-[ 47% 14603/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/texturing.cpp (priority: 15)
-[ 47% 14604/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ clear.cpp (priority: 15)
-[ 47% 14605/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ raster.cpp (priority: 15)
-[ 47% 14606/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ buffer.cpp (priority: 15)
-[ 47% 14607/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Disassembler.cpp (priority: 15)
-[ 47% 14608/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/col32cb16blend.S (priority: 15)
-[ 47% 14609/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/t32cb16blend.S (priority: 15)
-[ 47% 14610/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp (priority: 15)
-[ 47% 14611/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp (priority: 15)
-[ 47% 14612/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp (priority: 15)
-[ 47% 14613/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp (priority: 15)
-[ 48% 14614/30445] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Assembler.cpp (priority: 15)
-[ 48% 14615/30445] //external/libpng:libpng generate toc libpng.so [arm] (priority: 15)
-[ 48% 14616/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp (priority: 15)
-[ 48% 14617/30445] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp (priority: 15)
-[ 48% 14618/30445] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp (priority: 15)
-[ 48% 14619/30445] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp (priority: 15)
-[ 48% 14620/30445] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so (priority: 15)
-[ 48% 14621/30445] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so [linux_glibc] (priority: 15)
-[ 48% 14622/30445] //system/core/libprocessgroup/setup:libprocessgroup_setup link libprocessgroup_setup.so (priority: 15)
-[ 48% 14623/30445] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a (priority: 15)
-[ 48% 14624/30445] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a [linux_glibc] (priority: 15)
-[ 48% 14625/30445] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp (priority: 15)
-[ 48% 14626/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arena.cc [arm] (priority: 15)
-[ 48% 14627/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any_lite.cc [arm] (priority: 15)
-[ 48% 14628/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenaz_sampler.cc [arm] (priority: 15)
-[ 48% 14629/30445] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp (priority: 15)
-[ 48% 14630/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenastring.cc [arm] (priority: 15)
-[ 48% 14631/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_enum_util.cc [arm] (priority: 15)
-[ 48% 14632/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_util.cc [arm] (priority: 15)
-[ 48% 14633/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set.cc [arm] (priority: 15)
-[ 48% 14634/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/implicit_weak_message.cc [arm] (priority: 15)
-[ 48% 14635/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_lite.cc [arm] (priority: 15)
-[ 48% 14636/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/io_win32.cc [arm] (priority: 15)
-[ 48% 14637/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/inlined_string_field.cc [arm] (priority: 15)
-[ 48% 14638/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/strtod.cc [arm] (priority: 15)
-[ 48% 14639/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/coded_stream.cc [arm] (priority: 15)
-[ 48% 14640/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream.cc [arm] (priority: 15)
-[ 48% 14641/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream_impl.cc [arm] (priority: 15)
-[ 48% 14642/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc [arm] (priority: 15)
-[ 48% 14643/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/map.cc [arm] (priority: 15)
-[ 48% 14644/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/message_lite.cc [arm] (priority: 15)
-[ 48% 14645/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/parse_context.cc [arm] (priority: 15)
-[ 48% 14646/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/repeated_ptr_field.cc [arm] (priority: 15)
-[ 48% 14647/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/bytestream.cc [arm] (priority: 15)
-[ 48% 14648/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/repeated_field.cc [arm] (priority: 15)
-[ 48% 14649/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/int128.cc [arm] (priority: 15)
-[ 48% 14650/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/common.cc [arm] (priority: 15)
-[ 48% 14651/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/status.cc [arm] (priority: 15)
-[ 48% 14652/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/statusor.cc [arm] (priority: 15)
-[ 48% 14653/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringpiece.cc [arm] (priority: 15)
-[ 48% 14654/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringprintf.cc [arm] (priority: 15)
-[ 48% 14655/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/structurally_valid.cc [arm] (priority: 15)
-[ 48% 14656/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/time.cc [arm] (priority: 15)
-[ 48% 14657/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/strutil.cc [arm] (priority: 15)
-[ 48% 14658/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format_lite.cc [arm] (priority: 15)
-[ 48% 14659/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [arm] (priority: 15)
-[ 48% 14660/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [arm] (priority: 15)
-[ 48% 14661/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [arm] (priority: 15)
-[ 48% 14662/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [arm] (priority: 15)
-[ 48% 14663/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc [arm] (priority: 15)
-[ 48% 14664/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.pb.cc [arm] (priority: 15)
-[ 48% 14665/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor_database.cc [arm] (priority: 15)
-[ 48% 14666/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/duration.pb.cc [arm] (priority: 15)
-[ 48% 14667/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/empty.pb.cc [arm] (priority: 15)
-[ 48% 14668/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/dynamic_message.cc [arm] (priority: 15)
-[ 48% 14669/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set_heavy.cc [arm] (priority: 15)
-[ 48% 14670/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/field_mask.pb.cc [arm] (priority: 15)
-[ 48% 14671/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_bases.cc [arm] (priority: 15)
-[ 48% 14672/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.cc [arm] (priority: 15)
-[ 48% 14673/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_full.cc [arm] (priority: 15)
-[ 48% 14674/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/gzip_stream.cc [arm] (priority: 15)
-[ 48% 14675/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_reflection.cc [arm] (priority: 15)
-[ 48% 14676/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/printer.cc [arm] (priority: 15)
-[ 48% 14677/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/tokenizer.cc [arm] (priority: 15)
-[ 48% 14678/30445] //system/security/keystore2:libkeystore2 rustc src/lib.rs (priority: 15)
-[ 48% 14679/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/map_field.cc [arm] (priority: 15)
-[ 48% 14680/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/reflection_ops.cc [arm] (priority: 15)
-[ 48% 14681/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/message.cc [arm] (priority: 15)
-[ 48% 14682/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/service.cc [arm] (priority: 15)
-[ 48% 14683/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/substitute.cc [arm] (priority: 15)
-[ 48% 14684/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/source_context.pb.cc [arm] (priority: 15)
-[ 48% 14685/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/timestamp.pb.cc [arm] (priority: 15)
-[ 48% 14686/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/struct.pb.cc [arm] (priority: 15)
-[ 48% 14687/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/type.pb.cc [arm] (priority: 15)
-[ 48% 14688/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/delimited_message_util.cc [arm] (priority: 15)
-[ 48% 14689/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/unknown_field_set.cc [arm] (priority: 15)
-[ 48% 14690/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/text_format.cc [arm] (priority: 15)
-[ 48% 14691/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/field_comparator.cc [arm] (priority: 15)
-[ 48% 14692/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/field_mask_util.cc [arm] (priority: 15)
-[ 48% 14693/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/error_listener.cc [arm] (priority: 15)
-::notice::Recovery build heartbeat at 11:36:24 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.6Gi       1.6Gi        40Mi       9.8Gi        11Gi
-Swap:           11Gi       170Mi        11Gi
-[ 48% 14694/30445] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/datapiece.cc [arm] (priority: 15)
+--- build.log (16037 lines), last 150:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+3 warnings generated.
+[ 49% 15155/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpStorage.cpp (priority: 14)
+[ 49% 15156/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpUtils.cpp (priority: 14)
+[ 49% 15157/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/mtp_MtpServer.cpp (priority: 14)
+[ 49% 15158/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/twrpMtp.cpp (priority: 14)
+[ 49% 15159/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/btree.cpp (priority: 14)
+[ 49% 15160/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/mtp_MtpDatabase.cpp (priority: 14)
+[ 49% 15161/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/node.cpp (priority: 14)
+[ 49% 15162/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDescriptors.cpp (priority: 14)
+[ 49% 15163/30445] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libasyncio_intermediates/libasyncio.so.toc (priority: 14)
+[ 49% 15164/30445] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libusbhost_intermediates/libusbhost.so.toc (priority: 14)
+[ 49% 15165/30445] target Prebuilt: libtwrpinstall (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/STATIC_LIBRARIES/libtwrpinstall_intermediates/libtwrpinstall.a) (priority: 14)
+[ 49% 15166/30445] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libusbhost.so (priority: 14)
+[ 49% 15167/30445] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libext2_e2p.so (priority: 14)
+[ 49% 15168/30445] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/zip2zip (priority: 14)
+[ 49% 15169/30445] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/check_prop_prefix (priority: 14)
+[ 49% 15170/30445] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/IStats.aidl (priority: 14)
+[ 49% 15171/30445] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/VendorAtom.aidl (priority: 14)
+[ 49% 15172/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpFfsHandle.cpp (priority: 14)
+bootable/recovery/mtp/ffs/MtpFfsHandle.cpp:218:6: warning: variable 'ret' set but not used [-Wunused-but-set-variable]
+  218 |         int ret = 0;
+      |             ^
+1 warning generated.
+[ 49% 15173/30445] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/VendorAtomValue.aidl (priority: 14)
+[ 49% 15174/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/PosixAsyncIO.cpp (priority: 14)
+[ 49% 15175/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpFfsCompatHandle.cpp (priority: 14)
+[ 49% 15176/30445] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 link android.hardware.boot@1.2.so (priority: 14)
+[ 49% 15177/30445] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk link android.hardware.confirmationui-V1-ndk.so [arm] (priority: 14)
+[ 49% 15178/30445] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/types.cpp (priority: 14)
+[ 49% 15179/30445] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 strip android.hardware.confirmationui@1.0.so [arm] (priority: 14)
+[ 49% 15180/30445] //hardware/interfaces/fastboot/aidl:android.hardware.fastboot-V1-ndk link android.hardware.fastboot-V1-ndk.so (priority: 14)
+[ 49% 15181/30445] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk strip android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 14)
+[ 49% 15182/30445] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 strip android.hardware.gatekeeper@1.0.so [arm] (priority: 14)
+[ 49% 15183/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp (priority: 14)
+[ 49% 15184/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp (priority: 14)
+[ 49% 15185/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingState.cpp (priority: 14)
+[ 49% 15186/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealth.cpp (priority: 14)
+[ 49% 15187/30445] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 link android.hardware.fastboot@1.1.so (priority: 14)
+[ 49% 15188/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryPartStatus.cpp (priority: 14)
+[ 49% 15189/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryStatus.cpp (priority: 14)
+[ 49% 15190/30445] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 clang++ android/hardware/authsecret/1.0/AuthSecretAll.cpp (priority: 14)
+[ 49% 15191/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealthData.cpp (priority: 14)
+[ 49% 15192/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/DiskStats.cpp (priority: 14)
+[ 49% 15193/30445] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/StatsAll.cpp (priority: 14)
+[ 49% 15194/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/HealthInfo.cpp (priority: 14)
+[ 49% 15195/30445] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk generate toc android.hardware.health-V4-ndk.so (priority: 14)
+[ 49% 15196/30445] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk link android.hardware.health-V4-ndk.so [arm] (priority: 14)
+[ 49% 15197/30445] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk link android.hardware.health-V4-ndk.so (priority: 14)
+[ 49% 15198/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealth.cpp (priority: 14)
+[ 49% 15199/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp (priority: 14)
+[ 49% 15200/30445] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/StorageInfo.cpp (priority: 14)
+[ 49% 15201/30445] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so (priority: 14)
+[ 49% 15202/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so (priority: 14)
+[ 49% 15203/30445] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk link android.hardware.health.storage-V1-ndk.so (priority: 14)
+[ 49% 15204/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so [arm] (priority: 14)
+[ 49% 15205/30445] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 link android.hardware.health.storage@1.0.so (priority: 14)
+[ 49% 15206/30445] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk clang++ android/hardware/health/translate-ndk.cpp (priority: 14)
+[ 49% 15207/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp (priority: 14)
+[ 49% 15208/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp (priority: 14)
+[ 49% 15209/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so (priority: 14)
+[ 49% 15210/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk link android.hardware.security.keymint-V1-ndk.so (priority: 14)
+[ 49% 15211/30445] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp (priority: 14)
+[ 49% 15212/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
+[ 49% 15213/30445] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp (priority: 14)
+[ 49% 15214/30445] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk link android.hardware.security.keymint-V1-ndk.so [arm] (priority: 14)
+[ 49% 15215/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
+[ 49% 15216/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/Effect.aidl (priority: 14)
+[ 49% 15217/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
+[ 49% 15218/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibrator.aidl (priority: 14)
+[ 49% 15219/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
+[ 49% 15220/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
+[ 49% 15221/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
+[ 49% 15222/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/Effect.aidl (priority: 14)
+[ 50% 15223/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
+[ 50% 15224/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibrator.aidl (priority: 14)
+[ 50% 15225/30445] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/OemLockAll.cpp (priority: 14)
+[ 50% 15226/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
+[ 50% 15227/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl (priority: 14)
+[ 50% 15228/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl (priority: 14)
+[ 50% 15229/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl (priority: 14)
+[ 50% 15230/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
+[ 50% 15231/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
+[ 50% 15232/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl (priority: 14)
+[ 50% 15233/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
+[ 50% 15234/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl (priority: 14)
+[ 50% 15235/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
+[ 50% 15236/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl (priority: 14)
+[ 50% 15237/30445] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl (priority: 14)
+[ 50% 15238/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl (priority: 14)
+[ 50% 15239/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl (priority: 14)
+[ 50% 15240/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl (priority: 14)
+[ 50% 15241/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
+[ 50% 15242/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
+[ 50% 15243/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl (priority: 14)
+[ 50% 15244/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
+[ 50% 15245/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl (priority: 14)
+[ 50% 15246/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
+[ 50% 15247/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl (priority: 14)
+[ 50% 15248/30445] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl (priority: 14)
+[ 50% 15249/30445] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 link android.hardware.vibrator@1.1.so [arm] (priority: 14)
+[ 50% 15250/30445] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk strip android.hardware.weaver-V2-ndk.so [arm] (priority: 14)
+[ 50% 15251/30445] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 strip android.hardware.weaver@1.0.so [arm] (priority: 14)
+[ 50% 15252/30445] HIDL c++-sources: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2_genc++/gen/android/hardware/vibrator/1.2/VibratorAll.cpp' (priority: 14)
+[ 50% 15253/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk link android.hardware.wifi.common-V2-ndk.so (priority: 14)
+[ 50% 15254/30445] HIDL c++-headers: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2_genc++_headers/gen/android/hardware/vibrator/1.2/IVibrator.h' (priority: 14)
+[ 50% 15255/30445] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk link android.hardware.wifi.common-V2-ndk.so [arm] (priority: 14)
+[ 50% 15256/30445] //system/security/keystore2/aidl:android.security.apc-ndk strip android.security.apc-ndk.so [arm] (priority: 14)
+[ 50% 15257/30445] //system/security/keystore2/aidl:android.security.authorization-ndk strip android.security.authorization-ndk.so [arm] (priority: 14)
+[ 50% 15258/30445] //system/security/keystore2/aidl:android.security.maintenance-ndk strip android.security.maintenance-ndk.so [arm] (priority: 14)
+[ 50% 15259/30445] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 link android.hardware.vibrator@1.1.so (priority: 14)
+[ 50% 15260/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk link android.system.keystore2-V1-ndk.so [arm] (priority: 14)
+[ 50% 15261/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/AuthenticatorSpec.aidl (priority: 14)
+[ 50% 15262/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/Authorization.aidl (priority: 14)
+[ 50% 15263/30445] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 link android.hidl.token@1.0.so (priority: 14)
+[ 50% 15264/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/CreateOperationResponse.aidl (priority: 14)
+[ 50% 15265/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/Domain.aidl (priority: 14)
+[ 50% 15266/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/EphemeralStorageKeyResponse.aidl (priority: 14)
+[ 50% 15267/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/IKeystoreOperation.aidl (priority: 14)
+[ 50% 15268/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/IKeystoreSecurityLevel.aidl (priority: 14)
+[ 50% 15269/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/IKeystoreService.aidl (priority: 14)
+[ 50% 15270/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyDescriptor.aidl (priority: 14)
+[ 50% 15271/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyEntryResponse.aidl (priority: 14)
+[ 50% 15272/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyMetadata.aidl (priority: 14)
+[ 50% 15273/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyParameters.aidl (priority: 14)
+[ 50% 15274/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyPermission.aidl (priority: 14)
+[ 50% 15275/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk strip android.system.keystore2-V4-ndk.so [arm] (priority: 14)
+[ 50% 15276/30445] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk link android.system.suspend-V1-ndk.so [arm] (priority: 14)
+[ 50% 15277/30445] HIDL c++-sources: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++/gen/android/system/suspend/1.0/SystemSuspendAll.cpp' (priority: 14)
+[ 50% 15278/30445] HIDL c++-headers: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++_headers/gen/android/system/suspend/1.0/ISystemSuspend.h' (priority: 14)
+[ 50% 15279/30445] HIDL c++-sources: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++/gen/android/system/wifi/keystore/1.0/KeystoreAll.cpp' (priority: 14)
+[ 50% 15280/30445] HIDL c++-headers: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++_headers/gen/android/system/wifi/keystore/1.0/IKeystore.h' (priority: 14)
+[ 50% 15281/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/OperationChallenge.aidl (priority: 14)
+[ 50% 15282/30445] //system/libvintf:assemble_vintf link assemble_vintf [linux_glibc] (priority: 14)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/libvintf/assemble_vintf/linux_glibc_x86_64/assemble_vintf
+echo "module assemble_vintf missing dependencies: libvts_vintf_test_common" && false
+module assemble_vintf missing dependencies: libvts_vintf_test_common
+[ 50% 15283/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/ResponseCode.aidl (priority: 14)
+[ 50% 15284/30445] //system/apex/apexd:apex-info-list xsdc cpp (priority: 14)
+[ 50% 15285/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk link android.hardware.wifi.supplicant-V4-ndk.so (priority: 14)
+ninja: build stopped: subcommand failed.
+11:37:19 ninja failed with: exit status 1
+
+#### failed to build some targets (35:49 (mm:ss)) ####
+
