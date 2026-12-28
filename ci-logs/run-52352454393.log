@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T19:05:13Z
+stage=heartbeat time=2026-12-28T19:06:14Z
 --- uptime
-19:05:13 up  1:09,  0 users,  load average: 5.45, 5.83, 5.97
+19:06:14 up  1:10,  0 users,  load average: 5.74, 5.80, 5.94
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       581Mi        44Mi        10Gi        11Gi
+Mem:            15Gi       4.5Gi       701Mi        44Mi        10Gi        11Gi
 Swap:           11Gi        85Mi        11Gi
 --- swap
 NAME      TYPE      SIZE  USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE  USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35168   33222 3217512 ninja
- 144422  144421 155376 clang++.real
- 144440  144439 141152 clang++.real
- 144433  144432 141096 clang++.real
-   2180    2164 128100 Runner.Worker
-  33222   33212 116276 soong_ui
-   2092    2087 107368 provjobd3370287
-   2164    2043 78372 Runner.Listener
- 144445  144444 70808 clang++.real
-   1474    1196 44624 ExtHandler
+  35168   33222 3218408 ninja
+ 146370  146369 159056 clang++.real
+ 146363  146362 154304 clang++.real
+   2180    2164 128044 Runner.Worker
+  33222   33212 118028 soong_ui
+   2092    2087 107160 provjobd3370287
+ 146383  146382 92860 clang++.real
+   2164    2043 78444 Runner.Listener
+ 146390  146389 65392 clang++.real
+   1474    1196 44628 ExtHandler
    1196       1 27604 Daemon
    1101       1 25992 networkd-dispat
- 144452   33210 21712 python3
+ 146397   33210 21748 python3
     164       1 16748 systemd-journal
 --- oom messages
 
---- build.log (15412 lines), last 150:
-[ 46% 14627/31226] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp [arm] (priority: 15)
-[ 46% 14628/31226] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp [arm] (priority: 15)
-[ 46% 14629/31226] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp [arm] (priority: 15)
-[ 46% 14630/31226] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp (priority: 15)
-[ 46% 14631/31226] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk generate toc android.hardware.weaver-V2-ndk.so (priority: 15)
-[ 46% 14632/31226] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk link android.hardware.weaver-V2-ndk.so [arm] (priority: 15)
-[ 46% 14633/31226] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 generate toc android.hardware.weaver@1.0.so (priority: 15)
-[ 46% 14634/31226] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 link android.hardware.weaver@1.0.so [arm] (priority: 15)
-[ 46% 14635/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/DeauthenticationReasonCode.cpp (priority: 15)
-[ 46% 14636/31226] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp [arm] (priority: 15)
-[ 46% 14637/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/DeauthenticationReasonCode.cpp [arm] (priority: 15)
-[ 46% 14638/31226] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp (priority: 15)
-[ 46% 14639/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so (priority: 15)
-[ 46% 14640/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/OuiKeyedData.cpp (priority: 15)
-[ 46% 14641/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpInfoId.cpp (priority: 15)
-[ 46% 14642/31226] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/OuiKeyedData.cpp [arm] (priority: 15)
-[ 46% 14643/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuthAlgMask.cpp (priority: 15)
-[ 46% 14644/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuxiliarySupplicantEventCode.cpp (priority: 15)
-[ 46% 14645/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpData.cpp (priority: 15)
-[ 46% 14646/31226] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp [arm] (priority: 15)
-[ 46% 14647/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmDataFlagsMask.cpp (priority: 15)
-[ 46% 14648/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmStatusCode.cpp (priority: 15)
-[ 46% 14649/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssidChangeReason.cpp (priority: 15)
-[ 46% 14650/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BtCoexistenceMode.cpp (priority: 15)
-[ 46% 14651/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AssociationRejectionData.cpp (priority: 15)
-[ 46% 14652/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DebugLevel.cpp (priority: 15)
-[ 46% 14653/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppAkm.cpp (priority: 15)
-[ 46% 14654/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BandMask.cpp (priority: 15)
-[ 46% 14655/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmData.cpp (priority: 15)
-[ 46% 14656/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppCurve.cpp (priority: 15)
-[ 46% 14657/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppEventType.cpp (priority: 15)
-[ 46% 14658/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppFailureCode.cpp (priority: 15)
-[ 46% 14659/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppNetRole.cpp (priority: 15)
-[ 46% 14660/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppProgressCode.cpp (priority: 15)
-[ 46% 14661/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ConnectionCapabilities.cpp (priority: 15)
-[ 46% 14662/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppStatusErrorCode.cpp (priority: 15)
-[ 46% 14663/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapErrorCode.cpp (priority: 15)
-[ 46% 14664/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapMethod.cpp (priority: 15)
-[ 46% 14665/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapPhase2Method.cpp (priority: 15)
-[ 46% 14666/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ExtRadioWorkDefaults.cpp (priority: 15)
-[ 46% 14667/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConfigurationData.cpp (priority: 15)
-[ 46% 14668/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupCipherMask.cpp (priority: 15)
-[ 46% 14669/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupMgmtCipherMask.cpp (priority: 15)
-[ 46% 14670/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConnectionKeys.cpp (priority: 15)
-[ 46% 14671/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppResponderBootstrapInfo.cpp (priority: 15)
-[ 46% 14672/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpSubtypes.cpp (priority: 15)
-[ 46% 14673/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/FreqRange.cpp (priority: 15)
-[ 46% 14674/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GsmRand.cpp (priority: 15)
-[ 46% 14675/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpData.cpp (priority: 15)
-[ 46% 14676/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/INonStandardCertCallback.cpp (priority: 15)
-[ 47% 14677/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantCallback.cpp (priority: 15)
-[ 47% 14678/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIfaceCallback.cpp (priority: 15)
-[ 47% 14679/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicant.cpp (priority: 15)
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicant.cpp:9:
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicant.h:15:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
-      |                                                                      ^
-frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
-      |                                                                                    ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
-   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
-      |                                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 47% 14680/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIface.cpp (priority: 15)
-[ 47% 14681/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pNetwork.cpp (priority: 15)
-[ 47% 14682/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetworkCallback.cpp (priority: 15)
-[ 47% 14683/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetwork.cpp (priority: 15)
-[ 47% 14684/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceType.cpp (priority: 15)
-[ 47% 14685/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IpVersion.cpp (priority: 15)
-[ 47% 14686/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIfaceCallback.cpp (priority: 15)
-[ 47% 14687/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/KeyMgmtMask.cpp (priority: 15)
-[ 47% 14688/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/LegacyMode.cpp (priority: 15)
-[ 47% 14689/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboAssocDisallowedReasonCode.cpp (priority: 15)
-[ 47% 14690/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboCellularDataConnectionPrefValue.cpp (priority: 15)
-[ 47% 14691/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboTransitionReasonCode.cpp (priority: 15)
-[ 47% 14692/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MiracastMode.cpp (priority: 15)
-[ 47% 14693/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIface.cpp (priority: 15)
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicantStaIface.cpp:9:
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicantStaIface.h:15:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
-      |                                                                      ^
-frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
-      |                                                                                    ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
-   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
-      |                                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 47% 14694/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceInfo.cpp (priority: 15)
-[ 47% 14695/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MacAddress.cpp (priority: 15)
-[ 47% 14696/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MloLink.cpp (priority: 15)
-[ 47% 14697/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MscsParams.cpp (priority: 15)
-[ 47% 14698/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MloLinksInfo.cpp (priority: 15)
-[ 47% 14699/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MsduDeliveryInfo.cpp (priority: 15)
-[ 47% 14700/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkRequestEapSimGsmAuthParams.cpp (priority: 15)
-[ 47% 14701/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkRequestEapSimUmtsAuthParams.cpp (priority: 15)
-[ 47% 14702/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OcspType.cpp (priority: 15)
-[ 47% 14703/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OsuMethod.cpp (priority: 15)
-[ 47% 14704/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkResponseEapSimGsmAuthParams.cpp (priority: 15)
-[ 47% 14705/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkResponseEapSimUmtsAuthParams.cpp (priority: 15)
-[ 47% 14706/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OceRssiBasedAssocRejectAttr.cpp (priority: 15)
-[ 47% 14707/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pClientEapolIpAddressInfo.cpp (priority: 15)
-[ 47% 14708/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pAddGroupConfigurationParams.cpp (priority: 15)
-[ 47% 14709/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pConnectInfo.cpp (priority: 15)
-[ 47% 14710/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pCreateGroupOwnerInfo.cpp (priority: 15)
-[ 47% 14711/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pDirInfo.cpp (priority: 15)
-[ 47% 14712/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pFrameTypeMask.cpp (priority: 15)
-[ 47% 14713/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pDeviceFoundEventParams.cpp (priority: 15)
-[ 47% 14714/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pGroupCapabilityMask.cpp (priority: 15)
-[ 47% 14715/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pDiscoveryInfo.cpp (priority: 15)
-[ 47% 14716/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pExtListenInfo.cpp (priority: 15)
-[ 47% 14717/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pGoNegotiationReqEventParams.cpp (priority: 15)
-[ 47% 14718/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pGroupStartedEventParams.cpp (priority: 15)
-[ 47% 14719/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pInvitationEventParams.cpp (priority: 15)
-[ 47% 14720/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pProvDiscStatusCode.cpp (priority: 15)
-[ 47% 14721/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pPairingBootstrappingMethodMask.cpp (priority: 15)
-[ 47% 14722/31226] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pPeerClientDisconnectedEventParams.cpp (priority: 15)
-::notice::Recovery build heartbeat at 19:05:12 UTC
+--- build.log (15754 lines), last 150:
+[ 47% 14851/31226] //system/core/init:host_init_verifier clang++ service_parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14852/31226] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto (priority: 15)
+[ 47% 14853/31226] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so (priority: 15)
+[ 47% 14854/31226] //system/core/init:host_init_verifier clang++ proto/system/core/init/subcontext.pb.cc [linux_glibc] (priority: 15)
+[ 47% 14855/31226] //system/core/init:host_init_verifier clang++ subcontext.cpp [linux_glibc] (priority: 15)
+[ 47% 14856/31226] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage_read_api.cpp [arm] (priority: 15)
+[ 47% 14857/31226] //packages/modules/adb/proto:libadb_protos strip libadb_protos.so (priority: 15)
+[ 47% 14858/31226] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage/lib.rs.cc [arm] (priority: 15)
+[ 47% 14859/31226] //packages/modules/adb:libadb_sysdeps strip libadb_sysdeps.so (priority: 15)
+[ 47% 14860/31226] //packages/modules/adb/libs/libadbd_fs:libadbd_fs clang++ adbd_fs.cpp (priority: 15)
+[ 47% 14861/31226] //system/tools/aidl/metadata:libaidlmetadata static link libaidlmetadata.a [linux_glibc] (priority: 15)
+[ 47% 14862/31226] //system/core/init:host_init_verifier clang++ util.cpp [linux_glibc] (priority: 15)
+[ 47% 14863/31226] //external/icu/libandroidicu/static_shim:libandroidicu_static clang++ shim.cpp (priority: 15)
+[ 47% 14864/31226] //frameworks/base/libs/androidfw:libandroidfw_pathutils clang++ PathUtils.cpp (priority: 15)
+[ 47% 14865/31226] //system/libvintf:libassemblevintf static link libassemblevintf.a [linux_glibc] (priority: 15)
+[ 47% 14866/31226] //system/core/libasyncio:libasyncio generate toc libasyncio.so (priority: 15)
+[ 47% 14867/31226] //system/core/libasyncio:libasyncio link libasyncio.so [arm] (priority: 15)
+[ 47% 14868/31226] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp (priority: 15)
+[ 47% 14869/31226] //system/libbase:libbase static link libbase.a [arm] (priority: 15)
+[ 47% 14870/31226] //frameworks/native/libs/adbd_auth:libadbd_auth clang++ adbd_auth.cpp (priority: 15)
+[ 47% 14871/31226] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so [arm] (priority: 15)
+[ 47% 14872/31226] //packages/modules/adb/proto:libapp_processes_protos_lite clang++ proto/packages/modules/adb/proto/app_processes.pb.cc (priority: 15)
+[ 47% 14873/31226] //bootable/recovery/bootloader_message:libbootloader_message generate toc libbootloader_message.so (priority: 15)
+[ 47% 14874/31226] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so [arm] (priority: 15)
+[ 47% 14875/31226] //frameworks/native/libs/binder:libbinder link libbinder.so (priority: 15)
+[ 47% 14876/31226] //external/brotli:libbrotli static link libbrotli.a [arm] (priority: 15)
+[ 47% 14877/31226] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 15)
+[ 47% 14878/31226] //hardware/interfaces/boot/aidl/client:libboot_control_client clang++ BootControlClient.cpp (priority: 15)
+[ 47% 14879/31226] //external/libcap:libcap clang libcap/cap_extint.c (priority: 15)
+[ 47% 14880/31226] //external/libcap:libcap clang libcap/cap_file.c (priority: 15)
+[ 47% 14881/31226] //external/libcap:libcap clang libcap/cap_flag.c (priority: 15)
+[ 47% 14882/31226] //bootable/recovery/bootloader_message:libbootloader_message clang++ bootloader_message.cpp (priority: 15)
+[ 47% 14883/31226] //external/libcap:libcap clang libcap/cap_proc.c (priority: 15)
+[ 47% 14884/31226] //external/libcap:libcap clang libcap/cap_text.c (priority: 15)
+[ 47% 14885/31226] //external/libcap:libcap clang libcap/cap_alloc.c [arm] (priority: 15)
+[ 47% 14886/31226] //external/libcap:libcap clang libcap/cap_extint.c [arm] (priority: 15)
+[ 47% 14887/31226] //external/libcap:libcap clang libcap/cap_file.c [arm] (priority: 15)
+[ 47% 14888/31226] //external/libcap:libcap clang libcap/cap_flag.c [arm] (priority: 15)
+[ 47% 14889/31226] //external/libcap:libcap static link libcap.a [linux_glibc] (priority: 15)
+[ 47% 14890/31226] //system/core/healthd:libcharger_sysprop sysprop charger.sysprop (priority: 15)
+[ 47% 14891/31226] //external/libchrome:libchrome generate toc libchrome.so [arm] (priority: 15)
+[ 47% 14892/31226] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental static link libcom.android.sysprop.incremental.a [arm] (priority: 15)
+[ 47% 14893/31226] //external/libcap:libcap clang libcap/cap_proc.c [arm] (priority: 15)
+[ 47% 14894/31226] //external/libcap:libcap clang libcap/cap_text.c [arm] (priority: 15)
+[ 47% 14895/31226] //system/core/libcutils:libcutils static link libcutils.a [arm] (priority: 15)
+[ 47% 14896/31226] //external/boringssl:libcrypto generate toc libcrypto.so (priority: 15)
+[ 47% 14897/31226] //system/core/libcutils:libcutils static link libcutils.a (priority: 15)
+[ 47% 14898/31226] //system/core/libcutils:libcutils generate toc libcutils.so [arm] (priority: 15)
+[ 47% 14899/31226] //system/core/libcutils:libcutils generate toc libcutils.so [linux_glibc] (priority: 15)
+[ 47% 14900/31226] //external/libdrm:libdrm clang xf86drmHash.c (priority: 15)
+[ 47% 14901/31226] //external/boringssl:libcrypto link libcrypto.so [arm] (priority: 15)
+[ 47% 14902/31226] //external/libdrm:libdrm clang xf86drmRandom.c (priority: 15)
+[ 47% 14903/31226] //external/libdrm:libdrm clang xf86drmSL.c (priority: 15)
+[ 47% 14904/31226] //external/e2fsprogs/lib/blkid:libext2_blkid generate toc libext2_blkid.so [arm] (priority: 15)
+[ 47% 14905/31226] //external/libdrm:libdrm clang xf86drmMode.c (priority: 15)
+[ 47% 14906/31226] //external/libdrm:libdrm clang xf86drm.c (priority: 15)
+[ 47% 14907/31226] //external/e2fsprogs/lib/e2p:libext2_e2p link libext2_e2p.so (priority: 15)
+[ 47% 14908/31226] //external/e2fsprogs/lib/e2p:libext2_e2p generate toc libext2_e2p.so (priority: 15)
+[ 47% 14909/31226] //external/e2fsprogs/misc:libext2_misc generate toc libext2_misc.so (priority: 15)
+[ 47% 14910/31226] //external/e2fsprogs/lib/support:libext2_quota clang devname.c [arm] (priority: 15)
+[ 47% 14911/31226] //external/e2fsprogs/lib/support:libext2_quota clang dict.c [arm] (priority: 15)
+[ 47% 14912/31226] //external/e2fsprogs/lib/support:libext2_quota clang parse_qtype.c [arm] (priority: 15)
+[ 47% 14913/31226] //external/e2fsprogs/lib/support:libext2_quota clang mkquota.c [arm] (priority: 15)
+[ 47% 14914/31226] //external/e2fsprogs/lib/support:libext2_quota clang plausible.c [arm] (priority: 15)
+[ 47% 14915/31226] //external/e2fsprogs/lib/support:libext2_quota clang prof_err.c [arm] (priority: 15)
+[ 47% 14916/31226] //external/e2fsprogs/lib/support:libext2_quota clang profile_helpers.c [arm] (priority: 15)
+[ 47% 14917/31226] //external/e2fsprogs/lib/support:libext2_quota clang quotaio.c [arm] (priority: 15)
+[ 47% 14918/31226] //external/e2fsprogs/lib/support:libext2_quota clang profile.c [arm] (priority: 15)
+[ 47% 14919/31226] //external/e2fsprogs/lib/ext2fs:libext2fs generate toc libext2fs.so [arm] (priority: 15)
+[ 47% 14920/31226] //system/extras/ext4_utils:libext4_utils static link libext4_utils.a [arm] (priority: 15)
+[ 47% 14921/31226] //external/e2fsprogs/lib/support:libext2_quota clang quotaio_v2.c [arm] (priority: 15)
+[ 47% 14922/31226] //external/e2fsprogs/lib/support:libext2_quota clang quotaio_tree.c [arm] (priority: 15)
+[ 47% 14923/31226] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs_zoned.c (priority: 15)
+[ 47% 14924/31226] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs.c (priority: 15)
+[ 47% 14925/31226] //external/f2fs-tools:libf2fs_fmt clang lib/nls_utf8.c (priority: 15)
+[ 47% 14926/31226] //system/extras/f2fs_utils:libf2fs_sparseblock generate toc libf2fs_sparseblock.so (priority: 15)
+[ 47% 14927/31226] //system/extras/f2fs_utils:libf2fs_sparseblock link libf2fs_sparseblock.so [arm] (priority: 15)
+[ 47% 14928/31226] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format_utils.c (priority: 15)
+[ 47% 14929/31226] //system/core/fs_mgr:libfs_mgr link libfs_mgr.so [arm] (priority: 15)
+[ 47% 14930/31226] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format.c (priority: 15)
+[ 47% 14931/31226] //system/core/fs_mgr:libfs_mgr_binder generate toc libfs_mgr_binder.so [arm] (priority: 15)
+[ 47% 14932/31226] //system/extras/libfscrypt:libfscrypt generate toc libfscrypt.so (priority: 15)
+[ 47% 14933/31226] //system/core/fs_mgr/libfstab:libfstab static link libfstab.a [linux_glibc] (priority: 15)
+[ 47% 14934/31226] //system/extras/libfscrypt:libfscrypt link libfscrypt.so [arm] (priority: 15)
+[ 47% 14935/31226] //external/freetype:libft2 strip libft2.so (priority: 15)
+[ 47% 14936/31226] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc rustc generated_rust_staticlib/librustlibs.rs [arm] (priority: 15)
+[ 47% 14937/31226] //external/freetype:libft2 clang src/base/ftbbox.c [arm] (priority: 15)
+[ 47% 14938/31226] //external/freetype:libft2 clang src/base/ftbitmap.c [arm] (priority: 15)
+[ 47% 14939/31226] //external/freetype:libft2 clang src/base/ftdebug.c [arm] (priority: 15)
+[ 47% 14940/31226] //external/freetype:libft2 clang src/base/ftfstype.c [arm] (priority: 15)
+[ 47% 14941/31226] //external/freetype:libft2 clang src/base/ftgasp.c [arm] (priority: 15)
+[ 47% 14942/31226] //external/freetype:libft2 clang src/base/ftglyph.c [arm] (priority: 15)
+[ 47% 14943/31226] //external/freetype:libft2 clang src/base/ftinit.c [arm] (priority: 15)
+[ 47% 14944/31226] //external/freetype:libft2 clang src/autofit/autofit.c [arm] (priority: 15)
+[ 47% 14945/31226] //external/freetype:libft2 clang src/base/ftmm.c [arm] (priority: 15)
+[ 47% 14946/31226] //external/freetype:libft2 clang src/base/fttype1.c [arm] (priority: 15)
+[ 47% 14947/31226] //external/freetype:libft2 clang src/base/ftstroke.c [arm] (priority: 15)
+[ 47% 14948/31226] //external/freetype:libft2 clang src/base/ftsystem.c [arm] (priority: 15)
+[ 47% 14949/31226] //external/freetype:libft2 clang src/base/ftbase.c [arm] (priority: 15)
+[ 47% 14950/31226] //external/freetype:libft2 clang src/cid/type1cid.c [arm] (priority: 15)
+[ 47% 14951/31226] //external/freetype:libft2 clang src/gzip/ftgzip.c [arm] (priority: 15)
+[ 47% 14952/31226] //external/freetype:libft2 clang src/pshinter/pshinter.c [arm] (priority: 15)
+[ 47% 14953/31226] //external/freetype:libft2 clang src/cff/cff.c [arm] (priority: 15)
+[ 47% 14954/31226] //external/freetype:libft2 clang src/psnames/psnames.c [arm] (priority: 15)
+[ 47% 14955/31226] //external/freetype:libft2 clang src/raster/raster.c [arm] (priority: 15)
+[ 47% 14956/31226] //external/freetype:libft2 clang src/sdf/sdf.c [arm] (priority: 15)
+[ 47% 14957/31226] //external/freetype:libft2 clang src/psaux/psaux.c [arm] (priority: 15)
+[ 47% 14958/31226] //external/freetype:libft2 clang src/smooth/smooth.c [arm] (priority: 15)
+[ 47% 14959/31226] //external/freetype:libft2 clang src/svg/svg.c [arm] (priority: 15)
+[ 47% 14960/31226] //system/core/fs_mgr:libfs_mgr link libfs_mgr.so (priority: 15)
+[ 47% 14961/31226] //external/freetype:libft2 clang src/type1/type1.c [arm] (priority: 15)
+[ 47% 14962/31226] //external/freetype:libft2 clang src/sfnt/sfnt.c [arm] (priority: 15)
+[ 47% 14963/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_kern_chan.c (priority: 15)
+[ 47% 14964/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse.c (priority: 15)
+[ 47% 14965/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_loop.c (priority: 15)
+[ 47% 14966/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_session.c (priority: 15)
+[ 47% 14967/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_opt.c (priority: 15)
+[ 47% 14968/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_signals.c (priority: 15)
+[ 47% 14969/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fuse_lowlevel.c (priority: 15)
+[ 47% 14970/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/helper.c (priority: 15)
+[ 47% 14971/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/mount.c (priority: 15)
+[ 47% 14972/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/fusermount.c (priority: 15)
+[ 47% 14973/31226] //external/ntfs-3g:libfuse-lite clang libfuse-lite/mount_util.c (priority: 15)
+[ 47% 14974/31226] //bootable/recovery/fuse_sideload:libfusesideload strip libfusesideload.so (priority: 15)
+[ 47% 14975/31226] //system/core/gatekeeperd:libgatekeeper_aidl generate toc libgatekeeper_aidl.so (priority: 15)
+[ 47% 14976/31226] //system/core/gatekeeperd:libgatekeeper_aidl link libgatekeeper_aidl.so [arm] (priority: 15)
+[ 47% 14977/31226] //system/sepolicy/compat/libgenfslabelsversion:libgenfslabelsversion.ffi clippy src/lib.rs (priority: 15)
+[ 47% 14978/31226] //system/gsid:libgsi link libgsi.so (priority: 15)
+[ 47% 14979/31226] //hardware/libhardware:libhardware clang hardware.c (priority: 15)
+[ 47% 14980/31226] //external/freetype:libft2 clang src/truetype/truetype.c [arm] (priority: 15)
+[ 47% 14981/31226] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c (priority: 15)
+[ 47% 14982/31226] //system/tools/hidl/utils:libhidl-gen-utils strip libhidl-gen-utils.so (priority: 15)
+[ 47% 14983/31226] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_sideload.cpp [arm] (priority: 15)
+[ 47% 14984/31226] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_provider.cpp [arm] (priority: 15)
+[ 47% 14985/31226] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [linux_glibc] (priority: 15)
+[ 47% 14986/31226] //system/tools/hidl/metadata:libhidlmetadata generate toc libhidlmetadata.so [linux_glibc] (priority: 15)
+[ 47% 14987/31226] //system/libhwbinder:libhwbinder generate toc libhwbinder.so (priority: 15)
+[ 47% 14988/31226] //system/libhwbinder:libhwbinder link libhwbinder.so [arm] (priority: 15)
+[ 48% 14989/31226] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp (priority: 15)
+[ 48% 14990/31226] //external/icu/icu4c/source/i18n:libicui18n strip libicui18n.so (priority: 15)
+[ 48% 14991/31226] //system/incremental_delivery/incfs:libincfs strip libincfs.so (priority: 15)
+[ 48% 14992/31226] //system/incremental_delivery/incfs:libincfs clang incfs_ndk.c [arm] (priority: 15)
+[ 48% 14993/31226] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp [arm] (priority: 15)
+[ 48% 14994/31226] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp [arm] (priority: 15)
+[ 48% 14995/31226] //system/incremental_delivery/incfs:libincfs clang++ path.cpp [arm] (priority: 15)
+[ 48% 14996/31226] //external/rust/android-crates-io/crates/icu_casemap:libicu_casemap rustc src/lib.rs (priority: 15)
+::notice::Recovery build heartbeat at 19:06:14 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       592Mi        44Mi        10Gi        11Gi
+Mem:            15Gi       4.5Gi       717Mi        44Mi        10Gi        11Gi
 Swap:           11Gi        85Mi        11Gi
