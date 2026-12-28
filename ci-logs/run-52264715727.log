@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-28T09:43:04Z
+stage=heartbeat time=2026-12-28T09:44:06Z
 --- uptime
-09:43:04 up 24 min,  0 users,  load average: 4.32, 3.94, 2.53
+09:44:06 up 25 min,  0 users,  load average: 4.31, 3.94, 2.61
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       6.3Gi        34Mi       5.3Gi        11Gi
-Swap:           11Gi       182Mi        11Gi
+Mem:            15Gi       4.4Gi       3.7Gi        34Mi       7.9Gi        11Gi
+Swap:           11Gi       181Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 182.8M   -1
+/dev/dm-0 partition  12G 181.8M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35422   33639 3561556 ckati
-   2380    2376 123956 provjobd3044302
-   2443    2427 104360 Runner.Worker
-   2427    2350 57196 Runner.Listener
-  33639   33629 38936 soong_ui
-   1292    1012 27512 ExtHandler
+  35579   33639 3167984 ninja
+  37072   37071 122304 clang++.real
+   2443    2427 116696 Runner.Worker
+  37084   37083 111556 clang++.real
+   2380    2376 105240 provjobd3044302
+  37090   37089 104616 clang++.real
+  37095   37094 80160 clang++.real
+   2427    2350 55344 Runner.Listener
+  33639   33629 40300 soong_ui
+   1292    1012 27732 ExtHandler
     910       1 24972 networkd-dispat
-  35482   33628 21768 python3
+  37103   33628 21700 python3
    1012       1 20472 Daemon
       1       0 16280 systemd
-  25994       1 13700 systemd-journal
-    237       1 12912 systemd-udevd
-   1156       1 12476 systemd
-   2350       1 12220 hosted-compute-
 --- oom messages
 
---- build.log (247 lines), last 150:
-[  8% 11/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-depset/pkg/github.com/google/blueprint/depset.a
-[  9% 12/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-diff/pkg/github.com/google/go-cmp/cmp/internal/diff.a
-[ 10% 13/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-function/pkg/github.com/google/go-cmp/cmp/internal/function.a
-[ 10% 14/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/pkg/github.com/google/blueprint/pathtools.a
-[ 11% 15/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-testprotos/pkg/github.com/google/go-cmp/cmp/internal/testprotos.a
-[ 12% 16/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/pkg/google.golang.org/protobuf/internal/detrand.a
-[ 13% 17/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-android/pkg/google.golang.org/protobuf/android.a
-[ 14% 18/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-value/pkg/github.com/google/go-cmp/cmp/internal/value.a
-[ 14% 19/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-parser/pkg/github.com/google/blueprint/parser.a
-[ 15% 20/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-errors/pkg/google.golang.org/protobuf/internal/errors.a
-[ 16% 21/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-flags/pkg/google.golang.org/protobuf/internal/flags.a
-[ 17% 22/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a
-[ 17% 23/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-protowire/pkg/google.golang.org/protobuf/encoding/protowire.a
-[ 18% 24/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-pragma/pkg/google.golang.org/protobuf/internal/pragma.a
-[ 19% 25/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bpmodify/pkg/github.com/google/blueprint/bpmodify.a
-[ 20% 26/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-set/pkg/google.golang.org/protobuf/internal/set.a
-[ 21% 27/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-version/pkg/google.golang.org/protobuf/internal/version.a
-[ 21% 28/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/loadplugins/obj/loadplugins.a
-[ 22% 29/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoreflect/pkg/google.golang.org/protobuf/reflect/protoreflect.a
-[ 23% 30/128] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/loadplugins/obj/loadplugins
-[ 24% 31/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-descopts/pkg/google.golang.org/protobuf/internal/descopts.a
-[ 25% 32/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-messageset/pkg/google.golang.org/protobuf/internal/encoding/messageset.a
-[ 25% 33/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-descfmt/pkg/google.golang.org/protobuf/internal/descfmt.a
-[ 26% 34/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-genid/pkg/google.golang.org/protobuf/internal/genid.a
-[ 27% 35/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-strs/pkg/google.golang.org/protobuf/internal/strs.a
-[ 28% 36/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-text/pkg/google.golang.org/protobuf/internal/encoding/text.a
-[ 28% 37/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoregistry/pkg/google.golang.org/protobuf/reflect/protoregistry.a
-[ 29% 38/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-runtime-protoiface/pkg/google.golang.org/protobuf/runtime/protoiface.a
-[ 30% 39/128] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/loadplugins
-[ 31% 40/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-allowlists/pkg/android/soong/android/allowlists.a
-[ 32% 41/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp/pkg/github.com/google/go-cmp/cmp.a
-[ 32% 42/128] write /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc/pkg/android/soong/cc.a.embedcfg
-[ 33% 43/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-remoteexec/pkg/android/soong/remoteexec.a
-[ 34% 44/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-order/pkg/google.golang.org/protobuf/internal/order.a
-[ 35% 45/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-defval/pkg/google.golang.org/protobuf/internal/encoding/defval.a
-[ 35% 46/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-response/pkg/android/soong/response.a
-[ 36% 47/128] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/gen/plugin.go
-[ 37% 48/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-starlark-format/pkg/android/soong/starlark_fmt.a
-[ 38% 49/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-proto/pkg/google.golang.org/protobuf/proto.a
-[ 39% 50/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-proptools/pkg/github.com/google/blueprint/proptools.a
-[ 39% 51/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-shared/pkg/android/soong/shared.a
-[ 40% 52/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-prototext/pkg/google.golang.org/protobuf/encoding/prototext.a
-[ 41% 53/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-filedesc/pkg/google.golang.org/protobuf/internal/filedesc.a
-[ 42% 54/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-tag/pkg/google.golang.org/protobuf/internal/encoding/tag.a
-[ 42% 55/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint/pkg/github.com/google/blueprint.a
-[ 43% 56/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong/pkg/android/soong.a
-[ 44% 57/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-soongconfig/pkg/android/soong/android/soongconfig.a
-[ 45% 58/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap-bpdoc/pkg/github.com/google/blueprint/bootstrap/bpdoc.a
-[ 46% 59/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-impl/pkg/google.golang.org/protobuf/internal/impl.a
-[ 46% 60/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-filetype/pkg/google.golang.org/protobuf/internal/filetype.a
-[ 47% 61/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-runtime-protoimpl/pkg/google.golang.org/protobuf/runtime/protoimpl.a
-[ 48% 62/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap/pkg/github.com/google/blueprint/bootstrap.a
-[ 49% 63/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android_team_proto/pkg/android/soong/android/team_proto.a
-[ 50% 64/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/sbox_proto/pkg/android/soong/cmd/sbox/sbox_proto.a
-[ 50% 65/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-ui-metrics_proto/pkg/android/soong/ui/metrics/metrics_proto.a
-[ 51% 66/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android/pkg/android/soong/android.a
-[ 52% 67/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/kernel-config-soong-rules/pkg/android/soong/kernel/configs.a
-[ 53% 68/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig-build_flags/pkg/android/soong/aconfig/build_flags.a
-[ 53% 69/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aidl-library/pkg/android/soong/aidl_library.a
-[ 54% 70/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig/pkg/android/soong/aconfig.a
-[ 55% 71/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-bloaty/pkg/android/soong/bloaty.a
-[ 56% 72/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc-config/pkg/android/soong/cc/config.a
-[ 57% 73/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-ci-tests/pkg/android/soong/ci_tests.a
-[ 57% 74/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-compliance/pkg/android/soong/compliance.a
-[ 58% 75/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-dexpreopt/pkg/android/soong/dexpreopt.a
-[ 59% 76/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fuzz/pkg/android/soong/fuzz.a
-[ 60% 77/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-genrule/pkg/android/soong/genrule.a
-[ 60% 78/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-etc/pkg/android/soong/etc.a
-[ 61% 79/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-icu/pkg/android/soong/icu.a
-[ 62% 80/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-golang/pkg/android/soong/golang.a
-[ 63% 81/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fs_config/pkg/android/soong/fs_config.a
-[ 64% 82/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-java-config/pkg/android/soong/java/config.a
-[ 64% 83/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-java-config-error_prone/pkg/android/soong/java/config/error_prone.a
-[ 65% 84/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libchrome/pkg/android/soong/external/libchrome.a
-[ 66% 85/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-provenance/pkg/android/soong/provenance.a
-[ 67% 86/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-phony/pkg/android/soong/phony.a
-[ 67% 87/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust-config/pkg/android/soong/rust/config.a
-[ 68% 88/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-snapshot/pkg/android/soong/snapshot.a
-[ 69% 89/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-tradefed/pkg/android/soong/tradefed.a
-[ 70% 90/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-twrp-generator/pkg/twrp/soong/generator.a
-[ 71% 91/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-xml/pkg/android/soong/xml.a
-[ 71% 92/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc/pkg/android/soong/cc.a
-[ 72% 93/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aera_host_defaults/pkg/bootable/recovery/aeraui/build.a
-[ 73% 94/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-sdk/pkg/android/soong/android_sdk.a
-[ 74% 95/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-bpf/pkg/android/soong/bpf.a
-[ 75% 96/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-clang/pkg/android/soong/external/clang.a
-[ 75% 97/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libaosprecovery_defaults/pkg/bootable/recovery/libaosprecovery.a
-[ 76% 98/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-kernel/pkg/android/soong/kernel.a
-[ 77% 99/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-clang-prebuilts/pkg/android/soong/prebuilts/clang/host/linux-x86/clangprebuilts.a
-[ 78% 100/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libbpf/pkg/android/soong/bpf/libbpf.a
-[ 78% 101/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libminuitwrp_defaults/pkg/bootable/recovery/minuitwrp.a
-[ 79% 102/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-noto-fonts/pkg/android/soong/external/noto-fonts.a
-[ 80% 103/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-llvm/pkg/android/soong/external/llvm.a
-[ 81% 104/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-linkerconfig/pkg/android/soong/linkerconfig.a
-[ 82% 105/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-vold_defaults/pkg/system/vold.a
-[ 82% 106/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-python/pkg/android/soong/python.a
-[ 83% 107/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust/pkg/android/soong/rust.a
-[ 84% 108/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust-prebuilts/pkg/android/soong/prebuilts/rust/rustprebuilts.a
-[ 85% 109/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-java/pkg/android/soong/java.a
-[ 85% 110/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/hidl-soong-rules/pkg/android/soong/hidl.a
-[ 86% 111/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sh/pkg/android/soong/sh.a
-[ 87% 112/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig-codegen/pkg/android/soong/aconfig/codegen.a
-[ 88% 113/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-filesystem/pkg/android/soong/filesystem.a
-[ 89% 114/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/aidl-soong-rules/pkg/android/soong/aidl.a
-[ 89% 115/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-suite-harness/pkg/android/soong/tradefed/suite_harness.a
-[ 90% 116/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sysprop/pkg/android/soong/sysprop.a
-[ 91% 117/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-systemfeatures/pkg/android/soong/systemfeatures.a
-[ 92% 118/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fsgen/pkg/android/soong/fsgen.a
-[ 92% 119/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-tradefed-modules/pkg/android/soong/tradefed_modules.a
-[ 93% 120/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
-[ 94% 121/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
-[ 95% 122/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
-[ 96% 123/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
-[ 96% 124/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 97% 125/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 98% 126/128] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build
-[ 99% 127/128] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build
-::notice::Recovery build heartbeat at 09:39:57 UTC
+--- build.log (684 lines), last 150:
+[  0% 243/29885] //external/icu/icu4c/source/common:libicuuc clang++ ubidi.cpp [linux_glibc] (priority: 75)
+[  0% 244/29885] //external/icu/icu4c/source/common:libicuuc clang++ ubidiwrt.cpp [linux_glibc] (priority: 75)
+[  0% 245/29885] //external/icu/icu4c/source/common:libicuuc clang++ ubrk.cpp [linux_glibc] (priority: 75)
+[  0% 246/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucasemap_titlecase_brkiter.cpp [linux_glibc] (priority: 75)
+[  0% 247/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucase.cpp [linux_glibc] (priority: 75)
+[  0% 248/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucat.cpp [linux_glibc] (priority: 75)
+[  0% 249/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucasemap.cpp [linux_glibc] (priority: 75)
+[  0% 250/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucharstrie.cpp [linux_glibc] (priority: 75)
+[  0% 251/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucharstriebuilder.cpp [linux_glibc] (priority: 75)
+[  0% 252/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucharstrieiterator.cpp [linux_glibc] (priority: 75)
+[  0% 253/29885] //external/icu/icu4c/source/common:libicuuc clang++ uchar.cpp [linux_glibc] (priority: 75)
+[  0% 254/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucmndata.cpp [linux_glibc] (priority: 75)
+[  0% 255/29885] //external/icu/icu4c/source/common:libicuuc clang++ uchriter.cpp [linux_glibc] (priority: 75)
+[  0% 256/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucln_cmn.cpp [linux_glibc] (priority: 75)
+[  0% 257/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv.cpp [linux_glibc] (priority: 75)
+[  0% 258/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_cb.cpp [linux_glibc] (priority: 75)
+[  0% 259/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv2022.cpp [linux_glibc] (priority: 75)
+[  0% 260/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_bld.cpp [linux_glibc] (priority: 75)
+[  0% 261/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_cnv.cpp [linux_glibc] (priority: 75)
+[  0% 262/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_ct.cpp [linux_glibc] (priority: 75)
+[  0% 263/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_err.cpp [linux_glibc] (priority: 75)
+[  0% 264/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_ext.cpp [linux_glibc] (priority: 75)
+[  0% 265/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_io.cpp [linux_glibc] (priority: 75)
+[  0% 266/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_set.cpp [linux_glibc] (priority: 75)
+[  0% 267/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_lmb.cpp [linux_glibc] (priority: 75)
+[  0% 268/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u16.cpp [linux_glibc] (priority: 75)
+[  0% 269/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u32.cpp [linux_glibc] (priority: 75)
+[  0% 270/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u7.cpp [linux_glibc] (priority: 75)
+[  0% 271/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u8.cpp [linux_glibc] (priority: 75)
+[  0% 272/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvbocu.cpp [linux_glibc] (priority: 75)
+[  0% 273/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvdisp.cpp [linux_glibc] (priority: 75)
+[  0% 274/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvhz.cpp [linux_glibc] (priority: 75)
+[  0% 275/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvisci.cpp [linux_glibc] (priority: 75)
+[  0% 276/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvlat1.cpp [linux_glibc] (priority: 75)
+[  0% 277/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucol_swp.cpp [linux_glibc] (priority: 75)
+[  0% 278/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvscsu.cpp [linux_glibc] (priority: 75)
+[  0% 279/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvsel.cpp [linux_glibc] (priority: 75)
+[  0% 280/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucptrie.cpp [linux_glibc] (priority: 75)
+[  0% 281/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucnvmbcs.cpp [linux_glibc] (priority: 75)
+[  0% 282/29885] //external/icu/icu4c/source/common:libicuuc clang++ udatamem.cpp [linux_glibc] (priority: 75)
+[  0% 283/29885] //external/icu/icu4c/source/common:libicuuc clang++ udataswp.cpp [linux_glibc] (priority: 75)
+[  0% 284/29885] //external/icu/icu4c/source/common:libicuuc clang++ udata.cpp [linux_glibc] (priority: 75)
+[  0% 285/29885] //external/icu/icu4c/source/common:libicuuc clang++ uenum.cpp [linux_glibc] (priority: 75)
+[  0% 286/29885] //external/icu/icu4c/source/common:libicuuc clang++ ucurr.cpp [linux_glibc] (priority: 75)
+[  0% 287/29885] //external/icu/icu4c/source/common:libicuuc clang++ uhash.cpp [linux_glibc] (priority: 75)
+[  0% 288/29885] //external/icu/icu4c/source/common:libicuuc clang++ uhash_us.cpp [linux_glibc] (priority: 75)
+[  0% 289/29885] //external/icu/icu4c/source/common:libicuuc clang++ uidna.cpp [linux_glibc] (priority: 75)
+[  0% 290/29885] //external/icu/icu4c/source/common:libicuuc clang++ uinit.cpp [linux_glibc] (priority: 75)
+[  0% 291/29885] //external/icu/icu4c/source/common:libicuuc clang++ ulist.cpp [linux_glibc] (priority: 75)
+[  0% 292/29885] //external/icu/icu4c/source/common:libicuuc clang++ uinvchar.cpp [linux_glibc] (priority: 75)
+[  0% 293/29885] //external/icu/icu4c/source/common:libicuuc clang++ uiter.cpp [linux_glibc] (priority: 75)
+[  0% 294/29885] //external/icu/icu4c/source/common:libicuuc clang++ ulocale.cpp [linux_glibc] (priority: 75)
+[  0% 295/29885] //external/icu/icu4c/source/common:libicuuc clang++ uloc_keytype.cpp [linux_glibc] (priority: 75)
+[  0% 296/29885] //external/icu/icu4c/source/common:libicuuc clang++ uloc.cpp [linux_glibc] (priority: 75)
+[  0% 297/29885] //external/icu/icu4c/source/common:libicuuc clang++ umath.cpp [linux_glibc] (priority: 75)
+[  0% 298/29885] //external/icu/icu4c/source/common:libicuuc clang++ umapfile.cpp [linux_glibc] (priority: 75)
+[  1% 299/29885] //external/icu/icu4c/source/common:libicuuc clang++ uloc_tag.cpp [linux_glibc] (priority: 75)
+[  1% 300/29885] //external/icu/icu4c/source/common:libicuuc clang++ ulocbuilder.cpp [linux_glibc] (priority: 75)
+[  1% 301/29885] //external/icu/icu4c/source/common:libicuuc clang++ umutex.cpp [linux_glibc] (priority: 75)
+[  1% 302/29885] //external/icu/icu4c/source/common:libicuuc clang++ unifilt.cpp [linux_glibc] (priority: 75)
+[  1% 303/29885] //external/icu/icu4c/source/common:libicuuc clang++ unifunct.cpp [linux_glibc] (priority: 75)
+[  1% 304/29885] //external/icu/icu4c/source/common:libicuuc clang++ umutablecptrie.cpp [linux_glibc] (priority: 75)
+[  1% 305/29885] //external/icu/icu4c/source/common:libicuuc clang++ unifiedcache.cpp [linux_glibc] (priority: 75)
+[  1% 306/29885] //external/icu/icu4c/source/common:libicuuc clang++ unames.cpp [linux_glibc] (priority: 75)
+[  1% 307/29885] //external/icu/icu4c/source/common:libicuuc clang++ uniset_closure.cpp [linux_glibc] (priority: 75)
+[  1% 308/29885] //external/icu/icu4c/source/common:libicuuc clang++ uniset.cpp [linux_glibc] (priority: 75)
+[  1% 309/29885] //external/icu/icu4c/source/common:libicuuc clang++ uniset_props.cpp [linux_glibc] (priority: 75)
+[  1% 310/29885] //external/icu/icu4c/source/common:libicuuc clang++ unisetspan.cpp [linux_glibc] (priority: 75)
+[  1% 311/29885] //external/icu/icu4c/source/common:libicuuc clang++ unistr_case_locale.cpp [linux_glibc] (priority: 75)
+[  1% 312/29885] //external/icu/icu4c/source/common:libicuuc clang++ unistr_case.cpp [linux_glibc] (priority: 75)
+[  1% 313/29885] //external/icu/icu4c/source/common:libicuuc clang++ unistr.cpp [linux_glibc] (priority: 75)
+[  1% 314/29885] //external/icu/icu4c/source/common:libicuuc clang++ unistr_cnv.cpp [linux_glibc] (priority: 75)
+[  1% 315/29885] //external/icu/icu4c/source/common:libicuuc clang++ unistr_props.cpp [linux_glibc] (priority: 75)
+[  1% 316/29885] //external/icu/icu4c/source/common:libicuuc clang++ unistr_titlecase_brkiter.cpp [linux_glibc] (priority: 75)
+[  1% 317/29885] //external/icu/icu4c/source/common:libicuuc clang++ unorm.cpp [linux_glibc] (priority: 75)
+[  1% 318/29885] //external/icu/icu4c/source/common:libicuuc clang++ uobject.cpp [linux_glibc] (priority: 75)
+[  1% 319/29885] //external/icu/icu4c/source/common:libicuuc clang++ unormcmp.cpp [linux_glibc] (priority: 75)
+[  1% 320/29885] //external/icu/icu4c/source/common:libicuuc clang++ ures_cnv.cpp [linux_glibc] (priority: 75)
+[  1% 321/29885] //external/icu/icu4c/source/common:libicuuc clang++ uprops.cpp [linux_glibc] (priority: 75)
+[  1% 322/29885] //external/icu/icu4c/source/common:libicuuc clang++ usc_impl.cpp [linux_glibc] (priority: 75)
+[  1% 323/29885] //external/icu/icu4c/source/common:libicuuc clang++ uresdata.cpp [linux_glibc] (priority: 75)
+[  1% 324/29885] //external/icu/icu4c/source/common:libicuuc clang++ uscript.cpp [linux_glibc] (priority: 75)
+[  1% 325/29885] //external/icu/icu4c/source/common:libicuuc clang++ uresbund.cpp [linux_glibc] (priority: 75)
+[  1% 326/29885] //external/icu/icu4c/source/common:libicuuc clang++ uscript_props.cpp [linux_glibc] (priority: 75)
+[  1% 327/29885] //external/icu/icu4c/source/common:libicuuc clang++ uset.cpp [linux_glibc] (priority: 75)
+[  1% 328/29885] //external/icu/icu4c/source/common:libicuuc clang++ uset_props.cpp [linux_glibc] (priority: 75)
+[  1% 329/29885] //external/icu/icu4c/source/common:libicuuc clang++ usetiter.cpp [linux_glibc] (priority: 75)
+[  1% 330/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustack.cpp [linux_glibc] (priority: 75)
+[  1% 331/29885] //external/icu/icu4c/source/common:libicuuc clang++ ushape.cpp [linux_glibc] (priority: 75)
+[  1% 332/29885] //external/icu/icu4c/source/common:libicuuc clang++ usprep.cpp [linux_glibc] (priority: 75)
+[  1% 333/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustr_cnv.cpp [linux_glibc] (priority: 75)
+[  1% 334/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustr_wcs.cpp [linux_glibc] (priority: 75)
+[  1% 335/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustr_titlecase_brkiter.cpp [linux_glibc] (priority: 75)
+[  1% 336/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustrfmt.cpp [linux_glibc] (priority: 75)
+[  1% 337/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustrcase_locale.cpp [linux_glibc] (priority: 75)
+[  1% 338/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustrenum.cpp [linux_glibc] (priority: 75)
+[  1% 339/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustrcase.cpp [linux_glibc] (priority: 75)
+[  1% 340/29885] //external/icu/icu4c/source/common:libicuuc clang++ utf_impl.cpp [linux_glibc] (priority: 75)
+[  1% 341/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustring.cpp [linux_glibc] (priority: 75)
+[  1% 342/29885] //external/icu/icu4c/source/common:libicuuc clang++ ustrtrns.cpp [linux_glibc] (priority: 75)
+[  1% 343/29885] //external/icu/icu4c/source/common:libicuuc clang++ util.cpp [linux_glibc] (priority: 75)
+[  1% 344/29885] //external/icu/icu4c/source/common:libicuuc clang++ utext.cpp [linux_glibc] (priority: 75)
+[  1% 345/29885] //external/icu/icu4c/source/common:libicuuc clang++ util_props.cpp [linux_glibc] (priority: 75)
+[  1% 346/29885] //external/icu/icu4c/source/common:libicuuc clang++ utrace.cpp [linux_glibc] (priority: 75)
+[  1% 347/29885] //external/icu/icu4c/source/common:libicuuc clang++ utrie2.cpp [linux_glibc] (priority: 75)
+[  1% 348/29885] //external/icu/icu4c/source/common:libicuuc clang++ utrie.cpp [linux_glibc] (priority: 75)
+[  1% 349/29885] //external/icu/icu4c/source/common:libicuuc clang++ utypes.cpp [linux_glibc] (priority: 75)
+[  1% 350/29885] //external/icu/icu4c/source/common:libicuuc clang++ utrie2_builder.cpp [linux_glibc] (priority: 75)
+[  1% 351/29885] //external/icu/icu4c/source/common:libicuuc clang++ utrie_swap.cpp [linux_glibc] (priority: 75)
+[  1% 352/29885] //external/icu/icu4c/source/common:libicuuc clang++ uvectr64.cpp [linux_glibc] (priority: 75)
+[  1% 353/29885] //external/icu/icu4c/source/common:libicuuc clang++ uvectr32.cpp [linux_glibc] (priority: 75)
+[  1% 354/29885] //external/icu/icu4c/source:libicuuc_stubdata static link libicuuc_stubdata.a [linux_glibc] (priority: 75)
+[  1% 355/29885] //external/icu/icu4c/source/common:libicuuc clang++ uvector.cpp [linux_glibc] (priority: 75)
+[  1% 356/29885] //external/icu/icu4c/source/common:libicuuc clang++ wintz.cpp [linux_glibc] (priority: 75)
+[  1% 357/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-flags/linux_glibc_x86_64/pkg/github.com/google/go-cmp/cmp/internal/flags.a (priority: 73)
+[  1% 358/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-errors/linux_glibc_x86_64/pkg/google.golang.org/protobuf/internal/errors.a (priority: 74)
+[  1% 359/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-testprotos/linux_glibc_x86_64/pkg/github.com/google/go-cmp/cmp/internal/testprotos.a (priority: 73)
+[  1% 360/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-protowire/linux_glibc_x86_64/pkg/google.golang.org/protobuf/encoding/protowire.a (priority: 73)
+[  1% 361/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-pragma/linux_glibc_x86_64/pkg/google.golang.org/protobuf/internal/pragma.a (priority: 73)
+[  1% 362/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-zip/linux_glibc_x86_64/pkg/android/soong/zip.a (priority: 75)
+[  1% 363/29885] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_zip/linux_glibc_x86_64/obj/soong_zip.a (priority: 74)
+[  1% 364/29885] //external/icu/icu4c/source/common:libicuuc clang++ uts46.cpp [linux_glibc] (priority: 75)
+[  1% 365/29885] //external/icu/icu4c/source/common:libicuuc link libicuuc-host.so [linux_glibc] (priority: 74)
+[  1% 366/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ anytrans.cpp [linux_glibc] (priority: 73)
+[  1% 367/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ astro.cpp [linux_glibc] (priority: 73)
+[  1% 368/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ alphaindex.cpp [linux_glibc] (priority: 73)
+[  1% 369/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ bocsu.cpp [linux_glibc] (priority: 73)
+[  1% 370/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ basictz.cpp [linux_glibc] (priority: 73)
+[  1% 371/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ brktrans.cpp [linux_glibc] (priority: 73)
+[  1% 372/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ buddhcal.cpp [linux_glibc] (priority: 73)
+[  1% 373/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ casetrn.cpp [linux_glibc] (priority: 73)
+[  1% 374/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ cecal.cpp [linux_glibc] (priority: 73)
+[  1% 375/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ chnsecal.cpp [linux_glibc] (priority: 73)
+[  1% 376/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ calendar.cpp [linux_glibc] (priority: 73)
+[  1% 377/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collation.cpp [linux_glibc] (priority: 73)
+[  1% 378/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ choicfmt.cpp [linux_glibc] (priority: 73)
+[  1% 379/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ coleitr.cpp [linux_glibc] (priority: 73)
+[  1% 380/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ coll.cpp [linux_glibc] (priority: 73)
+[  1% 381/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationcompare.cpp [linux_glibc] (priority: 73)
+[  1% 382/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationbuilder.cpp [linux_glibc] (priority: 73)
+[  1% 383/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdata.cpp [linux_glibc] (priority: 73)
+[  1% 384/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdatareader.cpp [linux_glibc] (priority: 73)
+[  1% 385/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdatawriter.cpp [linux_glibc] (priority: 73)
+[  1% 386/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdatabuilder.cpp [linux_glibc] (priority: 73)
+[  1% 387/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationfcd.cpp [linux_glibc] (priority: 73)
+[  1% 388/29885] //external/icu/icu4c/source/i18n:libicui18n clang++ collationfastlatin.cpp [linux_glibc] (priority: 73)
+::notice::Recovery build heartbeat at 09:44:06 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       3.2Gi       4.2Gi        33Mi       8.6Gi        12Gi
+Mem:            15Gi       4.4Gi       3.7Gi        34Mi       7.9Gi        11Gi
 Swap:           11Gi       181Mi        11Gi
-::notice::Recovery build heartbeat at 09:40:59 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       8.8Gi       214Mi        33Mi       7.0Gi       6.8Gi
-Swap:           11Gi       181Mi        11Gi
-::notice::Recovery build heartbeat at 09:42:02 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi        10Gi       303Mi        33Mi       5.3Gi       5.2Gi
-Swap:           11Gi       181Mi        11Gi
-[100% 128/128] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
-Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
-Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
-Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
-Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-cleanspec.ninja is missing, regenerating...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom.ninja is missing, regenerating...
-[100% 129/129] initializing legacy Make module parser ...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-[ 92% 130/140] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
-::notice::Recovery build heartbeat at 09:43:04 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.3Gi       6.3Gi        34Mi       5.3Gi        11Gi
-Swap:           11Gi       182Mi        11Gi
