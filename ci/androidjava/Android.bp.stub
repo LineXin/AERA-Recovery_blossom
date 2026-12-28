@@ -74,3 +74,11 @@ rust_aconfig_library {
     name: "libandroid_security_flags_rust",
     crate_name: "android_security_flags",
 }
+
+aconfig_declarations {
+    name: "android.hardware.biometrics.flags-aconfig",
+    exportable: true,
+    package: "android.hardware.biometrics",
+    container: "system",
+    srcs: ["android/hardware/biometrics/flags.aconfig"],
+}
