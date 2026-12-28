@@ -1,55 +1,34 @@
-stage=heartbeat time=2026-12-28T15:50:58Z
+stage=heartbeat time=2026-12-28T15:51:59Z
 --- uptime
-15:50:58 up 24 min,  0 users,  load average: 5.24, 3.85, 2.34
+15:51:59 up 26 min,  0 users,  load average: 4.43, 3.89, 2.45
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       9.8Gi       207Mi        32Mi       5.9Gi       5.8Gi
+Mem:            15Gi       2.0Gi       9.7Gi        32Mi       4.4Gi        13Gi
 Swap:           11Gi       208Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 208M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 208.3M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34755   34752 9380892 soong_build
-   1904    1899 102156 provjobd3762745
-   1963    1948 83528 Runner.Worker
-   1948    1852 37656 Runner.Listener
-  33132   33123 33468 soong_ui
-    911       1 24420 networkd-dispat
-  34840   33121 21840 python3
-   1292     983 19296 ExtHandler
-      1       0 15728 systemd
-   1852       1 13532 hosted-compute-
-  25423       1 13020 systemd-journal
+  34934   33132 1102528 ckati
+   1904    1899 102600 provjobd3762745
+   1963    1948 83128 Runner.Worker
+   1948    1852 38160 Runner.Listener
+  33132   33123 33772 soong_ui
+    911       1 23744 networkd-dispat
+  34994   33121 21776 python3
+   1292     983 20060 ExtHandler
+      1       0 15268 systemd
+  25423       1 13048 systemd-journal
     238       1 12152 systemd-udevd
-   1170       1 11576 systemd
-  25429       1 10720 udisksd
+   1852       1 11688 hosted-compute-
+   1170       1 11156 systemd
+  25429       1 10700 udisksd
 --- oom messages
 
---- build.log (226 lines), last 150:
-TARGET_2ND_ARCH=arm
-TARGET_2ND_ARCH_VARIANT=armv8-a
-TARGET_2ND_CPU_VARIANT=cortex-a53
-HOST_OS=linux
-HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
-HOST_CROSS_OS=windows
-BUILD_ID=BP2A.250605.031.A2
-OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
-SOONG_ONLY=false
-============================================
-[100% 1/1] bootstrap blueprint
-Running globs...
-[  1% 2/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-gobtools/pkg/github.com/google/blueprint/gobtools.a
-[  2% 3/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/pkg/github.com/google/blueprint/deptools.a
-[  3% 4/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-metrics/pkg/github.com/google/blueprint/metrics.a
-[  3% 5/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-optional/pkg/github.com/google/blueprint/optional.a
-[  4% 6/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pool/pkg/github.com/google/blueprint/pool.a
-[  5% 7/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-syncmap/pkg/github.com/google/blueprint/syncmap.a
-[  6% 8/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-uniquelist/pkg/github.com/google/blueprint/uniquelist.a
-[  7% 9/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/androidmk-parser/pkg/android/soong/androidmk/parser.a
-[  7% 10/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-flags/pkg/github.com/google/go-cmp/cmp/internal/flags.a
+--- build.log (247 lines), last 150:
 [  8% 11/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-depset/pkg/github.com/google/blueprint/depset.a
 [  9% 12/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-function/pkg/github.com/google/go-cmp/cmp/internal/function.a
 [ 10% 13/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-diff/pkg/github.com/google/go-cmp/cmp/internal/diff.a
@@ -178,4 +157,25 @@ Swap:           11Gi       201Mi        11Gi
 ::notice::Recovery build heartbeat at 15:50:57 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       9.8Gi       219Mi        32Mi       5.9Gi       5.8Gi
+Swap:           11Gi       208Mi        11Gi
+[100% 128/128] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
+Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-cleanspec.ninja is missing, regenerating...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom.ninja is missing, regenerating...
+[100% 129/129] initializing legacy Make module parser ...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[ 92% 130/140] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
+::notice::Recovery build heartbeat at 15:51:59 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       9.7Gi        32Mi       4.4Gi        13Gi
 Swap:           11Gi       208Mi        11Gi
