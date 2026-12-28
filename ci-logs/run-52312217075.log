@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-28T15:02:32Z
+stage=heartbeat time=2026-12-28T15:03:34Z
 --- uptime
-15:02:32 up 51 min,  0 users,  load average: 5.30, 5.95, 5.65
+15:03:34 up 52 min,  0 users,  load average: 5.57, 5.89, 5.64
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       938Mi        44Mi        10Gi        11Gi
-Swap:           11Gi       164Mi        11Gi
+Mem:            15Gi       4.5Gi       882Mi        44Mi        10Gi        11Gi
+Swap:           11Gi       165Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 164.8M   -1
+/dev/dm-0 partition  12G 165.5M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35036   33101 3207832 ninja
-   1963    1948 185924 Runner.Worker
- 131842  131841 151980 clang++.real
-  33101   33091 110684 soong_ui
-   1903    1898 108268 provjobd3731148
- 131905  131904 91288 rustc
-   1948    1851 75992 Runner.Listener
- 131950  131949 63816 rustc
-   1249     981 40080 ExtHandler
- 131954  131953 30416 clang++.real
-    981       1 24828 Daemon
-    905       1 24748 networkd-dispat
- 131927   33089 21852 python3
-      1       0 16312 systemd
+  35036   33101 3209036 ninja
+   1963    1948 190736 Runner.Worker
+ 134891  134886 113400 ld.lld
+  33101   33091 111388 soong_ui
+   1903    1898 107920 provjobd3731148
+ 134921  134909 93144 ld.lld
+   1948    1851 75944 Runner.Listener
+   1249     981 40148 ExtHandler
+ 134782  133392 32896 secilc
+ 134909  134908 30424 clang++.real
+ 134886  134885 30384 clang++.real
+    905       1 24740 networkd-dispat
+    981       1 24012 Daemon
+ 134933   33089 21916 python3
 --- oom messages
 
---- build.log (13434 lines), last 150:
-[ 41% 12772/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ taiwncal.cpp (priority: 17)
-[ 41% 12773/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ stsearch.cpp (priority: 17)
-[ 41% 12774/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ titletrn.cpp (priority: 17)
-[ 41% 12775/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ timezone.cpp (priority: 17)
-[ 41% 12776/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tmunit.cpp (priority: 17)
-[ 41% 12777/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tmutamt.cpp (priority: 17)
-[ 41% 12778/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tolowtrn.cpp (priority: 17)
-[ 41% 12779/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ toupptrn.cpp (priority: 17)
-[ 41% 12780/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tmutfmt.cpp (priority: 17)
-[ 41% 12781/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ translit.cpp (priority: 17)
-[ 41% 12782/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ transreg.cpp (priority: 17)
-[ 41% 12783/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tridpars.cpp (priority: 17)
-[ 41% 12784/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tzfmt.cpp (priority: 17)
-[ 41% 12785/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tzgnames.cpp (priority: 17)
-[ 41% 12786/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tznames.cpp (priority: 17)
-[ 41% 12787/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tznames_impl.cpp (priority: 17)
-[ 41% 12788/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tzrule.cpp (priority: 17)
-[ 41% 12789/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ tztrans.cpp (priority: 17)
-[ 41% 12790/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucal.cpp (priority: 17)
-[ 41% 12791/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucln_in.cpp (priority: 17)
-[ 41% 12792/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucol.cpp (priority: 17)
-[ 41% 12793/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucol_res.cpp (priority: 17)
-[ 41% 12794/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucsdet.cpp (priority: 17)
-[ 41% 12795/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucoleitr.cpp (priority: 17)
-[ 41% 12796/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ucol_sit.cpp (priority: 17)
-[ 41% 12797/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ufieldpositer.cpp (priority: 17)
-[ 41% 12798/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ udat.cpp (priority: 17)
-[ 41% 12799/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ udateintervalformat.cpp (priority: 17)
-[ 41% 12800/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ udatpg.cpp (priority: 17)
-[ 41% 12801/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ulistformatter.cpp (priority: 17)
-[ 41% 12802/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ umsg.cpp (priority: 17)
-[ 41% 12803/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ulocdata.cpp (priority: 17)
-[ 41% 12804/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uitercollationiterator.cpp (priority: 17)
-[ 41% 12805/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ unesctrn.cpp (priority: 17)
-[ 41% 12806/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uni2name.cpp (priority: 17)
-[ 41% 12807/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ units_complexconverter.cpp (priority: 17)
-[ 41% 12808/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ units_converter.cpp (priority: 17)
-[ 41% 12809/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ unumsys.cpp (priority: 17)
-[ 41% 12810/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ units_data.cpp (priority: 17)
-[ 41% 12811/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ units_router.cpp (priority: 17)
-[ 41% 12812/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ unum.cpp (priority: 17)
-[ 41% 12813/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uregexc.cpp (priority: 17)
-[ 41% 12814/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uregion.cpp (priority: 17)
-[ 41% 12815/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uregex.cpp (priority: 17)
-[ 41% 12816/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ upluralrules.cpp (priority: 17)
-[ 41% 12817/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof.cpp (priority: 17)
-[ 41% 12818/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof_build.cpp (priority: 17)
-[ 41% 12819/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof_conf.cpp (priority: 17)
-[ 41% 12820/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ usearch.cpp (priority: 17)
-[ 41% 12821/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ utmscale.cpp (priority: 17)
-[ 41% 12822/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ uspoof_impl.cpp (priority: 17)
-[ 41% 12823/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ utrans.cpp (priority: 17)
-[ 41% 12824/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ utf16collationiterator.cpp (priority: 17)
-[ 41% 12825/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ windtfmt.cpp (priority: 17)
-[ 41% 12826/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ winnmfmt.cpp (priority: 17)
-[ 41% 12827/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ wintzimpl.cpp (priority: 17)
-[ 41% 12828/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ utf8collationiterator.cpp (priority: 17)
-[ 41% 12829/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ vzone.cpp (priority: 17)
-[ 41% 12830/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ vtzone.cpp (priority: 17)
-[ 41% 12831/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ zrule.cpp (priority: 17)
-[ 41% 12832/31138] //external/icu/icu4c/source/common:libicuuc generate toc libicuuc.so (priority: 17)
-[ 41% 12833/31138] //system/incremental_delivery/incfs:libincfs clang incfs_ndk.c (priority: 17)
-[ 41% 12834/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ zonemeta.cpp (priority: 17)
-[ 41% 12835/31138] //external/icu/icu4c/source/i18n:libicui18n clang++ ztrans.cpp (priority: 17)
-[ 41% 12836/31138] //frameworks/base/core/java:libincremental_aidl-cpp raw aidl.sbox.textproto [arm] (priority: 17)
-[ 41% 12837/31138] //external/libjpeg-turbo:libjpeg clang jaricom.c (priority: 17)
-[ 41% 12838/31138] //external/libjpeg-turbo:libjpeg clang jcapimin.c (priority: 17)
-[ 41% 12839/31138] //external/libjpeg-turbo:libjpeg clang jcapistd.c (priority: 17)
-[ 41% 12840/31138] //external/libjpeg-turbo:libjpeg clang jcarith.c (priority: 17)
-[ 41% 12841/31138] //external/libjpeg-turbo:libjpeg clang jccoefct.c (priority: 17)
-[ 41% 12842/31138] //external/libjpeg-turbo:libjpeg clang jccolor.c (priority: 17)
-[ 41% 12843/31138] //external/libjpeg-turbo:libjpeg clang jcdctmgr.c (priority: 17)
-[ 41% 12844/31138] //system/incremental_delivery/incfs:libincfs clang++ path.cpp (priority: 17)
-[ 41% 12845/31138] //external/libjpeg-turbo:libjpeg clang jcicc.c (priority: 17)
-[ 41% 12846/31138] //external/libjpeg-turbo:libjpeg clang jcinit.c (priority: 17)
-[ 41% 12847/31138] //external/libjpeg-turbo:libjpeg clang jcmainct.c (priority: 17)
-[ 41% 12848/31138] //external/libjpeg-turbo:libjpeg clang jcmarker.c (priority: 17)
-[ 41% 12849/31138] //external/libjpeg-turbo:libjpeg clang jchuff.c (priority: 17)
-[ 41% 12850/31138] //external/libjpeg-turbo:libjpeg clang jcmaster.c (priority: 17)
-[ 41% 12851/31138] //external/libjpeg-turbo:libjpeg clang jcomapi.c (priority: 17)
-[ 41% 12852/31138] //external/libjpeg-turbo:libjpeg clang jcparam.c (priority: 17)
-[ 41% 12853/31138] //external/libjpeg-turbo:libjpeg clang jcphuff.c (priority: 17)
-[ 41% 12854/31138] //external/libjpeg-turbo:libjpeg clang jcprepct.c (priority: 17)
-[ 41% 12855/31138] //external/libjpeg-turbo:libjpeg clang jctrans.c (priority: 17)
-[ 41% 12856/31138] //external/libjpeg-turbo:libjpeg clang jcsample.c (priority: 17)
-[ 41% 12857/31138] //external/libjpeg-turbo:libjpeg clang jdapimin.c (priority: 17)
-[ 41% 12858/31138] //external/libjpeg-turbo:libjpeg clang jdapistd.c (priority: 17)
-[ 41% 12859/31138] //external/libjpeg-turbo:libjpeg clang jdatadst.c (priority: 17)
-[ 41% 12860/31138] //external/libjpeg-turbo:libjpeg clang jdarith.c (priority: 17)
-[ 41% 12861/31138] //external/libjpeg-turbo:libjpeg clang jdatasrc.c (priority: 17)
-[ 41% 12862/31138] //external/libjpeg-turbo:libjpeg clang jdcoefct.c (priority: 17)
-[ 41% 12863/31138] //external/libjpeg-turbo:libjpeg clang jdcolor.c (priority: 17)
-[ 41% 12864/31138] //external/libjpeg-turbo:libjpeg clang jddctmgr.c (priority: 17)
-[ 41% 12865/31138] //system/incremental_delivery/incfs:libincfs clang++ incfs.cpp (priority: 17)
-[ 41% 12866/31138] //external/libjpeg-turbo:libjpeg clang jdicc.c (priority: 17)
-[ 41% 12867/31138] //external/libjpeg-turbo:libjpeg clang jdinput.c (priority: 17)
-[ 41% 12868/31138] //external/libjpeg-turbo:libjpeg clang jdmainct.c (priority: 17)
-[ 41% 12869/31138] //external/libjpeg-turbo:libjpeg clang jdhuff.c (priority: 17)
-[ 41% 12870/31138] //external/libjpeg-turbo:libjpeg clang jdmaster.c (priority: 17)
-[ 41% 12871/31138] //external/libjpeg-turbo:libjpeg clang jdmarker.c (priority: 17)
-[ 41% 12872/31138] //external/libjpeg-turbo:libjpeg clang jdphuff.c (priority: 17)
-[ 41% 12873/31138] //external/libjpeg-turbo:libjpeg clang jdpostct.c (priority: 17)
-[ 41% 12874/31138] //system/incremental_delivery/incfs:libincfs clang++ MountRegistry.cpp (priority: 17)
-[ 41% 12875/31138] //external/libjpeg-turbo:libjpeg clang jdmerge.c (priority: 17)
-[ 41% 12876/31138] //external/libjpeg-turbo:libjpeg clang jdtrans.c (priority: 17)
-[ 41% 12877/31138] //external/libjpeg-turbo:libjpeg clang jdsample.c (priority: 17)
-[ 41% 12878/31138] //external/libjpeg-turbo:libjpeg clang jerror.c (priority: 17)
-[ 41% 12879/31138] //external/libjpeg-turbo:libjpeg clang jfdctflt.c (priority: 17)
-[ 41% 12880/31138] //external/libjpeg-turbo:libjpeg clang jfdctfst.c (priority: 17)
-[ 41% 12881/31138] //external/libjpeg-turbo:libjpeg clang jidctflt.c (priority: 17)
-[ 41% 12882/31138] //external/libjpeg-turbo:libjpeg clang jfdctint.c (priority: 17)
-[ 41% 12883/31138] //external/libjpeg-turbo:libjpeg clang jidctfst.c (priority: 17)
-[ 41% 12884/31138] //external/libjpeg-turbo:libjpeg clang jmemnobs.c (priority: 17)
-[ 41% 12885/31138] //external/libjpeg-turbo:libjpeg clang jidctred.c (priority: 17)
-[ 41% 12886/31138] //external/libjpeg-turbo:libjpeg clang jmemmgr.c (priority: 17)
-[ 41% 12887/31138] //external/libjpeg-turbo:libjpeg clang jpeg_nbits_table.c (priority: 17)
-[ 41% 12888/31138] //external/libjpeg-turbo:libjpeg clang jquant1.c (priority: 17)
-[ 41% 12889/31138] //external/libjpeg-turbo:libjpeg clang jutils.c (priority: 17)
-[ 41% 12890/31138] //external/libjpeg-turbo:libjpeg clang jidctint.c (priority: 17)
-[ 41% 12891/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/aarch64/jsimd.c (priority: 17)
-[ 41% 12892/31138] //external/libjpeg-turbo:libjpeg clang jquant2.c (priority: 17)
-[ 41% 12893/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/aarch64/jchuff-neon.c (priority: 17)
-[ 41% 12894/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jcgray-neon.c (priority: 17)
-[ 41% 12895/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jcphuff-neon.c (priority: 17)
-[ 41% 12896/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jcsample-neon.c (priority: 17)
-[ 41% 12897/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jccolor-neon.c (priority: 17)
-[ 41% 12898/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jdsample-neon.c (priority: 17)
-[ 41% 12899/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jdcolor-neon.c (priority: 17)
-[ 41% 12900/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jfdctfst-neon.c (priority: 17)
-[ 41% 12901/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jfdctint-neon.c (priority: 17)
-[ 41% 12902/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jdmerge-neon.c (priority: 17)
-[ 41% 12903/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctfst-neon.c (priority: 17)
-[ 41% 12904/31138] //external/jsoncpp:libjsoncpp strip libjsoncpp.so (priority: 17)
-[ 41% 12905/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctint-neon.c (priority: 17)
-[ 41% 12906/31138] //system/libvintf:libkernelconfigs static link libkernelconfigs.a [linux_glibc] (priority: 17)
-[ 41% 12907/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jquanti-neon.c (priority: 17)
-[ 41% 12908/31138] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctred-neon.c (priority: 17)
-[ 41% 12909/31138] //system/keymaster:libkeymint link libkeymint.so [arm] (priority: 17)
-[ 41% 12910/31138] //system/security/keystore2/aaid:libkeystore2_aaid-rust rustc lib.rs (priority: 17)
-[ 41% 12911/31138] //hardware/interfaces/security/keymint/support:libkeymint_support link libkeymint_support.so [arm] (priority: 17)
-[ 41% 12912/31138] //system/security/keystore2/apc_compat:libkeystore2_apc_compat-rust rustc apc_compat.rs (priority: 17)
-[ 41% 12913/31138] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support link libkeymaster4_1support.so [arm] (priority: 17)
-[ 41% 12914/31138] //system/security/keystore2:libkeystore2_flags_rust rustc src/lib.rs (priority: 17)
-::notice::Recovery build heartbeat at 15:02:32 UTC
+--- build.log (13840 lines), last 150:
+[ 42% 13174/31138] target Prebuilt: libpackagelistparser (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libpackagelistparser_intermediates/libpackagelistparser.so) (priority: 16)
+[ 42% 13175/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libutils.so (priority: 16)
+[ 42% 13176/31138] target Prebuilt: libcutils.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libcutils.recovery_intermediates/libcutils.recovery.so) (priority: 16)
+[ 42% 13177/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libbase.so (priority: 16)
+[ 42% 13178/31138] target Prebuilt: libvndksupport.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libvndksupport.recovery_intermediates/libvndksupport.recovery.so) (priority: 16)
+[ 42% 13179/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libdl_android.so (priority: 16)
+[ 42% 13180/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libz.so (priority: 16)
+[ 42% 13181/31138] target Prebuilt: libext2_uuid.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libext2_uuid.recovery_intermediates/libext2_uuid.recovery.so) (priority: 16)
+[ 42% 13182/31138] target Prebuilt: libsparse.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libsparse.recovery_intermediates/libsparse.recovery.so) (priority: 16)
+[ 42% 13183/31138] //system/sepolicy:vendor_sepolicy.cil.raw Building cil for vendor_sepolicy.cil.raw [common] (priority: 17)
+[ 42% 13184/31138] target Prebuilt: libext2_com_err.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libext2_com_err.recovery_intermediates/libext2_com_err.recovery.so) (priority: 16)
+[ 42% 13185/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libext2fs.so (priority: 16)
+[ 42% 13186/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libext2_blkid.so (priority: 16)
+[ 42% 13187/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libcrypto_utils.so (priority: 16)
+[ 42% 13188/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libext4_utils.so (priority: 16)
+[ 42% 13189/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libf2fs_sparseblock.so (priority: 16)
+[ 42% 13190/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libsysutils.so (priority: 16)
+[ 42% 13191/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.security.maintenance-ndk.so (priority: 16)
+[ 42% 13192/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libhardware.so (priority: 16)
+[ 42% 13193/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.security.secureclock-V1-ndk.so (priority: 16)
+[ 42% 13194/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeymint_support.so (priority: 16)
+[ 42% 13195/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeystore-attestation-application-id.so (priority: 16)
+[ 42% 13196/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.keymaster@4.0.so (priority: 16)
+[ 42% 13197/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.confirmationui@1.0.so (priority: 16)
+[ 42% 13198/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.keymaster@3.0.so (priority: 16)
+[ 42% 13199/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeymaster4_1support.so (priority: 16)
+[ 42% 13200/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.keymaster@4.1.so (priority: 16)
+[ 42% 13201/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeymaster4support.so (priority: 16)
+[ 42% 13202/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/lib_android_keymaster_keymint_utils.so (priority: 16)
+[ 42% 13203/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeymaster_messages.so (priority: 16)
+[ 42% 13204/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeymaster_portable.so (priority: 16)
+[ 42% 13205/31138] target Prebuilt: libcppcose_rkp (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libcppcose_rkp_intermediates/libcppcose_rkp.so) (priority: 16)
+[ 42% 13206/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libcppbor.so (priority: 16)
+[ 42% 13207/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libprotobuf-cpp-lite.so (priority: 16)
+[ 42% 13208/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.security.apc-ndk.so (priority: 16)
+[ 42% 13209/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libchrome.so (priority: 16)
+[ 42% 13210/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libfs_mgr.so (priority: 16)
+[ 42% 13211/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libsquashfs_utils.so (priority: 16)
+[ 42% 13212/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libutils.so (priority: 16)
+[ 42% 13213/31138] target Prebuilt: libbinder_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so) (priority: 16)
+[ 42% 13214/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libbinder_ndk.so (priority: 16)
+[ 42% 13215/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libapexsupport.so (priority: 16)
+[ 42% 13216/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libhidlbase.so (priority: 16)
+[ 42% 13217/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.gatekeeper-V1-ndk.so (priority: 16)
+[ 42% 13218/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.gatekeeper@1.0.so (priority: 16)
+[ 42% 13219/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.weaver-V2-ndk.so (priority: 16)
+[ 42% 13220/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.weaver@1.0.so (priority: 16)
+[ 42% 13221/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.security.authorization-ndk.so (priority: 16)
+[ 42% 13222/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib/libcrypto.so (priority: 16)
+[ 42% 13223/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.system.keystore2-V4-ndk.so (priority: 16)
+[ 42% 13224/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libbootloader_message.so (priority: 16)
+[ 42% 13225/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libasyncio.so (priority: 16)
+[ 42% 13226/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libutil-linux.so (priority: 16)
+[ 42% 13227/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/at.c (priority: 16)
+[ 42% 13228/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/canonicalize.c (priority: 16)
+[ 42% 13229/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/blkdev.c (priority: 16)
+[ 42% 13230/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/crc32.c (priority: 16)
+[ 42% 13231/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/crc64.c (priority: 16)
+[ 42% 13232/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/exec_shell.c (priority: 16)
+[ 42% 13233/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/env.c (priority: 16)
+[ 42% 13234/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/fileutils.c (priority: 16)
+[ 42% 13235/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/ismounted.c (priority: 16)
+[ 42% 13236/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/langinfo.c (priority: 16)
+[ 42% 13237/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/linux_version.c (priority: 16)
+[ 42% 13238/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/colors.c (priority: 16)
+[ 42% 13239/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/match.c (priority: 16)
+[ 42% 13240/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/mangle.c (priority: 16)
+[ 42% 13241/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/mbsalign.c (priority: 16)
+[ 42% 13242/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/md5.c (priority: 16)
+[ 42% 13243/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/pager.c (priority: 16)
+[ 42% 13244/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/path.c (priority: 16)
+[ 42% 13245/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/loopdev.c (priority: 16)
+[ 42% 13246/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/randutils.c (priority: 16)
+[ 42% 13247/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/procutils.c (priority: 16)
+[ 42% 13248/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/setproctitle.c (priority: 16)
+[ 42% 13249/31138] target thumb C: libbmlutils_32 <= bootable/recovery/bmlutils/bmlutils.c (priority: 16)
+bootable/recovery/bmlutils/bmlutils.c:30:35: warning: variable 'total_read' set but not used [-Wunused-but-set-variable]
+   30 |     int dstfd, srcfd, bytes_read, total_read = 0;
+      |                                   ^
+1 warning generated.
+[ 42% 13250/31138] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libcrecovery_intermediates/libcrecovery.so.toc (priority: 16)
+[ 42% 13251/31138] target Prebuilt: libcppbor_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libcppbor_intermediates/libcppbor.so) (priority: 16)
+[ 42% 13252/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libcppcose_rkp.so (priority: 16)
+[ 42% 13253/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/strutils.c (priority: 16)
+[ 42% 13254/31138] target thumb C: libutil-linux_32 <= bootable/recovery/libblkid/lib/sysfs.c (priority: 16)
+[ 42% 13255/31138] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.toc (priority: 16)
+[ 42% 13256/31138] target thumb C: libmtdutils_32 <= bootable/recovery/mtdutils/mounts.c (priority: 16)
+[ 42% 13257/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libfscrypt.so (priority: 16)
+[ 42% 13258/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libgatekeeper_aidl.so (priority: 16)
+[ 42% 13259/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libhwbinder.so (priority: 16)
+[ 42% 13260/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeyutils.so (priority: 16)
+[ 42% 13261/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkeystoreinfo.so (priority: 16)
+[ 42% 13262/31138] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libcrypto_intermediates/libcrypto.so.toc (priority: 16)
+[ 42% 13263/31138] target thumb C: libmtdutils_32 <= bootable/recovery/mtdutils/mtdutils.c (priority: 16)
+bootable/recovery/mtdutils/mtdutils.c:677:12: warning: variable 'total' set but not used [-Wunused-but-set-variable]
+  677 |     size_t total;
+      |            ^
+1 warning generated.
+[ 42% 13264/31138] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libstdc++_intermediates/libstdc++.so.toc (priority: 16)
+[ 42% 13265/31138] target Strip: libtwrpdigest (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libtwrpdigest_intermediates/libtwrpdigest.so) (priority: 16)
+[ 42% 13266/31138] target thumb C: libmmcutils_32 <= bootable/recovery/mmcutils/mmcutils.c (priority: 16)
+bootable/recovery/mmcutils/mmcutils.c:530:14: warning: variable 'sz' set but not used [-Wunused-but-set-variable]
+  530 |     unsigned sz = 0;
+      |              ^
+1 warning generated.
+[ 42% 13267/31138] target thumb C++: libtwrpdigest_32 <= bootable/recovery/twrpDigest/twrpDigest.cpp (priority: 16)
+[ 42% 13268/31138] target thumb C++: libtwrpdigest_32 <= bootable/recovery/twrpDigest/twrpMD5.cpp (priority: 16)
+[ 42% 13269/31138] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libusbhost.so (priority: 16)
+[ 42% 13270/31138] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/fc_sort (priority: 16)
+[ 42% 13271/31138] target thumb C: libtwrpdigest_32 <= bootable/recovery/twrpDigest/digest/md5/md5.c (priority: 16)
+[ 42% 13272/31138] HIDL c++-sources: frameworks/hardware/interfaces/stats/1.0/types.hal frameworks/hardware/interfaces/stats/1.0/IStats.hal frameworks/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/frameworks/hardware/interfaces/stats/1.0/android.frameworks.stats@1.0_genc++/gen/android/frameworks/stats/1.0/StatsAll.cpp' (priority: 16)
+[ 42% 13273/31138]  (priority: 16)
+[ 42% 13274/31138] HIDL c++-headers: frameworks/hardware/interfaces/stats/1.0/types.hal frameworks/hardware/interfaces/stats/1.0/IStats.hal frameworks/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/frameworks/hardware/interfaces/stats/1.0/android.frameworks.stats@1.0_genc++_headers/gen/android/frameworks/stats/1.0/IStats.h' (priority: 16)
+[ 42% 13275/31138] target thumb C++: libtwrpdigest_32 <= bootable/recovery/twrpDigest/twrpSHA.cpp (priority: 16)
+[ 42% 13276/31138] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk strip android.hardware.boot-V1-ndk.so (priority: 16)
+[ 42% 13277/31138] HIDL c++-sources: hardware/interfaces/authsecret/1.0/IAuthSecret.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/authsecret/1.0/android.hardware.authsecret@1.0_genc++/gen/android/hardware/authsecret/1.0/AuthSecretAll.cpp' (priority: 16)
+[ 42% 13278/31138] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 strip android.hardware.boot@1.1.so (priority: 16)
+[ 42% 13279/31138] HIDL c++-headers: hardware/interfaces/authsecret/1.0/IAuthSecret.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/authsecret/1.0/android.hardware.authsecret@1.0_genc++_headers/gen/android/hardware/authsecret/1.0/IAuthSecret.h' (priority: 16)
+[ 42% 13280/31138] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 strip android.hardware.boot@1.2.so (priority: 16)
+[ 42% 13281/31138] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/types.cpp [arm] (priority: 16)
+[ 42% 13282/31138] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 strip android.hardware.fastboot@1.0.so (priority: 16)
+[ 42% 13283/31138] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk strip android.hardware.gatekeeper-V1-ndk.so (priority: 16)
+[ 42% 13284/31138] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationResultCallbackAll.cpp [arm] (priority: 16)
+[ 42% 13285/31138] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/GatekeeperEnrollResponse.cpp [arm] (priority: 16)
+[ 42% 13286/31138] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationUIAll.cpp [arm] (priority: 16)
+[ 42% 13287/31138] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 strip android.hardware.gatekeeper@1.0.so (priority: 16)
+[ 42% 13288/31138] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/GatekeeperVerifyResponse.cpp [arm] (priority: 16)
+[ 42% 13289/31138] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/IGatekeeper.cpp [arm] (priority: 16)
+[ 42% 13290/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryCapacityLevel.aidl (priority: 16)
+[ 42% 13291/31138] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 clang++ android/hardware/gatekeeper/1.0/types.cpp [arm] (priority: 16)
+[ 42% 13292/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryChargingPolicy.aidl (priority: 16)
+[ 42% 13293/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryChargingState.aidl (priority: 16)
+[ 42% 13294/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryHealth.aidl (priority: 16)
+[ 42% 13295/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryHealthData.aidl (priority: 16)
+[ 42% 13296/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryPartStatus.aidl (priority: 16)
+[ 42% 13297/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/BatteryStatus.aidl (priority: 16)
+[ 42% 13298/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/DiskStats.aidl (priority: 16)
+[ 42% 13299/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/HealthInfo.aidl (priority: 16)
+[ 42% 13300/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/IHealth.aidl (priority: 16)
+[ 42% 13301/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/IHealthInfoCallback.aidl (priority: 16)
+[ 42% 13302/31138] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/StorageInfo.aidl (priority: 16)
+[ 42% 13303/31138] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so [arm] (priority: 16)
+[ 42% 13304/31138] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk link android.hardware.health-V4-ndk.so (priority: 16)
+[ 42% 13305/31138] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 clang++ android/hardware/gatekeeper/1.0/GatekeeperAll.cpp [arm] (priority: 16)
+[ 42% 13306/31138] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so (priority: 16)
+[ 42% 13307/31138] HIDL c++-sources: hardware/interfaces/oemlock/1.0/types.hal hardware/interfaces/oemlock/1.0/IOemLock.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/oemlock/1.0/android.hardware.oemlock@1.0_genc++/gen/android/hardware/oemlock/1.0/OemLockAll.cpp' (priority: 16)
+::notice::Recovery build heartbeat at 15:03:34 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       949Mi        44Mi        10Gi        11Gi
-Swap:           11Gi       164Mi        11Gi
-[ 41% 12915/31138] //system/security/keystore2/src/hal_instance_names:libkeystore2_hal_names_rust rustc lib.rs (priority: 17)
-[ 41% 12916/31138] //system/security/keystore2/src/km_compat:libkeystore2_km_compat rustc lib.rs (priority: 17)
-[ 41% 12917/31138] //system/security/keystore2/src/crypto:libkeystore2_crypto link libkeystore2_crypto.so [arm] (priority: 17)
+Mem:            15Gi       4.5Gi       881Mi        44Mi        10Gi        11Gi
+Swap:           11Gi       165Mi        11Gi
