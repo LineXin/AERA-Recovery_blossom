@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T15:17:59Z
+stage=failed time=2026-12-28T15:18:25Z
 --- uptime
-15:17:59 up  1:07,  0 users,  load average: 5.48, 5.58, 5.69
+15:18:25 up  1:07,  0 users,  load average: 5.00, 5.47, 5.65
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       595Mi        44Mi        10Gi        10Gi
+Mem:            15Gi       1.2Gi       4.1Gi        44Mi        10Gi        14Gi
 Swap:           11Gi       176Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,99 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35036   33101 3231212 ninja
-   1963    1948 191560 Runner.Worker
-  33101   33091 163052 soong_ui
- 182811  182810 162436 clang++.real
-   1903    1898 108780 provjobd3731148
- 182816  182815 91912 clang++.real
-   1948    1851 80344 Runner.Listener
- 182823  182822 51556 clang++.real
- 182836  182835 45920 clang++.real
-   1249     981 36980 ExtHandler
+   1963    1948 191700 Runner.Worker
+   1903    1898 108532 provjobd3731148
+   1948    1851 80392 Runner.Listener
+   1249     981 37072 ExtHandler
     905       1 24740 networkd-dispat
- 182828   33089 21904 python3
+ 183254  183242 22116 python3
     981       1 18152 Daemon
       1       0 16300 systemd
+  25410       1 15416 systemd-journal
+   1851       1 14612 hosted-compute-
+  25411       1 13160 systemd-resolve
+    234       1 12756 systemd-udevd
+   1144       1 12552 systemd
+  25403       1 11544 udisksd
 --- oom messages
 
---- build.log (21890 lines), last 150:
-[ 65% 20358/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkRequestEapSimGsmAuthParams.cpp [arm] (priority: 12)
-[ 65% 20359/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkRequestEapSimUmtsAuthParams.cpp [arm] (priority: 12)
-[ 65% 20360/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OcspType.cpp [arm] (priority: 12)
-[ 65% 20361/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OsuMethod.cpp [arm] (priority: 12)
-[ 65% 20362/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkResponseEapSimGsmAuthParams.cpp [arm] (priority: 12)
-[ 65% 20363/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkResponseEapSimUmtsAuthParams.cpp [arm] (priority: 12)
-[ 65% 20364/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OceRssiBasedAssocRejectAttr.cpp [arm] (priority: 12)
-[ 65% 20365/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pAddGroupConfigurationParams.cpp [arm] (priority: 12)
-[ 65% 20366/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pClientEapolIpAddressInfo.cpp [arm] (priority: 12)
-[ 65% 20367/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pConnectInfo.cpp [arm] (priority: 12)
-[ 65% 20368/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pCreateGroupOwnerInfo.cpp [arm] (priority: 12)
-[ 65% 20369/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pDirInfo.cpp [arm] (priority: 12)
-[ 65% 20370/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pFrameTypeMask.cpp [arm] (priority: 12)
-[ 65% 20371/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pDeviceFoundEventParams.cpp [arm] (priority: 12)
-[ 65% 20372/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pGroupCapabilityMask.cpp [arm] (priority: 12)
-[ 65% 20373/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pDiscoveryInfo.cpp [arm] (priority: 12)
-[ 65% 20374/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pExtListenInfo.cpp [arm] (priority: 12)
-[ 65% 20375/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pGoNegotiationReqEventParams.cpp [arm] (priority: 12)
-[ 65% 20376/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pGroupStartedEventParams.cpp [arm] (priority: 12)
-[ 65% 20377/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pPairingBootstrappingMethodMask.cpp [arm] (priority: 12)
-[ 65% 20378/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pProvDiscStatusCode.cpp [arm] (priority: 12)
-[ 65% 20379/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pInvitationEventParams.cpp [arm] (priority: 12)
-[ 65% 20380/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pPeerClientDisconnectedEventParams.cpp [arm] (priority: 12)
-[ 65% 20381/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pProvisionDiscoveryParams.cpp [arm] (priority: 12)
-[ 65% 20382/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pScanType.cpp [arm] (priority: 12)
-[ 65% 20383/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pStatusCode.cpp [arm] (priority: 12)
-[ 65% 20384/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pPeerClientJoinedEventParams.cpp [arm] (priority: 12)
-[ 65% 20385/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pProvisionDiscoveryCompletedEventParams.cpp [arm] (priority: 12)
-[ 65% 20386/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pReinvokePersistentGroupParams.cpp [arm] (priority: 12)
-[ 65% 20387/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/PairwiseCipherMask.cpp [arm] (priority: 12)
-[ 65% 20388/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pUsdBasedServiceAdvertisementConfig.cpp [arm] (priority: 12)
-[ 65% 20389/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pUsdBasedServiceDiscoveryConfig.cpp [arm] (priority: 12)
-[ 65% 20390/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ProtoMask.cpp [arm] (priority: 12)
-[ 65% 20391/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ProtocolNextHeader.cpp [arm] (priority: 12)
-[ 65% 20392/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pUsdBasedServiceDiscoveryResultParams.cpp [arm] (priority: 12)
-[ 65% 20393/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/PmkSaCacheData.cpp [arm] (priority: 12)
-[ 65% 20394/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyClassifierParamsMask.cpp [arm] (priority: 12)
-[ 65% 20395/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/PortRange.cpp [arm] (priority: 12)
-[ 65% 20396/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyRequestType.cpp [arm] (priority: 12)
-[ 65% 20397/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosCharacteristics.cpp [arm] (priority: 12)
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/QosCharacteristics.cpp:9:
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:16:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
-      |                                                                      ^
-frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
-      |                                                                                    ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
-   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
-      |                                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 65% 20398/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyClassifierParams.cpp [arm] (priority: 12)
-[ 65% 20399/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsRequestStatusCode.cpp [arm] (priority: 12)
-[ 65% 20400/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyData.cpp [arm] (priority: 12)
-[ 65% 20401/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsResponseStatusCode.cpp [arm] (priority: 12)
-[ 65% 20402/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsRequestStatus.cpp [arm] (priority: 12)
-[ 65% 20403/31138] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsData.cpp [arm] (priority: 12)
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/QosPolicyScsData.cpp:9:
-In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosPolicyScsData.h:16:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+--- build.log (21966 lines), last 150:
       | ^
 prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
  3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
@@ -179,3 +103,79 @@ Mem:            15Gi       4.8Gi       603Mi        44Mi        10Gi        10Gi
 Swap:           11Gi       176Mi        11Gi
 [ 65% 20452/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 12)
 [ 65% 20453/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 12)
+[ 65% 20454/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 12)
+[ 65% 20455/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 12)
+[ 65% 20456/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 12)
+[ 65% 20457/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 12)
+[ 65% 20458/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 12)
+[ 65% 20459/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 12)
+[ 65% 20460/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 12)
+[ 65% 20461/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 12)
+[ 65% 20462/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 12)
+[ 65% 20463/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 12)
+[ 65% 20464/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 12)
+[ 65% 20465/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk generate toc android.system.keystore2-V1-ndk.so [arm] (priority: 12)
+[ 65% 20466/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 12)
+[ 65% 20467/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 12)
+[ 65% 20468/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 12)
+[ 65% 20469/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp (priority: 12)
+[ 65% 20470/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 12)
+[ 65% 20471/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 12)
+[ 65% 20472/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 12)
+[ 65% 20473/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 12)
+[ 65% 20474/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 12)
+[ 65% 20475/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 12)
+[ 65% 20476/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 12)
+[ 65% 20477/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 12)
+[ 65% 20478/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 12)
+[ 65% 20479/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 12)
+[ 65% 20480/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 12)
+[ 65% 20481/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 12)
+[ 65% 20482/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyMetadata.cpp (priority: 12)
+[ 65% 20483/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 12)
+[ 65% 20484/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 12)
+[ 65% 20485/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 12)
+[ 65% 20486/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 12)
+[ 65% 20487/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 12)
+[ 65% 20488/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 12)
+[ 65% 20489/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 12)
+[ 65% 20490/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 12)
+[ 65% 20491/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 12)
+[ 65% 20492/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 12)
+[ 65% 20493/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 12)
+[ 65% 20494/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 12)
+[ 65% 20495/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 12)
+[ 65% 20496/31138] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk generate toc android.system.suspend-V1-ndk.so [arm] (priority: 12)
+[ 65% 20497/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 12)
+[ 65% 20498/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 12)
+[ 65% 20499/31138] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 12)
+[ 65% 20500/31138] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp (priority: 12)
+[ 65% 20501/31138] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp (priority: 12)
+[ 65% 20502/31138] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp [arm] (priority: 12)
+[ 65% 20503/31138] //system/hardware/interfaces/vold:android.system.vold-V1-cpp static link android.system.vold-V1-cpp.a (priority: 12)
+[ 65% 20504/31138] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp (priority: 12)
+[ 65% 20505/31138] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp [arm] (priority: 12)
+[ 65% 20506/31138] //build/make/backported_fixes:applied_backported_fix_binpbs raw genrule_0.sbox.textproto (priority: 12)
+[ 65% 20507/31138] //build/make/backported_fixes:applied_backported_fixes_property_writer raw manifest.txt [linux_glibc common] (priority: 12)
+[ 65% 20508/31138] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp [arm] (priority: 12)
+[ 65% 20509/31138] //external/one-true-awk:awk clang b.c (priority: 12)
+[ 65% 20510/31138] //external/one-true-awk:awk clang lex.c (priority: 12)
+[ 65% 20511/31138] //external/avb:avbctl clang++ tools/avbctl/avbctl.cc (priority: 12)
+[ 65% 20512/31138] //external/one-true-awk:awk clang main.c (priority: 12)
+[ 65% 20513/31138] //external/one-true-awk:awk clang lib.c (priority: 12)
+[ 65% 20514/31138] //external/one-true-awk:awk clang parse.c (priority: 12)
+[ 65% 20515/31138] //external/one-true-awk:awk clang proctab.c (priority: 12)
+[ 65% 20516/31138] //external/one-true-awk:awk clang tran.c (priority: 12)
+[ 65% 20517/31138] //external/one-true-awk:awk clang awkgram.tab.c (priority: 12)
+[ 65% 20518/31138] //build/make/backported_fixes:backported_fixes_common javac [linux_glibc common] (priority: 12)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/build/make/backported_fixes/backported_fixes_common/linux_glibc_common/javac/backported_fixes_common.jar /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/build/make/backported_fixes/backported_fixes_common/linux_glibc_common/javac/anno.srcjar
+echo "module backported_fixes_common missing dependencies: guava" && false
+module backported_fixes_common missing dependencies: guava
+[ 65% 20519/31138] //external/one-true-awk:awk clang run.c (priority: 12)
+[ 65% 20520/31138] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp (priority: 12)
+[ 65% 20521/31138] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp [arm] (priority: 12)
+ninja: build stopped: subcommand failed.
+15:18:20 ninja failed with: exit status 1
+
+#### failed to build some targets (47:42 (mm:ss)) ####
+
