@@ -133,7 +133,6 @@
     <remove-project name="platform/tools/tradefederation" path="tools/tradefederation/core" optional="true" />
     <remove-project name="android_cts" path="cts" optional="true" />
     <!-- Java runtime and ART test trees: not used by native recovery. -->
-    <remove-project name="platform/art" path="art" optional="true" />
     <remove-project name="platform/dalvik" path="dalvik" optional="true" />
     <remove-project name="platform/libcore" path="libcore" optional="true" />
     <remove-project name="platform/test/app_compat/csuite" path="test/app_compat/csuite" optional="true" />
