@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-28T11:55:46Z
+stage=failed time=2026-12-28T11:55:47Z
 --- uptime
-11:55:46 up  1:14,  0 users,  load average: 5.90, 5.82, 5.97
+11:55:47 up  1:14,  0 users,  load average: 5.74, 5.79, 5.96
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.4Gi       1.2Gi        40Mi        10Gi        11Gi
+Mem:            15Gi       1.1Gi       4.4Gi        40Mi        10Gi        14Gi
 Swap:           11Gi       135Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,45 +12,23 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35305   33332 3213904 ninja
- 148036  148031 135884 ld.lld
-  33332   33323 126892 soong_ui
-   2096    2092 103352 provjobd2426350
-   2166    2149 101260 Runner.Worker
+   2096    2092 113972 provjobd2426350
+   2166    2149 101712 Runner.Worker
    2149    2052 56104 Runner.Listener
-   1437    1189 34372 ExtHandler
- 148031  148030 30876 clang++.real
+   1437    1189 34376 ExtHandler
+ 148511       1 28016 python3
    1103       1 24168 networkd-dispat
- 148511   33321 21884 python3
+ 148810  148795 22120 python3
       1       0 16320 systemd
   25642       1 15412 systemd-journal
    1189       1 14352 Daemon
    2052       1 13256 hosted-compute-
+    236       1 12836 systemd-udevd
+  25656       1 12760 systemd-resolve
+   1335       1 12508 systemd
 --- oom messages
 
---- build.log (16092 lines), last 150:
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:20:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3192:12: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3192 |     return to_bytes(__wstr.data(), __wstr.data() + __wstr.size());
-      |            ^
-bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:32:18: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-   32 |         return gConvert.to_bytes(input_str);
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+--- build.log (16114 lines), last 150:
       |                                                 ^
 3 warnings generated.
 [ 49% 15154/30445] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpServer.cpp (priority: 14)
@@ -179,3 +157,25 @@ bootable/recovery/mtp/ffs/MtpFfsHandle.cpp:218:6: warning: variable 'ret' set bu
 Mem:            15Gi       4.4Gi       1.2Gi        40Mi        10Gi        11Gi
 Swap:           11Gi       135Mi        11Gi
 [ 50% 15271/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyEntryResponse.aidl (priority: 14)
+[ 50% 15272/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyMetadata.aidl (priority: 14)
+[ 50% 15273/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyParameters.aidl (priority: 14)
+[ 50% 15274/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/KeyPermission.aidl (priority: 14)
+[ 50% 15275/30445] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk strip android.system.keystore2-V4-ndk.so [arm] (priority: 14)
+[ 50% 15276/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/OperationChallenge.aidl (priority: 14)
+[ 50% 15277/30445] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk link android.system.suspend-V1-ndk.so [arm] (priority: 14)
+[ 50% 15278/30445] HIDL c++-sources: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++/gen/android/system/suspend/1.0/SystemSuspendAll.cpp' (priority: 14)
+[ 50% 15279/30445] HIDL c++-headers: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++_headers/gen/android/system/suspend/1.0/ISystemSuspend.h' (priority: 14)
+[ 50% 15280/30445] HIDL c++-sources: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++/gen/android/system/wifi/keystore/1.0/KeystoreAll.cpp' (priority: 14)
+[ 50% 15281/30445] HIDL c++-headers: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++_headers/gen/android/system/wifi/keystore/1.0/IKeystore.h' (priority: 14)
+[ 50% 15282/30445] //system/libvintf:assemble_vintf link assemble_vintf [linux_glibc] (priority: 14)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/libvintf/assemble_vintf/linux_glibc_x86_64/assemble_vintf
+echo "module assemble_vintf missing dependencies: libvts_vintf_test_common" && false
+module assemble_vintf missing dependencies: libvts_vintf_test_common
+[ 50% 15283/30445] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/3/android/system/keystore2/ResponseCode.aidl (priority: 14)
+[ 50% 15284/30445] //system/apex/apexd:apex-info-list xsdc cpp (priority: 14)
+[ 50% 15285/30445] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk link android.hardware.wifi.supplicant-V4-ndk.so (priority: 14)
+ninja: build stopped: subcommand failed.
+11:55:47 ninja failed with: exit status 1
+
+#### failed to build some targets (54:40 (mm:ss)) ####
+
