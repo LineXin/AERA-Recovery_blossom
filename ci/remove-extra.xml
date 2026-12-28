@@ -123,7 +123,6 @@
     <remove-project name="platform/test/dittosuite" path="test/dittosuite" optional="true" />
     <remove-project name="platform/test/robolectric-extensions" path="test/robolectric-extensions" optional="true" />
     <remove-project name="platform/test/vts" path="test/vts" optional="true" />
-    <remove-project name="platform/test/vts-testcase/hal" path="test/vts-testcase/hal" optional="true" />
     <remove-project name="platform/tools/content_addressed_storage/prebuilts" path="tools/content_addressed_storage/prebuilts" optional="true" />
     <remove-project name="platform/tools/deviceinfra/prebuilts" path="tools/deviceinfra/prebuilts" optional="true" />
     <remove-project name="platform/tools/loganalysis" path="tools/loganalysis" optional="true" />
