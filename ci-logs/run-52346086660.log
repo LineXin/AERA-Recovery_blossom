@@ -1,120 +1,34 @@
-stage=heartbeat time=2026-12-28T17:42:16Z
+stage=failed time=2026-12-28T17:42:50Z
 --- uptime
-17:42:16 up 23 min,  0 users,  load average: 4.86, 3.32, 2.07
+17:42:50 up 23 min,  0 users,  load average: 4.63, 3.45, 2.17
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       8.8Gi       275Mi        32Mi       6.9Gi       6.8Gi
-Swap:           11Gi       170Mi        11Gi
+Mem:            15Gi       1.0Gi       8.2Gi        32Mi       6.8Gi        14Gi
+Swap:           11Gi       169Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 170.2M   -1
+/dev/dm-0 partition  12G 169.8M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34663   34660 8223896 soong_build
-   1907    1903 102424 provjobd3342733
-   1974    1958 101424 Runner.Worker
-   1958    1856 55012 Runner.Listener
-  33037   33027 33216 soong_ui
+   1974    1958 110104 Runner.Worker
+   1907    1903 102856 provjobd3342733
+   1958    1856 55248 Runner.Listener
     996       1 31472 Daemon
-   1284     996 30540 ExtHandler
+   1284     996 30668 ExtHandler
     907       1 24592 networkd-dispat
-  34704   33025 21936 python3
-    167       1 16076 systemd-journal
+  34748   34734 22108 python3
+    167       1 16140 systemd-journal
       1       0 15996 systemd
     223       1 14224 systemd-resolve
     994       1 13880 udisksd
    1856       1 13868 hosted-compute-
+    236       1 13076 systemd-udevd
+   1130       1 12308 systemd
 --- oom messages
 
---- build.log (222 lines), last 150:
-TARGET_BUILD_VARIANT=eng
-TARGET_ARCH=arm64
-TARGET_ARCH_VARIANT=armv8-a
-TARGET_CPU_VARIANT=cortex-a53
-TARGET_2ND_ARCH=arm
-TARGET_2ND_ARCH_VARIANT=armv8-a
-TARGET_2ND_CPU_VARIANT=cortex-a53
-HOST_OS=linux
-HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
-HOST_CROSS_OS=windows
-BUILD_ID=BP2A.250605.031.A2
-OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
-SOONG_ONLY=false
-============================================
-[100% 1/1] bootstrap blueprint
-Running globs...
-[  1% 2/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-gobtools/pkg/github.com/google/blueprint/gobtools.a
-[  2% 3/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/pkg/github.com/google/blueprint/deptools.a
-[  3% 4/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-metrics/pkg/github.com/google/blueprint/metrics.a
-[  3% 5/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-optional/pkg/github.com/google/blueprint/optional.a
-[  4% 6/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pool/pkg/github.com/google/blueprint/pool.a
-[  5% 7/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-syncmap/pkg/github.com/google/blueprint/syncmap.a
-[  6% 8/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-uniquelist/pkg/github.com/google/blueprint/uniquelist.a
-[  7% 9/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-depset/pkg/github.com/google/blueprint/depset.a
-[  7% 10/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-flags/pkg/github.com/google/go-cmp/cmp/internal/flags.a
-[  8% 11/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/androidmk-parser/pkg/android/soong/androidmk/parser.a
-[  9% 12/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-diff/pkg/github.com/google/go-cmp/cmp/internal/diff.a
-[ 10% 13/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-function/pkg/github.com/google/go-cmp/cmp/internal/function.a
-[ 10% 14/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-testprotos/pkg/github.com/google/go-cmp/cmp/internal/testprotos.a
-[ 11% 15/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/pkg/github.com/google/blueprint/pathtools.a
-[ 12% 16/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/pkg/google.golang.org/protobuf/internal/detrand.a
-[ 13% 17/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-android/pkg/google.golang.org/protobuf/android.a
-[ 14% 18/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-parser/pkg/github.com/google/blueprint/parser.a
-[ 14% 19/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-value/pkg/github.com/google/go-cmp/cmp/internal/value.a
-[ 15% 20/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-errors/pkg/google.golang.org/protobuf/internal/errors.a
-[ 16% 21/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a
-[ 17% 22/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-protowire/pkg/google.golang.org/protobuf/encoding/protowire.a
-[ 17% 23/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bpmodify/pkg/github.com/google/blueprint/bpmodify.a
-[ 18% 24/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-flags/pkg/google.golang.org/protobuf/internal/flags.a
-[ 19% 25/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-pragma/pkg/google.golang.org/protobuf/internal/pragma.a
-[ 20% 26/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-set/pkg/google.golang.org/protobuf/internal/set.a
-[ 21% 27/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-version/pkg/google.golang.org/protobuf/internal/version.a
-[ 21% 28/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/loadplugins/obj/loadplugins.a
-[ 22% 29/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoreflect/pkg/google.golang.org/protobuf/reflect/protoreflect.a
-[ 23% 30/128] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/loadplugins/obj/loadplugins
-[ 24% 31/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-descopts/pkg/google.golang.org/protobuf/internal/descopts.a
-[ 25% 32/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-descfmt/pkg/google.golang.org/protobuf/internal/descfmt.a
-[ 25% 33/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-messageset/pkg/google.golang.org/protobuf/internal/encoding/messageset.a
-[ 26% 34/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-genid/pkg/google.golang.org/protobuf/internal/genid.a
-[ 27% 35/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-strs/pkg/google.golang.org/protobuf/internal/strs.a
-[ 28% 36/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp/pkg/github.com/google/go-cmp/cmp.a
-[ 28% 37/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoregistry/pkg/google.golang.org/protobuf/reflect/protoregistry.a
-[ 29% 38/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-order/pkg/google.golang.org/protobuf/internal/order.a
-[ 30% 39/128] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/loadplugins
-[ 31% 40/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-allowlists/pkg/android/soong/android/allowlists.a
-[ 32% 41/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-runtime-protoiface/pkg/google.golang.org/protobuf/runtime/protoiface.a
-[ 32% 42/128] write /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc/pkg/android/soong/cc.a.embedcfg
-[ 33% 43/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-remoteexec/pkg/android/soong/remoteexec.a
-[ 34% 44/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-response/pkg/android/soong/response.a
-[ 35% 45/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-text/pkg/google.golang.org/protobuf/internal/encoding/text.a
-[ 35% 46/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-defval/pkg/google.golang.org/protobuf/internal/encoding/defval.a
-[ 36% 47/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-starlark-format/pkg/android/soong/starlark_fmt.a
-[ 37% 48/128] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/gen/plugin.go
-[ 38% 49/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-proptools/pkg/github.com/google/blueprint/proptools.a
-[ 39% 50/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-proto/pkg/google.golang.org/protobuf/proto.a
-[ 39% 51/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-shared/pkg/android/soong/shared.a
-[ 40% 52/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-prototext/pkg/google.golang.org/protobuf/encoding/prototext.a
-[ 41% 53/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-filedesc/pkg/google.golang.org/protobuf/internal/filedesc.a
-[ 42% 54/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-tag/pkg/google.golang.org/protobuf/internal/encoding/tag.a
-[ 42% 55/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint/pkg/github.com/google/blueprint.a
-[ 43% 56/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong/pkg/android/soong.a
-[ 44% 57/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-soongconfig/pkg/android/soong/android/soongconfig.a
-[ 45% 58/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap-bpdoc/pkg/github.com/google/blueprint/bootstrap/bpdoc.a
-[ 46% 59/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-impl/pkg/google.golang.org/protobuf/internal/impl.a
-[ 46% 60/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap/pkg/github.com/google/blueprint/bootstrap.a
-[ 47% 61/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-filetype/pkg/google.golang.org/protobuf/internal/filetype.a
-[ 48% 62/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-runtime-protoimpl/pkg/google.golang.org/protobuf/runtime/protoimpl.a
-[ 49% 63/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android_team_proto/pkg/android/soong/android/team_proto.a
-[ 50% 64/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/sbox_proto/pkg/android/soong/cmd/sbox/sbox_proto.a
-[ 50% 65/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-ui-metrics_proto/pkg/android/soong/ui/metrics/metrics_proto.a
-[ 51% 66/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android/pkg/android/soong/android.a
-[ 52% 67/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/kernel-config-soong-rules/pkg/android/soong/kernel/configs.a
-[ 53% 68/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig-build_flags/pkg/android/soong/aconfig/build_flags.a
-[ 53% 69/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig/pkg/android/soong/aconfig.a
-[ 54% 70/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aidl-library/pkg/android/soong/aidl_library.a
-[ 55% 71/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-bloaty/pkg/android/soong/bloaty.a
+--- build.log (308 lines), last 150:
 [ 56% 72/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-ci-tests/pkg/android/soong/ci_tests.a
 [ 57% 73/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-compliance/pkg/android/soong/compliance.a
 [ 57% 74/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc-config/pkg/android/soong/cc/config.a
@@ -179,3 +93,89 @@ Swap:           11Gi       170Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       8.8Gi       276Mi        32Mi       6.9Gi       6.8Gi
 Swap:           11Gi       170Mi        11Gi
+[100% 128/128] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+cd "$(dirname "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build")" && BUILDER="$PWD/$(basename "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build")" && cd / && env -i GOMEMLIMIT=9GiB GOGC=20 GOMAXPROCS=2  "$BUILDER"     --top "$TOP"     --soong_out "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong"     --out "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out"     --soong_variables /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/soong.twrp_blossom.variables -o /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja --kati_suffix -twrp_blossom -l /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/.module_paths/Android.bp.list --available_env /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/soong.environment.available --used_env /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/soong.environment.used.twrp_blossom.build Android.bp
+Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
+Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
+error: bionic/apex/Android.bp:32:1: module "com.android.runtime" variant "android_common_hwasan_com.android.runtime": "libdebuggerd" requires "libdexfile_support" that doesn't list the APEX under 'apex_available'.
+
+Dependency path:
+           via tag apex.dependencyTag{"executable"}
+    -> crash_dump{os:android,arch:arm64_armv8-a_cortex-a53,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdebuggerd{os:android,arch:arm64_armv8-a_cortex-a53,link:static,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdexfile_support{os:android,arch:arm64_armv8-a_cortex-a53,link:static,apex:apex10000}
+
+Consider adding "com.android.runtime" to 'apex_available' property of "libdexfile_support"
+error: bionic/apex/Android.bp:32:1: module "com.android.runtime" variant "android_common_hwasan_com.android.runtime": "libdebuggerd" requires "libdexfile" that doesn't list the APEX under 'apex_available'.
+
+Dependency path:
+           via tag apex.dependencyTag{"executable"}
+    -> crash_dump{os:android,arch:arm64_armv8-a_cortex-a53,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdebuggerd{os:android,arch:arm64_armv8-a_cortex-a53,link:static,apex:apex10000}
+           via tag cc.installDependencyTag: { InstallAlwaysNeededDependencyTag:{} name:runtime lib}
+    -> libdexfile{os:android,arch:arm64_armv8-a_cortex-a53,link:shared,apex:apex10000}
+
+Consider adding "com.android.runtime" to 'apex_available' property of "libdexfile"
+error: bionic/apex/Android.bp:32:1: module "com.android.runtime" variant "android_common_hwasan_com.android.runtime": "libdexfile" requires "libdexfile" that doesn't list the APEX under 'apex_available'.
+
+Dependency path:
+           via tag apex.dependencyTag{"executable"}
+    -> crash_dump{os:android,arch:arm64_armv8-a_cortex-a53,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdebuggerd{os:android,arch:arm64_armv8-a_cortex-a53,link:static,apex:apex10000}
+           via tag cc.installDependencyTag: { InstallAlwaysNeededDependencyTag:{} name:runtime lib}
+    -> libdexfile{os:android,arch:arm64_armv8-a_cortex-a53,link:shared,apex:apex10000}
+           via tag cc.dependencyTag: { name:reuse objects}
+    -> libdexfile{os:android,arch:arm64_armv8-a_cortex-a53,link:static,apex:apex10000}
+
+Consider adding "com.android.runtime" to 'apex_available' property of "libdexfile"
+error: bionic/apex/Android.bp:32:1: module "com.android.runtime" variant "android_common_hwasan_com.android.runtime": "libdebuggerd" requires "libdexfile_support" that doesn't list the APEX under 'apex_available'.
+
+Dependency path:
+           via tag apex.dependencyTag{"executable"}
+    -> crash_dump{os:android,arch:arm_armv8-a_cortex-a53,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdebuggerd{os:android,arch:arm_armv8-a_cortex-a53,link:static,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdexfile_support{os:android,arch:arm_armv8-a_cortex-a53,link:static,apex:apex10000}
+
+Consider adding "com.android.runtime" to 'apex_available' property of "libdexfile_support"
+error: bionic/apex/Android.bp:32:1: module "com.android.runtime" variant "android_common_hwasan_com.android.runtime": "libdebuggerd" requires "libdexfile" that doesn't list the APEX under 'apex_available'.
+
+Dependency path:
+           via tag apex.dependencyTag{"executable"}
+    -> crash_dump{os:android,arch:arm_armv8-a_cortex-a53,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdebuggerd{os:android,arch:arm_armv8-a_cortex-a53,link:static,apex:apex10000}
+           via tag cc.installDependencyTag: { InstallAlwaysNeededDependencyTag:{} name:runtime lib}
+    -> libdexfile{os:android,arch:arm_armv8-a_cortex-a53,link:shared,apex:apex10000}
+
+Consider adding "com.android.runtime" to 'apex_available' property of "libdexfile"
+error: bionic/apex/Android.bp:32:1: module "com.android.runtime" variant "android_common_hwasan_com.android.runtime": "libdexfile" requires "libdexfile" that doesn't list the APEX under 'apex_available'.
+
+Dependency path:
+           via tag apex.dependencyTag{"executable"}
+    -> crash_dump{os:android,arch:arm_armv8-a_cortex-a53,apex:apex10000}
+           via tag cc.libraryDependencyTag: { Kind:staticLibraryDependency Order:normalLibraryDependency wholeStatic:false reexportFlags:false explicitlyVersioned:false explicitlyImpl:false dataLib:false ndk:false staticUnwinder:false makeSuffix: skipApexAllowedDependenciesCheck:false excludeInApex:false excludeInNonApex:false unexportedSymbols:false}
+    -> libdebuggerd{os:android,arch:arm_armv8-a_cortex-a53,link:static,apex:apex10000}
+           via tag cc.installDependencyTag: { InstallAlwaysNeededDependencyTag:{} name:runtime lib}
+    -> libdexfile{os:android,arch:arm_armv8-a_cortex-a53,link:shared,apex:apex10000}
+           via tag cc.dependencyTag: { name:reuse objects}
+    -> libdexfile{os:android,arch:arm_armv8-a_cortex-a53,link:static,apex:apex10000}
+
+Consider adding "com.android.runtime" to 'apex_available' property of "libdexfile"
+ninja: build stopped: subcommand failed.
+17:42:45 soong bootstrap failed with: exit status 1
+
+#### failed to build some targets (02:32 (mm:ss)) ####
+
