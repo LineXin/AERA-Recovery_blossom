@@ -135,6 +135,5 @@
     <!-- Java runtime and ART test trees: not used by native recovery. -->
     <remove-project name="platform/dalvik" path="dalvik" optional="true" />
     <remove-project name="platform/libcore" path="libcore" optional="true" />
-    <remove-project name="platform/test/app_compat/csuite" path="test/app_compat/csuite" optional="true" />
     <remove-project name="platform/test/suite_harness" path="test/suite_harness" optional="true" />
 </manifest>
