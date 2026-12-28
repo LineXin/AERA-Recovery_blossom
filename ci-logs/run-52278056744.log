@@ -1,46 +1,34 @@
-stage=heartbeat time=2026-12-28T11:02:09Z
+stage=heartbeat time=2026-12-28T11:03:11Z
 --- uptime
-11:02:09 up 20 min,  0 users,  load average: 11.65, 5.24, 2.52
+11:03:11 up 21 min,  0 users,  load average: 6.32, 4.92, 2.60
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.6Gi       2.6Gi        38Mi        11Gi        14Gi
+Mem:            15Gi       6.9Gi       229Mi        38Mi       8.8Gi       8.7Gi
 Swap:           11Gi       105Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 105.3M   -1
+/dev/dm-0 partition  12G 105.2M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34852   34851 383372 compile
-  34887   34886 217040 compile
-  34896   34894 111812 compile
-   2096    2092 102972 provjobd2426350
-   2166    2149 95800 Runner.Worker
-   2149    2052 55664 Runner.Listener
-   1437    1189 37892 ExtHandler
-  33332   33323 33588 soong_ui
+  34976   34973 6281964 soong_build
+   2096    2092 101312 provjobd2426350
+   2166    2149 89620 Runner.Worker
+   2149    2052 51808 Runner.Listener
+   1437    1189 38148 ExtHandler
+  33332   33323 33852 soong_ui
    1189       1 28216 Daemon
    1103       1 24924 networkd-dispat
-  34906   33321 21832 python3
+  34991   33321 21824 python3
       1       0 16320 systemd
-  25642       1 14124 systemd-journal
-   2052       1 13048 hosted-compute-
+  25642       1 14184 systemd-journal
+   2052       1 13092 hosted-compute-
+    236       1 12836 systemd-udevd
+  25656       1 12760 systemd-resolve
 --- oom messages
 
---- build.log (211 lines), last 150:
-11:01:09 and even with that, some configurations may not work.
-11:01:09 
-11:01:09 If you run into segfaults or other errors, try reducing your
-11:01:09 -j value.
-11:01:09 ************************************************************
-Running product configuration...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-============================================
-PLATFORM_VERSION_CODENAME=REL
-PLATFORM_VERSION=99.87.36
-TARGET_PRODUCT=twrp_blossom
+--- build.log (223 lines), last 150:
 TARGET_BUILD_VARIANT=eng
 TARGET_ARCH=arm64
 TARGET_ARCH_VARIANT=armv8-a
@@ -178,4 +166,16 @@ Running globs...
 ::notice::Recovery build heartbeat at 11:02:09 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       1.6Gi       2.6Gi        38Mi        11Gi        14Gi
+Swap:           11Gi       105Mi        11Gi
+[ 93% 120/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
+[ 94% 121/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
+[ 95% 122/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
+[ 96% 123/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
+[ 96% 124/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 97% 125/128] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 98% 126/128] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build
+[ 99% 127/128] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build
+::notice::Recovery build heartbeat at 11:03:11 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       6.9Gi       237Mi        38Mi       8.8Gi       8.7Gi
 Swap:           11Gi       105Mi        11Gi
