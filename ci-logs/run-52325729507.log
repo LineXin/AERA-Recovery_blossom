@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-28T16:35:16Z
+stage=failed time=2026-12-28T16:35:53Z
 --- uptime
-16:35:16 up  1:09,  0 users,  load average: 5.93, 5.92, 5.85
+16:35:53 up  1:09,  0 users,  load average: 5.32, 5.79, 5.81
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       1.2Gi        38Mi        10Gi        11Gi
-Swap:           11Gi       211Mi        11Gi
+Mem:            15Gi       1.1Gi       4.5Gi        38Mi        10Gi        14Gi
+Swap:           11Gi       204Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 211.3M   -1
+/dev/dm-0 partition  12G 204.7M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35099   33132 3236100 ninja
- 188375  188374 197552 clang++.real
-   1963    1948 173896 Runner.Worker
- 188387  188386 161048 clang++.real
-  33132   33123 159324 soong_ui
- 188419  188418 122168 clang++.real
-   1904    1899 110148 provjobd3762745
- 188443  188442 97220 clang++.real
-   1948    1852 51372 Runner.Listener
+   1963    1948 174732 Runner.Worker
+   1904    1899 110664 provjobd3762745
+   1948    1852 51416 Runner.Listener
    1292     983 31920 ExtHandler
     911       1 23212 networkd-dispat
- 188451   33121 21788 python3
+ 194332  194316 22008 python3
       1       0 15424 systemd
-  25423       1 14904 systemd-journal
+  25423       1 14920 systemd-journal
+   1852       1 13552 hosted-compute-
+    238       1 12152 systemd-udevd
+   1170       1 11108 systemd
+  25429       1 10608 udisksd
+  25440       1  9908 systemd-network
+  25428       1  9800 systemd-resolve
 --- oom messages
 
---- build.log (24983 lines), last 150:
-[ 68% 21204/31152] //hardware/libhardware_legacy:libhardware_legacy generate toc libhardware_legacy.so (priority: 12)
-[ 68% 21205/31152] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
-[ 68% 21206/31152] //system/gatekeeper:libgatekeeper clang++ gatekeeper.cpp [arm] (priority: 12)
-[ 68% 21207/31152] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c [arm] (priority: 12)
-[ 68% 21208/31152] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp [arm] (priority: 12)
-[ 68% 21209/31152] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
-[ 68% 21210/31152] //system/core/healthd:libhealthd_charger static link libhealthd_charger.a (priority: 12)
-[ 68% 21211/31152] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a (priority: 12)
-[ 68% 21212/31152] //system/core/healthd:libhealthd_charger_ui static link libhealthd_charger_ui.a (priority: 12)
-[ 68% 21213/31152] //system/core/healthd:libhealthd_draw static link libhealthd_draw.a (priority: 12)
-[ 68% 21214/31152] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 12)
-[ 68% 21215/31152] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a (priority: 12)
-[ 68% 21216/31152] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
-[ 68% 21217/31152] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 12)
-[ 68% 21218/31152] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 12)
-[ 68% 21219/31152] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
-[ 68% 21220/31152] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 12)
-[ 68% 21221/31152] //hardware/interfaces/health/utils/libhealthshim:libhealthshim static link libhealthshim.a (priority: 12)
-[ 68% 21222/31152] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [arm] (priority: 12)
-[ 68% 21223/31152] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [arm] (priority: 12)
-[ 68% 21224/31152] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a (priority: 12)
-[ 68% 21225/31152] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so [arm] (priority: 12)
-[ 68% 21226/31152] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a [arm] (priority: 12)
-[ 68% 21227/31152] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 12)
-[ 68% 21228/31152] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 12)
-[ 68% 21229/31152] //system/core/init:libinit clang++ action.cpp (priority: 12)
-[ 68% 21230/31152] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 12)
-hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
-  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
-      |                                                                   ^
-1 warning generated.
-[ 68% 21231/31152] //system/core/init:libinit clang++ action_manager.cpp (priority: 12)
-[ 68% 21232/31152] //system/core/init:libinit clang++ action_parser.cpp (priority: 12)
-[ 68% 21233/31152] //system/core/init:libinit clang++ capabilities.cpp (priority: 12)
-[ 68% 21234/31152] //system/core/init:libinit clang++ epoll.cpp (priority: 12)
-[ 68% 21235/31152] //system/core/init:libinit clang++ import_parser.cpp (priority: 12)
-[ 68% 21236/31152] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 12)
-[ 68% 21237/31152] //system/core/init:libinit clang++ property_type.cpp (priority: 12)
-[ 68% 21238/31152] //system/core/init:libinit clang++ keychords.cpp (priority: 12)
-[ 68% 21239/31152] //system/core/init:libinit clang++ parser.cpp (priority: 12)
-[ 68% 21240/31152] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 12)
-[ 68% 21241/31152] //system/core/init:libinit clang++ service_list.cpp (priority: 12)
-[ 68% 21242/31152] //system/core/init:libinit clang++ service.cpp (priority: 12)
-system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
-  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
-      |              ^
-system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
-   82 | [[deprecated("Unsupported in memcg v2")]]
-      |   ^
-1 warning generated.
-[ 68% 21243/31152] //system/core/init:libinit clang++ service_utils.cpp (priority: 12)
-[ 68% 21244/31152] //system/core/init:libinit clang++ tokenizer.cpp (priority: 12)
-[ 68% 21245/31152] //system/core/init:libinit clang++ service_parser.cpp (priority: 12)
-[ 68% 21246/31152] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 12)
-[ 68% 21247/31152] //system/core/init:libinit clang++ subcontext.cpp (priority: 12)
-[ 68% 21248/31152] //system/core/init:libinit clang++ util.cpp (priority: 12)
-[ 68% 21249/31152] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 12)
-[ 68% 21250/31152] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 12)
-[ 68% 21251/31152] //system/core/init:libinit clang++ bootchart.cpp (priority: 12)
-[ 68% 21252/31152] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 12)
-[ 68% 21253/31152] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 12)
-[ 68% 21254/31152] //system/core/init:libinit clang++ devices.cpp (priority: 12)
-[ 68% 21255/31152] //system/core/init:libinit clang++ builtins.cpp (priority: 12)
-[ 68% 21256/31152] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 12)
-[ 68% 21257/31152] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 12)
-[ 68% 21258/31152] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 12)
-[ 68% 21259/31152] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 12)
-[ 68% 21260/31152] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 12)
-[ 68% 21261/31152] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 12)
-[ 68% 21262/31152] //system/core/init:libinit clang++ mount_handler.cpp (priority: 12)
-[ 68% 21263/31152] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 12)
-[ 68% 21264/31152] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 12)
-[ 68% 21265/31152] //system/core/init:libinit clang++ init.cpp (priority: 12)
-[ 68% 21266/31152] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 12)
-[ 68% 21267/31152] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 12)
-[ 68% 21268/31152] //system/core/init:libinit clang++ security.cpp (priority: 12)
-[ 68% 21269/31152] //system/core/init:libinit clang++ property_service.cpp (priority: 12)
-[ 68% 21270/31152] //system/core/init:libinit clang++ selabel.cpp (priority: 12)
-[ 68% 21271/31152] //system/core/init:libinit clang++ reboot.cpp (priority: 12)
-[ 68% 21272/31152] //system/core/init:libinit clang++ switch_root.cpp (priority: 12)
-[ 68% 21273/31152] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 12)
-[ 68% 21274/31152] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 12)
-[ 68% 21275/31152] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 12)
-[ 68% 21276/31152] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 12)
-system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
-  196 |             .fd = device_fd_.get(),
-      |             ~~~~~~^~~~~~~~~~~~~~~~
-system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
-  195 |             .events = POLLIN,
-      |                       ^~~~~~
-bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
-    9 | #define POLLIN 0x0001
-      |                ^~~~~~
-1 warning generated.
-[ 68% 21277/31152] //system/core/init:libinit clang++ selinux.cpp (priority: 12)
-[ 68% 21278/31152] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp (priority: 12)
-[ 68% 21279/31152] //bootable/recovery/install:libinstall static link libinstall.a [arm] (priority: 12)
-[ 68% 21280/31152] //external/libjpeg-turbo:libjpeg generate toc libjpeg.so [arm] (priority: 12)
-[ 68% 21281/31152] //external/json-c:libjson-c clang arraylist.c (priority: 12)
-[ 68% 21282/31152] //external/json-c:libjson-c clang debug.c (priority: 12)
-[ 68% 21283/31152] //external/json-c:libjson-c clang json_c_version.c (priority: 12)
-[ 68% 21284/31152] //external/json-c:libjson-c clang json_object.c (priority: 12)
-[ 68% 21285/31152] //external/json-c:libjson-c clang json_object_iterator.c (priority: 12)
-[ 68% 21286/31152] //system/core/init:libinit clang++ cpp/com_android_apex.cpp (priority: 12)
-[ 68% 21287/31152] //external/json-c:libjson-c clang json_util.c (priority: 12)
-[ 68% 21288/31152] //external/json-c:libjson-c clang json_tokener.c (priority: 12)
-[ 68% 21289/31152] //external/json-c:libjson-c clang json_visit.c (priority: 12)
-[ 68% 21290/31152] //external/json-c:libjson-c clang printbuf.c (priority: 12)
-[ 68% 21291/31152] //external/json-c:libjson-c clang linkhash.c (priority: 12)
-[ 68% 21292/31152] //external/json-c:libjson-c clang random_seed.c (priority: 12)
-[ 68% 21293/31152] //external/json-c:libjson-c clang strerror_override.c (priority: 12)
-[ 68% 21294/31152] //external/json-c:libjson-c clang json_pointer.c (priority: 12)
-[ 68% 21295/31152] //external/json-c:libjson-c clang json_patch.c (priority: 12)
-[ 68% 21296/31152] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so (priority: 12)
-[ 68% 21297/31152] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm] (priority: 12)
-[ 68% 21298/31152] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so [arm] (priority: 12)
-[ 68% 21299/31152] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a [arm] (priority: 12)
-[ 68% 21300/31152] //system/libvintf:libkernelconfigs static link libkernelconfigs.a [arm] (priority: 12)
-[ 68% 21301/31152] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_key.cpp (priority: 12)
-[ 68% 21302/31152] //system/core/init:libinit clang++ ueventd.cpp (priority: 12)
-[ 68% 21303/31152] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_engine.cpp (priority: 12)
-[ 68% 21304/31152] //system/core/init:libinit clang++ ueventd_parser.cpp (priority: 12)
-[ 68% 21305/31152] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_operation.cpp (priority: 12)
-[ 68% 21306/31152] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_key.cpp [arm] (priority: 12)
-[ 68% 21307/31152] //system/keymaster:libkeymaster4 clang++ android_keymaster/keymaster_configuration.cpp (priority: 12)
-[ 68% 21308/31152] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_engine.cpp [arm] (priority: 12)
-[ 68% 21309/31152] //system/keymaster:libkeymaster4 clang++ ng/AndroidKeymaster4Device.cpp (priority: 12)
-[ 68% 21310/31152] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_operation.cpp [arm] (priority: 12)
-[ 68% 21311/31152] //system/keymaster:libkeymaster4 clang++ android_keymaster/keymaster_configuration.cpp [arm] (priority: 12)
-[ 68% 21312/31152] //system/keymaster:libkeymaster4 clang++ ng/AndroidKeymaster4Device.cpp [arm] (priority: 12)
-[ 68% 21313/31152] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp (priority: 12)
-[ 68% 21314/31152] //system/security/keystore-engine:libkeystore-engine-wifi-hidl generate toc libkeystore-engine-wifi-hidl.so (priority: 12)
-[ 68% 21315/31152] //system/security/keystore-engine:libkeystore-engine-wifi-hidl clang++ android_engine.cpp [arm] (priority: 12)
-[ 68% 21316/31152] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp (priority: 12)
-[ 68% 21317/31152] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp (priority: 12)
-[ 68% 21318/31152] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp (priority: 12)
-[ 68% 21319/31152] //system/vold:libkeystoreinfo strip libkeystoreinfo.so (priority: 12)
-[ 68% 21320/31152] //system/security/keystore2/src/km_compat:libkm_compat generate toc libkm_compat.so [arm] (priority: 12)
-[ 68% 21321/31152] //system/security/keystore2/aaid:libkeystore2_aaid clang++ aaid.cpp [arm] (priority: 12)
-[ 68% 21322/31152] //packages/modules/Gki/libkver:libkver static link libkver.a [arm] (priority: 12)
-[ 68% 21323/31152] //bionic/linker:liblinker_main static link liblinker_main.a (priority: 12)
-[ 68% 21324/31152] //bionic/linker:liblinker_malloc static link liblinker_malloc.a (priority: 12)
-[ 68% 21325/31152] //system/logging/liblog:liblog static link liblog.a (priority: 12)
-[ 68% 21326/31152] //system/logging/liblog:liblog static link liblog.a (priority: 12)
-[ 68% 21327/31152] //system/logging/liblog:liblog_for_runtime_apex static link liblog_for_runtime_apex.a (priority: 12)
-::notice::Recovery build heartbeat at 16:35:15 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.5Gi       1.2Gi        38Mi        10Gi        11Gi
-Swap:           11Gi       211Mi        11Gi
-[ 68% 21328/31152] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_list.cpp [linux_glibc] (priority: 12)
+--- build.log (25981 lines), last 150:
+[ 71% 22177/31152] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a (priority: 12)
+[ 71% 22178/31152] //external/puffin:libpuffpatch static link libpuffpatch.a (priority: 12)
+[ 71% 22179/31152] //bootable/recovery:librecovery_fastboot static link librecovery_fastboot.a [arm] (priority: 12)
+[ 71% 22180/31152] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a [arm] (priority: 12)
+[ 71% 22181/31152] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a (priority: 12)
+[ 71% 22182/31152] //external/magisk-prebuilt/resetprop:libresetprop strip libresetprop.so (priority: 12)
+[ 71% 22183/31152] //external/magisk-prebuilt/resetprop:libresetprop strip libresetprop.so (priority: 12)
+[ 71% 22184/31152] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp [arm] (priority: 12)
+[ 71% 22185/31152] //external/selinux/libselinux:libselinux static link libselinux.a (priority: 12)
+[ 71% 22186/31152] //external/selinux/libselinux:libselinux generate toc libselinux.so (priority: 12)
+[ 71% 22187/31152] //external/libsmb2:libsmb2 clang lib/aes.c (priority: 12)
+[ 71% 22188/31152] //external/libsmb2:libsmb2 clang lib/aes_apple.c (priority: 12)
+[ 71% 22189/31152] //external/libsmb2:libsmb2 clang lib/aes128ccm.c (priority: 12)
+[ 71% 22190/31152] //external/libsmb2:libsmb2 clang lib/alloc.c (priority: 12)
+[ 71% 22191/31152] //external/libsmb2:libsmb2 clang lib/aes_reference.c (priority: 12)
+[ 71% 22192/31152] //external/libsmb2:libsmb2 clang lib/compat.c (priority: 12)
+[ 71% 22193/31152] //external/libsmb2:libsmb2 clang lib/asn1-ber.c (priority: 12)
+[ 71% 22194/31152] //external/libsmb2:libsmb2 clang lib/errors.c (priority: 12)
+[ 71% 22195/31152] //external/libsmb2:libsmb2 clang lib/hmac-md5.c (priority: 12)
+[ 71% 22196/31152] //external/libsmb2:libsmb2 clang lib/hmac.c (priority: 12)
+[ 71% 22197/31152] //external/libsmb2:libsmb2 clang lib/init.c (priority: 12)
+[ 71% 22198/31152] //external/libsmb2:libsmb2 clang lib/md4c.c (priority: 12)
+[ 71% 22199/31152] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp [arm] (priority: 12)
+[ 71% 22200/31152] //external/libsmb2:libsmb2 clang lib/md5.c (priority: 12)
+[ 71% 22201/31152] //system/core/libprocessgroup/setup:libprocessgroup_setup clang++ cgroup_map_write.cpp [arm] (priority: 12)
+[ 71% 22202/31152] //external/libsmb2:libsmb2 clang lib/quic.c (priority: 12)
+[ 71% 22203/31152] //external/libsmb2:libsmb2 clang lib/sha1.c (priority: 12)
+[ 71% 22204/31152] //external/libsmb2:libsmb2 clang lib/sha224-256.c (priority: 12)
+[ 71% 22205/31152] //external/libsmb2:libsmb2 clang lib/ntlmssp.c (priority: 12)
+[ 71% 22206/31152] //external/libsmb2:libsmb2 clang lib/libsmb2.c (priority: 12)
+[ 71% 22207/31152] //external/libsmb2:libsmb2 clang lib/pdu.c (priority: 12)
+[ 71% 22208/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-cancel.c (priority: 12)
+[ 71% 22209/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-close.c (priority: 12)
+[ 71% 22210/31152] //external/libsmb2:libsmb2 clang lib/sha384-512.c (priority: 12)
+[ 71% 22211/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-create.c (priority: 12)
+[ 71% 22212/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-echo.c (priority: 12)
+[ 71% 22213/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-error.c (priority: 12)
+[ 71% 22214/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-flush.c (priority: 12)
+[ 71% 22215/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-ioctl.c (priority: 12)
+[ 71% 22216/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-logoff.c (priority: 12)
+[ 71% 22217/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-lock.c (priority: 12)
+[ 71% 22218/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-negotiate.c (priority: 12)
+[ 71% 22219/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-notify-change.c (priority: 12)
+[ 71% 22220/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-oplock-break.c (priority: 12)
+[ 71% 22221/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-query-directory.c (priority: 12)
+[ 71% 22222/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-read.c (priority: 12)
+[ 71% 22223/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-query-info.c (priority: 12)
+[ 71% 22224/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-session-setup.c (priority: 12)
+[ 71% 22225/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-set-info.c (priority: 12)
+[ 71% 22226/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-tree-disconnect.c (priority: 12)
+[ 71% 22227/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-tree-connect.c (priority: 12)
+[ 71% 22228/31152] //external/libsmb2:libsmb2 clang lib/smb2-cmd-write.c (priority: 12)
+[ 71% 22229/31152] //external/libsmb2:libsmb2 clang lib/smb2-data-filesystem-info.c (priority: 12)
+[ 71% 22230/31152] //external/libsmb2:libsmb2 clang lib/smb2-data-file-info.c (priority: 12)
+[ 71% 22231/31152] //external/libsmb2:libsmb2 clang lib/smb2-data-reparse-point.c (priority: 12)
+[ 71% 22232/31152] //external/libsmb2:libsmb2 clang lib/smb3-seal.c (priority: 12)
+[ 71% 22233/31152] //external/libsmb2:libsmb2 clang lib/smb2-data-security-descriptor.c (priority: 12)
+[ 71% 22234/31152] //external/libsmb2:libsmb2 clang lib/smb2-signing.c (priority: 12)
+[ 71% 22235/31152] //external/libsmb2:libsmb2 clang lib/smbdirect.c (priority: 12)
+[ 71% 22236/31152] //external/libsmb2:libsmb2 clang lib/smb2-share-enum.c (priority: 12)
+[ 71% 22237/31152] //external/libsmb2:libsmb2 clang lib/spnego-wrapper.c (priority: 12)
+[ 71% 22238/31152] //external/libsmb2:libsmb2 clang lib/timestamps.c (priority: 12)
+[ 71% 22239/31152] //external/libsmb2:libsmb2 clang lib/sync.c (priority: 12)
+[ 71% 22240/31152] //external/libsmb2:libsmb2 clang lib/usha.c (priority: 12)
+[ 71% 22241/31152] //system/core/fs_mgr/libsnapshot:libsnapshot generate toc libsnapshot.so [arm] (priority: 12)
+[ 71% 22242/31152] //external/libsmb2:libsmb2 clang lib/unicode.c (priority: 12)
+[ 71% 22243/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_cow static link libsnapshot_cow.a (priority: 12)
+[ 71% 22244/31152] //external/libsmb2:libsmb2 clang lib/socket.c (priority: 12)
+[ 71% 22245/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_init static link libsnapshot_init.a (priority: 12)
+[ 71% 22246/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ proto/android/snapshot/snapshot.pb.cc (priority: 12)
+[ 71% 22247/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ device_info.cpp (priority: 12)
+[ 71% 22248/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_stats.cpp (priority: 12)
+[ 71% 22249/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_stub.cpp (priority: 12)
+[ 71% 22250/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_metadata_updater.cpp (priority: 12)
+[ 71% 22251/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ partition_cow_creator.cpp (priority: 12)
+[ 71% 22252/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ return.cpp (priority: 12)
+[ 71% 22253/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder static link libsnapshot_nobinder.a (priority: 12)
+[ 71% 22254/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot.cpp (priority: 12)
+[ 71% 22255/31152] //system/keymaster:libsoftkeymasterdevice clang++ android_keymaster/keymaster_configuration.cpp (priority: 12)
+[ 71% 22256/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ utility.cpp (priority: 12)
+[ 71% 22257/31152] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ scratch_super.cpp (priority: 12)
+[ 71% 22258/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_keymaster_context.cpp (priority: 12)
+[ 71% 22259/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_attestation_context.cpp (priority: 12)
+[ 71% 22260/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_logger.cpp (priority: 12)
+[ 71% 22261/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_remote_provisioning_context.cpp (priority: 12)
+[ 71% 22262/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_context.cpp (priority: 12)
+[ 71% 22263/31152] //system/keymaster:libsoftkeymasterdevice clang++ km_openssl/soft_keymaster_enforcement.cpp (priority: 12)
+[ 71% 22264/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_device.cpp (priority: 12)
+[ 71% 22265/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ec_keymaster1_key.cpp (priority: 12)
+[ 71% 22266/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ecdsa_keymaster1_operation.cpp (priority: 12)
+[ 71% 22267/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_engine.cpp (priority: 12)
+[ 71% 22268/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_operation.cpp (priority: 12)
+[ 71% 22269/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_key.cpp (priority: 12)
+[ 71% 22270/31152] //system/keymaster:libsoftkeymasterdevice clang++ android_keymaster/keymaster_configuration.cpp [arm] (priority: 12)
+[ 71% 22271/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_legacy_support.cpp (priority: 12)
+[ 71% 22272/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_attestation_context.cpp [arm] (priority: 12)
+[ 71% 22273/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_keymaster_context.cpp [arm] (priority: 12)
+[ 71% 22274/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_logger.cpp [arm] (priority: 12)
+[ 71% 22275/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_context.cpp [arm] (priority: 12)
+[ 71% 22276/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_remote_provisioning_context.cpp [arm] (priority: 12)
+[ 71% 22277/31152] //system/keymaster:libsoftkeymasterdevice clang++ km_openssl/soft_keymaster_enforcement.cpp [arm] (priority: 12)
+[ 71% 22278/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ecdsa_keymaster1_operation.cpp [arm] (priority: 12)
+[ 71% 22279/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ec_keymaster1_key.cpp [arm] (priority: 12)
+[ 71% 22280/31152] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_device.cpp [arm] (priority: 12)
+[ 71% 22281/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_engine.cpp [arm] (priority: 12)
+[ 71% 22282/31152] //system/extras/squashfs_utils:libsquashfs_utils static link libsquashfs_utils.a (priority: 12)
+[ 71% 22283/31152] //system/extras/squashfs_utils:libsquashfs_utils static link libsquashfs_utils.a (priority: 12)
+[ 71% 22284/31152] //external/libssh2:libssh2 clang src/agent.c (priority: 12)
+[ 71% 22285/31152] //external/libssh2:libssh2 clang src/bcrypt_pbkdf.c (priority: 12)
+[ 71% 22286/31152] //external/libssh2:libssh2 clang src/channel.c (priority: 12)
+[ 71% 22287/31152] //external/libssh2:libssh2 clang src/comp.c (priority: 12)
+[ 71% 22288/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_operation.cpp [arm] (priority: 12)
+[ 71% 22289/31152] //external/libssh2:libssh2 clang src/chacha.c (priority: 12)
+[ 71% 22290/31152] //external/libssh2:libssh2 clang src/cipher-chachapoly.c (priority: 12)
+[ 71% 22291/31152] //external/libssh2:libssh2 clang src/crypt.c (priority: 12)
+[ 71% 22292/31152] //external/libssh2:libssh2 clang src/crypto.c (priority: 12)
+[ 71% 22293/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_key.cpp [arm] (priority: 12)
+[ 71% 22294/31152] //external/libssh2:libssh2 clang src/global.c (priority: 12)
+[ 71% 22295/31152] //external/libssh2:libssh2 clang src/keepalive.c (priority: 12)
+[ 71% 22296/31152] //external/libssh2:libssh2 clang src/hostkey.c (priority: 12)
+[ 71% 22297/31152] //external/libssh2:libssh2 clang src/mac.c (priority: 12)
+[ 71% 22298/31152] //external/libssh2:libssh2 clang src/knownhost.c (priority: 12)
+[ 71% 22299/31152] //external/libssh2:libssh2 clang src/misc.c (priority: 12)
+[ 71% 22300/31152] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_legacy_support.cpp [arm] (priority: 12)
+[ 71% 22301/31152] //external/libssh2:libssh2 clang src/packet.c (priority: 12)
+[ 71% 22302/31152] //external/libssh2:libssh2 clang src/kex.c (priority: 12)
+[ 71% 22303/31152] //external/libssh2:libssh2 clang src/poly1305.c (priority: 12)
+[ 71% 22304/31152] //external/libssh2:libssh2 clang src/pem.c (priority: 12)
+[ 71% 22305/31152] //external/libssh2:libssh2 clang src/publickey.c (priority: 12)
+[ 71% 22306/31152] //external/libssh2:libssh2 clang src/scp.c (priority: 12)
+[ 71% 22307/31152] //external/libssh2:libssh2 clang src/session.c (priority: 12)
+[ 71% 22308/31152] //external/libssh2:libssh2 clang src/transport.c (priority: 12)
+[ 71% 22309/31152] //external/libssh2:libssh2 clang src/userauth.c (priority: 12)
+[ 71% 22310/31152] //external/libssh2:libssh2 clang src/userauth_kbd_packet.c (priority: 12)
+[ 71% 22311/31152] //external/libssh2:libssh2 clang src/version.c (priority: 12)
+[ 71% 22312/31152] //system/core/libsuspend:libsuspend static link libsuspend.a (priority: 12)
+[ 71% 22313/31152] //external/boringssl:libssl generate toc libssl.so (priority: 12)
+[ 71% 22314/31152] //system/core/libsync:libsync generate toc libsync.so [arm] (priority: 12)
+[ 71% 22315/31152] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so (priority: 12)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/unwinding/libunwindstack/libunwindstack/android_arm64_armv8-a_cortex-a53_shared/libunwindstack.so.toc
+echo "module libunwindstack missing dependencies: libdexfile_support, libdexfile" && false
+module libunwindstack missing dependencies: libdexfile_support, libdexfile
+[ 71% 22316/31152] //external/tinyxml2:libtinyxml2 generate toc libtinyxml2.so [arm] (priority: 12)
+[ 71% 22317/31152] //system/hwservicemanager:libtokenmanager static link libtokenmanager.a (priority: 12)
+[ 71% 22318/31152] //external/libssh2:libssh2 clang src/sftp.c (priority: 12)
+ninja: build stopped: subcommand failed.
+16:35:48 ninja failed with: exit status 1
+
+#### failed to build some targets (47:55 (mm:ss)) ####
+
