@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T07:12:55Z
+stage=heartbeat time=2026-12-29T07:13:57Z
 --- uptime
-07:12:55 up  1:01,  0 users,  load average: 5.58, 5.79, 5.52
+07:13:57 up  1:02,  0 users,  load average: 5.98, 5.85, 5.56
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       561Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       596Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       161Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35846   33915 3470232 ninja
+  35846   33915 3472160 ninja
    2161    2146 173200 Runner.Worker
-  33915   33904 145940 soong_ui
- 171423  171422 138996 clang++.real
-   1875    1871 106424 provjobd1549457
- 171441  171440 100324 clang++.real
-   2146    1834 63848 Runner.Listener
- 171448  171447 52092 clang++.real
+  33915   33904 151652 soong_ui
+ 174972  174971 134720 clang++.real
+ 174984  174983 122496 clang++.real
+ 174978  174977 116724 clang++.real
+   1875    1871 105812 provjobd1549457
+ 174990  174989 98060 clang++.real
+   2146    1834 63964 Runner.Listener
    1212       1 22620 networkd-dispat
- 171454   33903 21788 python3
-  26181       1 15132 systemd-journal
+ 174997   33903 21848 python3
+  26181       1 15280 systemd-journal
       1       0 13432 systemd
    1834       1 12880 hosted-compute-
-    676       1 11752 systemd-udevd
 --- oom messages
 
---- build.log (19541 lines), last 150:
-      |     ^                  ~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:451:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  451 |     ASSERT_SAME_OFFSET(gwp_asan_metadata, gwp_asan_metadata);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:452:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  452 |     ASSERT_SAME_OFFSET(scudo_stack_depot, scudo_stack_depot);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:453:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  453 |     ASSERT_SAME_OFFSET(scudo_region_info, scudo_region_info);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:454:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  454 |     ASSERT_SAME_OFFSET(scudo_ring_buffer, scudo_ring_buffer);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:455:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  455 |     ASSERT_SAME_OFFSET(scudo_ring_buffer_size, scudo_ring_buffer_size);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:456:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  456 |     ASSERT_SAME_OFFSET(scudo_stack_depot_size, scudo_stack_depot_size);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:457:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  457 |     ASSERT_SAME_OFFSET(recoverable_crash, recoverable_crash);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:458:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  458 |     ASSERT_SAME_OFFSET(crash_detail_page, crash_detail_page);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-10 warnings generated.
-[ 58% 18376/31231] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone.cpp (priority: 13)
-[ 58% 18377/31231] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto.cpp (priority: 13)
-[ 58% 18378/31231] //system/core/debuggerd:libdebuggerd_tombstone_proto_to_text clang++ libdebuggerd/utility_host.cpp (priority: 13)
-[ 58% 18379/31231] //bionic/libdl:libdl generate toc libdl.so (priority: 13)
-[ 58% 18380/31231] //bionic/libdl:libdl generate toc libdl.so (priority: 13)
-[ 58% 18381/31231] //bionic/libdl:libdl clang++ libdl_static.cpp (priority: 13)
-[ 58% 18382/31231] //system/core/diagnose_usb:libdiagnose_usb clang++ diagnose_usb.cpp (priority: 13)
-[ 58% 18383/31231] //system/core/debuggerd:libdebuggerd_handler_fallback clang++ handler/debuggerd_fallback.cpp (priority: 13)
-[ 58% 18384/31231] //system/core/fs_mgr/libdm:libdm clang++ dm_table.cpp (priority: 13)
-[ 58% 18385/31231] //system/core/debuggerd:libdebuggerd_tombstone_proto_to_text clang++ libdebuggerd/tombstone_proto_to_text.cpp (priority: 13)
-[ 58% 18386/31231] //system/core/fs_mgr/libdm:libdm clang++ dm_target.cpp (priority: 13)
-[ 58% 18387/31231] //system/core/fs_mgr/libdm:libdm clang++ loop_control.cpp (priority: 13)
-[ 58% 18388/31231] //external/libdrm:libdrm clang xf86drmHash.c [arm] (priority: 13)
-[ 58% 18389/31231] //external/libdrm:libdrm clang xf86drmRandom.c [arm] (priority: 13)
-[ 58% 18390/31231] //external/libdrm:libdrm clang xf86drmSL.c [arm] (priority: 13)
-[ 58% 18391/31231] //system/core/fs_mgr/libdm:libdm clang++ utility.cpp (priority: 13)
-[ 58% 18392/31231] //system/core/fs_mgr/libdm:libdm clang++ dm.cpp (priority: 13)
-[ 58% 18393/31231] //external/libevent:libevent clang bufferevent.c (priority: 13)
-[ 58% 18394/31231] //external/libevent:libevent clang buffer.c (priority: 13)
-[ 58% 18395/31231] //external/libdrm:libdrm clang xf86drmMode.c [arm] (priority: 13)
-[ 58% 18396/31231] //external/libevent:libevent clang bufferevent_pair.c (priority: 13)
-[ 58% 18397/31231] //external/libevent:libevent clang bufferevent_filter.c (priority: 13)
-[ 58% 18398/31231] //external/libevent:libevent clang bufferevent_sock.c (priority: 13)
-[ 58% 18399/31231] //external/libevent:libevent clang bufferevent_ratelim.c (priority: 13)
-[ 58% 18400/31231] //external/libevent:libevent clang evthread.c (priority: 13)
-[ 58% 18401/31231] //external/libevent:libevent clang evthread_pthread.c (priority: 13)
-[ 58% 18402/31231] //external/libevent:libevent clang evmap.c (priority: 13)
-[ 58% 18403/31231] //external/libdrm:libdrm clang xf86drm.c [arm] (priority: 13)
-[ 58% 18404/31231] //external/libevent:libevent clang evutil_rand.c (priority: 13)
-[ 58% 18405/31231] //external/libevent:libevent clang evutil_time.c (priority: 13)
-[ 58% 18406/31231] //external/libevent:libevent clang log.c (priority: 13)
-[ 58% 18407/31231] //external/libevent:libevent clang listener.c (priority: 13)
-[ 58% 18408/31231] //external/libevent:libevent clang strlcpy.c (priority: 13)
-[ 58% 18409/31231] //external/libevent:libevent clang evutil.c (priority: 13)
-[ 58% 18410/31231] //external/libevent:libevent clang signal.c (priority: 13)
-[ 58% 18411/31231] //external/libevent:libevent clang event.c (priority: 13)
-[ 58% 18412/31231] //external/libevent:libevent clang event_tagging.c (priority: 13)
-[ 58% 18413/31231] //external/libevent:libevent clang evrpc.c (priority: 13)
-[ 58% 18414/31231] //external/libevent:libevent clang poll.c (priority: 13)
-[ 58% 18415/31231] //external/libevent:libevent clang select.c (priority: 13)
-[ 58% 18416/31231] //external/e2fsprogs/lib/e2p:libext2_e2p generate toc libext2_e2p.so (priority: 13)
-[ 58% 18417/31231] //external/e2fsprogs/lib/support:libext2_quota strip libext2_quota.so [arm] (priority: 13)
-[ 58% 18418/31231] //external/libevent:libevent clang epoll.c (priority: 13)
-[ 58% 18419/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c (priority: 13)
-[ 58% 18420/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c (priority: 13)
-[ 58% 18421/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c (priority: 13)
-[ 58% 18422/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c (priority: 13)
-[ 58% 18423/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c (priority: 13)
-[ 58% 18424/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c (priority: 13)
-[ 58% 18425/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c (priority: 13)
-[ 58% 18426/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c (priority: 13)
-[ 59% 18427/31231] //external/libevent:libevent clang evdns.c (priority: 13)
-[ 59% 18428/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c (priority: 13)
-[ 59% 18429/31231] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c (priority: 13)
-[ 59% 18430/31231] //external/libevent:libevent clang http.c (priority: 13)
-[ 59% 18431/31231] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp (priority: 13)
-[ 59% 18432/31231] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp (priority: 13)
-[ 59% 18433/31231] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs_zoned.c (priority: 13)
-[ 59% 18434/31231] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs.c (priority: 13)
-[ 59% 18435/31231] //external/f2fs-tools:libf2fs_fmt clang lib/nls_utf8.c (priority: 13)
-[ 59% 18436/31231] //system/extras/f2fs_utils:libf2fs_sparseblock generate toc libf2fs_sparseblock.so [arm] (priority: 13)
-[ 59% 18437/31231] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format_utils.c (priority: 13)
-[ 59% 18438/31231] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format.c (priority: 13)
-[ 59% 18439/31231] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp (priority: 13)
-[ 59% 18440/31231] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 13)
-::notice::Recovery build heartbeat at 07:12:55 UTC
+--- build.log (20128 lines), last 150:
+[ 60% 18875/31231] //system/update_engine:libpayload_consumer clang++ aosp/platform_constants_android.cc (priority: 13)
+[ 60% 18876/31231] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp (priority: 13)
+[ 60% 18877/31231] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp (priority: 13)
+[ 60% 18878/31231] //bootable/recovery/otautil:libotautil clang++ verifier.cpp (priority: 13)
+[ 60% 18879/31231] //system/update_engine:libpayload_consumer clang++ common/constants.cc (priority: 13)
+[ 60% 18880/31231] //system/update_engine:libpayload_consumer clang++ common/action_processor.cc (priority: 13)
+[ 60% 18881/31231] //system/update_engine:libpayload_consumer clang++ common/clock.cc (priority: 13)
+[ 60% 18882/31231] //system/update_engine:libpayload_consumer clang++ common/boot_control_stub.cc (priority: 13)
+[ 60% 18883/31231] //system/update_engine:libpayload_consumer clang++ common/dynamic_partition_control_stub.cc (priority: 13)
+[ 60% 18884/31231] //system/update_engine:libpayload_consumer clang++ common/cpu_limiter.cc (priority: 13)
+[ 60% 18885/31231] //system/update_engine:libpayload_consumer clang++ common/error_code_utils.cc (priority: 13)
+[ 60% 18886/31231] //system/update_engine:libpayload_consumer clang++ common/file_fetcher.cc (priority: 13)
+[ 60% 18887/31231] //system/update_engine:libpayload_consumer clang++ common/hash_calculator.cc (priority: 13)
+[ 60% 18888/31231] //system/update_engine:libpayload_consumer clang++ common/http_common.cc (priority: 13)
+[ 60% 18889/31231] //system/update_engine:libpayload_consumer clang++ common/http_fetcher.cc (priority: 13)
+[ 60% 18890/31231] //system/update_engine:libpayload_consumer clang++ common/hwid_override.cc (priority: 13)
+[ 60% 18891/31231] //system/update_engine:libpayload_consumer clang++ common/terminator.cc (priority: 13)
+[ 60% 18892/31231] //system/update_engine:libpayload_consumer clang++ common/multi_range_http_fetcher.cc (priority: 13)
+[ 60% 18893/31231] //system/update_engine:libpayload_consumer clang++ common/subprocess.cc (priority: 13)
+[ 60% 18894/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/bzip_extent_writer.cc (priority: 13)
+[ 60% 18895/31231] //system/update_engine:libpayload_consumer clang++ common/prefs.cc (priority: 13)
+[ 60% 18896/31231] //system/update_engine:libpayload_consumer clang++ common/utils.cc (priority: 13)
+[ 60% 18897/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/certificate_parser_android.cc (priority: 13)
+[ 60% 18898/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/cached_file_descriptor.cc (priority: 13)
+[ 60% 18899/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/cow_writer_file_descriptor.cc (priority: 13)
+[ 60% 18900/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/extent_writer.cc (priority: 13)
+[ 60% 18901/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/extent_reader.cc (priority: 13)
+[ 60% 18902/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_descriptor.cc (priority: 13)
+[ 60% 18903/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/delta_performer.cc (priority: 13)
+[ 60% 18904/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_writer.cc (priority: 13)
+[ 60% 18905/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_descriptor_utils.cc (priority: 13)
+[ 60% 18906/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/filesystem_verifier_action.cc (priority: 13)
+[ 60% 18907/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/install_operation_executor.cc (priority: 13)
+system/update_engine/payload_consumer/install_operation_executor.cc:257:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+  257 |     case InstallOperation::BSDIFF:
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+1 warning generated.
+[ 60% 18908/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/mount_history.cc (priority: 13)
+[ 60% 18909/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_constants.cc (priority: 13)
+system/update_engine/payload_consumer/payload_constants.cc:77:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+   77 |     case InstallOperation::BSDIFF:
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+system/update_engine/payload_consumer/payload_constants.cc:78:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
+   78 |     case InstallOperation::MOVE:
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
+  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+2 warnings generated.
+[ 60% 18910/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/install_plan.cc (priority: 13)
+[ 60% 18911/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_metadata.cc (priority: 13)
+[ 60% 18912/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_verifier.cc (priority: 13)
+[ 60% 18913/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer.cc (priority: 13)
+[ 60% 18914/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer_factory_android.cc (priority: 13)
+[ 60% 18915/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/vabc_partition_writer.cc (priority: 13)
+[ 60% 18916/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/xor_extent_writer.cc (priority: 13)
+[ 60% 18917/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/block_extent_writer.cc (priority: 13)
+[ 60% 18918/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/snapshot_extent_writer.cc (priority: 13)
+[ 60% 18919/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/verified_source_fd.cc (priority: 13)
+[ 60% 18920/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/postinstall_runner_action.cc (priority: 13)
+[ 60% 18921/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/verity_writer_android.cc (priority: 13)
+[ 60% 18922/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/xz_extent_writer.cc (priority: 13)
+[ 60% 18923/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/fec_file_descriptor.cc (priority: 13)
+[ 60% 18924/31231] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_update_generator_android.cc (priority: 13)
+[ 60% 18925/31231] //system/update_engine:libpayload_extent_ranges clang++ payload_generator/extent_ranges.cc (priority: 13)
+[ 60% 18926/31231] //external/pcre:libpcre2 clang src/pcre2_auto_possess.c (priority: 13)
+[ 60% 18927/31231] //system/update_engine:libpayload_consumer clang++ update_status_utils.cc (priority: 13)
+[ 60% 18928/31231] //external/pcre:libpcre2 clang src/pcre2_chartables.c (priority: 13)
+[ 60% 18929/31231] //external/pcre:libpcre2 clang src/pcre2_chkdint.c (priority: 13)
+[ 60% 18930/31231] //external/pcre:libpcre2 clang src/pcre2_config.c (priority: 13)
+[ 60% 18931/31231] //external/pcre:libpcre2 clang src/pcre2_context.c (priority: 13)
+[ 60% 18932/31231] //external/pcre:libpcre2 clang src/pcre2_convert.c (priority: 13)
+[ 60% 18933/31231] //external/pcre:libpcre2 clang src/pcre2_error.c (priority: 13)
+[ 60% 18934/31231] //external/pcre:libpcre2 clang src/pcre2_extuni.c (priority: 13)
+[ 60% 18935/31231] //external/pcre:libpcre2 clang src/pcre2_find_bracket.c (priority: 13)
+[ 60% 18936/31231] //external/pcre:libpcre2 clang src/pcre2_jit_compile.c (priority: 13)
+[ 60% 18937/31231] //system/update_engine:libpayload_extent_utils clang++ payload_generator/extent_utils.cc (priority: 13)
+[ 60% 18938/31231] //external/pcre:libpcre2 clang src/pcre2_dfa_match.c (priority: 13)
+[ 60% 18939/31231] //external/pcre:libpcre2 clang src/pcre2_maketables.c (priority: 13)
+[ 60% 18940/31231] //external/pcre:libpcre2 clang src/pcre2_match_data.c (priority: 13)
+[ 60% 18941/31231] //external/pcre:libpcre2 clang src/pcre2_newline.c (priority: 13)
+[ 60% 18942/31231] //external/pcre:libpcre2 clang src/pcre2_ord2utf.c (priority: 13)
+[ 60% 18943/31231] //external/pcre:libpcre2 clang src/pcre2_pattern_info.c (priority: 13)
+[ 60% 18944/31231] //external/pcre:libpcre2 clang src/pcre2_script_run.c (priority: 13)
+[ 60% 18945/31231] //external/pcre:libpcre2 clang src/pcre2_compile.c (priority: 13)
+[ 60% 18946/31231] //external/pcre:libpcre2 clang src/pcre2_serialize.c (priority: 13)
+[ 60% 18947/31231] //external/pcre:libpcre2 clang src/pcre2_string_utils.c (priority: 13)
+[ 60% 18948/31231] //external/pcre:libpcre2 clang src/pcre2_substring.c (priority: 13)
+[ 60% 18949/31231] //external/pcre:libpcre2 clang src/pcre2_substitute.c (priority: 13)
+[ 60% 18950/31231] //external/pcre:libpcre2 clang src/pcre2_tables.c (priority: 13)
+[ 60% 18951/31231] //external/pcre:libpcre2 clang src/pcre2_study.c (priority: 13)
+[ 60% 18952/31231] //external/pcre:libpcre2 clang src/pcre2_valid_utf.c (priority: 13)
+[ 60% 18953/31231] //external/pcre:libpcre2 clang src/pcre2_xclass.c (priority: 13)
+[ 60% 18954/31231] //external/pcre:libpcre2 clang src/pcre2_ucd.c (priority: 13)
+[ 60% 18955/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerInterface.cpp [arm] (priority: 13)
+[ 60% 18956/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerProxy.cpp [arm] (priority: 13)
+[ 60% 18957/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/load_store.cpp [arm] (priority: 13)
+[ 60% 18958/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/GGLAssembler.cpp [arm] (priority: 13)
+[ 60% 18959/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/blending.cpp [arm] (priority: 13)
+[ 60% 18960/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ format.cpp [arm] (priority: 13)
+[ 60% 18961/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ clear.cpp [arm] (priority: 13)
+[ 60% 18962/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ raster.cpp [arm] (priority: 13)
+[ 60% 18963/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/texturing.cpp [arm] (priority: 13)
+[ 60% 18964/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ buffer.cpp [arm] (priority: 13)
+[ 60% 18965/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang codeflinger/disassem.c [arm] (priority: 13)
+[ 60% 18966/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp [arm] (priority: 13)
+[ 60% 18967/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang col32cb16blend.S [arm] (priority: 13)
+[ 60% 18968/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang t32cb16blend.S [arm] (priority: 13)
+[ 60% 18969/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang col32cb16blend_neon.S [arm] (priority: 13)
+[ 60% 18970/31231] //external/pcre:libpcre2 clang src/pcre2_match.c (priority: 13)
+[ 60% 18971/31231] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp [arm] (priority: 13)
+[ 60% 18972/31231] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp [arm] (priority: 13)
+[ 60% 18973/31231] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp [arm] (priority: 13)
+[ 60% 18974/31231] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssembler.cpp [arm] (priority: 13)
+[ 60% 18975/31231] //system/core/libprocessgroup/setup:libprocessgroup_setup generate toc libprocessgroup_setup.so (priority: 13)
+[ 60% 18976/31231] //system/core/libprocessgroup:libprocessgroup strip libprocessgroup.so (priority: 13)
+[ 60% 18977/31231] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_controller.cpp [arm] (priority: 13)
+[ 60% 18978/31231] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp [arm] (priority: 13)
+[ 60% 18979/31231] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_descriptor.cpp [arm] (priority: 13)
+[ 60% 18980/31231] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 13)
+[ 60% 18981/31231] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 13)
+[ 60% 18982/31231] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 13)
+[ 60% 18983/31231] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer static link libpropertyinfoserializer.a (priority: 13)
+[ 60% 18984/31231] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp [arm] (priority: 13)
+[ 60% 18985/31231] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full.so [arm] (priority: 13)
+[ 60% 18986/31231] //system/libprocinfo:libprocinfo clang++ process.cpp (priority: 13)
+[ 60% 18987/31231] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc (priority: 13)
+[ 60% 18988/31231] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc (priority: 13)
+[ 60% 18989/31231] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc (priority: 13)
+[ 60% 18990/31231] //system/core/libprocessgroup/util:libprocessgroup_util clang++ util.cpp [arm] (priority: 13)
+[ 60% 18991/31231] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc (priority: 13)
+::notice::Recovery build heartbeat at 07:13:57 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       564Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       4.7Gi       618Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       161Mi        11Gi
-[ 59% 18441/31231] //system/extras/libfec:libfec clang++ fec_read.cpp (priority: 13)
