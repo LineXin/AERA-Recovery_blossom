@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T12:00:16Z
+stage=heartbeat time=2026-12-29T12:01:18Z
 --- uptime
-12:00:16 up  1:39,  0 users,  load average: 5.99, 5.78, 5.87
+12:01:18 up  1:40,  0 users,  load average: 5.48, 5.69, 5.83
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       5.3Gi       317Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       5.0Gi       848Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       148Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35350   33327 3660404 ninja
- 193457  193456 315768 clang++.real
-  33327   33317 178688 soong_ui
- 193501  193500 149236 clang++.real
- 193507  193506 127524 clang++.real
- 193513  193512 123960 clang++.real
-   2104    2100 110392 provjobd2746409
-   2256    2241 105764 Runner.Worker
+  35350   33327 3661424 ninja
+  33327   33317 179004 soong_ui
+ 194043  194042 169624 clang++.real
+ 194187  194186 142740 clang++.real
+ 194193  194192 142124 clang++.real
+   2104    2100 110528 provjobd2746409
+   2256    2241 105748 Runner.Worker
    2241    2047 73480 Runner.Listener
+ 194198  194197 66708 clang++.real
    1434    1197 31768 ExtHandler
- 193520   33315 21860 python3
+ 194205   33315 21800 python3
    1098       1 20592 networkd-dispat
     166       1 15628 systemd-journal
       1       0 15100 systemd
 --- oom messages
 
---- build.log (25482 lines), last 150:
-[ 67% 21820/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_opt.c (priority: 12)
-[ 67% 21821/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_signals.c (priority: 12)
-[ 67% 21822/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_lowlevel.c (priority: 12)
-[ 67% 21823/32556] //external/libfuse:libaera_fuse3 clang lib/buffer.c (priority: 12)
-[ 67% 21824/32556] //external/libfuse:libaera_fuse3 clang lib/cuse_lowlevel.c (priority: 12)
-[ 67% 21825/32556] //external/libfuse:libaera_fuse3 clang lib/modules/subdir.c (priority: 12)
-[ 67% 21826/32556] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/developer/android_adb_rescue.cpp (priority: 12)
-[ 67% 21827/32556] //external/libfuse:libaera_fuse3 clang lib/helper.c (priority: 12)
-[ 67% 21828/32556] //external/libfuse:libaera_fuse3 clang lib/mount_util.c (priority: 12)
-[ 67% 21829/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_log.c (priority: 12)
-[ 67% 21830/32556] //external/libfuse:libaera_fuse3 clang lib/compat.c (priority: 12)
-[ 67% 21831/32556] //external/libfuse:libaera_fuse3 clang lib/util.c (priority: 12)
-[ 67% 21832/32556] //external/libfuse:libaera_fuse3 clang lib/mount.c (priority: 12)
-[ 67% 21833/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_log.cpp (priority: 12)
-[ 67% 21834/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ screen_lock.cpp (priority: 12)
-[ 67% 21835/32556] //system/core/init:init_second_stage.recovery link init (priority: 12)
-[ 67% 21836/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_message.cpp (priority: 12)
-[ 67% 21837/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_screen_timer.cpp (priority: 12)
-[ 67% 21838/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_xml_support.cpp (priority: 12)
-[ 67% 21839/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/alpha_dec.c (priority: 12)
-[ 67% 21840/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_terminal.cpp (priority: 12)
-[ 67% 21841/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/buffer_dec.c (priority: 12)
-[ 67% 21842/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/frame_dec.c (priority: 12)
-[ 67% 21843/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/idec_dec.c (priority: 12)
-[ 67% 21844/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/io_dec.c (priority: 12)
-[ 67% 21845/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/quant_dec.c (priority: 12)
-[ 67% 21846/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/tree_dec.c (priority: 12)
-[ 67% 21847/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8_dec.c (priority: 12)
-[ 67% 21848/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/webp_dec.c (priority: 12)
-[ 67% 21849/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing.c (priority: 12)
-[ 67% 21850/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8l_dec.c (priority: 12)
-[ 67% 21851/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/cpu.c (priority: 12)
-[ 67% 21852/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec.c (priority: 12)
-[ 67% 21853/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_clip_tables.c (priority: 12)
-[ 67% 21854/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing_neon.c (priority: 12)
-[ 67% 21855/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters.c (priority: 12)
-[ 67% 21856/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_ui_host.cpp (priority: 12)
-[ 67% 21857/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless.c (priority: 12)
-[ 67% 21858/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters_neon.c (priority: 12)
-[ 67% 21859/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_neon.c (priority: 12)
-[ 67% 21860/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/rescaler.c (priority: 12)
-[ 67% 21861/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling.c (priority: 12)
-[ 67% 21862/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv.c (priority: 12)
-[ 67% 21863/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless_neon.c (priority: 12)
-[ 67% 21864/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/bit_reader_utils.c (priority: 12)
-[ 67% 21865/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/color_cache_utils.c (priority: 12)
-[ 67% 21866/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/filters_utils.c (priority: 12)
-[ 67% 21867/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling_neon.c (priority: 12)
-[ 67% 21868/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv_neon.c (priority: 12)
-[ 67% 21869/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/huffman_utils.c (priority: 12)
-[ 67% 21870/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/random_utils.c (priority: 12)
-[ 67% 21871/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/quant_levels_dec_utils.c (priority: 12)
-[ 67% 21872/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/palette.c (priority: 12)
-[ 67% 21873/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/thread_utils.c (priority: 12)
-[ 67% 21874/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/rescaler_utils.c (priority: 12)
-[ 67% 21875/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/utils.c (priority: 12)
-[ 67% 21876/32556] //bootable/recovery/aeraui:libaeraui clang++ components/android_icon.cpp (priority: 12)
-[ 67% 21877/32556] //bootable/recovery/aeraui:libaeraui clang++ components/home_plugin_grid.cpp (priority: 12)
-[ 67% 21878/32556] //bootable/recovery/aeraui:libaeraui clang++ components/matrix_engraving.cpp (priority: 12)
-[ 67% 21879/32556] //bootable/recovery/aeraui:libaeraui clang++ components/plugin_desktop.cpp (priority: 12)
-[ 67% 21880/32556] //bootable/recovery/aeraui:libaeraui clang++ components/picture_decode.cpp (priority: 12)
-[ 67% 21881/32556] //bootable/recovery/aeraui:libaeraui clang++ components/aera_logo.cpp (priority: 12)
-[ 67% 21882/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_backend.cpp (priority: 12)
-[ 67% 21883/32556] //bootable/recovery/aeraui:libaeraui clang++ components/retroarch_icon.cpp (priority: 12)
-[ 67% 21884/32556] //bootable/recovery/aeraui:libaeraui clang++ components/picture_viewer.cpp (priority: 12)
-[ 67% 21885/32556] //bootable/recovery/aeraui:libaeraui clang++ components/power_transition.cpp (priority: 12)
-[ 67% 21886/32556] //bootable/recovery/aeraui:libaeraui clang++ features/security/lock_security.cpp (priority: 12)
-[ 67% 21887/32556] //bootable/recovery/aeraui:libaeraui clang++ components/text_edit.cpp (priority: 12)
-[ 67% 21888/32556] //bootable/recovery/aeraui:libaeraui clang++ components/wallpaper.cpp (priority: 12)
-[ 67% 21889/32556] //bootable/recovery/aeraui:libaeraui clang++ components/lock_credential.cpp (priority: 12)
-[ 67% 21890/32556] //bootable/recovery/aeraui:libaeraui clang++ components/webkit_icon.cpp (priority: 12)
-[ 67% 21891/32556] //bootable/recovery/aeraui:libaeraui clang++ core/gpu_renderer.cpp (priority: 12)
-[ 67% 21892/32556] //bootable/recovery/aeraui:libaeraui clang++ features/developer/kernel_settings.cpp (priority: 12)
-[ 67% 21893/32556] //bootable/recovery/aeraui:libaeraui clang++ core/runner.cpp (priority: 12)
-[ 67% 21894/32556] //bootable/recovery/aeraui:libaeraui clang++ core/status_bar.cpp (priority: 12)
-[ 67% 21895/32556] //bootable/recovery/aeraui:libaeraui clang++ features/artillery/game.cpp (priority: 12)
-[ 67% 21896/32556] //bootable/recovery/aeraui:libaeraui clang++ features/backup/app_registration.cpp (priority: 12)
-[ 67% 21897/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/mobile_data_scene.cpp (priority: 12)
-[ 67% 21898/32556] //bootable/recovery/aeraui:libaeraui clang++ features/backup/app_registration_io.cpp (priority: 12)
-[ 67% 21899/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/launcher.cpp (priority: 12)
-[ 67% 21900/32556] //bootable/recovery/aeraui:libaeraui clang++ core/engine.cpp (priority: 12)
-[ 67% 21901/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/runtime.cpp (priority: 12)
-[ 67% 21902/32556] //bootable/recovery/aeraui:libaeraui clang++ features/backup/incremental_apks.cpp (priority: 12)
-[ 67% 21903/32556] //bootable/recovery/aeraui:libaeraui clang++ features/doom/session.cpp (priority: 12)
-[ 67% 21904/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/session.cpp (priority: 12)
-[ 67% 21905/32556] //bootable/recovery/aeraui:libaeraui clang++ features/doom/launcher.cpp (priority: 12)
-[ 67% 21906/32556] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/font_library.cpp (priority: 12)
-[ 67% 21907/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/web_scene.cpp (priority: 12)
-[ 67% 21908/32556] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource.cpp (priority: 12)
-[ 67% 21909/32556] //bootable/recovery/aeraui:libaeraui clang++ features/files/file_manager.cpp (priority: 12)
-[ 67% 21910/32556] //bootable/recovery/aeraui:libaeraui clang++ features/media/session.cpp (priority: 12)
-[ 67% 21911/32556] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource_download.cpp (priority: 12)
-[ 67% 21912/32556] //bootable/recovery/aeraui:libaeraui clang++ features/media/launcher.cpp (priority: 12)
-[ 67% 21913/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/session.cpp (priority: 12)
-[ 67% 21914/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/launcher.cpp (priority: 12)
-[ 67% 21915/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/activity.cpp (priority: 12)
-[ 67% 21916/32556] //bootable/recovery/aeraui:libaeraui clang++ features/nas/smb_browser.cpp (priority: 12)
-[ 67% 21917/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/store_metadata.cpp (priority: 12)
-[ 67% 21918/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/console_commands.cpp (priority: 12)
-[ 67% 21919/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/plugin_manager.cpp (priority: 12)
-[ 67% 21920/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_inspector.cpp (priority: 12)
-bootable/recovery/aeraui/features/update/payload_inspector.cpp:124:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
-  124 |     case InstallOperation::MOVE: return "move";
-      |                            ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
-  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-bootable/recovery/aeraui/features/update/payload_inspector.cpp:125:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
-  125 |     case InstallOperation::BSDIFF: return "bsdiff";
-      |                            ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
-  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
+--- build.log (25799 lines), last 150:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
 2 warnings generated.
-[ 67% 21921/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_arb.cpp (priority: 12)
-[ 67% 21922/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/image_zip.cpp (priority: 12)
-[ 67% 21923/32556] //bootable/recovery/aeraui:libaeraui clang++ features/recorder/service.cpp (priority: 12)
-[ 67% 21924/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_targets.cpp (priority: 12)
-[ 67% 21925/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_extract.cpp (priority: 12)
-[ 67% 21926/32556] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/launcher.cpp (priority: 12)
-[ 67% 21927/32556] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/session.cpp (priority: 12)
-[ 67% 21928/32556] //bootable/recovery/aeraui:libaeraui clang++ features/streams/session.cpp (priority: 12)
-[ 67% 21929/32556] //bootable/recovery/aeraui:libaeraui clang++ features/streams/launcher.cpp (priority: 12)
-[ 67% 21930/32556] //bootable/recovery/aeraui:libaeraui clang++ features/streams/query.cpp (priority: 12)
-[ 67% 21931/32556] //bootable/recovery/aeraui:libaeraui clang++ features/root/root_manager.cpp (priority: 12)
-[ 67% 21932/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog_generated.cpp (priority: 12)
-[ 67% 21933/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog.cpp (priority: 12)
-[ 67% 21934/32556] //bootable/recovery/aeraui:libaeraui clang++ features/telegram/launcher.cpp (priority: 12)
-[ 67% 21935/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/update_manager.cpp (priority: 12)
-[ 67% 21936/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/i18n.cpp (priority: 12)
-[ 67% 21937/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/fonts/aera_fallback.cpp (priority: 12)
-[ 67% 21938/32556] //bootable/recovery/aeraui:libaeraui clang++ platform/unencrypted_users.cpp (priority: 12)
-[ 67% 21939/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/about_scene.cpp (priority: 12)
-[ 67% 21940/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/artillery_scene.cpp (priority: 12)
-[ 67% 21941/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/boot_scene.cpp (priority: 12)
-[ 67% 21942/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/browser_scene.cpp (priority: 12)
-[ 67% 21943/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/decrypt_scene.cpp (priority: 12)
-[ 67% 21944/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/android_adb_rescue_scene.cpp (priority: 12)
-[ 67% 21945/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/doom_scene.cpp (priority: 12)
-[ 67% 21946/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/developer_scene.cpp (priority: 12)
-::notice::Recovery build heartbeat at 12:00:16 UTC
+[ 67% 21994/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ PosixUtils.cpp [arm] (priority: 12)
+[ 67% 21995/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ PngChunkFilter.cpp [arm] (priority: 12)
+[ 67% 21996/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ PngCrunch.cpp [arm] (priority: 12)
+[ 67% 21997/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ Png.cpp [arm] (priority: 12)
+[ 67% 21998/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTimer.cpp [arm] (priority: 12)
+[ 67% 21999/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleDataLookup.cpp [arm] (priority: 12)
+[ 67% 22000/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceUtils.cpp [arm] (priority: 12)
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 67% 22001/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ StreamingZipInflater.cpp [arm] (priority: 12)
+[ 67% 22002/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp [arm] (priority: 12)
+[ 67% 22003/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp [arm] (priority: 12)
+[ 67% 22004/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp [arm] (priority: 12)
+[ 67% 22005/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp [arm] (priority: 12)
+[ 67% 22006/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp [arm] (priority: 12)
+[ 67% 22007/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp [arm] (priority: 12)
+[ 67% 22008/32556] //frameworks/base/libs/androidfw:libandroidfw_pathutils static link libandroidfw_pathutils.a [arm] (priority: 12)
+[ 67% 22009/32556] //external/icu/libandroidicu:libandroidicu strip libandroidicu.so (priority: 12)
+[ 67% 22010/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp [arm] (priority: 12)
+[ 67% 22011/32556] //bootable/recovery:libaosprecovery strip libaosprecovery.so (priority: 12)
+[ 67% 22012/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp [arm] (priority: 12)
+[ 67% 22013/32556] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp [arm] (priority: 12)
+[ 67% 22014/32556] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp [arm] (priority: 12)
+[ 67% 22015/32556] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp [arm] (priority: 12)
+[ 67% 22016/32556] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp [arm] (priority: 12)
+[ 67% 22017/32556] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp [arm] (priority: 12)
+[ 67% 22018/32556] //bootable/recovery:libaosprecovery clang++ install/wipe_device.cpp [arm] (priority: 12)
+[ 67% 22019/32556] //bootable/recovery:libaosprecovery clang++ install/install.cpp [arm] (priority: 12)
+[ 67% 22020/32556] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp [arm] (priority: 12)
+bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
+   40 | static security_context_t selinux_context;
+      |        ^
+external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
+   19 | __attribute__ ((deprecated))
+      |                 ^
+1 warning generated.
+[ 67% 22021/32556] //system/core/libasyncio:libasyncio generate toc libasyncio.so (priority: 12)
+[ 67% 22022/32556] //system/core/libasyncio:libasyncio static link libasyncio.a (priority: 12)
+[ 67% 22023/32556] //system/logging/logd:libaudit static link libaudit.a (priority: 12)
+[ 67% 22024/32556] //external/avb:libavb static link libavb.a (priority: 12)
+[ 67% 22025/32556] //external/avb:libavb_user static link libavb_user.a (priority: 12)
+[ 67% 22026/32556] //packages/modules/adb/proto:libapp_processes_protos_lite strip libapp_processes_protos_lite.so (priority: 12)
+[ 67% 22027/32556] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a (priority: 12)
+[ 67% 22028/32556] //system/libbase:libbase static link libbase.a (priority: 12)
+[ 67% 22029/32556] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a (priority: 12)
+[ 67% 22030/32556] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp [arm] (priority: 12)
+[ 67% 22031/32556] //bootable/recovery/bootloader_message:libbootloader_message static link libbootloader_message.a (priority: 12)
+[ 67% 22032/32556] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so (priority: 12)
+[ 67% 22033/32556] //bootable/recovery/bootloader_message:libbootloader_message static link libbootloader_message.a (priority: 12)
+[ 67% 22034/32556] //bootable/recovery/bootloader_message:libbootloader_message generate toc libbootloader_message.so (priority: 12)
+[ 67% 22035/32556] //external/libbrillo:libbrillo static link libbrillo.a (priority: 12)
+[ 67% 22036/32556] //external/libbrillo:libbrillo-stream static link libbrillo-stream.a (priority: 12)
+[ 67% 22037/32556] //external/bsdiff:libbspatch static link libbspatch.a (priority: 12)
+[ 67% 22038/32556] //external/brotli:libbrotli static link libbrotli.a (priority: 12)
+[ 67% 22039/32556] //external/bzip2:libbz clang blocksort.c (priority: 12)
+[ 67% 22040/32556] //external/bzip2:libbz clang bzlib.c (priority: 12)
+[ 67% 22041/32556] //external/bzip2:libbz clang crctable.c (priority: 12)
+[ 67% 22042/32556] //external/bzip2:libbz clang decompress.c (priority: 12)
+[ 67% 22043/32556] //external/bzip2:libbz clang compress.c (priority: 12)
+[ 67% 22044/32556] //external/bzip2:libbz clang huffman.c (priority: 12)
+[ 67% 22045/32556] //external/bzip2:libbz static link libbz.a (priority: 12)
+[ 67% 22046/32556] //external/bzip2:libbz clang randtable.c (priority: 12)
+[ 67% 22047/32556] //bionic/libc:libc static link libc.a (priority: 12)
+[ 67% 22048/32556] //bionic/libc:libc_dynamic_dispatch static link libc_dynamic_dispatch.a (priority: 12)
+[ 67% 22049/32556] //bionic/libc:libc static link libc.a (priority: 12)
+[ 67% 22050/32556] //bionic/libc:libc_nomalloc static link libc_nomalloc.a (priority: 12)
+[ 67% 22051/32556] //external/libcap:libcap generate toc libcap.so (priority: 12)
+[ 67% 22052/32556] //external/libcap:libcap static link libcap.a (priority: 12)
+[ 67% 22053/32556] //system/core/healthd:libcharger_sysprop static link libcharger_sysprop.a (priority: 12)
+[ 67% 22054/32556] //external/libcap:libcap generate toc libcap.so [arm] (priority: 12)
+[ 67% 22055/32556] //system/core/healthd:libcharger_sysprop sysprop charger.sysprop (priority: 12)
+[ 67% 22056/32556] //system/update_engine:libcow_operation_convert static link libcow_operation_convert.a (priority: 12)
+[ 67% 22057/32556] //external/libchrome:libchrome static link libchrome.a (priority: 12)
+[ 67% 22058/32556] //system/apex/libs/libapexutil:libapexutil clang++ apexutil.cpp [linux_glibc] (priority: 12)
+::notice::Recovery build heartbeat at 12:01:18 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       5.2Gi       340Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       5.0Gi       865Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       148Mi        11Gi
