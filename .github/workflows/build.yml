@@ -103,9 +103,9 @@ jobs:
           curl -sL "https://android.googlesource.com/platform/frameworks/base/+archive/refs/tags/android-16.0.0_r1/libs/androidfw.tar.gz" \
             | tar -xz -C frameworks/base/libs/androidfw
           test -f frameworks/base/libs/androidfw/Android.bp
-          # gatekeeperd and vold need frameworks/base/core/java for AIDL.
-          # Provide the two incremental AIDL files and a minimal Android.bp
-          # that defines libincremental_aidl-cpp (from the device tree).
+          # gatekeeperd, vold and logd need AIDL from frameworks/base/core/java.
+          # Provide the required AIDL files and minimal module definitions
+          # (from the device tree).
           mkdir -p frameworks/base/core/java
           cp -r "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/androidjava/." frameworks/base/core/java/
           mv frameworks/base/core/java/Android.bp.stub frameworks/base/core/java/Android.bp
