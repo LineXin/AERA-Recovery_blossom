@@ -5,6 +5,11 @@ aidl_library {
     hdrs: ["android/hardware/HardwareBuffer.aidl"],
 }
 
+aidl_library {
+    name: "ILogcatManagerService_aidl",
+    srcs: ["android/os/logcat/ILogcatManagerService.aidl"],
+}
+
 // vold (libvold_binder) needs libincremental_aidl-cpp from this directory.
 package {
     default_applicable_licenses: ["Android-Apache-2.0"],
