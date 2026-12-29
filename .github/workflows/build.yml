@@ -126,12 +126,12 @@ jobs:
           block = text[start:end]
           if "hostdex: true" not in block or 'sdk_version: "core_platform"' not in block:
               raise SystemExit("conscrypt-host module does not match expected ART definition")
-          if re.search(r"android:\\s*\\{\\s*enabled:\\s*false", block):
+          if re.search(r"android:\s*\\{\s*enabled:\s*false", block):
               print("conscrypt-host Android variant already disabled")
           else:
               block, count = re.subn(
-                  r"(target:\\s*\\{\\s*\\n)(\\s*hostdex:\\s*\\{)",
-                  r"\\1            android: { enabled: false },\\n\\2",
+                  r"(target:\s*\\{\s*\n)(\s*hostdex:\s*\\{)",
+                  r"\1            android: { enabled: false },\n\2",
                   block,
                   count=1,
               )
