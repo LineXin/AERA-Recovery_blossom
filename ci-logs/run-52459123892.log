@@ -1,61 +1,34 @@
-stage=heartbeat time=2026-12-29T06:11:51Z
+stage=failed time=2026-12-29T06:12:28Z
 --- uptime
-06:11:51 up 26 min,  0 users,  load average: 5.87, 4.20, 2.57
+06:12:28 up 26 min,  0 users,  load average: 4.80, 4.15, 2.62
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi        11Gi       1.5Gi        35Mi       2.8Gi       4.0Gi
+Mem:            15Gi       1.2Gi        10Gi        35Mi       4.7Gi        14Gi
 Swap:           11Gi       117Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 118M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 117.7M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34694   34691 11236172 soong_build
-   1914    1910 102724 provjobd5215812
-   1997    1981 88988 Runner.Worker
-   1981    1864 50576 Runner.Listener
-  33075   33066 33284 soong_ui
-   1270     997 30424 ExtHandler
+   1914    1910 102324 provjobd5215812
+   1997    1981 91656 Runner.Worker
+   1981    1864 50948 Runner.Listener
+   1270     997 30572 ExtHandler
     916       1 25720 networkd-dispat
     997       1 24888 Daemon
-  34806   33064 21728 python3
-    166       1 16296 systemd-journal
+  34974   34961 21976 python3
       1       0 16092 systemd
-   1864       1 14404 hosted-compute-
+    166       1 15592 systemd-journal
     231       1 14304 systemd-resolve
     992       1 13380 udisksd
+    235       1 13020 systemd-udevd
+   1227       1 12112 systemd
+    726       1 11840 systemd-network
 --- oom messages
 
---- build.log (233 lines), last 150:
-BUILD_ID=BP2A.250605.031.A2
-OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
-SOONG_ONLY=false
-============================================
-[100% 1/1] bootstrap blueprint
-Running globs...
-[  1% 2/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-gobtools/pkg/github.com/google/blueprint/gobtools.a
-[  2% 3/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-metrics/pkg/github.com/google/blueprint/metrics.a
-[  3% 4/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/pkg/github.com/google/blueprint/deptools.a
-[  3% 5/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-optional/pkg/github.com/google/blueprint/optional.a
-[  4% 6/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pool/pkg/github.com/google/blueprint/pool.a
-[  5% 7/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-syncmap/pkg/github.com/google/blueprint/syncmap.a
-[  6% 8/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-uniquelist/pkg/github.com/google/blueprint/uniquelist.a
-[  6% 9/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-depset/pkg/github.com/google/blueprint/depset.a
-[  7% 10/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-flags/pkg/github.com/google/go-cmp/cmp/internal/flags.a
-[  8% 11/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/androidmk-parser/pkg/android/soong/androidmk/parser.a
-[  9% 12/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-diff/pkg/github.com/google/go-cmp/cmp/internal/diff.a
-[ 10% 13/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-function/pkg/github.com/google/go-cmp/cmp/internal/function.a
-[ 10% 14/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/pkg/github.com/google/blueprint/pathtools.a
-[ 11% 15/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-testprotos/pkg/github.com/google/go-cmp/cmp/internal/testprotos.a
-[ 12% 16/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/pkg/google.golang.org/protobuf/internal/detrand.a
-[ 13% 17/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-value/pkg/github.com/google/go-cmp/cmp/internal/value.a
-[ 13% 18/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-android/pkg/google.golang.org/protobuf/android.a
-[ 14% 19/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-flags/pkg/google.golang.org/protobuf/internal/flags.a
-[ 15% 20/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-parser/pkg/github.com/google/blueprint/parser.a
-[ 16% 21/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-errors/pkg/google.golang.org/protobuf/internal/errors.a
-[ 16% 22/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-pragma/pkg/google.golang.org/protobuf/internal/pragma.a
+--- build.log (260 lines), last 150:
 [ 17% 23/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a
 [ 18% 24/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-protowire/pkg/google.golang.org/protobuf/encoding/protowire.a
 [ 19% 25/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bpmodify/pkg/github.com/google/blueprint/bpmodify.a
@@ -179,3 +152,30 @@ Swap:           11Gi       105Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi        11Gi       1.5Gi        35Mi       2.8Gi       4.0Gi
 Swap:           11Gi       117Mi        11Gi
+[100% 130/130] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
+Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
+Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
+Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-cleanspec.ninja is missing, regenerating...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom.ninja is missing, regenerating...
+[100% 131/131] initializing legacy Make module parser ...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[ 92% 132/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
+[ 93% 133/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk ...
+FAILED: 
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk: error: conscrypt-host: Installable device module must have LOCAL_SOONG_DEX_JAR set 
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk:200385:
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk:649281:
+build/make/core/soong_java_prebuilt.mk:132: error: done.
+06:12:23 ckati failed with: exit status 1
+
+#### failed to build some targets (04:39 (mm:ss)) ####
+
