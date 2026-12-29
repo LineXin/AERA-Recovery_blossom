@@ -37,7 +37,6 @@
     <remove-project name="platform/external/libyuv" path="external/libyuv" optional="true" />
     <remove-project name="platform/external/mockito-kotlin" path="external/mockito-kotlin" optional="true" />
     <remove-project name="platform/external/okhttp" path="external/okhttp" optional="true" />
-    <remove-project name="platform/external/perfetto" path="external/perfetto" optional="true" />
     <remove-project name="platform/external/piex" path="external/piex" optional="true" />
     <remove-project name="platform/external/private-join-and-compute" path="external/private-join-and-compute" optional="true" />
     <remove-project name="platform/external/rappor" path="external/rappor" optional="true" />
