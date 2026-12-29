@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T17:11:19Z
+stage=heartbeat time=2026-12-29T17:12:20Z
 --- uptime
-17:11:19 up  1:20,  0 users,  load average: 5.37, 5.52, 5.78
+17:12:20 up  1:21,  0 users,  load average: 5.48, 5.56, 5.78
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       1.3Gi        40Mi        10Gi        10Gi
+Mem:            15Gi       5.0Gi       783Mi        40Mi        10Gi        10Gi
 Swap:           11Gi       125Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35165   33150 3655916 ninja
-  33150   33138 172848 soong_ui
-   2006    1991 118920 Runner.Worker
-   1920    1916 109820 provjobd2506714
- 184836  184834 94324 clang++.real
- 184846  184845 90692 clang++.real
-   1991    1863 70908 Runner.Listener
- 185272  185270 46848 clang++.real
+  35165   33150 3657448 ninja
+  33150   33138 185420 soong_ui
+ 188504  188503 133608 clang++.real
+   2006    1991 118948 Runner.Worker
+ 188510  188509 113960 clang++.real
+   1920    1916 108576 provjobd2506714
+   1991    1863 70980 Runner.Listener
+ 188516  188515 58800 clang++.real
+ 188525  188524 50604 clang++.real
    1238     998 38220 ExtHandler
     917       1 25384 networkd-dispat
- 185233   33136 21816 python3
-    164       1 16808 systemd-journal
+ 188523   33136 21760 python3
+    164       1 16812 systemd-journal
     998       1 16632 Daemon
-      1       0 15940 systemd
 --- oom messages
 
---- build.log (21916 lines), last 150:
-[ 61% 20570/33265] //external/toybox:toybox clang toys/other/help.c (priority: 13)
-[ 61% 20571/33265] //external/toybox:toybox clang toys/other/hwclock.c (priority: 13)
-[ 61% 20572/33265] //external/toybox:toybox clang toys/other/i2ctools.c (priority: 13)
-[ 61% 20573/33265] //external/toybox:toybox clang toys/other/insmod.c (priority: 13)
-[ 61% 20574/33265] //external/toybox:toybox clang toys/other/inotifyd.c (priority: 13)
-[ 61% 20575/33265] //external/toybox:toybox clang toys/other/ionice.c (priority: 13)
-[ 61% 20576/33265] //external/toybox:toybox clang toys/other/lsmod.c (priority: 13)
-[ 61% 20577/33265] //external/toybox:toybox clang toys/other/losetup.c (priority: 13)
-[ 61% 20578/33265] //external/toybox:toybox clang toys/other/lsattr.c (priority: 13)
-[ 61% 20579/33265] //external/toybox:toybox clang toys/other/lsusb.c (priority: 13)
-[ 61% 20580/33265] //external/toybox:toybox clang toys/other/makedevs.c (priority: 13)
-[ 61% 20581/33265] //external/toybox:toybox clang toys/other/memeater.c (priority: 13)
-[ 61% 20582/33265] //external/toybox:toybox clang toys/other/mkswap.c (priority: 13)
-[ 61% 20583/33265] //external/toybox:toybox clang toys/other/mountpoint.c (priority: 13)
-[ 61% 20584/33265] //external/toybox:toybox clang toys/other/partprobe.c (priority: 13)
-[ 61% 20585/33265] //external/toybox:toybox clang toys/other/nbd_client.c (priority: 13)
-[ 61% 20586/33265] //external/toybox:toybox clang toys/other/modinfo.c (priority: 13)
-[ 61% 20587/33265] //external/toybox:toybox clang toys/other/pivot_root.c (priority: 13)
-[ 61% 20588/33265] //external/toybox:toybox clang toys/other/printenv.c (priority: 13)
-[ 61% 20589/33265] //external/toybox:toybox clang toys/other/pwdx.c (priority: 13)
-[ 61% 20590/33265] //external/toybox:toybox clang toys/other/pmap.c (priority: 13)
-[ 61% 20591/33265] //external/toybox:toybox clang toys/other/rmmod.c (priority: 13)
-[ 61% 20592/33265] //external/toybox:toybox clang toys/other/rev.c (priority: 13)
-[ 61% 20593/33265] //external/toybox:toybox clang toys/other/rtcwake.c (priority: 13)
-[ 61% 20594/33265] //external/toybox:toybox clang toys/other/setfattr.c (priority: 13)
-[ 61% 20595/33265] //external/toybox:toybox clang toys/other/swapoff.c (priority: 13)
-[ 61% 20596/33265] //external/toybox:toybox clang toys/other/swapon.c (priority: 13)
-[ 61% 20597/33265] //external/toybox:toybox clang toys/other/readelf.c (priority: 13)
-[ 61% 20598/33265] //external/toybox:toybox clang toys/other/tac.c (priority: 13)
-[ 61% 20599/33265] //external/toybox:toybox clang toys/other/uclampset.c (priority: 13)
-[ 61% 20600/33265] //external/toybox:toybox clang toys/other/sysctl.c (priority: 13)
-[ 61% 20601/33265] //external/toybox:toybox clang toys/other/uptime.c (priority: 13)
-[ 61% 20602/33265] //external/toybox:toybox clang toys/other/usleep.c (priority: 13)
-[ 61% 20603/33265] //external/toybox:toybox clang toys/other/uuidgen.c (priority: 13)
-[ 61% 20604/33265] //external/toybox:toybox clang toys/other/vconfig.c (priority: 13)
-[ 61% 20605/33265] //external/toybox:toybox clang toys/other/vmstat.c (priority: 13)
-[ 61% 20606/33265] //external/toybox:toybox clang toys/other/watch.c (priority: 13)
-[ 61% 20607/33265] //external/toybox:toybox clang toys/pending/brctl.c (priority: 13)
-[ 61% 20608/33265] //external/toybox:toybox clang toys/pending/getfattr.c (priority: 13)
-[ 61% 20609/33265] //external/toybox:toybox clang toys/pending/dhcp.c (priority: 13)
-[ 61% 20610/33265] //external/toybox:toybox clang toys/pending/lsof.c (priority: 13)
-[ 61% 20611/33265] //external/toybox:toybox clang toys/pending/more.c (priority: 13)
-[ 61% 20612/33265] //external/toybox:toybox clang toys/pending/modprobe.c (priority: 13)
-[ 61% 20613/33265] //external/toybox:toybox clang toys/posix/cal.c (priority: 13)
-[ 61% 20614/33265] //external/toybox:toybox clang toys/pending/stty.c (priority: 13)
-[ 61% 20615/33265] //external/toybox:toybox clang toys/pending/traceroute.c (priority: 13)
-[ 61% 20616/33265] //external/toybox:toybox clang toys/posix/chgrp.c (priority: 13)
-[ 61% 20617/33265] //external/toybox:toybox clang toys/posix/cksum.c (priority: 13)
-[ 61% 20618/33265] //external/toybox:toybox clang toys/posix/df.c (priority: 13)
-[ 61% 20619/33265] //external/toybox:toybox clang toys/pending/vi.c (priority: 13)
-[ 61% 20620/33265] //external/toybox:toybox clang toys/posix/false.c (priority: 13)
-[ 61% 20621/33265] //external/toybox:toybox clang toys/posix/expand.c (priority: 13)
-[ 61% 20622/33265] //external/toybox:toybox clang toys/posix/iconv.c (priority: 13)
-[ 61% 20623/33265] //external/toybox:toybox clang toys/posix/kill.c (priority: 13)
-[ 61% 20624/33265] //external/toybox:toybox clang toys/posix/logger.c (priority: 13)
-[ 62% 20625/33265] //external/toybox:toybox clang toys/posix/mkfifo.c (priority: 13)
-[ 62% 20626/33265] //external/toybox:toybox clang toys/posix/nice.c (priority: 13)
-[ 62% 20627/33265] //external/toybox:toybox clang toys/posix/nohup.c (priority: 13)
-[ 62% 20628/33265] //external/toybox:toybox clang toys/posix/renice.c (priority: 13)
-[ 62% 20629/33265] //external/toybox:toybox clang toys/posix/split.c (priority: 13)
-[ 62% 20630/33265] //external/toybox:toybox clang toys/posix/strings.c (priority: 13)
-[ 62% 20631/33265] //external/toybox:toybox clang toys/posix/time.c (priority: 13)
-[ 62% 20632/33265] //external/toybox:toybox clang toys/posix/tty.c (priority: 13)
-[ 62% 20633/33265] //external/toybox:toybox clang toys/posix/ulimit.c (priority: 13)
-[ 62% 20634/33265] //external/toybox:toybox clang toys/posix/unlink.c (priority: 13)
-[ 62% 20635/33265] //external/toybox:toybox clang toys/posix/uudecode.c (priority: 13)
-[ 62% 20636/33265] //system/update_engine:update_metadata-protos static link update_metadata-protos.a (priority: 13)
-[ 62% 20637/33265] //external/toybox:toybox clang toys/posix/uuencode.c (priority: 13)
-[ 62% 20638/33265] //build/soong/scripts:uffd_gc_utils Precompile the python sources of uffd_gc_utils [linux_glibc] (priority: 13)
-[ 62% 20639/33265] //system/sepolicy/contexts:vendor_property_contexts checking namespace of vendor_property_contexts [common] (priority: 13)
-[ 62% 20640/33265] target Prebuilt: passwd_product (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/ETC/passwd_product_intermediates/passwd_product) (priority: 12)
-[ 62% 20641/33265] target Prebuilt: product_property_contexts (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/ETC/product_property_contexts_intermediates/product_property_contexts) (priority: 12)
-[ 62% 20642/33265] target Prebuilt: android.hardware.boot@1.0.vendor (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.boot@1.0.vendor_intermediates/android.hardware.boot@1.0.vendor.so) (priority: 12)
-[ 62% 20643/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/vendor/lib64/libhidlbase.so (priority: 12)
-[ 62% 20644/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib64/android.hardware.boot@1.1.so (priority: 12)
-[ 62% 20645/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/assemble_vintf (priority: 12)
-[ 62% 20646/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib64/android.hardware.health@2.0.so (priority: 12)
-[ 62% 20647/33265] target Prebuilt: android.hardware.health@1.0.vendor (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.health@1.0.vendor_intermediates/android.hardware.health@1.0.vendor.so) (priority: 12)
-[ 62% 20648/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libboot_control_client.so (priority: 12)
-[ 62% 20649/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libpng.so (priority: 12)
-[ 62% 20650/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.health@2.1.so (priority: 12)
-[ 62% 20651/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.health@2.0.so (priority: 12)
-[ 62% 20652/33265] target Prebuilt: android.hardware.health@1.0 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.health@1.0_intermediates/android.hardware.health@1.0.so) (priority: 12)
-[ 62% 20653/33265] //system/libziparchive:ziptool.recovery link ziptool (priority: 13)
-[ 62% 20654/33265] target  C: dump_image <= bootable/recovery/flashutils/dump_image.c (priority: 12)
-[ 62% 20655/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libflashutils_intermediates/libflashutils.so.toc (priority: 12)
-[ 62% 20656/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libext2_e2p.so (priority: 12)
-[ 62% 20657/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/android.hardware.boot-V1-ndk.so (priority: 12)
-[ 62% 20658/33265] target Prebuilt: libbinder_ndk.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libbinder_ndk.recovery_intermediates/libbinder_ndk.recovery.so) (priority: 12)
-[ 62% 20659/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libbinder.so (priority: 12)
-[ 62% 20660/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/android.hardware.boot@1.2.so (priority: 12)
-[ 62% 20661/33265] target Prebuilt: android.hardware.boot@1.1.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.boot@1.1.recovery_intermediates/android.hardware.boot@1.1.recovery.so) (priority: 12)
-[ 62% 20662/33265] target  C: erase_image <= bootable/recovery/flashutils/erase_image.c (priority: 12)
-[ 62% 20663/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/android.hardware.boot@1.0.so (priority: 12)
-[ 62% 20664/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/android.hardware.fastboot@1.0.so (priority: 12)
-[ 62% 20665/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/android.hardware.health@1.0.so (priority: 12)
-[ 62% 20666/33265] target Prebuilt: libfec.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libfec.recovery_intermediates/libfec.recovery.so) (priority: 12)
-[ 62% 20667/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libfs_mgr.so (priority: 12)
-[ 62% 20668/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libcrypto_utils.so (priority: 12)
-[ 62% 20669/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libext4_utils.so (priority: 12)
-[ 62% 20670/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libsquashfs_utils.so (priority: 12)
-[ 62% 20671/33265] target Prebuilt: liblp.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/liblp.recovery_intermediates/liblp.recovery.so) (priority: 12)
-[ 62% 20672/33265] target Prebuilt: e2fsdroid.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/EXECUTABLES/e2fsdroid.recovery_intermediates/e2fsdroid) (priority: 12)
-[ 62% 20673/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libext2_misc.so (priority: 12)
-[ 62% 20674/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/libselinux.so (priority: 12)
-[ 62% 20675/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libgsi.so (priority: 12)
-[ 62% 20676/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libprotobuf-cpp-lite.so (priority: 12)
-[ 62% 20677/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libaconfig_storage_read_api_cc.so (priority: 12)
-[ 62% 20678/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/server_configurable_flags.so (priority: 12)
-[ 62% 20679/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.system.suspend-V1-ndk.so (priority: 12)
-[ 62% 20680/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/liblogwrap.so (priority: 12)
-[ 62% 20681/33265] target  C: flash_image <= bootable/recovery/flashutils/flash_image.c (priority: 12)
-[ 62% 20682/33265] target Prebuilt: android.system.keystore2-V5-ndk (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.system.keystore2-V5-ndk_intermediates/android.system.keystore2-V5-ndk.so) (priority: 12)
-[ 62% 20683/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libtinyxml2.so (priority: 12)
-[ 62% 20684/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libssl.so (priority: 12)
-[ 62% 20685/33265] target Prebuilt: android.security.aaid_aidl-cpp (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.security.aaid_aidl-cpp_intermediates/android.security.aaid_aidl-cpp.so) (priority: 12)
-[ 62% 20686/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/android.hardware.confirmationui-V1-ndk.so (priority: 12)
-[ 62% 20687/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libkm_compat.so (priority: 12)
-[ 62% 20688/33265] target Prebuilt: android.security.compat-ndk (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.security.compat-ndk_intermediates/android.security.compat-ndk.so) (priority: 12)
-[ 62% 20689/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/android.hardware.security.sharedsecret-V1-ndk.so (priority: 12)
-[ 62% 20690/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libkeymaster4support.so (priority: 12)
-[ 62% 20691/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/android.hardware.keymaster@4.1.so (priority: 12)
-[ 62% 20692/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/android.hardware.security.rkp-V3-ndk.so (priority: 12)
-[ 62% 20693/33265] target Prebuilt: libkeymint (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeymint_intermediates/libkeymint.so) (priority: 12)
-[ 62% 20694/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/lib_android_keymaster_keymint_utils.so (priority: 12)
-[ 62% 20695/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libpuresoftkeymasterdevice.so (priority: 12)
-[ 62% 20696/33265] target Prebuilt: libkeystore2_crypto (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeystore2_crypto_intermediates/libkeystore2_crypto.so) (priority: 12)
-[ 62% 20697/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libchrome.so (priority: 12)
-[ 62% 20698/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/libsqlite.so (priority: 12)
-[ 62% 20699/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libprotobuf-cpp-lite.so (priority: 12)
-[ 62% 20700/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/liblpdump.so (priority: 12)
-[ 62% 20701/33265] target Prebuilt: libprotobuf-cpp-full (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libprotobuf-cpp-full_intermediates/libprotobuf-cpp-full.so) (priority: 12)
-[ 62% 20702/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/lib64/libfs_mgr_binder.so (priority: 12)
-::notice::Recovery build heartbeat at 17:11:19 UTC
-[ 62% 20703/33265] target Prebuilt: libsnapshot (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libsnapshot_intermediates/libsnapshot.so) (priority: 12)
+--- build.log (22554 lines), last 150:
+[ 63% 21134/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
+[ 63% 21135/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 63% 21136/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp (priority: 12)
+[ 63% 21137/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
+[ 63% 21138/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 63% 21139/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 63% 21140/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 63% 21141/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
+[ 63% 21142/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
+[ 63% 21143/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
+[ 63% 21144/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 63% 21145/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 63% 21146/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 63% 21147/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
+[ 63% 21148/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
+[ 63% 21149/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 63% 21150/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 63% 21151/33265] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so (priority: 12)
+[ 63% 21152/33265] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm] (priority: 12)
+[ 63% 21153/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 63% 21154/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
+[ 63% 21155/33265] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
+[ 63% 21156/33265] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp (priority: 12)
+[ 63% 21157/33265] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so (priority: 12)
+[ 63% 21158/33265] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so [arm] (priority: 12)
+[ 63% 21159/33265] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm] (priority: 12)
+[ 63% 21160/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpInfoId.cpp (priority: 12)
+[ 63% 21161/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpData.cpp (priority: 12)
+[ 63% 21162/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuthAlgMask.cpp (priority: 12)
+[ 63% 21163/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuxiliarySupplicantEventCode.cpp (priority: 12)
+[ 63% 21164/33265] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp (priority: 12)
+[ 63% 21165/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AssociationRejectionData.cpp (priority: 12)
+[ 63% 21166/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmDataFlagsMask.cpp (priority: 12)
+[ 63% 21167/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmStatusCode.cpp (priority: 12)
+[ 63% 21168/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssidChangeReason.cpp (priority: 12)
+[ 63% 21169/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BtCoexistenceMode.cpp (priority: 12)
+[ 63% 21170/33265] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 12)
+[ 63% 21171/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DebugLevel.cpp (priority: 12)
+[ 63% 21172/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppAkm.cpp (priority: 12)
+[ 63% 21173/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BandMask.cpp (priority: 12)
+[ 63% 21174/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmData.cpp (priority: 12)
+[ 63% 21175/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppCurve.cpp (priority: 12)
+[ 63% 21176/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppEventType.cpp (priority: 12)
+[ 63% 21177/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppFailureCode.cpp (priority: 12)
+[ 63% 21178/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppNetRole.cpp (priority: 12)
+[ 63% 21179/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppProgressCode.cpp (priority: 12)
+[ 63% 21180/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ConnectionCapabilities.cpp (priority: 12)
+[ 63% 21181/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConfigurationData.cpp (priority: 12)
+[ 63% 21182/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppStatusErrorCode.cpp (priority: 12)
+[ 63% 21183/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapErrorCode.cpp (priority: 12)
+[ 63% 21184/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapMethod.cpp (priority: 12)
+[ 63% 21185/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapPhase2Method.cpp (priority: 12)
+[ 63% 21186/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ExtRadioWorkDefaults.cpp (priority: 12)
+[ 63% 21187/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupCipherMask.cpp (priority: 12)
+[ 63% 21188/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupMgmtCipherMask.cpp (priority: 12)
+[ 63% 21189/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConnectionKeys.cpp (priority: 12)
+[ 63% 21190/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppResponderBootstrapInfo.cpp (priority: 12)
+[ 63% 21191/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpSubtypes.cpp (priority: 12)
+[ 63% 21192/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/FreqRange.cpp (priority: 12)
+[ 63% 21193/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GsmRand.cpp (priority: 12)
+[ 63% 21194/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpData.cpp (priority: 12)
+[ 63% 21195/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/INonStandardCertCallback.cpp (priority: 12)
+[ 63% 21196/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantCallback.cpp (priority: 12)
+[ 63% 21197/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIfaceCallback.cpp (priority: 12)
+[ 63% 21198/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIface.cpp (priority: 12)
+[ 63% 21199/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pNetwork.cpp (priority: 12)
+[ 63% 21200/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicant.cpp (priority: 12)
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicant.cpp:9:
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicant.h:15:
+In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
+      |                                                                      ^
+frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
+      |                                                                                    ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
+   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
+      |                                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+1 warning generated.
+[ 63% 21201/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetworkCallback.cpp (priority: 12)
+[ 63% 21202/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIfaceCallback.cpp (priority: 12)
+[ 63% 21203/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceType.cpp (priority: 12)
+[ 63% 21204/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IpVersion.cpp (priority: 12)
+[ 63% 21205/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/KeyMgmtMask.cpp (priority: 12)
+[ 63% 21206/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/LegacyMode.cpp (priority: 12)
+[ 63% 21207/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetwork.cpp (priority: 12)
+[ 63% 21208/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboAssocDisallowedReasonCode.cpp (priority: 12)
+[ 63% 21209/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboCellularDataConnectionPrefValue.cpp (priority: 12)
+[ 63% 21210/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboTransitionReasonCode.cpp (priority: 12)
+[ 63% 21211/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MiracastMode.cpp (priority: 12)
+[ 63% 21212/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceInfo.cpp (priority: 12)
+[ 63% 21213/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIface.cpp (priority: 12)
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicantStaIface.cpp:9:
+In file included from /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicantStaIface.h:15:
+In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
+      |                                                                      ^
+frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
+      |                                                                                    ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
+   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
+      |                                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+1 warning generated.
+[ 63% 21214/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MacAddress.cpp (priority: 12)
+[ 63% 21215/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MloLink.cpp (priority: 12)
+[ 63% 21216/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MscsParams.cpp (priority: 12)
+[ 63% 21217/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MloLinksInfo.cpp (priority: 12)
+[ 63% 21218/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MsduDeliveryInfo.cpp (priority: 12)
+[ 63% 21219/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkRequestEapSimGsmAuthParams.cpp (priority: 12)
+[ 63% 21220/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkRequestEapSimUmtsAuthParams.cpp (priority: 12)
+[ 63% 21221/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OcspType.cpp (priority: 12)
+[ 63% 21222/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OsuMethod.cpp (priority: 12)
+[ 63% 21223/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkResponseEapSimGsmAuthParams.cpp (priority: 12)
+[ 63% 21224/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/NetworkResponseEapSimUmtsAuthParams.cpp (priority: 12)
+[ 63% 21225/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/OceRssiBasedAssocRejectAttr.cpp (priority: 12)
+[ 63% 21226/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pClientEapolIpAddressInfo.cpp (priority: 12)
+[ 63% 21227/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pAddGroupConfigurationParams.cpp (priority: 12)
+[ 63% 21228/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pCreateGroupOwnerInfo.cpp (priority: 12)
+[ 63% 21229/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/P2pConnectInfo.cpp (priority: 12)
+::notice::Recovery build heartbeat at 17:12:20 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       1.3Gi        40Mi        10Gi        10Gi
+Mem:            15Gi       4.9Gi       796Mi        40Mi        10Gi        10Gi
 Swap:           11Gi       125Mi        11Gi
-[ 62% 20704/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/liblpdump_interface-cpp.so (priority: 12)
-[ 62% 20705/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libadbd_auth.so (priority: 12)
-[ 62% 20706/33265] target Prebuilt: libprocessgroup.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libprocessgroup.recovery_intermediates/libprocessgroup.recovery.so) (priority: 12)
-[ 62% 20707/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libadbd_fs.so (priority: 12)
-[ 62% 20708/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system/etc/mke2fs.conf (priority: 12)
-[ 62% 20709/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/bin/reboot (priority: 12)
-[ 62% 20710/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib64/liblz4.so (priority: 12)
-[ 62% 20711/33265] target Prebuilt: libziparchive.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libziparchive.recovery_intermediates/libziparchive.recovery.so) (priority: 12)
-[ 62% 20712/33265] target Prebuilt: liblz4.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/liblz4.recovery_intermediates/liblz4.recovery.so) (priority: 12)
-[ 62% 20713/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib64/libbinder.so (priority: 12)
-[ 62% 20714/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/vendor/lib64/android.system.keystore2-V1-ndk.so (priority: 12)
-[ 62% 20715/33265] target Prebuilt: android.hardware.security.keymint-V1-ndk.vendor (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/android.hardware.security.keymint-V1-ndk.vendor_intermediates/android.hardware.security.keymint-V1-ndk.vendor.so) (priority: 12)
