@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T21:25:31Z
+stage=heartbeat time=2026-12-29T21:26:32Z
 --- uptime
-21:25:31 up  1:13,  0 users,  load average: 5.49, 5.83, 5.87
+21:26:32 up  1:14,  0 users,  load average: 5.84, 5.83, 5.86
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       775Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       5.1Gi       595Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35145   33140 3650864 ninja
- 175957  175956 191072 clang++.real
-  33140   33130 166144 soong_ui
-   1994    1979 117484 Runner.Worker
-   1780    1773 111360 provjobd1998606
- 175988  175987 94520 clang++.real
- 175982  175981 89508 clang++.real
- 175976  175975 86664 clang++.real
-   1979    1747 76368 Runner.Listener
+  35145   33140 3652480 ninja
+  33140   33130 169684 soong_ui
+ 179293  179292 167908 clang++.real
+ 179259  179258 161180 clang++.real
+ 179287  179286 153924 clang++.real
+   1994    1979 119936 Runner.Worker
+   1780    1773 111748 provjobd1998606
+   1979    1747 77684 Runner.Listener
+ 179299  179298 77500 clang++.real
    1828    1009 34456 ExtHandler
     914       1 25640 networkd-dispat
- 175995   33129 21852 python3
+ 179306   33129 21744 python3
     165       1 16576 systemd-journal
       1       0 15664 systemd
 --- oom messages
 
---- build.log (20339 lines), last 150:
-[ 57% 19141/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-586-linux.S (priority: 13)
-[ 57% 19142/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-586-apple.S (priority: 13)
-[ 57% 19143/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-x86_64-apple.S (priority: 13)
-[ 57% 19144/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-x86_64-linux.S (priority: 13)
-[ 57% 19145/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv4-linux.S (priority: 13)
-[ 57% 19146/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv8-apple.S (priority: 13)
-[ 57% 19147/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv8-linux.S (priority: 13)
-[ 57% 19148/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv8-win.S (priority: 13)
-[ 57% 19149/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86-apple.S (priority: 13)
-[ 57% 19150/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86-linux.S (priority: 13)
-[ 57% 19151/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86_64-apple.S (priority: 13)
-[ 57% 19152/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_curve25519_adx_mul.S (priority: 13)
-[ 57% 19153/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86_64-linux.S (priority: 13)
-[ 57% 19154/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_p256_adx_mul.S (priority: 13)
-[ 57% 19155/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_p256_adx_sqr.S (priority: 13)
-[ 57% 19156/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_curve25519_adx_square.S (priority: 13)
-[ 57% 19157/33265] //system/core/libcutils:libcutils clang++ iosched_policy.cpp (priority: 13)
-[ 57% 19158/33265] //system/core/libcutils:libcutils clang++ config_utils.cpp (priority: 13)
-[ 57% 19159/33265] //system/core/libcutils:libcutils clang++ load_file.cpp (priority: 13)
-[ 57% 19160/33265] //system/core/libcutils:libcutils clang++ native_handle.cpp (priority: 13)
-[ 57% 19161/33265] //system/core/libcutils:libcutils clang++ record_stream.cpp (priority: 13)
-[ 57% 19162/33265] //system/core/libcutils:libcutils clang strlcpy.c (priority: 13)
-[ 57% 19163/33265] //system/core/libcrypto_utils:libcrypto_utils clang++ android_pubkey.cpp (priority: 13)
-[ 57% 19164/33265] //system/core/libcutils:libcutils clang++ properties.cpp (priority: 13)
-[ 57% 19165/33265] //system/core/libcutils:libcutils clang++ fs.cpp (priority: 13)
-[ 57% 19166/33265] //system/core/libcutils:libcutils clang++ hashmap.cpp (priority: 13)
-[ 57% 19167/33265] //system/core/libcutils:libcutils clang++ multiuser.cpp (priority: 13)
-[ 57% 19168/33265] //system/core/libcutils:libcutils clang++ fs_config.cpp (priority: 13)
-[ 57% 19169/33265] //system/core/libcutils:libcutils clang++ android_reboot.cpp (priority: 13)
-[ 57% 19170/33265] //system/core/libcutils:libcutils clang++ str_parms.cpp (priority: 13)
-[ 57% 19171/33265] //system/core/libcutils:libcutils clang++ klog.cpp (priority: 13)
-[ 57% 19172/33265] //system/core/libcutils:libcutils clang++ partition_utils.cpp (priority: 13)
-[ 57% 19173/33265] //system/core/libcutils:libcutils clang++ qtaguid.cpp (priority: 13)
-[ 57% 19174/33265] //system/core/libcutils:libcutils clang++ canned_fs_config.cpp (priority: 13)
-[ 57% 19175/33265] //system/core/libcutils:libcutils clang++ uevent.cpp (priority: 13)
-[ 57% 19176/33265] //system/core/libcutils:libcutils clang arch-arm64/android_memset.S (priority: 13)
-[ 57% 19177/33265] //system/core/libcutils:libcutils header-abi-linker libcutils.so.lsdump [arm] (priority: 13)
-[ 57% 19178/33265] //system/core/libcutils:libcutils_sockets clang++ sockets.cpp (priority: 13)
-[ 57% 19179/33265] //external/boringssl:libcrypto_static clang++ src/crypto/fipsmodule/bcm.cc (priority: 13)
-[ 57% 19180/33265] //system/core/libcutils:libcutils clang++ trace-dev.cpp (priority: 13)
-[ 57% 19181/33265] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp (priority: 13)
-[ 57% 19182/33265] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp (priority: 13)
-[ 57% 19183/33265] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp (priority: 13)
-[ 57% 19184/33265] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp (priority: 13)
-[ 57% 19185/33265] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp (priority: 13)
-[ 57% 19186/33265] //system/core/libcutils:libcutils_sockets link libcutils_sockets.so (priority: 13)
-[ 57% 19187/33265] //system/core/libcutils:libcutils_sockets clang++ android_get_control_file.cpp (priority: 13)
-[ 57% 19188/33265] //system/core/libcutils:libcutils clang++ ashmem-dev.cpp (priority: 13)
-[ 57% 19189/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/backtrace.cpp (priority: 13)
-[ 57% 19190/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/open_files_list.cpp (priority: 13)
-[ 57% 19191/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/gwp_asan.cpp (priority: 13)
-[ 57% 19192/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/scudo.cpp (priority: 13)
-[ 57% 19193/33265] //system/core/debuggerd:libdebuggerd_handler_core clang++ handler/debuggerd_handler.cpp (priority: 13)
-system/core/debuggerd/handler/debuggerd_handler.cpp:449:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  449 |     ASSERT_SAME_OFFSET(fdsan_table_address, fdsan_table);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:450:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  450 |     ASSERT_SAME_OFFSET(gwp_asan_state, gwp_asan_state);
-      |     ^                  ~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:451:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  451 |     ASSERT_SAME_OFFSET(gwp_asan_metadata, gwp_asan_metadata);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:452:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  452 |     ASSERT_SAME_OFFSET(scudo_stack_depot, scudo_stack_depot);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:453:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  453 |     ASSERT_SAME_OFFSET(scudo_region_info, scudo_region_info);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:454:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  454 |     ASSERT_SAME_OFFSET(scudo_ring_buffer, scudo_ring_buffer);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:455:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  455 |     ASSERT_SAME_OFFSET(scudo_ring_buffer_size, scudo_ring_buffer_size);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:456:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  456 |     ASSERT_SAME_OFFSET(scudo_stack_depot_size, scudo_stack_depot_size);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:457:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  457 |     ASSERT_SAME_OFFSET(recoverable_crash, recoverable_crash);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:458:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  458 |     ASSERT_SAME_OFFSET(crash_detail_page, crash_detail_page);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-10 warnings generated.
-[ 57% 19194/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/utility.cpp (priority: 13)
-[ 57% 19195/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone.cpp (priority: 13)
-::notice::Recovery build heartbeat at 21:25:31 UTC
+--- build.log (20862 lines), last 150:
+[ 58% 19565/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogf.c (priority: 13)
+[ 58% 19566/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjl.c (priority: 13)
+[ 58% 19567/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpow.c (priority: 13)
+[ 58% 19568/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cospi.c (priority: 13)
+[ 58% 19569/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cos.c (priority: 13)
+[ 58% 19570/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowf.c (priority: 13)
+[ 58% 19571/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowl.c (priority: 13)
+[ 58% 19572/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cproj.c (priority: 13)
+[ 58% 19573/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojf.c (priority: 13)
+[ 58% 19574/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojl.c (priority: 13)
+[ 58% 19575/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creal.c (priority: 13)
+[ 58% 19576/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_crealf.c (priority: 13)
+[ 58% 19577/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creall.c (priority: 13)
+[ 58% 19578/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinh.c (priority: 13)
+[ 58% 19579/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrt.c (priority: 13)
+[ 58% 19580/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinhf.c (priority: 13)
+[ 58% 19581/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtf.c (priority: 13)
+[ 58% 19582/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanh.c (priority: 13)
+[ 58% 19583/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanhf.c (priority: 13)
+[ 58% 19584/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erff.c (priority: 13)
+[ 58% 19585/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erf.c (priority: 13)
+[ 58% 19586/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1.c (priority: 13)
+[ 58% 19587/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fdim.c (priority: 13)
+[ 58% 19588/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finite.c (priority: 13)
+[ 58% 19589/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1f.c (priority: 13)
+[ 58% 19590/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finitef.c (priority: 13)
+[ 58% 19591/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexp.c (priority: 13)
+[ 58% 19592/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexpf.c (priority: 13)
+[ 58% 19593/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogb.c (priority: 13)
+[ 58% 19594/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogbf.c (priority: 13)
+[ 58% 19595/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logb.c (priority: 13)
+[ 58% 19596/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_log1pf.c (priority: 13)
+[ 58% 19597/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_log1p.c (priority: 13)
+[ 58% 19598/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modff.c (priority: 13)
+[ 58% 19599/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logbf.c (priority: 13)
+[ 58% 19600/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modf.c (priority: 13)
+[ 58% 19601/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nan.c (priority: 13)
+[ 58% 19602/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nearbyint.c (priority: 13)
+[ 58% 19603/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafter.c (priority: 13)
+[ 58% 19604/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbln.c (priority: 13)
+[ 58% 19605/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafterf.c (priority: 13)
+[ 58% 19606/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquof.c (priority: 13)
+[ 58% 19607/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquo.c (priority: 13)
+[ 58% 19608/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbn.c (priority: 13)
+[ 58% 19609/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnf.c (priority: 13)
+[ 58% 19610/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_signgam.c (priority: 13)
+[ 58% 19611/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_significandf.c (priority: 13)
+[ 58% 19612/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_significand.c (priority: 13)
+[ 58% 19613/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sin.c (priority: 13)
+[ 58% 19614/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinpi.c (priority: 13)
+[ 58% 19615/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tan.c (priority: 13)
+[ 58% 19616/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincos.c (priority: 13)
+[ 58% 19617/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanf.c (priority: 13)
+[ 58% 19618/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanh.c (priority: 13)
+[ 58% 19619/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tgammaf.c (priority: 13)
+[ 58% 19620/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhf.c (priority: 13)
+[ 58% 19621/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabs.c (priority: 13)
+[ 58% 19622/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabsf.c (priority: 13)
+[ 58% 19623/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabsl.c (priority: 13)
+[ 58% 19624/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_drem.c (priority: 13)
+[ 58% 19625/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_dremf.c (priority: 13)
+[ 58% 19626/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ccoshl.c (priority: 13)
+[ 59% 19627/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ccosl.c (priority: 13)
+[ 59% 19628/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/cexpl.c (priority: 13)
+[ 59% 19629/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/cephes_subrl.c (priority: 13)
+[ 59% 19630/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/csinhl.c (priority: 13)
+[ 59% 19631/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/csinl.c (priority: 13)
+[ 59% 19632/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ctanhl.c (priority: 13)
+[ 59% 19633/33265] //bionic/libm:libm clang significandl.c (priority: 13)
+[ 59% 19634/33265] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ctanl.c (priority: 13)
+[ 59% 19635/33265] //bionic/libm:libm clang fake_long_double.c (priority: 13)
+[ 59% 19636/33265] //bionic/libm:libm clang++ signbit.cpp (priority: 13)
+[ 59% 19637/33265] //bionic/libm:libm clang++ builtins.cpp (priority: 13)
+[ 59% 19638/33265] //bionic/libm:libm clang fenv-arm64.c (priority: 13)
+[ 59% 19639/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acoshl.c (priority: 13)
+[ 59% 19640/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acosl.c (priority: 13)
+[ 59% 19641/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_asinl.c (priority: 13)
+[ 59% 19642/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/catrigl.c (priority: 13)
+[ 59% 19643/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atanhl.c (priority: 13)
+[ 59% 19644/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atan2l.c (priority: 13)
+[ 59% 19645/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_fmodl.c (priority: 13)
+[ 59% 19646/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammal.c (priority: 13)
+[ 59% 19647/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainderl.c (priority: 13)
+[ 59% 19648/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_hypotl.c (priority: 13)
+[ 59% 19649/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinhl.c (priority: 13)
+[ 59% 19650/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atanl.c (priority: 13)
+[ 59% 19651/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sqrtl.c (priority: 13)
+[ 59% 19652/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrtl.c (priority: 13)
+[ 59% 19653/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ceill.c (priority: 13)
+[ 59% 19654/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogl.c (priority: 13)
+[ 59% 19655/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_coshl.c (priority: 13)
+[ 59% 19656/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cosl.c (priority: 13)
+[ 59% 19657/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtl.c (priority: 13)
+[ 59% 19658/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmaxl.c (priority: 13)
+[ 59% 19659/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_floorl.c (priority: 13)
+[ 59% 19660/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmal.c (priority: 13)
+[ 59% 19661/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fminl.c (priority: 13)
+[ 59% 19662/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modfl.c (priority: 13)
+[ 59% 19663/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexpl.c (priority: 13)
+[ 59% 19664/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_llrintl.c (priority: 13)
+[ 59% 19665/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogbl.c (priority: 13)
+[ 59% 19666/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_llroundl.c (priority: 13)
+[ 59% 19667/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logbl.c (priority: 13)
+[ 59% 19668/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_lrintl.c (priority: 13)
+[ 59% 19669/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_lroundl.c (priority: 13)
+[ 59% 19670/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafterl.c (priority: 13)
+[ 59% 19671/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttoward.c (priority: 13)
+[ 59% 19672/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttowardf.c (priority: 13)
+[ 59% 19673/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_rintl.c (priority: 13)
+[ 59% 19674/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquol.c (priority: 13)
+[ 59% 19675/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnl.c (priority: 13)
+[ 59% 19676/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_roundl.c (priority: 13)
+[ 59% 19677/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhl.c (priority: 13)
+[ 59% 19678/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinl.c (priority: 13)
+[ 59% 19679/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhl.c (priority: 13)
+[ 59% 19680/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincosl.c (priority: 13)
+[ 59% 19681/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/invtrig.c (priority: 13)
+[ 59% 19682/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_truncl.c (priority: 13)
+[ 59% 19683/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanl.c (priority: 13)
+[ 59% 19684/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_cosl.c (priority: 13)
+[ 59% 19685/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_lgammal_r.c (priority: 13)
+[ 59% 19686/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_sinl.c (priority: 13)
+[ 59% 19687/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_powl.c (priority: 13)
+[ 59% 19688/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_tanl.c (priority: 13)
+[ 59% 19689/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_exp2l.c (priority: 13)
+[ 59% 19690/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_erfl.c (priority: 13)
+[ 59% 19691/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_expl.c (priority: 13)
+[ 59% 19692/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_nanl.c (priority: 13)
+[ 59% 19693/33265] //bionic/libm:libm generate toc libm.so (priority: 13)
+[ 59% 19694/33265] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_logl.c (priority: 13)
+[ 59% 19695/33265] //external/minijail:libminijail_gen_constants_obj clang gen_constants.c [apex31] (priority: 13)
+[ 59% 19696/33265] //external/minijail:libminijail_gen_syscall_obj clang gen_syscalls.c [apex31] (priority: 13)
+[ 59% 19697/33265] //external/minijail:libminijail_generated clang libsyscalls.c (priority: 13)
+[ 59% 19698/33265] //external/minijail:libminijail_generated clang libconstants.c (priority: 13)
+[ 59% 19699/33265] //external/mdnsresponder:libmdnssd link libmdnssd.so (priority: 13)
+[ 59% 19700/33265] //external/minijail:libminijail_generated clang libsyscalls.c [arm] (priority: 13)
+[ 59% 19701/33265] //external/minijail:libminijail_generated clang libconstants.c [arm] (priority: 13)
+[ 59% 19702/33265] //bootable/recovery/minui:libminui clang++ events.cpp [arm] (priority: 13)
+[ 59% 19703/33265] //bootable/recovery/minadbd:libminadbd_services clang++ fuse_adb_provider.cpp (priority: 13)
+[ 59% 19704/33265] //bootable/recovery/minui:libminui clang++ graphics.cpp [arm] (priority: 13)
+[ 59% 19705/33265] //bootable/recovery/minadbd:libminadbd_services clang++ minadbd_services.cpp (priority: 13)
+[ 59% 19706/33265] //bootable/recovery/minui:libminui clang++ graphics_drm.cpp [arm] (priority: 13)
+[ 59% 19707/33265] //bootable/recovery/minui:libminui clang++ graphics_fbdev.cpp [arm] (priority: 13)
+[ 59% 19708/33265] //system/core/libmodprobe:libmodprobe static link libmodprobe.a (priority: 13)
+[ 59% 19709/33265] //external/modp_b64:libmodpb64 clang++ modp_b64.cc (priority: 13)
+[ 59% 19710/33265] //bootable/recovery/minuitwrp:libminuitwrp link libminuitwrp.so (priority: 13)
+::notice::Recovery build heartbeat at 21:26:32 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       783Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       5.0Gi       611Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
