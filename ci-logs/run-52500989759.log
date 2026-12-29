@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T11:51:01Z
+stage=heartbeat time=2026-12-29T11:52:03Z
 --- uptime
-11:51:01 up  1:29,  0 users,  load average: 6.54, 6.06, 6.02
+11:52:03 up  1:30,  0 users,  load average: 5.89, 5.96, 5.99
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.9Gi       710Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       828Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       149Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35350   33327 3651160 ninja
- 176647  176646 158684 clang++.real
-  33327   33317 157376 soong_ui
- 176659  176658 140356 clang++.real
-   2104    2100 107176 provjobd2746409
-   2256    2241 105028 Runner.Worker
-   2241    2047 59328 Runner.Listener
- 176671  176669 57964 clang++.real
- 176665  176664 55504 clang++.real
-   1434    1197 31752 ExtHandler
- 176678   33315 21736 python3
+  35350   33327 3652240 ninja
+  33327   33317 158164 soong_ui
+   2104    2100 107452 provjobd2746409
+   2256    2241 105404 Runner.Worker
+ 177882  177881 59888 clang.real
+   2241    2047 59404 Runner.Listener
+ 177903  177902 59364 clang++.real
+ 177909  177908 55176 clang++.real
+ 177932  177931 34636 clang.real
+   1434    1197 31756 ExtHandler
+ 177916   33315 21776 python3
    1098       1 20592 networkd-dispat
     166       1 15640 systemd-journal
       1       0 15100 systemd
 --- oom messages
 
---- build.log (20448 lines), last 150:
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:452:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  452 |     ASSERT_SAME_OFFSET(scudo_stack_depot, scudo_stack_depot);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:453:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  453 |     ASSERT_SAME_OFFSET(scudo_region_info, scudo_region_info);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:454:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  454 |     ASSERT_SAME_OFFSET(scudo_ring_buffer, scudo_ring_buffer);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:455:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  455 |     ASSERT_SAME_OFFSET(scudo_ring_buffer_size, scudo_ring_buffer_size);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:456:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  456 |     ASSERT_SAME_OFFSET(scudo_stack_depot_size, scudo_stack_depot_size);
-      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:457:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  457 |     ASSERT_SAME_OFFSET(recoverable_crash, recoverable_crash);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-system/core/debuggerd/handler/debuggerd_handler.cpp:458:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
-  458 |     ASSERT_SAME_OFFSET(crash_detail_page, crash_detail_page);
-      |     ^                  ~~~~~~~~~~~~~~~~~
-system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
-  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
-      |                                             ^                              ~~~~~~~
-prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
-   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
-      |                        ^                     ~
-10 warnings generated.
-[ 58% 19157/32556] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto.cpp (priority: 13)
-[ 58% 19158/32556] //system/core/debuggerd:libdebuggerd_tombstone_proto_to_text clang++ libdebuggerd/utility_host.cpp (priority: 13)
-[ 58% 19159/32556] //bionic/libdl:libdl generate toc libdl.so (priority: 13)
-[ 58% 19160/32556] //bionic/libdl:libdl generate toc libdl.so (priority: 13)
-[ 58% 19161/32556] //bionic/libdl:libdl clang++ libdl_static.cpp (priority: 13)
-[ 58% 19162/32556] //system/core/diagnose_usb:libdiagnose_usb clang++ diagnose_usb.cpp (priority: 13)
-[ 58% 19163/32556] //system/core/debuggerd:libdebuggerd_handler_fallback clang++ handler/debuggerd_fallback.cpp (priority: 13)
-[ 58% 19164/32556] //system/core/debuggerd:libdebuggerd_tombstone_proto_to_text clang++ libdebuggerd/tombstone_proto_to_text.cpp (priority: 13)
-[ 58% 19165/32556] //system/core/fs_mgr/libdm:libdm clang++ dm_table.cpp (priority: 13)
-[ 58% 19166/32556] //system/core/fs_mgr/libdm:libdm clang++ dm_target.cpp (priority: 13)
-[ 58% 19167/32556] //system/core/fs_mgr/libdm:libdm clang++ loop_control.cpp (priority: 13)
-[ 58% 19168/32556] //external/libdrm:libdrm clang xf86drmHash.c [arm] (priority: 13)
-[ 58% 19169/32556] //external/libdrm:libdrm clang xf86drmRandom.c [arm] (priority: 13)
-[ 58% 19170/32556] //system/core/fs_mgr/libdm:libdm clang++ utility.cpp (priority: 13)
-[ 58% 19171/32556] //external/libdrm:libdrm clang xf86drmSL.c [arm] (priority: 13)
-[ 58% 19172/32556] //external/libdrm:libdrm clang xf86drm.c [arm] (priority: 13)
-[ 58% 19173/32556] //system/core/fs_mgr/libdm:libdm clang++ dm.cpp (priority: 13)
-[ 58% 19174/32556] //external/libevent:libevent clang buffer.c (priority: 13)
-[ 58% 19175/32556] //external/libdrm:libdrm clang xf86drmMode.c [arm] (priority: 13)
-[ 58% 19176/32556] //external/libevent:libevent clang bufferevent.c (priority: 13)
-[ 58% 19177/32556] //external/libevent:libevent clang bufferevent_filter.c (priority: 13)
-[ 58% 19178/32556] //external/libevent:libevent clang bufferevent_pair.c (priority: 13)
-[ 58% 19179/32556] //external/libevent:libevent clang bufferevent_sock.c (priority: 13)
-[ 58% 19180/32556] //external/libevent:libevent clang bufferevent_ratelim.c (priority: 13)
-[ 58% 19181/32556] //external/libevent:libevent clang evmap.c (priority: 13)
-[ 58% 19182/32556] //external/libevent:libevent clang evthread_pthread.c (priority: 13)
-[ 58% 19183/32556] //external/libevent:libevent clang evthread.c (priority: 13)
-[ 58% 19184/32556] //external/libevent:libevent clang evutil_rand.c (priority: 13)
-[ 58% 19185/32556] //external/libevent:libevent clang evutil_time.c (priority: 13)
-[ 58% 19186/32556] //external/libevent:libevent clang log.c (priority: 13)
-[ 58% 19187/32556] //external/libevent:libevent clang listener.c (priority: 13)
-[ 58% 19188/32556] //external/libevent:libevent clang evutil.c (priority: 13)
-[ 58% 19189/32556] //external/libevent:libevent clang strlcpy.c (priority: 13)
-[ 58% 19190/32556] //external/libevent:libevent clang signal.c (priority: 13)
-[ 58% 19191/32556] //external/libevent:libevent clang event_tagging.c (priority: 13)
-[ 58% 19192/32556] //external/libevent:libevent clang event.c (priority: 13)
-[ 58% 19193/32556] //external/libevent:libevent clang evrpc.c (priority: 13)
-[ 58% 19194/32556] //external/libevent:libevent clang poll.c (priority: 13)
-[ 58% 19195/32556] //external/libevent:libevent clang select.c (priority: 13)
-[ 58% 19196/32556] //external/e2fsprogs/lib/e2p:libext2_e2p generate toc libext2_e2p.so (priority: 13)
-[ 58% 19197/32556] //external/libevent:libevent clang epoll.c (priority: 13)
-[ 58% 19198/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c (priority: 13)
-[ 58% 19199/32556] //external/e2fsprogs/lib/support:libext2_quota strip libext2_quota.so [arm] (priority: 13)
-[ 58% 19200/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c (priority: 13)
-[ 58% 19201/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c (priority: 13)
-[ 58% 19202/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c (priority: 13)
-[ 58% 19203/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c (priority: 13)
-[ 58% 19204/32556] //external/libevent:libevent clang evdns.c (priority: 13)
-[ 58% 19205/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c (priority: 13)
-[ 58% 19206/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c (priority: 13)
-[ 58% 19207/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c (priority: 13)
-[ 58% 19208/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c (priority: 13)
-[ 59% 19209/32556] //external/libevent:libevent clang http.c (priority: 13)
-[ 59% 19210/32556] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c (priority: 13)
-[ 59% 19211/32556] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp (priority: 13)
-[ 59% 19212/32556] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp (priority: 13)
-[ 59% 19213/32556] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs_zoned.c (priority: 13)
-[ 59% 19214/32556] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs.c (priority: 13)
-[ 59% 19215/32556] //external/f2fs-tools:libf2fs_fmt clang lib/nls_utf8.c (priority: 13)
-[ 59% 19216/32556] //system/extras/f2fs_utils:libf2fs_sparseblock generate toc libf2fs_sparseblock.so [arm] (priority: 13)
-[ 59% 19217/32556] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format_utils.c (priority: 13)
-[ 59% 19218/32556] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format.c (priority: 13)
-[ 59% 19219/32556] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp (priority: 13)
-[ 59% 19220/32556] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 13)
-[ 59% 19221/32556] //system/extras/libfec:libfec clang++ fec_read.cpp (priority: 13)
-[ 59% 19222/32556] //system/extras/libfec:libfec clang++ fec_verity.cpp (priority: 13)
-[ 59% 19223/32556] //external/fec:libfec_rs clang encode_rs_char.c (priority: 13)
-[ 59% 19224/32556] //hardware/interfaces/fastboot/aidl/fastbootshim:libfastbootshim clang++ fastbootshim.cpp (priority: 13)
-[ 59% 19225/32556] //external/fec:libfec_rs clang init_rs_char.c (priority: 13)
-[ 59% 19226/32556] //external/fec:libfec_rs clang decode_rs_char.c (priority: 13)
-[ 59% 19227/32556] //system/extras/libfec:libfec clang++ fec_process.cpp (priority: 13)
-[ 59% 19228/32556] //system/extras/libfec:libfec clang++ avb_utils.cpp (priority: 13)
-[ 59% 19229/32556] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp (priority: 13)
-[ 59% 19230/32556] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_util.cpp (priority: 13)
-[ 59% 19231/32556] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb_util.cpp (priority: 13)
-[ 59% 19232/32556] //system/core/fs_mgr:libfs_mgr generate toc libfs_mgr.so [arm] (priority: 13)
-[ 59% 19233/32556] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb.cpp (priority: 13)
-[ 59% 19234/32556] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ types.cpp (priority: 13)
-[ 59% 19235/32556] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp (priority: 13)
-[ 59% 19236/32556] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ util.cpp (priority: 13)
-::notice::Recovery build heartbeat at 11:51:01 UTC
+--- build.log (20633 lines), last 150:
+[ 59% 19272/32556] //external/gptfdisk:libgptf clang++ basicmbr.cc (priority: 13)
+[ 59% 19273/32556] //external/gptfdisk:libgptf clang++ gpt.cc (priority: 13)
+[ 59% 19274/32556] //external/gptfdisk:libgptf clang++ bsd.cc (priority: 13)
+[ 59% 19275/32556] //external/gptfdisk:libgptf clang++ android_popt.cc (priority: 13)
+[ 59% 19276/32556] //external/gptfdisk:libgptf clang++ parttypes.cc (priority: 13)
+[ 59% 19277/32556] //system/gsid:libgsi strip libgsi.so (priority: 13)
+[ 59% 19278/32556] //external/gptfdisk:libgptf clang++ attributes.cc (priority: 13)
+[ 59% 19279/32556] //system/gsid:libgsi generate toc libgsi.so (priority: 13)
+[ 59% 19280/32556] //hardware/libhardware:libhardware strip libhardware.so (priority: 13)
+[ 59% 19281/32556] //hardware/libhardware_legacy:libhardware_legacy strip libhardware_legacy.so (priority: 13)
+[ 59% 19282/32556] //external/gptfdisk:libgptf clang++ diskio.cc (priority: 13)
+[ 59% 19283/32556] //external/gptfdisk:libgptf clang++ diskio-unix.cc (priority: 13)
+[ 59% 19284/32556] //system/gsid:libgsi clang++ libgsi.cpp (priority: 13)
+[ 59% 19285/32556] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
+[ 59% 19286/32556] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
+[ 59% 19287/32556] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
+[ 59% 19288/32556] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
+[ 59% 19289/32556] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
+[ 59% 19290/32556] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
+[ 59% 19291/32556] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp (priority: 13)
+[ 59% 19292/32556] //system/core/healthd:libhealthd_charger clang++ healthd_mode_charger_hidl.cpp (priority: 13)
+[ 59% 19293/32556] //system/core/healthd:libhealthd_charger_ui clang++ AnimationParser.cpp (priority: 13)
+[ 59% 19294/32556] //system/core/healthd:libhealthd_draw clang++ healthd_draw.cpp (priority: 13)
+[ 59% 19295/32556] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 13)
+[ 59% 19296/32556] //system/core/healthd:libhealthd_charger_ui clang++ healthd_mode_charger.cpp (priority: 13)
+[ 59% 19297/32556] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
+[ 59% 19298/32556] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
+[ 59% 19299/32556] //system/tools/hidl/utils:libhidl-gen-utils strip libhidl-gen-utils.so [arm] (priority: 13)
+[ 59% 19300/32556] //system/libhwbinder:libhwbinder generate toc libhwbinder.so [arm] (priority: 13)
+[ 59% 19301/32556] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
+[ 59% 19302/32556] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
+[ 59% 19303/32556] //system/hwservicemanager:libhwservicemanager clang++ AccessControl.cpp (priority: 13)
+[ 59% 19304/32556] //system/hwservicemanager:libhwservicemanager clang++ HidlService.cpp (priority: 13)
+[ 59% 19305/32556] //bionic/libc:libicu4x_bionic rustc bionic/icu4x.rs (priority: 13)
+[ 59% 19306/32556] //system/incremental_delivery/incfs:libincfs strip libincfs.so [arm] (priority: 13)
+[ 59% 19307/32556] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 13)
+hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
+  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
+      |                                                                   ^
+1 warning generated.
+[ 59% 19308/32556] //system/hwservicemanager:libhwservicemanager clang++ Vintf.cpp (priority: 13)
+[ 59% 19309/32556] //system/incremental_delivery/incfs:libincfs-utils clang++ util/map_ptr.cpp [arm] (priority: 13)
+[ 59% 19310/32556] //system/hwservicemanager:libhwservicemanager clang++ ServiceManager.cpp (priority: 13)
+[ 59% 19311/32556] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
+[ 59% 19312/32556] //system/core/init:libinit static link libinit.a (priority: 13)
+[ 59% 19313/32556] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp (priority: 13)
+[ 59% 19314/32556] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
+[ 59% 19315/32556] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp (priority: 13)
+[ 59% 19316/32556] //bootable/recovery/install:libinstall clang++ adb_install.cpp [arm] (priority: 13)
+[ 59% 19317/32556] //bootable/recovery/install:libinstall clang++ fuse_install.cpp [arm] (priority: 13)
+[ 59% 19318/32556] //bootable/recovery/install:libinstall clang++ snapshot_utils.cpp [arm] (priority: 13)
+[ 59% 19319/32556] //bootable/recovery/install:libinstall clang++ wipe_data.cpp [arm] (priority: 13)
+[ 59% 19320/32556] //external/libjpeg-turbo:libjpeg strip libjpeg.so [arm] (priority: 13)
+[ 59% 19321/32556] //external/jsoncpp:libjsoncpp strip libjsoncpp.so (priority: 13)
+[ 59% 19322/32556] //external/jsoncpp:libjsoncpp strip libjsoncpp.so [arm] (priority: 13)
+[ 59% 19323/32556] //bootable/recovery/install:libinstall clang++ install.cpp [arm] (priority: 13)
+[ 59% 19324/32556] //bootable/recovery/install:libinstall clang++ wipe_device.cpp [arm] (priority: 13)
+[ 59% 19325/32556] //bootable/recovery/install:libinstall clang++ spl_check.cpp [arm] (priority: 13)
+[ 59% 19326/32556] //system/security/keystore:libkeystore-attestation-application-id generate toc libkeystore-attestation-application-id.so [arm] (priority: 13)
+[ 59% 19327/32556] //system/security/keystore-engine:libkeystore-engine-wifi-hidl strip libkeystore-engine-wifi-hidl.so (priority: 13)
+[ 59% 19328/32556] //system/vold:libkeystoreinfo generate toc libkeystoreinfo.so [arm] (priority: 13)
+[ 59% 19329/32556] //system/vold:libkeystoreinfo link libkeystoreinfo.so (priority: 13)
+[ 59% 19330/32556] //system/core/libkeyutils:libkeyutils generate toc libkeyutils.so [arm] (priority: 13)
+[ 59% 19331/32556] //system/security/keystore2/src/km_compat:libkm_compat strip libkm_compat.so [arm] (priority: 13)
+[ 59% 19332/32556] //system/libvintf:libkernelconfigs clang++ KernelConfigs.cpp [arm] (priority: 13)
+[ 59% 19333/32556] //system/extras/libjsonpb/parse:libjsonpbparse clang++ jsonpb.cpp [arm] (priority: 13)
+[ 59% 19334/32556] //packages/modules/Gki/libkver:libkver clang++ kernel_release.cpp [arm] (priority: 13)
+[ 59% 19335/32556] //packages/modules/Gki/libkver:libkver clang++ kmi_version.cpp [arm] (priority: 13)
+[ 59% 19336/32556] //packages/modules/Gki/libkver:libkver clang++ utils.cpp [arm] (priority: 13)
+[ 59% 19337/32556] //bionic/linker:liblinker_malloc clang++ linker_memory.cpp (priority: 13)
+[ 59% 19338/32556] //system/memory/lmkd:liblmkd_utils static link liblmkd_utils.a (priority: 13)
+[ 59% 19339/32556] //system/libvintf:libkernelconfigs clang++ KernelConfigParser.cpp [arm] (priority: 13)
+[ 59% 19340/32556] //bionic/linker:liblinker_main clang++ linker_main.cpp (priority: 13)
+[ 59% 19341/32556] //system/logging/liblog:liblog clang++ log_event_list.cpp (priority: 13)
+[ 59% 19342/32556] //system/logging/liblog:liblog clang++ logger_name.cpp (priority: 13)
+[ 59% 19343/32556] //system/logging/liblog:liblog clang++ logger_read.cpp (priority: 13)
+[ 59% 19344/32556] //system/logging/liblog:liblog clang++ log_event_write.cpp (priority: 13)
+[ 59% 19345/32556] //system/logging/liblog:liblog clang++ logger_write.cpp (priority: 13)
+[ 59% 19346/32556] //system/logging/liblog:liblog clang++ logprint.cpp (priority: 13)
+[ 59% 19347/32556] //system/logging/liblog:liblog clang++ properties.cpp (priority: 13)
+[ 59% 19348/32556] //system/logging/liblog:liblog clang++ log_time.cpp (priority: 13)
+[ 59% 19349/32556] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 13)
+[ 59% 19350/32556] //system/logging/liblog:liblog clang++ event_tag_map.cpp (priority: 13)
+[ 59% 19351/32556] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 13)
+[ 59% 19352/32556] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 13)
+[ 59% 19353/32556] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 13)
+[ 59% 19354/32556] //system/logging/liblog:liblog clang++ logger_name.cpp (priority: 13)
+[ 59% 19355/32556] //system/logging/liblog:liblog clang++ log_event_list.cpp (priority: 13)
+[ 59% 19356/32556] //system/logging/liblog:liblog clang++ logger_read.cpp (priority: 13)
+[ 59% 19357/32556] //system/logging/liblog:liblog clang++ log_event_write.cpp (priority: 13)
+[ 59% 19358/32556] //system/logging/liblog:liblog clang++ logger_write.cpp (priority: 13)
+[ 59% 19359/32556] //system/logging/liblog:liblog clang++ logprint.cpp (priority: 13)
+[ 59% 19360/32556] //system/logging/liblog:liblog clang++ properties.cpp (priority: 13)
+[ 59% 19361/32556] //system/security/keystore2/legacykeystore:liblegacykeystore-rust rustc lib.rs (priority: 13)
+[ 59% 19362/32556] //system/logging/liblog:liblog clang++ log_time.cpp (priority: 13)
+[ 59% 19363/32556] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 13)
+[ 59% 19364/32556] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 13)
+[ 59% 19365/32556] //system/logging/liblog:liblog clang++ event_tag_map.cpp (priority: 13)
+[ 59% 19366/32556] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 13)
+[ 59% 19367/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ logger_name.cpp (priority: 13)
+[ 59% 19368/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ logger_read.cpp (priority: 13)
+[ 59% 19369/32556] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 13)
+[ 59% 19370/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_list.cpp (priority: 13)
+[ 59% 19371/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_write.cpp (priority: 13)
+[ 59% 19372/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ logger_write.cpp (priority: 13)
+[ 59% 19373/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ logprint.cpp (priority: 13)
+[ 59% 19374/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ properties.cpp (priority: 13)
+[ 59% 19375/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ log_time.cpp (priority: 13)
+[ 59% 19376/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ pmsg_reader.cpp (priority: 13)
+[ 59% 19377/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ event_tag_map.cpp (priority: 13)
+[ 59% 19378/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ pmsg_writer.cpp (priority: 13)
+[ 59% 19379/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ logd_writer.cpp (priority: 13)
+[ 59% 19380/32556] //system/logging/liblog:liblog_for_runtime_apex clang++ logd_reader.cpp (priority: 13)
+[ 59% 19381/32556] //system/logging/logd:liblogd clang++ LogBufferElement.cpp (priority: 13)
+[ 59% 19382/32556] //system/logging/logd:liblogd clang++ CompressionEngine.cpp (priority: 13)
+[ 59% 19383/32556] //system/logging/logd:liblogd clang++ LogReaderList.cpp (priority: 13)
+[ 59% 19384/32556] //system/logging/logd:liblogd clang++ LogSize.cpp (priority: 13)
+[ 59% 19385/32556] //system/logging/logd:liblogd clang++ LogReaderThread.cpp (priority: 13)
+[ 59% 19386/32556] //system/logging/logd:liblogd clang++ LogdLock.cpp (priority: 13)
+[ 59% 19387/32556] //system/logging/logd:liblogd clang++ LogStatistics.cpp (priority: 13)
+[ 59% 19388/32556] //system/logging/logd:liblogd clang++ PruneList.cpp (priority: 13)
+[ 59% 19389/32556] //system/logging/logd:liblogd clang++ SerializedFlushToState.cpp (priority: 13)
+[ 59% 19390/32556] //system/logging/logd:liblogd clang++ LogTags.cpp (priority: 13)
+[ 59% 19391/32556] //system/logging/logd:liblogd clang++ SerializedLogChunk.cpp (priority: 13)
+[ 59% 19392/32556] //system/logging/logd:liblogd clang++ SerializedLogBuffer.cpp (priority: 13)
+[ 59% 19393/32556] //system/logging/logd:liblogd clang++ android/os/logcat/ILogcatManagerService.cpp (priority: 13)
+[ 59% 19394/32556] //system/logging/logwrapper:liblogwrap generate toc liblogwrap.so (priority: 13)
+[ 59% 19395/32556] //system/logging/logwrapper:liblogwrap clang++ logwrap.cpp (priority: 13)
+[ 59% 19396/32556] //system/logging/logd:liblogd clang++ SimpleLogBuffer.cpp (priority: 13)
+[ 59% 19397/32556] //system/logging/logd:liblogd_binder clang++ android/os/ILogd.cpp (priority: 13)
+[ 59% 19398/32556] //system/core/fs_mgr/liblp:liblp clang++ images.cpp (priority: 13)
+[ 59% 19399/32556] //system/core/fs_mgr/liblp:liblp clang++ super_layout_builder.cpp (priority: 13)
+[ 59% 19400/32556] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp (priority: 13)
+[ 59% 19401/32556] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp (priority: 13)
+[ 59% 19402/32556] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp (priority: 13)
+[ 59% 19403/32556] //system/extras/partition_tools:liblpdump generate toc liblpdump.so (priority: 13)
+[ 59% 19404/32556] //system/extras/partition_tools/aidl:liblpdump_interface-cpp generate toc liblpdump_interface-cpp.so (priority: 13)
+[ 59% 19405/32556] //external/lz4/lib:liblz4 strip liblz4.so (priority: 13)
+[ 59% 19406/32556] //system/core/fs_mgr/liblp:liblp clang++ reader.cpp (priority: 13)
+[ 59% 19407/32556] //external/lz4/lib:liblz4 clang lz4.c (priority: 13)
+[ 59% 19408/32556] //system/core/fs_mgr/liblp:liblp clang++ utility.cpp (priority: 13)
+[ 59% 19409/32556] //external/lz4/lib:liblz4 clang xxhash.c (priority: 13)
+[ 59% 19410/32556] //external/lz4/lib:liblz4 static link liblz4.a (priority: 13)
+[ 59% 19411/32556] //external/lz4/lib:liblz4 clang lz4frame.c (priority: 13)
+::notice::Recovery build heartbeat at 11:52:03 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       731Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       830Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       149Mi        11Gi
+[ 59% 19412/32556] //system/core/fs_mgr/liblp:liblp clang++ writer.cpp (priority: 13)
+[ 59% 19413/32556] //external/lzma:liblzma clang C/7zAlloc.c (priority: 13)
