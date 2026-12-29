@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T11:59:15Z
+stage=heartbeat time=2026-12-29T12:00:16Z
 --- uptime
-11:59:15 up  1:38,  0 users,  load average: 5.39, 5.62, 5.82
+12:00:16 up  1:39,  0 users,  load average: 5.99, 5.78, 5.87
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       5.0Gi       527Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       5.3Gi       317Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       148Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35350   33327 3659432 ninja
- 192444  192439 244464 ld.lld
-  33327   33317 178632 soong_ui
- 192533  192532 127164 clang++.real
-   2104    2100 111152 provjobd2746409
-   2256    2241 105732 Runner.Worker
- 192539  192538 81732 clang++.real
- 192544  192543 73604 clang++.real
+  35350   33327 3660404 ninja
+ 193457  193456 315768 clang++.real
+  33327   33317 178688 soong_ui
+ 193501  193500 149236 clang++.real
+ 193507  193506 127524 clang++.real
+ 193513  193512 123960 clang++.real
+   2104    2100 110392 provjobd2746409
+   2256    2241 105764 Runner.Worker
    2241    2047 73480 Runner.Listener
    1434    1197 31768 ExtHandler
- 192439  192438 30436 clang++.real
- 192551   33315 21872 python3
+ 193520   33315 21860 python3
    1098       1 20592 networkd-dispat
-    166       1 15692 systemd-journal
+    166       1 15628 systemd-journal
+      1       0 15100 systemd
 --- oom messages
 
---- build.log (25301 lines), last 150:
-      |       ~~^~~~~~~~~~~~~~~~
-external/bash/subst.c:9611:9: note: place parentheses around the assignment to silence this warning
- 9611 |   if (c = string[sindex])
-      |         ^               
-      |       (                 )
-external/bash/subst.c:9611:9: note: use '==' to turn this assignment into an equality comparison
- 9611 |   if (c = string[sindex])
-      |         ^
-      |         ==
-external/bash/subst.c:9621:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 9621 |       if (c = string[sindex])
-      |           ~~^~~~~~~~~~~~~~~~
-external/bash/subst.c:9621:13: note: place parentheses around the assignment to silence this warning
- 9621 |       if (c = string[sindex])
-      |             ^               
-      |           (                 )
-external/bash/subst.c:9621:13: note: use '==' to turn this assignment into an equality comparison
- 9621 |       if (c = string[sindex])
-      |             ^
-      |             ==
-external/bash/subst.c:11887:31: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 11887 |   for (dquote = sindex = 0; c = string[sindex];)
-       |                             ~~^~~~~~~~~~~~~~~~
-external/bash/subst.c:11887:31: note: place parentheses around the assignment to silence this warning
- 11887 |   for (dquote = sindex = 0; c = string[sindex];)
-       |                               ^               
-       |                             (                 )
-external/bash/subst.c:11887:31: note: use '==' to turn this assignment into an equality comparison
- 11887 |   for (dquote = sindex = 0; c = string[sindex];)
-       |                               ^
-       |                               ==
-external/bash/subst.c:12431:33: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                            ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
-external/bash/subst.c:12431:33: note: place parentheses around the assignment to silence this warning
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                                        ^                   
-       |                            (                               )
-external/bash/subst.c:12431:33: note: use '==' to turn this assignment into an equality comparison
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                                        ^
-       |                                        ==
-external/bash/subst.c:12692:12: warning: array subscript is of type 'char' [-Wchar-subscripts]
- 12692 |               omap[l->word->word[oind]] = 1;
-       |                   ^~~~~~~~~~~~~~~~~~~~
-19 warnings generated.
-[ 66% 21699/32556] //external/bc:bc clang src/program.c (priority: 12)
-[ 66% 21700/32556] //external/bc:bc clang src/num.c (priority: 12)
-[ 66% 21701/32556] //external/bc:bc clang src/vector.c (priority: 12)
-[ 66% 21702/32556] //external/bc:bc clang gen/lib.c (priority: 12)
-[ 66% 21703/32556] //external/bc:bc clang gen/bc_help.c (priority: 12)
-[ 66% 21704/32556] //external/bc:bc clang src/vm.c (priority: 12)
-[ 66% 21705/32556] //build/make/tools:check_radio_versions embedded python archive [linux_glibc] (priority: 12)
-[ 66% 21706/32556] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
-[ 66% 21707/32556] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
-[ 66% 21708/32556] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crtend_android/android_ramdisk_arm64_armv8-a_cortex-a53/crtend_android.o (priority: 12)
-[ 66% 21709/32556] //external/e2fsprogs/e2fsck:e2fsck clang e2fsck.c (priority: 12)
-[ 66% 21710/32556] //external/e2fsprogs/e2fsck:e2fsck clang super.c (priority: 12)
-[ 66% 21711/32556] //external/e2fsprogs/e2fsck:e2fsck clang pass1.c (priority: 12)
-[ 66% 21712/32556] //external/e2fsprogs/e2fsck:e2fsck clang pass1b.c (priority: 12)
-[ 66% 21713/32556] //external/e2fsprogs/e2fsck:e2fsck clang pass2.c (priority: 12)
-[ 66% 21714/32556] //external/e2fsprogs/e2fsck:e2fsck clang pass3.c (priority: 12)
-[ 66% 21715/32556] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c (priority: 12)
-[ 66% 21716/32556] //system/extras/bootctl:bootctl clang++ bootctl.cpp (priority: 12)
-[ 66% 21717/32556] //system/core/healthd:charger clang++ charger_utils.cpp (priority: 12)
-[ 66% 21718/32556] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c (priority: 12)
-[ 66% 21719/32556] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c (priority: 12)
-[ 66% 21720/32556] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c (priority: 12)
-[ 66% 21721/32556] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c (priority: 12)
-[ 66% 21722/32556] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c (priority: 12)
-[ 66% 21723/32556] //external/e2fsprogs/e2fsck:e2fsck clang journal.c (priority: 12)
-[ 66% 21724/32556] //external/e2fsprogs/e2fsck:e2fsck clang util.c (priority: 12)
-[ 66% 21725/32556] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c (priority: 12)
-[ 66% 21726/32556] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c (priority: 12)
-[ 66% 21727/32556] //external/e2fsprogs/e2fsck:e2fsck clang ehandler.c (priority: 12)
-[ 66% 21728/32556] //external/e2fsprogs/e2fsck:e2fsck clang unix.c (priority: 12)
-[ 66% 21729/32556] //external/e2fsprogs/e2fsck:e2fsck clang problem.c (priority: 12)
-[ 66% 21730/32556] //external/e2fsprogs/e2fsck:e2fsck clang message.c (priority: 12)
-[ 66% 21731/32556] //external/e2fsprogs/e2fsck:e2fsck clang ea_refcount.c (priority: 12)
-[ 66% 21732/32556] //external/e2fsprogs/e2fsck:e2fsck clang quota.c (priority: 12)
-[ 66% 21733/32556] //external/e2fsprogs/e2fsck:e2fsck clang region.c (priority: 12)
-[ 66% 21734/32556] //external/e2fsprogs/e2fsck:e2fsck clang sigcatcher.c (priority: 12)
-[ 66% 21735/32556] //external/e2fsprogs/e2fsck:e2fsck clang readahead.c (priority: 12)
-[ 66% 21736/32556] //system/core/healthd:charger clang++ charger.cpp (priority: 12)
-[ 66% 21737/32556] //external/e2fsprogs/e2fsck:e2fsck clang rehash.c (priority: 12)
-[ 66% 21738/32556] //external/e2fsprogs/e2fsck:e2fsck clang extents.c (priority: 12)
-[ 66% 21739/32556] //external/e2fsprogs/e2fsck:e2fsck clang encrypted_files.c (priority: 12)
-[ 66% 21740/32556] //system/core/fastboot:fastbootd clang++ device/aera_telemetry.cpp (priority: 12)
-[ 66% 21741/32556] //system/core/fastboot:fastbootd clang++ device/dual_client.cpp (priority: 12)
-[ 66% 21742/32556] //system/core/fastboot:fastbootd clang++ device/fastboot_device.cpp (priority: 12)
-[ 66% 21743/32556] //system/core/fastboot:fastbootd clang++ device/main.cpp (priority: 12)
-[ 66% 21744/32556] //system/core/fastboot:fastbootd clang++ device/commands.cpp (priority: 12)
-[ 66% 21745/32556] //system/core/fastboot:fastbootd clang++ device/flashing.cpp (priority: 12)
-[ 66% 21746/32556] //system/core/fastboot:fastbootd clang++ device/usb.cpp (priority: 12)
-[ 66% 21747/32556] //system/core/fastboot:fastbootd clang++ device/usb_iouring.cpp (priority: 12)
-[ 66% 21748/32556] //system/core/fastboot:fastbootd clang++ device/usb_client.cpp (priority: 12)
-[ 66% 21749/32556] //system/core/fastboot:fastbootd clang++ device/tcp_client.cpp (priority: 12)
-[ 66% 21750/32556] //system/sepolicy:file_contexts.concat.tmp generate file_contexts.concat.tmp [common] (priority: 12)
-[ 66% 21751/32556] //system/sepolicy:file_contexts_bin_gen raw genrule.sbox.textproto [common] (priority: 12)
-[ 66% 21752/32556] //system/core/fastboot:fastbootd clang++ device/utility.cpp (priority: 12)
-[ 66% 21753/32556] //system/core/fastboot:fastbootd clang++ socket.cpp (priority: 12)
-[ 66% 21754/32556] //system/core/fastboot:fastbootd clang++ device/variables.cpp (priority: 12)
-[ 66% 21755/32556] //external/ntfs-3g:fsck.ntfs clang ntfsprogs/ntfsfix.c (priority: 12)
-[ 66% 21756/32556] //external/ntfs-3g:fsck.ntfs clang ntfsprogs/utils.c (priority: 12)
-[ 66% 21757/32556] //external/libfuse:fusermount3 clang lib/mount_util.c (priority: 12)
-[ 66% 21758/32556] //build/soong/scripts:gen_build_prop embedded python archive [linux_glibc] (priority: 12)
-[ 66% 21759/32556] //external/libfuse:fusermount3 clang util/fusermount.c (priority: 12)
-[ 66% 21760/32556] //external/f2fs-tools:fsck.f2fs link fsck.f2fs (priority: 12)
-[ 66% 21761/32556] //system/vold:fscryptpolicyget clang++ fscryptpolicyget.cpp (priority: 12)
-[ 66% 21762/32556] //system/core/init:init_first_stage clang++ first_stage_console.cpp (priority: 12)
-[ 66% 21763/32556] //system/hwservicemanager:hwservicemanager clang++ service.cpp (priority: 12)
-[ 66% 21764/32556] //system/core/init:init_first_stage clang++ first_stage_main.cpp (priority: 12)
-[ 66% 21765/32556] //system/core/init:init_first_stage clang++ block_dev_initializer.cpp (priority: 12)
-[ 66% 21766/32556] //system/core/init:init_first_stage clang++ devices.cpp (priority: 12)
-[ 66% 21767/32556] //system/core/init:init_first_stage clang++ selabel.cpp (priority: 12)
-[ 66% 21768/32556] //system/core/init:init_first_stage clang++ reboot_utils.cpp (priority: 12)
-[ 66% 21769/32556] //system/core/init:init_first_stage clang++ first_stage_init.cpp (priority: 12)
-[ 66% 21770/32556] //system/core/init:init_first_stage clang++ first_stage_mount.cpp (priority: 12)
-[ 66% 21771/32556] //system/core/init:init_first_stage clang++ service_utils.cpp (priority: 12)
-[ 66% 21772/32556] //system/core/init:init_first_stage clang++ switch_root.cpp (priority: 12)
-[ 66% 21773/32556] //system/core/init:init_first_stage clang++ uevent_listener.cpp (priority: 12)
-system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
-  196 |             .fd = device_fd_.get(),
-      |             ~~~~~~^~~~~~~~~~~~~~~~
-system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
-  195 |             .events = POLLIN,
-      |                       ^~~~~~
-bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
-    9 | #define POLLIN 0x0001
-      |                ^~~~~~
-1 warning generated.
-[ 66% 21774/32556] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bootable/recovery/init_recovery.rc/android_recovery_arm64_armv8-a_cortex-a53/init.rc (priority: 12)
-[ 66% 21775/32556] //system/core/init:init_first_stage rustc generated_rust_staticlib/librustlibs.rs (priority: 12)
-[ 66% 21776/32556] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs (priority: 12)
-[ 66% 21777/32556] //system/core/init:init_first_stage clang++ snapuserd_transition.cpp (priority: 12)
-[ 66% 21778/32556] //system/security/keystore:keystore_cli_v2 link keystore_cli_v2 (priority: 12)
-[ 66% 21779/32556] //system/core/init:init_first_stage clang++ util.cpp (priority: 12)
-[ 66% 21780/32556] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so [arm] (priority: 12)
-[ 66% 21781/32556] //packages/modules/adb/crypto:libadb_crypto strip libadb_crypto.so (priority: 12)
-[ 66% 21782/32556] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a (priority: 12)
-[ 66% 21783/32556] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [linux_glibc] (priority: 12)
-[ 66% 21784/32556] //packages/modules/adb/crypto:libadb_crypto_static clang++ key.cpp (priority: 12)
-[ 66% 21785/32556] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [linux_glibc] (priority: 12)
-[ 66% 21786/32556] //packages/modules/adb/crypto:libadb_crypto_static clang++ rsa_2048_key.cpp (priority: 12)
-[ 66% 21787/32556] //packages/modules/adb/crypto:libadb_crypto_static clang++ x509_generator.cpp (priority: 12)
-[ 66% 21788/32556] //packages/modules/adb/pairing_auth:libadb_pairing_auth_static clang++ aes_128_gcm.cpp (priority: 12)
-::notice::Recovery build heartbeat at 11:59:15 UTC
+--- build.log (25482 lines), last 150:
+[ 67% 21820/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_opt.c (priority: 12)
+[ 67% 21821/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_signals.c (priority: 12)
+[ 67% 21822/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_lowlevel.c (priority: 12)
+[ 67% 21823/32556] //external/libfuse:libaera_fuse3 clang lib/buffer.c (priority: 12)
+[ 67% 21824/32556] //external/libfuse:libaera_fuse3 clang lib/cuse_lowlevel.c (priority: 12)
+[ 67% 21825/32556] //external/libfuse:libaera_fuse3 clang lib/modules/subdir.c (priority: 12)
+[ 67% 21826/32556] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/developer/android_adb_rescue.cpp (priority: 12)
+[ 67% 21827/32556] //external/libfuse:libaera_fuse3 clang lib/helper.c (priority: 12)
+[ 67% 21828/32556] //external/libfuse:libaera_fuse3 clang lib/mount_util.c (priority: 12)
+[ 67% 21829/32556] //external/libfuse:libaera_fuse3 clang lib/fuse_log.c (priority: 12)
+[ 67% 21830/32556] //external/libfuse:libaera_fuse3 clang lib/compat.c (priority: 12)
+[ 67% 21831/32556] //external/libfuse:libaera_fuse3 clang lib/util.c (priority: 12)
+[ 67% 21832/32556] //external/libfuse:libaera_fuse3 clang lib/mount.c (priority: 12)
+[ 67% 21833/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_log.cpp (priority: 12)
+[ 67% 21834/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ screen_lock.cpp (priority: 12)
+[ 67% 21835/32556] //system/core/init:init_second_stage.recovery link init (priority: 12)
+[ 67% 21836/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_message.cpp (priority: 12)
+[ 67% 21837/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_screen_timer.cpp (priority: 12)
+[ 67% 21838/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_xml_support.cpp (priority: 12)
+[ 67% 21839/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/alpha_dec.c (priority: 12)
+[ 67% 21840/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_terminal.cpp (priority: 12)
+[ 67% 21841/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/buffer_dec.c (priority: 12)
+[ 67% 21842/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/frame_dec.c (priority: 12)
+[ 67% 21843/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/idec_dec.c (priority: 12)
+[ 67% 21844/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/io_dec.c (priority: 12)
+[ 67% 21845/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/quant_dec.c (priority: 12)
+[ 67% 21846/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/tree_dec.c (priority: 12)
+[ 67% 21847/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8_dec.c (priority: 12)
+[ 67% 21848/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/webp_dec.c (priority: 12)
+[ 67% 21849/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing.c (priority: 12)
+[ 67% 21850/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8l_dec.c (priority: 12)
+[ 67% 21851/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/cpu.c (priority: 12)
+[ 67% 21852/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec.c (priority: 12)
+[ 67% 21853/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_clip_tables.c (priority: 12)
+[ 67% 21854/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing_neon.c (priority: 12)
+[ 67% 21855/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters.c (priority: 12)
+[ 67% 21856/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_ui_host.cpp (priority: 12)
+[ 67% 21857/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless.c (priority: 12)
+[ 67% 21858/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters_neon.c (priority: 12)
+[ 67% 21859/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_neon.c (priority: 12)
+[ 67% 21860/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/rescaler.c (priority: 12)
+[ 67% 21861/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling.c (priority: 12)
+[ 67% 21862/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv.c (priority: 12)
+[ 67% 21863/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless_neon.c (priority: 12)
+[ 67% 21864/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/bit_reader_utils.c (priority: 12)
+[ 67% 21865/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/color_cache_utils.c (priority: 12)
+[ 67% 21866/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/filters_utils.c (priority: 12)
+[ 67% 21867/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling_neon.c (priority: 12)
+[ 67% 21868/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv_neon.c (priority: 12)
+[ 67% 21869/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/huffman_utils.c (priority: 12)
+[ 67% 21870/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/random_utils.c (priority: 12)
+[ 67% 21871/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/quant_levels_dec_utils.c (priority: 12)
+[ 67% 21872/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/palette.c (priority: 12)
+[ 67% 21873/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/thread_utils.c (priority: 12)
+[ 67% 21874/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/rescaler_utils.c (priority: 12)
+[ 67% 21875/32556] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/utils.c (priority: 12)
+[ 67% 21876/32556] //bootable/recovery/aeraui:libaeraui clang++ components/android_icon.cpp (priority: 12)
+[ 67% 21877/32556] //bootable/recovery/aeraui:libaeraui clang++ components/home_plugin_grid.cpp (priority: 12)
+[ 67% 21878/32556] //bootable/recovery/aeraui:libaeraui clang++ components/matrix_engraving.cpp (priority: 12)
+[ 67% 21879/32556] //bootable/recovery/aeraui:libaeraui clang++ components/plugin_desktop.cpp (priority: 12)
+[ 67% 21880/32556] //bootable/recovery/aeraui:libaeraui clang++ components/picture_decode.cpp (priority: 12)
+[ 67% 21881/32556] //bootable/recovery/aeraui:libaeraui clang++ components/aera_logo.cpp (priority: 12)
+[ 67% 21882/32556] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_backend.cpp (priority: 12)
+[ 67% 21883/32556] //bootable/recovery/aeraui:libaeraui clang++ components/retroarch_icon.cpp (priority: 12)
+[ 67% 21884/32556] //bootable/recovery/aeraui:libaeraui clang++ components/picture_viewer.cpp (priority: 12)
+[ 67% 21885/32556] //bootable/recovery/aeraui:libaeraui clang++ components/power_transition.cpp (priority: 12)
+[ 67% 21886/32556] //bootable/recovery/aeraui:libaeraui clang++ features/security/lock_security.cpp (priority: 12)
+[ 67% 21887/32556] //bootable/recovery/aeraui:libaeraui clang++ components/text_edit.cpp (priority: 12)
+[ 67% 21888/32556] //bootable/recovery/aeraui:libaeraui clang++ components/wallpaper.cpp (priority: 12)
+[ 67% 21889/32556] //bootable/recovery/aeraui:libaeraui clang++ components/lock_credential.cpp (priority: 12)
+[ 67% 21890/32556] //bootable/recovery/aeraui:libaeraui clang++ components/webkit_icon.cpp (priority: 12)
+[ 67% 21891/32556] //bootable/recovery/aeraui:libaeraui clang++ core/gpu_renderer.cpp (priority: 12)
+[ 67% 21892/32556] //bootable/recovery/aeraui:libaeraui clang++ features/developer/kernel_settings.cpp (priority: 12)
+[ 67% 21893/32556] //bootable/recovery/aeraui:libaeraui clang++ core/runner.cpp (priority: 12)
+[ 67% 21894/32556] //bootable/recovery/aeraui:libaeraui clang++ core/status_bar.cpp (priority: 12)
+[ 67% 21895/32556] //bootable/recovery/aeraui:libaeraui clang++ features/artillery/game.cpp (priority: 12)
+[ 67% 21896/32556] //bootable/recovery/aeraui:libaeraui clang++ features/backup/app_registration.cpp (priority: 12)
+[ 67% 21897/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/mobile_data_scene.cpp (priority: 12)
+[ 67% 21898/32556] //bootable/recovery/aeraui:libaeraui clang++ features/backup/app_registration_io.cpp (priority: 12)
+[ 67% 21899/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/launcher.cpp (priority: 12)
+[ 67% 21900/32556] //bootable/recovery/aeraui:libaeraui clang++ core/engine.cpp (priority: 12)
+[ 67% 21901/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/runtime.cpp (priority: 12)
+[ 67% 21902/32556] //bootable/recovery/aeraui:libaeraui clang++ features/backup/incremental_apks.cpp (priority: 12)
+[ 67% 21903/32556] //bootable/recovery/aeraui:libaeraui clang++ features/doom/session.cpp (priority: 12)
+[ 67% 21904/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/session.cpp (priority: 12)
+[ 67% 21905/32556] //bootable/recovery/aeraui:libaeraui clang++ features/doom/launcher.cpp (priority: 12)
+[ 67% 21906/32556] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/font_library.cpp (priority: 12)
+[ 67% 21907/32556] //bootable/recovery/aeraui:libaeraui clang++ features/browser/web_scene.cpp (priority: 12)
+[ 67% 21908/32556] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource.cpp (priority: 12)
+[ 67% 21909/32556] //bootable/recovery/aeraui:libaeraui clang++ features/files/file_manager.cpp (priority: 12)
+[ 67% 21910/32556] //bootable/recovery/aeraui:libaeraui clang++ features/media/session.cpp (priority: 12)
+[ 67% 21911/32556] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource_download.cpp (priority: 12)
+[ 67% 21912/32556] //bootable/recovery/aeraui:libaeraui clang++ features/media/launcher.cpp (priority: 12)
+[ 67% 21913/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/session.cpp (priority: 12)
+[ 67% 21914/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/launcher.cpp (priority: 12)
+[ 67% 21915/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/activity.cpp (priority: 12)
+[ 67% 21916/32556] //bootable/recovery/aeraui:libaeraui clang++ features/nas/smb_browser.cpp (priority: 12)
+[ 67% 21917/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/store_metadata.cpp (priority: 12)
+[ 67% 21918/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/console_commands.cpp (priority: 12)
+[ 67% 21919/32556] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/plugin_manager.cpp (priority: 12)
+[ 67% 21920/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_inspector.cpp (priority: 12)
+bootable/recovery/aeraui/features/update/payload_inspector.cpp:124:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
+  124 |     case InstallOperation::MOVE: return "move";
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
+  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+bootable/recovery/aeraui/features/update/payload_inspector.cpp:125:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+  125 |     case InstallOperation::BSDIFF: return "bsdiff";
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+2 warnings generated.
+[ 67% 21921/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_arb.cpp (priority: 12)
+[ 67% 21922/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/image_zip.cpp (priority: 12)
+[ 67% 21923/32556] //bootable/recovery/aeraui:libaeraui clang++ features/recorder/service.cpp (priority: 12)
+[ 67% 21924/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_targets.cpp (priority: 12)
+[ 67% 21925/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_extract.cpp (priority: 12)
+[ 67% 21926/32556] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/launcher.cpp (priority: 12)
+[ 67% 21927/32556] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/session.cpp (priority: 12)
+[ 67% 21928/32556] //bootable/recovery/aeraui:libaeraui clang++ features/streams/session.cpp (priority: 12)
+[ 67% 21929/32556] //bootable/recovery/aeraui:libaeraui clang++ features/streams/launcher.cpp (priority: 12)
+[ 67% 21930/32556] //bootable/recovery/aeraui:libaeraui clang++ features/streams/query.cpp (priority: 12)
+[ 67% 21931/32556] //bootable/recovery/aeraui:libaeraui clang++ features/root/root_manager.cpp (priority: 12)
+[ 67% 21932/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog_generated.cpp (priority: 12)
+[ 67% 21933/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog.cpp (priority: 12)
+[ 67% 21934/32556] //bootable/recovery/aeraui:libaeraui clang++ features/telegram/launcher.cpp (priority: 12)
+[ 67% 21935/32556] //bootable/recovery/aeraui:libaeraui clang++ features/update/update_manager.cpp (priority: 12)
+[ 67% 21936/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/i18n.cpp (priority: 12)
+[ 67% 21937/32556] //bootable/recovery/aeraui:libaeraui clang++ localization/fonts/aera_fallback.cpp (priority: 12)
+[ 67% 21938/32556] //bootable/recovery/aeraui:libaeraui clang++ platform/unencrypted_users.cpp (priority: 12)
+[ 67% 21939/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/about_scene.cpp (priority: 12)
+[ 67% 21940/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/artillery_scene.cpp (priority: 12)
+[ 67% 21941/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/boot_scene.cpp (priority: 12)
+[ 67% 21942/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/browser_scene.cpp (priority: 12)
+[ 67% 21943/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/decrypt_scene.cpp (priority: 12)
+[ 67% 21944/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/android_adb_rescue_scene.cpp (priority: 12)
+[ 67% 21945/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/doom_scene.cpp (priority: 12)
+[ 67% 21946/32556] //bootable/recovery/aeraui:libaeraui clang++ scenes/developer_scene.cpp (priority: 12)
+::notice::Recovery build heartbeat at 12:00:16 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       5.0Gi       515Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       5.2Gi       340Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       148Mi        11Gi
