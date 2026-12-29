@@ -148,6 +148,11 @@ jobs:
           # ci/art is stored as .stub so Soong does not scan it in the device tree;
           # rename it to Android.bp in the destination.
           mv art/libdexfile/Android.bp.stub art/libdexfile/Android.bp
+          # frameworks/base is trimmed; provide the trade-in-mode flag library
+          # that adbd's non-recovery variant links. It always returns false.
+          mkdir -p frameworks/base/tradeinmode
+          cp -r "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/tradeinmode/." frameworks/base/tradeinmode/
+          mv frameworks/base/tradeinmode/Android.bp.stub frameworks/base/tradeinmode/Android.bp
           df -h
 
       - name: Apply low-RAM Soong patches

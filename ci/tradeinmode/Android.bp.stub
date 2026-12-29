@@ -1,0 +1,19 @@
+// Minimal stand-in for the trade-in-mode aconfig library from the trimmed
+// frameworks/base. Recovery does not use trade-in mode, but adbd's
+// non-recovery variant still links this static library.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+cc_library_static {
+    name: "android_trade_in_mode_flags_cc_lib",
+    srcs: ["tradeinmode_flags.cpp"],
+    export_include_dirs: ["include"],
+    min_sdk_version: "30",
+    recovery_available: true,
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.adbd",
+    ],
+    visibility: ["//visibility:public"],
+}
