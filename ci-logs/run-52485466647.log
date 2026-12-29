@@ -1,38 +1,34 @@
-stage=heartbeat time=2026-12-29T09:20:36Z
+stage=heartbeat time=2026-12-29T09:21:38Z
 --- uptime
-09:20:36 up 29 min,  0 users,  load average: 5.87, 5.62, 3.29
+09:21:38 up 30 min,  0 users,  load average: 5.72, 5.62, 3.44
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       9.8Gi       278Mi        33Mi       5.9Gi       5.8Gi
-Swap:           11Gi       114Mi        11Gi
+Mem:            15Gi        11Gi       1.8Gi        34Mi       2.6Gi       4.0Gi
+Swap:           11Gi       128Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 114.8M   -1
+/dev/dm-0 partition  12G 128.5M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34901   34898 9329376 soong_build
-   1918    1913 100896 provjobd3999122
-   1995    1980 87404 Runner.Worker
-   1980    1864 44916 Runner.Listener
-   1313     996 38716 ExtHandler
-  33277   33267 32032 soong_ui
-    996       1 27216 Daemon
-    914       1 23572 networkd-dispat
-  34977   33265 21856 python3
-      1       0 16076 systemd
-  25525       1 13640 systemd-journal
-   1864       1 13332 hosted-compute-
-  25489       1 13096 systemd-resolve
+  34901   34898 11179248 soong_build
+   1918    1913 101588 provjobd3999122
+   1995    1980 86820 Runner.Worker
+   1980    1864 47796 Runner.Listener
+   1313     996 33336 ExtHandler
+  33277   33267 31776 soong_ui
+    914       1 23340 networkd-dispat
+  35012   33265 21852 python3
+    996       1 17304 Daemon
+      1       0 16044 systemd
+  25525       1 13948 systemd-journal
+   1864       1 13364 hosted-compute-
+  25489       1 13024 systemd-resolve
     237       1 12744 systemd-udevd
 --- oom messages
 
---- build.log (229 lines), last 150:
-TARGET_2ND_CPU_VARIANT=cortex-a53
-HOST_OS=linux
-HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
-HOST_CROSS_OS=windows
+--- build.log (233 lines), last 150:
 BUILD_ID=BP2A.250605.031.A2
 OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
 SOONG_ONLY=false
@@ -179,3 +175,7 @@ Swap:           11Gi       113Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       9.8Gi       285Mi        33Mi       5.9Gi       5.8Gi
 Swap:           11Gi       114Mi        11Gi
+::notice::Recovery build heartbeat at 09:21:38 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi        11Gi       1.8Gi        34Mi       2.6Gi       4.1Gi
+Swap:           11Gi       128Mi        11Gi
