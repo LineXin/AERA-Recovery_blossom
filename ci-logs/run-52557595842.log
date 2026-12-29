@@ -1,143 +1,34 @@
-stage=heartbeat time=2026-12-29T17:25:45Z
+stage=done time=2026-12-29T17:25:59Z
 --- uptime
-17:25:45 up  1:35,  0 users,  load average: 5.62, 6.56, 6.33
+17:25:59 up  1:35,  0 users,  load average: 5.21, 6.42, 6.29
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.9Gi       1.8Gi        41Mi       9.3Gi        10Gi
-Swap:           11Gi       132Mi        11Gi
+Mem:            15Gi       1.1Gi       5.9Gi        41Mi       9.0Gi        14Gi
+Swap:           11Gi       134Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 132.6M   -1
+/dev/dm-0 partition  12G 134.6M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35165   33150 3676040 ninja
-  33150   33138 261128 soong_ui
- 247497  247485 244660 ld.lld
-   2006    1991 108932 Runner.Worker
-   1920    1916 105380 provjobd2506714
+   2006    1991 109788 Runner.Worker
+   1920    1916 106132 provjobd2506714
    1991    1863 72844 Runner.Listener
- 246220  246219 34132 secilc
-   1238     998 34040 ExtHandler
- 247485  247483 30456 clang++.real
+   1238     998 33852 ExtHandler
     917       1 24960 networkd-dispat
- 248383   33136 21796 python3
-    164       1 16728 systemd-journal
+ 248774   31403 21772 python3
+    164       1 16744 systemd-journal
       1       0 15904 systemd
     219       1 14444 systemd-resolve
+    982       1 13160 udisksd
+    234       1 12852 systemd-udevd
+   1863       1 12852 hosted-compute-
+   1151       1 12240 systemd
+   1181       1 12152 ModemManager
 --- oom messages
 
---- build.log (37066 lines), last 150:
-[ 99% 33107/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/modinfo (priority: 6)
-[ 99% 33108/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/more (priority: 6)
-[ 99% 33109/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/modprobe (priority: 6)
-[ 99% 33110/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/mount (priority: 6)
-[ 99% 33111/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/mv (priority: 6)
-[ 99% 33112/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/mountpoint (priority: 6)
-[ 99% 33113/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/netcat (priority: 6)
-[ 99% 33114/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/nc (priority: 6)
-[ 99% 33115/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/netstat (priority: 6)
-[ 99% 33116/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/nice (priority: 6)
-[ 99% 33117/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/nohup (priority: 6)
-[ 99% 33118/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/nl (priority: 6)
-[ 99% 33119/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/nproc (priority: 6)
-[ 99% 33120/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/nsenter (priority: 6)
-[ 99% 33121/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/paste (priority: 6)
-[ 99% 33122/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/od (priority: 6)
-[ 99% 33123/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/patch (priority: 6)
-[ 99% 33124/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/pgrep (priority: 6)
-[ 99% 33125/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/pidof (priority: 6)
-[ 99% 33126/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/pkill (priority: 6)
-[ 99% 33127/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/pmap (priority: 6)
-[ 99% 33128/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/printenv (priority: 6)
-[ 99% 33129/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/printf (priority: 6)
-[ 99% 33130/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/pwd (priority: 6)
-[ 99% 33131/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/ps (priority: 6)
-[ 99% 33132/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/readelf (priority: 6)
-[ 99% 33133/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/readlink (priority: 6)
-[ 99% 33134/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/realpath (priority: 6)
-[ 99% 33135/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/recovery (priority: 6)
-[ 99% 33136/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/renice (priority: 6)
-[ 99% 33137/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/restorecon (priority: 6)
-[ 99% 33138/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/rm (priority: 6)
-[ 99% 33139/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/rmdir (priority: 6)
-[ 99% 33140/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/rmmod (priority: 6)
-[ 99% 33141/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/rtcwake (priority: 6)
-[ 99% 33142/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/runcon (priority: 6)
-[ 99% 33143/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sendevent (priority: 6)
-[ 99% 33144/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sed (priority: 6)
-[ 99% 33145/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/seq (priority: 6)
-[ 99% 33146/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/setenforce (priority: 6)
-[ 99% 33147/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/setfattr (priority: 6)
-[ 99% 33148/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/setprop (priority: 6)
-[ 99% 33149/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/setsid (priority: 6)
-[ 99% 33150/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sh (priority: 6)
-[ 99% 33151/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sha1sum (priority: 6)
-[ 99% 33152/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sha256sum (priority: 6)
-[ 99% 33153/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sha224sum (priority: 6)
-[ 99% 33154/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sha384sum (priority: 6)
-[ 99% 33155/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sha512sum (priority: 6)
-[ 99% 33156/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sleep (priority: 6)
-[ 99% 33157/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sort (priority: 6)
-[ 99% 33158/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/split (priority: 6)
-[ 99% 33159/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/start (priority: 6)
-[ 99% 33160/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/stat (priority: 6)
-[ 99% 33161/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/stop (priority: 6)
-[ 99% 33162/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/strings (priority: 6)
-[ 99% 33163/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/stty (priority: 6)
-[ 99% 33164/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/swapon (priority: 6)
-[ 99% 33165/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/swapoff (priority: 6)
-[ 99% 33166/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sync (priority: 6)
-[ 99% 33167/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/tac (priority: 6)
-[ 99% 33168/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/sysctl (priority: 6)
-[ 99% 33169/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/tail (priority: 6)
-[ 99% 33170/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/tar (priority: 6)
-[ 99% 33171/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/taskset (priority: 6)
-[ 99% 33172/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/tee (priority: 6)
-[ 99% 33173/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/test (priority: 6)
-[ 99% 33174/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/time (priority: 6)
-[ 99% 33175/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/top (priority: 6)
-[ 99% 33176/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/timeout (priority: 6)
-[ 99% 33177/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/touch (priority: 6)
-[ 99% 33178/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/tr (priority: 6)
-[ 99% 33179/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/true (priority: 6)
-[ 99% 33180/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/truncate (priority: 6)
-[ 99% 33181/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/tty (priority: 6)
-[ 99% 33182/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uclampset (priority: 6)
-[ 99% 33183/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/ulimit (priority: 6)
-[ 99% 33184/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uname (priority: 6)
-[ 99% 33185/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/umount (priority: 6)
-[ 99% 33186/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uniq (priority: 6)
-[ 99% 33187/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/unix2dos (priority: 6)
-[ 99% 33188/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/unlink (priority: 6)
-[ 99% 33189/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/unshare (priority: 6)
-[ 99% 33190/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uptime (priority: 6)
-[ 99% 33191/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/usleep (priority: 6)
-[ 99% 33192/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uudecode (priority: 6)
-[ 99% 33193/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uuidgen (priority: 6)
-[ 99% 33194/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/uuencode (priority: 6)
-[ 99% 33195/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/vi (priority: 6)
-[ 99% 33196/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/vmstat (priority: 6)
-[ 99% 33197/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/watch (priority: 6)
-[ 99% 33198/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/watchdogd (priority: 6)
-[ 99% 33199/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/wc (priority: 6)
-[ 99% 33200/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/which (priority: 6)
-[ 99% 33201/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/xargs (priority: 6)
-[ 99% 33202/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/whoami (priority: 6)
-[ 99% 33203/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/yes (priority: 6)
-[ 99% 33204/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/xxd (priority: 6)
-[ 99% 33205/33265] Symlink: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/bin/zcat (priority: 6)
-[ 99% 33206/33265] AERA offline root providers: disabled (priority: 6)
-[ 99% 33207/33265] Packing AERA Remote client (priority: 6)
-[ 99% 33208/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/etc/cgroups.json (priority: 6)
-[ 99% 33209/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/etc/ld.config.txt (priority: 6)
-[ 99% 33210/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system/lib64/hw/android.hardware.fastboot@1.1-impl-mock.so (priority: 6)
-[ 99% 33211/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/bin/hw/android.hardware.gatekeeper@1.0-service-recovery (priority: 6)
-[ 99% 33212/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml (priority: 6)
-[ 99% 33213/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-recovery.so (priority: 6)
-[ 99% 33214/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/lib64/libshim_beanpod.so (priority: 6)
-[ 99% 33215/33265] host Prebuilt: fec (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/fec_intermediates/fec) (priority: 6)
+--- build.log (37175 lines), last 150:
 [ 99% 33216/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/lib/libc++.so (priority: 6)
 [ 99% 33217/33265] host Prebuilt: fec_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj32/EXECUTABLES/fec_intermediates/fec32) (priority: 6)
 [ 99% 33218/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/root/init.environ.rc (priority: 6)
@@ -179,3 +70,112 @@ PID    PPID   RSS COMMAND
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.9Gi       1.8Gi        41Mi       9.3Gi        10Gi
 Swap:           11Gi       132Mi        11Gi
+[ 99% 33253/33265] //system/sepolicy:sepolicy.recovery Compiling cil files for sepolicy.recovery [common] (priority: 8)
+[ 99% 33254/33265] target Prebuilt: sepolicy.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/ETC/sepolicy.recovery_intermediates/sepolicy.recovery) (priority: 7)
+[ 99% 33255/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/sepolicy (priority: 6)
+[ 99% 33256/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 5)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_Before_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION= TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/vendor_ramdisk MKBOOTIMG=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/xiaomi/blossom/prebuilt/dtbo.img --dtb /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 99.87.36 --os_patch_level 2127-12-31 BOARD_MKBOOTIMG_ARGS="--base 0x40078000 --pagesize 2048 --ramdisk_offset 0x11a88000 --tags_offset 0x07808000 --kernel_offset 0x00008000 --second_offset 0x00e88000 --dtb_offset 0x07808000 --header_version 2" TARGET_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img BOARD_BOOTIMAGE_PARTITION_SIZE=67108864 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT= INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT= BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT= ORANGEFOX_CALLING_CARD=2.0 recovery_ramdisk=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img
+#########################################################################
+Building AERA Recovery Project...
+-- Setting up environment variables
+-- ARM64 arch detected. Copying ARM64 binaries
+-- Symlinking "resetprop" ...
+-- This build will use magiskboot for patching boot images ...
+-- Backing up /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root//sbin/magiskboot to: /tmp/fox_build_tmp/ ...
+-- Replacing any built-in "lzma" command with our own full version ...
+-- Copying bash ...
+-- Replacing the "sh" applet with bash ...
+-- Cleaning up any ash stragglers...
+-- Copying nano editor ...
+-- Copying the GNU "tar" binary (gnutar) ...
+-- Copying the GNU "sed" binary (gnused) ...
+-- Copying the GNU "grep" binary ...
+-- Copying the "zstd" binary ...
+-- Copying the "lz4" binary ...
+-- Copying the AERA InfoZip "zip" binary ...
+-- Changing the recovery system partition to "/dev/block/mapper/system" 
+-- Changing the recovery vendor partition to "/dev/block/mapper/vendor" 
+-- This build will use /persist for its internal settings ... 
+-- This build will use /persist for its stuff ... 
+-- Omitting the aapt binary ...
+-- Omitting the aapt binary (it is useless if the app manager is not enabled) ...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+-- Generating the build ID 
+-- Saving some original file sizes 
+-- Building the recovery image, using the official AOSP recovery image builder ...
+[ 99% 33257/33265] ----- Making uncompressed recovery ramdisk ------ (priority: 4)
+[ 99% 33258/33265] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
+[ 99% 33259/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
+[ 99% 33260/33265] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
+[ 99% 33261/33265] target Prebuilt: adbd.com.android.adbd (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
+[ 99% 33262/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/apex/com.android.adbd/bin/adbd (priority: 4)
+[ 99% 33263/33265] ----- Making compressed recovery ramdisk ------ (priority: 3)
+[ 99% 33264/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img (priority: 2)
+[100% 33265/33265] build recoveryimage (priority: 1)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_After_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION= TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/vendor_ramdisk MKBOOTIMG=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/xiaomi/blossom/prebuilt/dtbo.img --dtb /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 99.87.36 --os_patch_level 2127-12-31 BOARD_MKBOOTIMG_ARGS="--base 0x40078000 --pagesize 2048 --ramdisk_offset 0x11a88000 --tags_offset 0x07808000 --kernel_offset 0x00008000 --second_offset 0x00e88000 --dtb_offset 0x07808000 --header_version 2" TARGET_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img INSTALLED_BOOTIMAGE_TARGET=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/boot.img BOARD_BOOTIMAGE_PARTITION_SIZE=67108864 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT= INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug ORANGEFOX_CALLING_CARD=4.0 recovery_ramdisk=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img
+#########################################################################
+-- Setting up environment variables
+-- This is a system-as-root build ...
+-- Copying recovery: "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img" --> "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.img" 
+-- Creating the AERA zip installer ...
+- Creating /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip for deployment ...
+-- Changing the recovery system partition to "/dev/block/mapper/system" 
+-- Changing the recovery vendor partition to "/dev/block/mapper/vendor" 
+-- This build will use /persist for its stuff ... 
+-- This build will use /persist for its settings ... 
+-- Deleting the initd addon ...
+- Running ZIP command: zip --exclude=*.git* -r9 /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip .
+  adding: META-INF/ (stored 0%)
+  adding: META-INF/debug/ (stored 0%)
+  adding: META-INF/debug/default.prop (deflated 74%)
+  adding: META-INF/debug/fox_build_vars.txt (deflated 55%)
+  adding: META-INF/com/ (stored 0%)
+  adding: META-INF/com/google/ (stored 0%)
+  adding: META-INF/com/google/android/ (stored 0%)
+  adding: META-INF/com/google/android/aera-installer (deflated 71%)
+  adding: META-INF/com/google/android/updater-script (stored 0%)
+  adding: META-INF/com/google/android/update-binary (deflated 71%)
+  adding: INSTALL.txt (deflated 41%)
+  adding: recovery.img (deflated 2%)
+  adding: sdcard/ (stored 0%)
+  adding: sdcard/AERA/ (stored 0%)
+  adding: sdcard/AERA/aera.bashrc (deflated 47%)
+  adding: sdcard/AERA/Files/ (stored 0%)
+enter new zip file comment (end with .):
+- Running ZIP command: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/vendor/recovery/signature/sign_zip.sh -z /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+- Signing /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip ...
+-- Creating md5 for /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+- Finished:
+---------------------------------
+ -rw-r--r-- 1 runner runner 65684625 Dec 29 17:25 /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+---------------------------------
+
+
+
+        █████╗ ███████╗██████╗  █████╗
+       ██╔══██╗██╔════╝██╔══██╗██╔══██╗
+       ███████║█████╗  ██████╔╝███████║
+       ██╔══██║██╔══╝  ██╔══██╗██╔══██║
+       ██║  ██║███████╗██║  ██║██║  ██║
+       ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+                 RECOVERY PROJECT R1.0
+
+
+=================Finished building AERA R1.0=================
+
+Recovery image: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.img
+          MD5: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.img.md5
+
+Recovery zip: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+          MD5: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip.md5
+
+==================================================================
+
+#### build completed successfully (01:10:17 (hh:mm:ss)) ####
+
