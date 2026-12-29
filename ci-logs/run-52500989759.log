@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-29T10:50:19Z
+stage=heartbeat time=2026-12-29T10:51:21Z
 --- uptime
-10:50:19 up 29 min,  0 users,  load average: 4.52, 5.28, 3.49
+10:51:21 up 30 min,  0 users,  load average: 2.90, 4.64, 3.38
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       3.8Gi       7.2Gi        35Mi       5.0Gi        11Gi
+Mem:            15Gi       4.8Gi       2.5Gi        35Mi       8.6Gi        10Gi
 Swap:           11Gi       137Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 137.4M   -1
+/dev/dm-0 partition  12G 137.5M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35185   33327 3058376 ckati
-   2104    2100 99116 provjobd2746409
-   2256    2241 86624 Runner.Worker
-   2241    2047 51412 Runner.Listener
-  33327   33317 37568 soong_ui
-   1434    1197 30364 ExtHandler
-  35251   33315 21744 python3
+  35350   33327 3596084 ninja
+   2104    2100 104948 provjobd2746409
+  35621   35620 93264 clang++.real
+   2256    2241 87076 Runner.Worker
+  35627   35626 84308 clang++.real
+  35632   35631 74892 clang++.real
+  35639   35638 68524 clang++.real
+   2241    2047 51416 Runner.Listener
+  33327   33317 37252 soong_ui
+   1434    1197 29568 ExtHandler
+  35647   33315 21848 python3
    1098       1 20592 networkd-dispat
       1       0 14900 systemd
-    166       1 14800 systemd-journal
-    228       1 14344 systemd-resolve
-    235       1 12916 systemd-udevd
-   2047       1 12792 hosted-compute-
-   1197       1 11536 Daemon
+    166       1 14784 systemd-journal
 --- oom messages
 
---- build.log (258 lines), last 150:
-[ 16% 21/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-pragma/pkg/google.golang.org/protobuf/internal/pragma.a
-[ 16% 22/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-set/pkg/google.golang.org/protobuf/internal/set.a
-[ 17% 23/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-parser/pkg/github.com/google/blueprint/parser.a
-[ 18% 24/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-protowire/pkg/google.golang.org/protobuf/encoding/protowire.a
-[ 19% 25/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-version/pkg/google.golang.org/protobuf/internal/version.a
-[ 20% 26/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp-internal-teststructs/pkg/github.com/google/go-cmp/cmp/internal/teststructs.a
-[ 20% 27/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bpmodify/pkg/github.com/google/blueprint/bpmodify.a
-[ 21% 28/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/loadplugins/obj/loadplugins.a
-[ 22% 29/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoreflect/pkg/google.golang.org/protobuf/reflect/protoreflect.a
-[ 23% 30/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-descfmt/pkg/google.golang.org/protobuf/internal/descfmt.a
-[ 23% 31/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-descopts/pkg/google.golang.org/protobuf/internal/descopts.a
-[ 24% 32/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-messageset/pkg/google.golang.org/protobuf/internal/encoding/messageset.a
-[ 25% 33/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-genid/pkg/google.golang.org/protobuf/internal/genid.a
-[ 26% 34/130] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/loadplugins/obj/loadplugins
-[ 26% 35/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-strs/pkg/google.golang.org/protobuf/internal/strs.a
-[ 27% 36/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-reflect-protoregistry/pkg/google.golang.org/protobuf/reflect/protoregistry.a
-[ 28% 37/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-runtime-protoiface/pkg/google.golang.org/protobuf/runtime/protoiface.a
-[ 29% 38/130] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/loadplugins
-[ 30% 39/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-text/pkg/google.golang.org/protobuf/internal/encoding/text.a
-[ 30% 40/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-allowlists/pkg/android/soong/android/allowlists.a
-[ 31% 41/130] write /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc/pkg/android/soong/cc.a.embedcfg
-[ 32% 42/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-remoteexec/pkg/android/soong/remoteexec.a
-[ 33% 43/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-defval/pkg/google.golang.org/protobuf/internal/encoding/defval.a
-[ 33% 44/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/go-cmp/pkg/github.com/google/go-cmp/cmp.a
-[ 34% 45/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-response/pkg/android/soong/response.a
-[ 35% 46/130] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/gen/plugin.go
-[ 36% 47/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-starlark-format/pkg/android/soong/starlark_fmt.a
-[ 36% 48/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-order/pkg/google.golang.org/protobuf/internal/order.a
-[ 37% 49/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-proptools/pkg/github.com/google/blueprint/proptools.a
-[ 38% 50/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-proto/pkg/google.golang.org/protobuf/proto.a
-[ 39% 51/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-shared/pkg/android/soong/shared.a
-[ 40% 52/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-encoding-prototext/pkg/google.golang.org/protobuf/encoding/prototext.a
-[ 40% 53/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-filedesc/pkg/google.golang.org/protobuf/internal/filedesc.a
-[ 41% 54/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-encoding-tag/pkg/google.golang.org/protobuf/internal/encoding/tag.a
-[ 42% 55/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint/pkg/github.com/google/blueprint.a
-[ 43% 56/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong/pkg/android/soong.a
-[ 43% 57/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap-bpdoc/pkg/github.com/google/blueprint/bootstrap/bpdoc.a
-[ 44% 58/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-soongconfig/pkg/android/soong/android/soongconfig.a
-[ 45% 59/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-impl/pkg/google.golang.org/protobuf/internal/impl.a
-[ 46% 60/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-filetype/pkg/google.golang.org/protobuf/internal/filetype.a
-[ 46% 61/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-bootstrap/pkg/github.com/google/blueprint/bootstrap.a
-[ 47% 62/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-runtime-protoimpl/pkg/google.golang.org/protobuf/runtime/protoimpl.a
-[ 48% 63/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android_team_proto/pkg/android/soong/android/team_proto.a
-[ 49% 64/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/sbox_proto/pkg/android/soong/cmd/sbox/sbox_proto.a
-[ 50% 65/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-ui-metrics_proto/pkg/android/soong/ui/metrics/metrics_proto.a
-[ 50% 66/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android/pkg/android/soong/android.a
-[ 51% 67/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/kernel-config-soong-rules/pkg/android/soong/kernel/configs.a
-[ 52% 68/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig-build_flags/pkg/android/soong/aconfig/build_flags.a
-[ 53% 69/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig/pkg/android/soong/aconfig.a
-[ 53% 70/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aidl-library/pkg/android/soong/aidl_library.a
-[ 54% 71/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-bloaty/pkg/android/soong/bloaty.a
-[ 55% 72/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-ci-tests/pkg/android/soong/ci_tests.a
-[ 56% 73/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-compliance/pkg/android/soong/compliance.a
-[ 56% 74/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc-config/pkg/android/soong/cc/config.a
-[ 57% 75/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-dexpreopt/pkg/android/soong/dexpreopt.a
-[ 58% 76/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fuzz/pkg/android/soong/fuzz.a
-[ 59% 77/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-genrule/pkg/android/soong/genrule.a
-[ 60% 78/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-etc/pkg/android/soong/etc.a
-[ 60% 79/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-icu/pkg/android/soong/icu.a
-[ 61% 80/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-golang/pkg/android/soong/golang.a
-[ 62% 81/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fs_config/pkg/android/soong/fs_config.a
-[ 63% 82/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-java-config/pkg/android/soong/java/config.a
-[ 63% 83/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-java-config-error_prone/pkg/android/soong/java/config/error_prone.a
-[ 64% 84/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libchrome/pkg/android/soong/external/libchrome.a
-[ 65% 85/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-phony/pkg/android/soong/phony.a
-[ 66% 86/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-provenance/pkg/android/soong/provenance.a
-[ 66% 87/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust-config/pkg/android/soong/rust/config.a
-[ 67% 88/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-snapshot/pkg/android/soong/snapshot.a
-[ 68% 89/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-tradefed/pkg/android/soong/tradefed.a
-[ 69% 90/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-twrp-generator/pkg/twrp/soong/generator.a
-[ 70% 91/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-xml/pkg/android/soong/xml.a
-[ 70% 92/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-cc/pkg/android/soong/cc.a
-[ 71% 93/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aera_host_defaults/pkg/bootable/recovery/aeraui/build.a
-[ 72% 94/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-bpf/pkg/android/soong/bpf.a
-[ 73% 95/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-android-sdk/pkg/android/soong/android_sdk.a
-[ 73% 96/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-clang/pkg/android/soong/external/clang.a
-[ 74% 97/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-kernel/pkg/android/soong/kernel.a
-[ 75% 98/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libaosprecovery_defaults/pkg/bootable/recovery/libaosprecovery.a
-[ 76% 99/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-clang-prebuilts/pkg/android/soong/prebuilts/clang/host/linux-x86/clangprebuilts.a
-[ 76% 100/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libbpf/pkg/android/soong/bpf/libbpf.a
-[ 77% 101/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-libminuitwrp_defaults/pkg/bootable/recovery/minuitwrp.a
-[ 78% 102/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-linkerconfig/pkg/android/soong/linkerconfig.a
-[ 79% 103/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-llvm/pkg/android/soong/external/llvm.a
-[ 80% 104/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-noto-fonts/pkg/android/soong/external/noto-fonts.a
-[ 80% 105/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-vold_defaults/pkg/system/vold.a
-[ 81% 106/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-python/pkg/android/soong/python.a
-[ 82% 107/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust/pkg/android/soong/rust.a
-[ 83% 108/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-rust-prebuilts/pkg/android/soong/prebuilts/rust/rustprebuilts.a
-[ 83% 109/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-java/pkg/android/soong/java.a
-[ 84% 110/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/hidl-soong-rules/pkg/android/soong/hidl.a
-[ 85% 111/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-csuite/pkg/android/soong/csuite.a
-[ 86% 112/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-aconfig-codegen/pkg/android/soong/aconfig/codegen.a
-[ 86% 113/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/aidl-soong-rules/pkg/android/soong/aidl.a
-[ 87% 114/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-suite-harness/pkg/android/soong/tradefed/suite_harness.a
-[ 88% 115/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sh/pkg/android/soong/sh.a
-[ 89% 116/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-filesystem/pkg/android/soong/filesystem.a
-[ 90% 117/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-systemfeatures/pkg/android/soong/systemfeatures.a
-[ 90% 118/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sysprop/pkg/android/soong/sysprop.a
-[ 91% 119/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-tradefed-modules/pkg/android/soong/tradefed_modules.a
-::notice::Recovery build heartbeat at 10:45:11 UTC
+--- build.log (488 lines), last 150:
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --[no-]ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --[no-]indent-heuristic
+                          heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --[no-]color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --[no-]color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --[no-]relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --[no-]text       treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
+    --[no-]quiet          disable all output of the program
+    --[no-]ext-diff       allow an external diff helper to be executed
+    --[no-]textconv       run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --max-depth <depth>   maximum tree depth to recurse
+    --output <file>       output to a specific file
+
+bootable/recovery/prebuilt/Android.mk:486: warning: vendor_hw:  bootable/recovery/prebuilt/relink.sh /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/bin/hw 
+bootable/recovery/orscmd/../aera_build.mk:782: warning: 'BOARD_BOOT_HEADER_VERSION' is not set. Defaulting to v1
+bootable/recovery/orscmd/../aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
+[ 95% 137/143] including device/qcom/twrp-common/Android.mk ...
+[ 96% 138/143] including device/xiaomi/blossom/Android.mk ...
+[ 97% 139/143] including external/magisk-prebuilt/Android.mk ...
+[ 97% 140/143] including vendor/twrp/Android.mk ...
+[ 98% 141/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/late-twrp_blossom.mk ...
+[ 99% 142/143] finishing legacy Make module parsing ...
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/catbox-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/catbox-report-lib.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/cts-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/cts-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/cts-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/ats_console_deploy.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/ats_olc_server_local_mode_deploy.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/loganalysis.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/vts-tradefed.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/framework/vts-tradefed-tests.jar has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/vts-tradefed has no license metadata
+build/make/core/tasks/tools/compatibility.mk:75: warning: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/test-utils-script has no license metadata
+find: 'frameworks/base/core/res/res': No such file or directory
+find: 'frameworks/base/packages/overlays/*/res/': No such file or directory
+[100% 143/143] writing legacy Make module rules ...
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-package.ninja is missing, regenerating...
+[ 98% 144/146] initializing packaging system ...
+[ 99% 145/146] including distdir.mk ...
+[100% 146/146] writing packaging rules ...
+Starting ninja...
+[  0% 147/32556] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-deptools/linux_glibc_x86_64/pkg/github.com/google/blueprint/deptools.a (priority: 77)
+[  0% 148/32556] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/android-archive-zip/linux_glibc_x86_64/pkg/android/soong/third_party/zip.a (priority: 77)
+[  0% 149/32556] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-pathtools/linux_glibc_x86_64/pkg/github.com/google/blueprint/pathtools.a (priority: 76)
+[  0% 150/32556] //prebuilts/clang/host/linux-x86:libc++ prebuilt shared library [linux_glibc] (priority: 76)
+[  0% 151/32556] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-jar/linux_glibc_x86_64/pkg/android/soong/jar.a (priority: 76)
+[  0% 152/32556] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-response/linux_glibc_x86_64/pkg/android/soong/response.a (priority: 76)
+[  0% 153/32556] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/golang-protobuf-internal-detrand/linux_glibc_x86_64/pkg/google.golang.org/protobuf/internal/detrand.a (priority: 75)
+[  0% 154/32556] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so [linux_glibc] (priority: 75)
+[  0% 155/32556] //external/icu/icu4c/source/common:libicuuc clang++ appendable.cpp [linux_glibc] (priority: 75)
+[  0% 156/32556] //external/icu/icu4c/source:libicuuc_stubdata clang++ stubdata/stubdata.cpp [linux_glibc] (priority: 76)
+[  0% 157/32556] //external/icu/libandroidicuinit:libandroidicuinit clang++ android_icu_init.cpp [linux_glibc] (priority: 76)
+[  0% 158/32556] //external/icu/libandroidicuinit:libandroidicuinit clang++ IcuRegistration.cpp [linux_glibc] (priority: 76)
+[  0% 159/32556] //external/icu/libandroidicuinit:libandroidicuinit static link libandroidicuinit.a [linux_glibc] (priority: 75)
+[  0% 160/32556] //external/icu/icu4c/source/common:libicuuc clang++ bmpset.cpp [linux_glibc] (priority: 75)
+[  0% 161/32556] //external/icu/icu4c/source/common:libicuuc clang++ brkeng.cpp [linux_glibc] (priority: 75)
+[  0% 162/32556] //external/icu/icu4c/source/common:libicuuc clang++ brkiter.cpp [linux_glibc] (priority: 75)
+[  0% 163/32556] //external/icu/icu4c/source/common:libicuuc clang++ bytesinkutil.cpp [linux_glibc] (priority: 75)
+[  0% 164/32556] //external/icu/icu4c/source/common:libicuuc clang++ bytestream.cpp [linux_glibc] (priority: 75)
+[  0% 165/32556] //external/icu/icu4c/source/common:libicuuc clang++ bytestrie.cpp [linux_glibc] (priority: 75)
+[  0% 166/32556] //external/icu/icu4c/source/common:libicuuc clang++ bytestrieiterator.cpp [linux_glibc] (priority: 75)
+[  0% 167/32556] //external/icu/icu4c/source/common:libicuuc clang++ bytestriebuilder.cpp [linux_glibc] (priority: 75)
+[  0% 168/32556] //external/icu/icu4c/source/common:libicuuc clang++ caniter.cpp [linux_glibc] (priority: 75)
+[  0% 169/32556] //external/icu/icu4c/source/common:libicuuc clang++ characterproperties.cpp [linux_glibc] (priority: 75)
+[  0% 170/32556] //external/icu/icu4c/source/common:libicuuc clang++ cmemory.cpp [linux_glibc] (priority: 75)
+[  0% 171/32556] //external/icu/icu4c/source/common:libicuuc clang++ chariter.cpp [linux_glibc] (priority: 75)
+[  0% 172/32556] //external/icu/icu4c/source/common:libicuuc clang++ cwchar.cpp [linux_glibc] (priority: 75)
+[  0% 173/32556] //external/icu/icu4c/source/common:libicuuc clang++ charstr.cpp [linux_glibc] (priority: 75)
+[  0% 174/32556] //external/icu/icu4c/source/common:libicuuc clang++ cstring.cpp [linux_glibc] (priority: 75)
+[  0% 175/32556] //external/icu/icu4c/source/common:libicuuc clang++ dtintrv.cpp [linux_glibc] (priority: 75)
+[  0% 176/32556] //external/icu/icu4c/source/common:libicuuc clang++ cstr.cpp [linux_glibc] (priority: 75)
+[  0% 177/32556] //external/icu/icu4c/source/common:libicuuc clang++ dictionarydata.cpp [linux_glibc] (priority: 75)
+[  0% 178/32556] //external/icu/icu4c/source/common:libicuuc clang++ errorcode.cpp [linux_glibc] (priority: 75)
+[  0% 179/32556] //external/icu/icu4c/source/common:libicuuc clang++ dictbe.cpp [linux_glibc] (priority: 75)
+[  0% 180/32556] //external/icu/icu4c/source/common:libicuuc clang++ edits.cpp [linux_glibc] (priority: 75)
+[  0% 181/32556] //external/icu/icu4c/source/common:libicuuc clang++ emojiprops.cpp [linux_glibc] (priority: 75)
+[  0% 182/32556] //external/icu/icu4c/source/common:libicuuc clang++ icuplug.cpp [linux_glibc] (priority: 75)
+[  0% 183/32556] //external/icu/icu4c/source/common:libicuuc clang++ filteredbrk.cpp [linux_glibc] (priority: 75)
+[  0% 184/32556] //external/icu/icu4c/source/common:libicuuc clang++ filterednormalizer2.cpp [linux_glibc] (priority: 75)
+[  0% 185/32556] //external/icu/icu4c/source/common:libicuuc clang++ icudataver.cpp [linux_glibc] (priority: 75)
+[  0% 186/32556] //external/icu/icu4c/source/common:libicuuc clang++ loadednormalizer2impl.cpp [linux_glibc] (priority: 75)
+::notice::Recovery build heartbeat at 10:51:21 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.6Gi       6.6Gi        40Mi       7.8Gi        14Gi
-Swap:           11Gi       113Mi        11Gi
-[ 92% 120/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
-[ 93% 121/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-fsgen/pkg/android/soong/fsgen.a
-[ 93% 122/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
-[ 94% 123/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
-[ 95% 124/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
-[ 96% 125/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-art/pkg/android/soong/art.a
-[ 96% 126/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 97% 127/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 98% 128/130] link /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/soong_build/obj/soong_build
-[ 99% 129/130] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/soong_build
-::notice::Recovery build heartbeat at 10:46:13 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       7.5Gi       287Mi        40Mi       8.2Gi       8.1Gi
-Swap:           11Gi       112Mi        11Gi
-::notice::Recovery build heartbeat at 10:47:14 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       9.2Gi       320Mi        35Mi       6.4Gi       6.4Gi
-Swap:           11Gi       123Mi        11Gi
-::notice::Recovery build heartbeat at 10:48:16 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi        10Gi       338Mi        35Mi       5.6Gi       5.6Gi
-Swap:           11Gi       132Mi        11Gi
-::notice::Recovery build heartbeat at 10:49:17 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi        12Gi       161Mi        35Mi       3.8Gi       3.6Gi
-Swap:           11Gi       135Mi        11Gi
-[100% 130/130] analyzing Android.bp files and generating ninja file at /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/build.twrp_blossom.ninja
-Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
-Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.extensions'
-Warning: Module 'androidx.window_window' depends on non-existing optional_uses_libs 'androidx.window.sidecar'
-Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom-cleanspec.ninja is missing, regenerating...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/build-twrp_blossom.ninja is missing, regenerating...
-[100% 131/131] initializing legacy Make module parser ...
-fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
-Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-[ 92% 132/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
-::notice::Recovery build heartbeat at 10:50:19 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       3.8Gi       7.2Gi        35Mi       5.0Gi        11Gi
+Mem:            15Gi       4.8Gi       2.5Gi        35Mi       8.6Gi        10Gi
 Swap:           11Gi       137Mi        11Gi
