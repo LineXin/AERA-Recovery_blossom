@@ -1,10 +1,10 @@
-stage=heartbeat time=2026-12-29T10:15:06Z
+stage=failed time=2026-12-29T10:15:24Z
 --- uptime
-10:15:06 up  1:24,  0 users,  load average: 11.37, 7.66, 6.58
+10:15:24 up  1:24,  0 users,  load average: 9.89, 7.53, 6.55
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       6.0Gi       174Mi        40Mi       9.8Gi       9.6Gi
-Swap:           11Gi       135Mi        11Gi
+Mem:            15Gi       1.6Gi       4.8Gi        40Mi       9.6Gi        14Gi
+Swap:           11Gi       134Mi        11Gi
 --- swap
 NAME      TYPE      SIZE USED PRIO
 /dev/dm-0 partition  12G 135M   -1
@@ -12,57 +12,23 @@ NAME      TYPE      SIZE USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35257   33277 3513876 ninja
- 202425  202424 1546828 rustc
-  33277   33267 188628 soong_ui
- 209994  209989 144948 ld.lld
- 210026  210016 140224 ld.lld
- 210021  210020 115544 clang++.real
-   1918    1913 109552 provjobd3999122
-   1995    1980 104620 Runner.Worker
-   1980    1864 56756 Runner.Listener
+   1918    1913 109848 provjobd3999122
+   1995    1980 105304 Runner.Worker
+   1980    1864 56796 Runner.Listener
    1313     996 31820 ExtHandler
- 209989  209988 30412 clang++.real
- 210016  210015 30412 clang++.real
     914       1 23056 networkd-dispat
- 210033   33265 21808 python3
+ 210310  210298 22076 python3
+      1       0 16064 systemd
+  25525       1 15324 systemd-journal
+   1864       1 13172 hosted-compute-
+  25489       1 12916 systemd-resolve
+    237       1 12744 systemd-udevd
+   1233       1 12532 systemd
+  25496       1 11620 udisksd
+  25495       1 10632 systemd-network
 --- oom messages
 
---- build.log (29532 lines), last 150:
-[ 81% 25688/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-90x30 (priority: 11)
-[ 81% 25689/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-90x30-m (priority: 11)
-[ 81% 25690/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-f (priority: 11)
-[ 81% 25691/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-b (priority: 11)
-[ 81% 25692/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-f2 (priority: 11)
-[ 81% 25693/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-m (priority: 11)
-[ 81% 25694/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-m-f (priority: 11)
-[ 81% 25695/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-m-b (priority: 11)
-[ 81% 25696/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xnuppc-m-f2 (priority: 11)
-[ 81% 25697/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xtalk (priority: 11)
-[ 81% 25698/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm (priority: 11)
-[ 82% 25699/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+256color (priority: 11)
-[ 82% 25700/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+256setaf (priority: 11)
-[ 82% 25701/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+256color2 (priority: 11)
-[ 82% 25702/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+88color (priority: 11)
-[ 82% 25703/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+88color2 (priority: 11)
-[ 82% 25704/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+acs (priority: 11)
-[ 82% 25705/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+alt+title (priority: 11)
-[ 82% 25706/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+alt47 (priority: 11)
-[ 82% 25707/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+alt1049 (priority: 11)
-[ 82% 25708/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+app (priority: 11)
-[ 82% 25709/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+app+pc (priority: 11)
-[ 82% 25710/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+decedit (priority: 11)
-[ 82% 25711/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+direct (priority: 11)
-[ 82% 25712/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+direct16 (priority: 11)
-[ 82% 25713/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+direct256 (priority: 11)
-[ 82% 25714/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+direct2 (priority: 11)
-[ 82% 25715/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+edit (priority: 11)
-[ 82% 25716/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+focus (priority: 11)
-[ 82% 25717/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+indirect (priority: 11)
-[ 82% 25718/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+kbs (priority: 11)
-[ 82% 25719/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+keypad (priority: 11)
-[ 82% 25720/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+meta (priority: 11)
-[ 82% 25721/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+noalt (priority: 11)
+--- build.log (29566 lines), last 150:
 [ 82% 25722/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+noapp (priority: 11)
 [ 82% 25723/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+nofkeys (priority: 11)
 [ 82% 25724/31340] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a_cortex-a53/xterm+nopcfkeys (priority: 11)
@@ -179,3 +145,37 @@ PID    PPID   RSS COMMAND
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       6.0Gi       189Mi        40Mi       9.8Gi       9.6Gi
 Swap:           11Gi       135Mi        11Gi
+[ 82% 25834/31340] //system/linkerconfig:linkerconfig clang++ main.cc [linux_glibc] (priority: 11)
+[ 82% 25835/31340] //system/linkerconfig:linkerconfig_contents static link linkerconfig_contents.a [linux_glibc] (priority: 11)
+[ 82% 25836/31340] //system/linkerconfig:linkerconfig_generator static link linkerconfig_generator.a [linux_glibc] (priority: 11)
+[ 82% 25837/31340] //system/linkerconfig:linkerconfig_modules static link linkerconfig_modules.a [linux_glibc] (priority: 11)
+[ 82% 25838/31340] //system/logging/logcat:logcat link logcat (priority: 11)
+[ 82% 25839/31340] //external/libxml2:libxml2 link libxml2.so (priority: 11)
+[ 82% 25840/31340] //system/extras/partition_tools:lpadd link lpadd (priority: 11)
+[ 82% 25841/31340] //system/extras/partition_tools:lpdump link lpdump (priority: 11)
+[ 82% 25842/31340] //system/extras/partition_tools:lpdumpd strip lpdumpd (priority: 11)
+[ 82% 25843/31340] //system/extras/partition_tools:lpflash link lpflash (priority: 11)
+[ 82% 25844/31340] //system/extras/partition_tools:lpmake link lpmake (priority: 11)
+[ 82% 25845/31340] //external/lptools:lptools link lptools (priority: 11)
+[ 82% 25846/31340] //system/extras/partition_tools:lpunpack link lpunpack (priority: 11)
+[ 82% 25847/31340] //bionic/linker:linker.recovery link linker64 (priority: 11)
+[ 82% 25848/31340] //external/f2fs-tools:make_f2fs link make_f2fs (priority: 11)
+[ 82% 25849/31340] //external/e2fsprogs/misc:mke2fs strip mke2fs (priority: 11)
+[ 82% 25850/31340] //system/security/keystore2:keystore2 rustc src/keystore2_main.rs (priority: 11)
+[ 82% 25851/31340] //external/ntfs-3g:mount.ntfs link mount.ntfs (priority: 11)
+[ 82% 25852/31340] //build/make/target/product/security:otacerts.recovery Generating the otacerts zip file [common] (priority: 11)
+[ 82% 25853/31340] //system/core/reboot:reboot link reboot (priority: 11)
+[ 82% 25854/31340] //external/ntfs-3g:mkfs.ntfs link mkfs.ntfs (priority: 11)
+[ 82% 25855/31340] //external/magisk-prebuilt/resetprop:resetprop clang++ applet_stub.cpp (priority: 11)
+[ 82% 25856/31340] //frameworks/native/cmds/servicemanager:servicemanager link servicemanager (priority: 11)
+FAILED: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/frameworks/native/cmds/servicemanager/servicemanager/android_arm64_armv8-a_cortex-a53/unstripped/servicemanager
+echo "module servicemanager missing dependencies: libperfetto_c" && false
+module servicemanager missing dependencies: libperfetto_c
+[ 82% 25857/31340] //bootable/recovery/minadbd:minadbd link minadbd (priority: 11)
+[ 82% 25858/31340] //external/e2fsprogs/resize:resize2fs link resize2fs (priority: 11)
+[ 82% 25859/31340] //system/logging/logd:logd link logd (priority: 11)
+ninja: build stopped: subcommand failed.
+10:15:19 ninja failed with: exit status 1
+
+#### failed to build some targets (57:48 (mm:ss)) ####
+
