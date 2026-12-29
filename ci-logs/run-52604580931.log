@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T21:20:23Z
+stage=heartbeat time=2026-12-29T21:21:25Z
 --- uptime
-21:20:23 up  1:07,  0 users,  load average: 5.58, 5.89, 5.88
+21:21:25 up  1:08,  0 users,  load average: 5.76, 5.88, 5.88
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.9Gi       1.2Gi        39Mi       9.9Gi        10Gi
+Mem:            15Gi       4.8Gi       1.3Gi        39Mi         9Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35145   33140 3643128 ninja
-  33140   33130 151572 soong_ui
- 156493  156492 133572 clang++.real
-   1994    1979 117268 Runner.Worker
-   1780    1773 110396 provjobd1998606
- 156499  156498 87724 clang++.real
-   1979    1747 76032 Runner.Listener
- 156504  156503 57744 clang++.real
- 156523  156521 43016 clang++.real
-   1828    1009 34392 ExtHandler
+  35145   33140 3644632 ninja
+  33140   33130 156140 soong_ui
+ 162373  162369 124804 header-abi-dump
+ 162363  162358 124152 header-abi-dump
+ 162374  162371 118592 header-abi-dump
+   1994    1979 117288 Runner.Worker
+   1780    1773 110268 provjobd1998606
+ 162392  162390 100884 header-abi-dump
+   1979    1747 76104 Runner.Listener
+   1828    1009 34440 ExtHandler
     914       1 25640 networkd-dispat
- 156511   33129 21844 python3
-    165       1 16512 systemd-journal
+ 162395   33129 21856 python3
+    165       1 16384 systemd-journal
       1       0 15656 systemd
 --- oom messages
 
---- build.log (17202 lines), last 150:
-[ 49% 16334/33265] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ scratch_super.cpp [arm] (priority: 15)
-[ 49% 16335/33265] //external/boringssl:libssl clang++ src/ssl/d1_both.cc (priority: 15)
-[ 49% 16336/33265] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot.cpp [arm] (priority: 15)
-[ 49% 16337/33265] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc (priority: 15)
-[ 49% 16338/33265] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc (priority: 15)
-[ 49% 16339/33265] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc (priority: 15)
-[ 49% 16340/33265] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc (priority: 15)
-[ 49% 16341/33265] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc (priority: 15)
-[ 49% 16342/33265] //external/boringssl:libssl clang++ src/ssl/encrypted_client_hello.cc (priority: 15)
-[ 49% 16343/33265] //external/boringssl:libssl clang++ src/ssl/handoff.cc (priority: 15)
-[ 49% 16344/33265] //external/boringssl:libssl clang++ src/ssl/extensions.cc (priority: 15)
-[ 49% 16345/33265] //external/boringssl:libssl clang++ src/ssl/handshake.cc (priority: 15)
-[ 49% 16346/33265] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc (priority: 15)
-[ 49% 16347/33265] //external/boringssl:libssl clang++ src/ssl/s3_both.cc (priority: 15)
-[ 49% 16348/33265] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc (priority: 15)
-[ 49% 16349/33265] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc (priority: 15)
-[ 49% 16350/33265] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc (priority: 15)
-[ 49% 16351/33265] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc (priority: 15)
-[ 49% 16352/33265] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc (priority: 15)
-[ 49% 16353/33265] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc (priority: 15)
-[ 49% 16354/33265] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc (priority: 15)
-[ 49% 16355/33265] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc (priority: 15)
-[ 49% 16356/33265] //external/boringssl:libssl clang++ src/ssl/ssl_credential.cc (priority: 15)
-[ 49% 16357/33265] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc (priority: 15)
-[ 49% 16358/33265] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc (priority: 15)
-[ 49% 16359/33265] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc (priority: 15)
-[ 49% 16360/33265] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc (priority: 15)
-[ 49% 16361/33265] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc (priority: 15)
-[ 49% 16362/33265] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc (priority: 15)
-[ 49% 16363/33265] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc (priority: 15)
-[ 49% 16364/33265] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc (priority: 15)
-[ 49% 16365/33265] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc (priority: 15)
-[ 49% 16366/33265] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc (priority: 15)
-[ 49% 16367/33265] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc (priority: 15)
-[ 49% 16368/33265] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc (priority: 15)
-[ 49% 16369/33265] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc (priority: 15)
-[ 49% 16370/33265] //system/core/libsync:libsync strip libsync.so (priority: 15)
-[ 49% 16371/33265] //system/core/libsync:libsync clang sync.c (priority: 15)
-[ 49% 16372/33265] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc (priority: 15)
-[ 49% 16373/33265] //system/core/libsync:libsync clang sync.c [arm] (priority: 15)
-[ 49% 16374/33265] //system/core/libsysutils:libsysutils generate toc libsysutils.so (priority: 15)
-[ 49% 16375/33265] //external/tinyxml2:libtinyxml2 generate toc libtinyxml2.so (priority: 15)
-[ 49% 16376/33265] //system/core/libsysutils:libsysutils link libsysutils.so [arm] (priority: 15)
-[ 49% 16377/33265] //system/core/debuggerd/proto:libtombstone_proto protoc tombstone.proto (priority: 15)
-[ 49% 16378/33265] //bootable/recovery/twrpinstall:libtwrpinstall static link libtwrpinstall.a (priority: 15)
-[ 49% 16379/33265] //external/boringssl:libssl clang++ src/ssl/tls_method.cc (priority: 15)
-[ 49% 16380/33265] //external/boringssl:libssl clang++ src/ssl/tls_record.cc (priority: 15)
-[ 49% 16381/33265] //external/tinyxml2:libtinyxml2 clang++ tinyxml2.cpp [arm] (priority: 15)
-[ 49% 16382/33265] //system/unwinding/libunwindstack:libunwindstack rustc generated_rust_staticlib/librustlibs.rs (priority: 15)
-[ 49% 16383/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp (priority: 15)
-[ 49% 16384/33265] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp (priority: 15)
-[ 49% 16385/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp (priority: 15)
-[ 49% 16386/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp (priority: 15)
-[ 49% 16387/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp (priority: 15)
-[ 49% 16388/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp (priority: 15)
-[ 49% 16389/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp (priority: 15)
-[ 49% 16390/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp (priority: 15)
-[ 49% 16391/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp (priority: 15)
-[ 49% 16392/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp (priority: 15)
-[ 49% 16393/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp (priority: 15)
-[ 49% 16394/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp (priority: 15)
-[ 49% 16395/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp (priority: 15)
-[ 49% 16396/33265] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp (priority: 15)
-[ 49% 16397/33265] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp (priority: 15)
-[ 49% 16398/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp (priority: 15)
-[ 49% 16399/33265] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp (priority: 15)
-[ 49% 16400/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp (priority: 15)
-[ 49% 16401/33265] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp (priority: 15)
-[ 49% 16402/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp (priority: 15)
-[ 49% 16403/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp (priority: 15)
-[ 49% 16404/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp (priority: 15)
-[ 49% 16405/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp (priority: 15)
-[ 49% 16406/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp (priority: 15)
-[ 49% 16407/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp (priority: 15)
-[ 49% 16408/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp (priority: 15)
-[ 49% 16409/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp (priority: 15)
-[ 49% 16410/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp (priority: 15)
-[ 49% 16411/33265] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp (priority: 15)
-[ 49% 16412/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp (priority: 15)
-[ 49% 16413/33265] //system/unwinding/libunwindstack:libunwindstack rustc generated_rust_staticlib/librustlibs.rs [arm] (priority: 15)
-[ 49% 16414/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp [arm] (priority: 15)
-[ 49% 16415/33265] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp [arm] (priority: 15)
-[ 49% 16416/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp [arm] (priority: 15)
-[ 49% 16417/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp [arm] (priority: 15)
-[ 49% 16418/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp [arm] (priority: 15)
-[ 49% 16419/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp [arm] (priority: 15)
-[ 49% 16420/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp [arm] (priority: 15)
-[ 49% 16421/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp [arm] (priority: 15)
-[ 49% 16422/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp [arm] (priority: 15)
-[ 49% 16423/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp [arm] (priority: 15)
-[ 49% 16424/33265] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp [arm] (priority: 15)
-[ 49% 16425/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp [arm] (priority: 15)
-[ 49% 16426/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp [arm] (priority: 15)
-[ 49% 16427/33265] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp [arm] (priority: 15)
-[ 49% 16428/33265] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp [arm] (priority: 15)
-[ 49% 16429/33265] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp [arm] (priority: 15)
-[ 49% 16430/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp [arm] (priority: 15)
-[ 49% 16431/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp [arm] (priority: 15)
-[ 49% 16432/33265] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp [arm] (priority: 15)
-[ 49% 16433/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp [arm] (priority: 15)
-[ 49% 16434/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp [arm] (priority: 15)
-[ 49% 16435/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp [arm] (priority: 15)
-[ 49% 16436/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp [arm] (priority: 15)
-[ 49% 16437/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp [arm] (priority: 15)
-[ 49% 16438/33265] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp [arm] (priority: 15)
-[ 49% 16439/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp [arm] (priority: 15)
-[ 49% 16440/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp [arm] (priority: 15)
-[ 49% 16441/33265] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp [arm] (priority: 15)
-[ 49% 16442/33265] //system/core/libusbhost:libusbhost generate toc libusbhost.so (priority: 15)
-[ 49% 16443/33265] //system/core/libusbhost:libusbhost link libusbhost.so [arm] (priority: 15)
-[ 49% 16444/33265] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp [arm] (priority: 15)
-[ 49% 16445/33265] //system/core/libutils:libutils header-abi-diff libutils.so.opt0.abidiff (priority: 15)
-[ 49% 16446/33265] //system/core/libutils:libutils clang++ FileMap.cpp [arm] (priority: 15)
-[ 49% 16447/33265] //system/core/libutils:libutils clang++ JenkinsHash.cpp [arm] (priority: 15)
-[ 49% 16448/33265] //system/core/libutils:libutils clang++ LightRefBase.cpp [arm] (priority: 15)
-[ 49% 16449/33265] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp [arm] (priority: 15)
-[ 49% 16450/33265] //system/core/libutils:libutils clang++ StopWatch.cpp [arm] (priority: 15)
-[ 49% 16451/33265] //system/core/libutils:libutils clang++ SystemClock.cpp [arm] (priority: 15)
-[ 49% 16452/33265] //system/core/libutils:libutils clang++ NativeHandle.cpp [arm] (priority: 15)
-[ 49% 16453/33265] //system/core/libutils:libutils clang++ Timers.cpp [arm] (priority: 15)
-[ 49% 16454/33265] //system/core/libutils:libutils clang++ Threads.cpp [arm] (priority: 15)
-[ 49% 16455/33265] //system/core/libutils:libutils clang++ Printer.cpp [arm] (priority: 15)
-[ 49% 16456/33265] //system/core/libutils:libutils clang++ Tokenizer.cpp [arm] (priority: 15)
-[ 49% 16457/33265] //system/core/libutils:libutils clang++ misc.cpp [arm] (priority: 15)
-[ 49% 16458/33265] //system/core/libutils/binder:libutils_binder static link libutils_binder.a [arm] (priority: 15)
-[ 49% 16459/33265] //system/core/libvendorsupport:libvendorsupport link libvendorsupport.so (priority: 15)
-[ 49% 16460/33265] //system/core/libutils:libutils clang++ Trace.cpp [arm] (priority: 15)
-[ 49% 16461/33265] //system/core/libutils:libutils clang++ Looper.cpp [arm] (priority: 15)
-[ 49% 16462/33265] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so (priority: 15)
-[ 49% 16463/33265] //system/libvintf:libvintf clang++ parse_string.cpp (priority: 15)
-[ 49% 16464/33265] //system/libvintf:libvintf clang++ Apex.cpp (priority: 15)
-[ 49% 16465/33265] //system/libvintf:libvintf clang++ FileSystem.cpp (priority: 15)
-[ 49% 16466/33265] //system/libvintf:libvintf clang++ FQName.cpp (priority: 15)
-[ 49% 16467/33265] //system/libvintf:libvintf clang++ CompatibilityMatrix.cpp (priority: 15)
-[ 49% 16468/33265] //system/libvintf:libvintf clang++ FqInstance.cpp (priority: 15)
-[ 49% 16469/33265] //system/libvintf:libvintf clang++ HalInterface.cpp (priority: 15)
-[ 49% 16470/33265] //system/libvintf:libvintf clang++ parse_xml.cpp (priority: 15)
-[ 49% 16471/33265] //system/libvintf:libvintf clang++ KernelConfigTypedValue.cpp (priority: 15)
-[ 49% 16472/33265] //system/libvintf:libvintf clang++ RuntimeInfo.cpp (priority: 15)
-[ 49% 16473/33265] //system/libvintf:libvintf clang++ KernelInfo.cpp (priority: 15)
-[ 49% 16474/33265] //system/libvintf:libvintf clang++ ManifestHal.cpp (priority: 15)
-[ 49% 16475/33265] //system/libvintf:libvintf clang++ HalManifest.cpp (priority: 15)
-[ 49% 16476/33265] //system/libvintf:libvintf clang++ ManifestInstance.cpp (priority: 15)
-[ 49% 16477/33265] //system/libvintf:libvintf clang++ MatrixHal.cpp (priority: 15)
-[ 49% 16478/33265] //system/libvintf:libvintf clang++ MatrixKernel.cpp (priority: 15)
-::notice::Recovery build heartbeat at 21:20:23 UTC
+--- build.log (18100 lines), last 150:
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 17019/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp (priority: 14)
+[ 51% 17020/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp (priority: 14)
+[ 51% 17021/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp (priority: 14)
+[ 51% 17022/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp (priority: 14)
+[ 51% 17023/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp (priority: 14)
+[ 51% 17024/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp (priority: 14)
+[ 51% 17025/33265] //frameworks/base/libs/androidfw:libandroidfw_pathutils static link libandroidfw_pathutils.a (priority: 14)
+[ 51% 17026/33265] //external/icu/libandroidicu/static_shim:libandroidicu_static static link libandroidicu_static.a (priority: 14)
+[ 51% 17027/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp (priority: 14)
+[ 51% 17028/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp (priority: 14)
+[ 51% 17029/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp (priority: 14)
+[ 51% 17030/33265] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp (priority: 14)
+[ 51% 17031/33265] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp (priority: 14)
+[ 51% 17032/33265] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp (priority: 14)
+[ 51% 17033/33265] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp (priority: 14)
+[ 51% 17034/33265] //bootable/recovery:libaosprecovery clang++ install/install.cpp (priority: 14)
+[ 51% 17035/33265] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a (priority: 14)
+[ 51% 17036/33265] //bionic/libc/async_safe:libasync_safe header-abi-dumper async_safe_log.cpp [arm] (priority: 14)
+[ 51% 17037/33265] //system/core/libasyncio:libasyncio strip libasyncio.so [arm] (priority: 14)
+[ 51% 17038/33265] //system/core/libasyncio:libasyncio link libasyncio.so (priority: 14)
+[ 51% 17039/33265] //bootable/recovery:libaosprecovery clang++ install/wipe_device.cpp (priority: 14)
+[ 51% 17040/33265] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp (priority: 14)
+bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
+   40 | static security_context_t selinux_context;
+      |        ^
+external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
+   19 | __attribute__ ((deprecated))
+      |                 ^
+1 warning generated.
+[ 51% 17041/33265] //system/libbase:libbase clang++ abi_compatibility.cpp [apex31] (priority: 14)
+[ 51% 17042/33265] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp (priority: 14)
+[ 51% 17043/33265] //system/libbase:libbase clang++ chrono_utils.cpp [apex31] (priority: 14)
+[ 51% 17044/33265] //system/libbase:libbase clang++ cmsg.cpp [apex31] (priority: 14)
+[ 51% 17045/33265] //system/libbase:libbase clang++ mapped_file.cpp [apex31] (priority: 14)
+[ 51% 17046/33265] //system/libbase:libbase clang++ hex.cpp [apex31] (priority: 14)
+[ 51% 17047/33265] //system/libbase:libbase clang++ file.cpp [apex31] (priority: 14)
+[ 51% 17048/33265] //system/libbase:libbase clang++ posix_strerror_r.cpp [apex31] (priority: 14)
+[ 51% 17049/33265] //system/libbase:libbase clang++ parsebool.cpp [apex31] (priority: 14)
+[ 51% 17050/33265] //system/libbase:libbase clang++ logging.cpp [apex31] (priority: 14)
+[ 51% 17051/33265] //system/libbase:libbase clang++ process.cpp [apex31] (priority: 14)
+[ 51% 17052/33265] //system/libbase:libbase clang++ parsenetaddress.cpp [apex31] (priority: 14)
+[ 51% 17053/33265] //system/libbase:libbase clang++ properties.cpp [apex31] (priority: 14)
+[ 51% 17054/33265] //system/libbase:libbase clang++ stringprintf.cpp [apex31] (priority: 14)
+[ 51% 17055/33265] //system/libbase:libbase clang++ threads.cpp [apex31] (priority: 14)
+[ 51% 17056/33265] //system/libbase:libbase clang++ result.cpp [apex31] (priority: 14)
+[ 51% 17057/33265] //system/libbase:libbase clang++ errors_unix.cpp [apex31] (priority: 14)
+[ 51% 17058/33265] //frameworks/native/libs/binder:libbinder strip libbinder.so (priority: 14)
+[ 51% 17059/33265] //bootable/recovery/bootloader_message:libbootloader_message strip libbootloader_message.so [arm] (priority: 14)
+[ 51% 17060/33265] //hardware/interfaces/boot/aidl/client:libboot_control_client link libboot_control_client.so (priority: 14)
+[ 51% 17061/33265] //external/brotli:libbrotli clang c/common/constants.c (priority: 14)
+[ 51% 17062/33265] //system/libbase:libbase clang++ strings.cpp [apex31] (priority: 14)
+[ 51% 17063/33265] //external/brotli:libbrotli clang c/common/context.c (priority: 14)
+[ 51% 17064/33265] //external/brotli:libbrotli clang c/common/platform.c (priority: 14)
+[ 51% 17065/33265] //system/libbase:libbase clang++ test_utils.cpp [apex31] (priority: 14)
+[ 51% 17066/33265] //external/brotli:libbrotli clang c/common/transform.c (priority: 14)
+[ 51% 17067/33265] //external/brotli:libbrotli clang c/dec/bit_reader.c (priority: 14)
+[ 51% 17068/33265] //external/brotli:libbrotli clang c/common/dictionary.c (priority: 14)
+[ 51% 17069/33265] //external/brotli:libbrotli clang c/dec/huffman.c (priority: 14)
+[ 51% 17070/33265] //external/brotli:libbrotli clang c/dec/state.c (priority: 14)
+[ 51% 17071/33265] //external/brotli:libbrotli clang c/dec/decode.c (priority: 14)
+[ 51% 17072/33265] //external/brotli:libbrotli clang c/enc/backward_references_hq.c (priority: 14)
+[ 51% 17073/33265] //external/brotli:libbrotli clang c/enc/bit_cost.c (priority: 14)
+[ 51% 17074/33265] //external/brotli:libbrotli clang c/enc/backward_references.c (priority: 14)
+[ 51% 17075/33265] //external/brotli:libbrotli clang c/enc/block_splitter.c (priority: 14)
+[ 51% 17076/33265] //external/brotli:libbrotli clang c/enc/brotli_bit_stream.c (priority: 14)
+[ 51% 17077/33265] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so (priority: 14)
+[ 51% 17078/33265] //external/brotli:libbrotli clang c/enc/command.c (priority: 14)
+[ 51% 17079/33265] //external/brotli:libbrotli clang c/enc/cluster.c (priority: 14)
+[ 51% 17080/33265] //external/brotli:libbrotli clang c/enc/dictionary_hash.c (priority: 14)
+[ 51% 17081/33265] //external/brotli:libbrotli clang c/enc/compress_fragment.c (priority: 14)
+[ 51% 17082/33265] //external/brotli:libbrotli clang c/enc/entropy_encode.c (priority: 14)
+[ 51% 17083/33265] //external/brotli:libbrotli clang c/enc/fast_log.c (priority: 14)
+[ 51% 17084/33265] //external/brotli:libbrotli clang c/enc/encoder_dict.c (priority: 14)
+[ 51% 17085/33265] //external/brotli:libbrotli clang c/enc/compress_fragment_two_pass.c (priority: 14)
+[ 51% 17086/33265] //external/brotli:libbrotli clang c/enc/literal_cost.c (priority: 14)
+[ 51% 17087/33265] //external/brotli:libbrotli clang c/enc/memory.c (priority: 14)
+[ 51% 17088/33265] //external/brotli:libbrotli clang c/enc/encode.c (priority: 14)
+[ 51% 17089/33265] //external/brotli:libbrotli clang c/enc/utf8_util.c (priority: 14)
+[ 51% 17090/33265] //external/brotli:libbrotli clang c/enc/histogram.c (priority: 14)
+[ 51% 17091/33265] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so [apex31] (priority: 14)
+[ 51% 17092/33265] //external/brotli:libbrotli clang c/enc/metablock.c (priority: 14)
+[ 51% 17093/33265] //external/libcap:libcap link libcap.so [arm] (priority: 14)
+[ 51% 17094/33265] //external/brotli:libbrotli clang c/enc/static_dict.c (priority: 14)
+[ 51% 17095/33265] //external/libcap:libcap link libcap.so (priority: 14)
+[ 51% 17096/33265] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 14)
+[ 51% 17097/33265] //external/libcap:libcap clang libcap/cap_extint.c (priority: 14)
+[ 51% 17098/33265] //external/libcap:libcap clang libcap/cap_file.c (priority: 14)
+[ 51% 17099/33265] //external/boringssl:libcrypto inject crypto hash [arm] (priority: 14)
+[ 51% 17100/33265] //external/libcap:libcap clang libcap/cap_flag.c (priority: 14)
+[ 51% 17101/33265] //system/core/libcutils:libcutils header-abi-dumper config_utils.cpp [arm] (priority: 14)
+[ 51% 17102/33265] //external/libcap:libcap clang libcap/cap_proc.c (priority: 14)
+[ 51% 17103/33265] //system/core/libcutils:libcutils header-abi-dumper iosched_policy.cpp [arm] (priority: 14)
+[ 51% 17104/33265] //external/libcap:libcap clang libcap/cap_text.c (priority: 14)
+[ 51% 17105/33265] //system/core/libcutils:libcutils header-abi-dumper load_file.cpp [arm] (priority: 14)
+[ 51% 17106/33265] //system/core/libcutils:libcutils header-abi-dumper native_handle.cpp [arm] (priority: 14)
+[ 51% 17107/33265] //system/core/libcutils:libcutils header-abi-dumper record_stream.cpp [arm] (priority: 14)
+[ 51% 17108/33265] //system/core/libcutils:libcutils header-abi-dumper strlcpy.c [arm] (priority: 14)
+[ 51% 17109/33265] //system/core/libcutils:libcutils header-abi-dumper fs.cpp [arm] (priority: 14)
+[ 51% 17110/33265] //system/core/libcutils:libcutils header-abi-dumper hashmap.cpp [arm] (priority: 14)
+[ 51% 17111/33265] //system/core/libcutils:libcutils header-abi-dumper multiuser.cpp [arm] (priority: 14)
+[ 51% 17112/33265] //system/core/libcutils:libcutils header-abi-dumper str_parms.cpp [arm] (priority: 14)
+[ 51% 17113/33265] //system/core/libcutils:libcutils header-abi-dumper android_reboot.cpp [arm] (priority: 14)
+::notice::Recovery build heartbeat at 21:21:24 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.9Gi       1.2Gi        39Mi       9.9Gi        10Gi
+Mem:            15Gi       4.8Gi       1.3Gi        39Mi         9Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
-[ 49% 16479/33265] //system/libvintf:libvintf clang++ MatrixInstance.cpp (priority: 15)
