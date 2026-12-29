@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-29T09:29:24Z
+stage=heartbeat time=2026-12-29T09:30:26Z
 --- uptime
-09:29:24 up 40 min,  0 users,  load average: 6.37, 6.34, 4.80
+09:30:26 up 41 min,  0 users,  load average: 6.16, 6.25, 4.87
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.3Gi        37Mi       9.9Gi        10Gi
+Mem:            15Gi       4.8Gi       1.2Gi        37Mi        10Gi        10Gi
 Swap:           11Gi       129Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 130M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 129.9M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35108   33125 3462228 ninja
-  77611   77610 164244 clang++.real
-  77623   77622 148840 clang++.real
-  77653   77652 134080 clang++.real
-   1809    1804 105736 provjobd1191991
-   1975    1959 92540 Runner.Worker
-  77659   77658 69360 clang++.real
-  33125   33116 65644 soong_ui
-   1959    1779 63348 Runner.Listener
-   1309    1021 29828 ExtHandler
+  35108   33125 3463932 ninja
+  82261   82260 339740 clang++.real
+   1809    1804 105824 provjobd1191991
+   1975    1959 92992 Runner.Worker
+  33125   33116 70836 soong_ui
+   1959    1779 63452 Runner.Listener
+  82936   82934 34584 clang.real
+   1309    1021 29892 ExtHandler
     919       1 25448 networkd-dispat
-  77666   33114 21844 python3
-    164       1 16324 systemd-journal
+  82887   33114 21708 python3
+    164       1 16452 systemd-journal
       1       0 15944 systemd
+    228       1 14368 systemd-resolve
+   1779       1 13864 hosted-compute-
 --- oom messages
 
---- build.log (6121 lines), last 150:
-[ 17% 5605/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conj.c (priority: 26)
-[ 17% 5606/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjf.c (priority: 26)
-[ 17% 5607/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjl.c (priority: 26)
-[ 17% 5608/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cos.c (priority: 26)
-[ 17% 5609/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpow.c (priority: 26)
-[ 17% 5610/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cospi.c (priority: 26)
-[ 17% 5611/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowf.c (priority: 26)
-[ 17% 5612/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cproj.c (priority: 26)
-[ 17% 5613/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowl.c (priority: 26)
-[ 17% 5614/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojf.c (priority: 26)
-[ 17% 5615/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojl.c (priority: 26)
-[ 17% 5616/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_crealf.c (priority: 26)
-[ 17% 5617/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creal.c (priority: 26)
-[ 17% 5618/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creall.c (priority: 26)
-[ 17% 5619/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinh.c (priority: 26)
-[ 17% 5620/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtf.c (priority: 26)
-[ 17% 5621/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrt.c (priority: 26)
-[ 17% 5622/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinhf.c (priority: 26)
-[ 17% 5623/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanh.c (priority: 26)
-[ 17% 5624/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanhf.c (priority: 26)
-[ 17% 5625/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erff.c (priority: 26)
-[ 17% 5626/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erf.c (priority: 26)
-[ 17% 5627/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1.c (priority: 26)
-[ 17% 5628/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fdim.c (priority: 26)
-[ 17% 5629/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1f.c (priority: 26)
-[ 17% 5630/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finite.c (priority: 26)
-[ 17% 5631/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finitef.c (priority: 26)
-[ 17% 5632/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexp.c (priority: 26)
-[ 17% 5633/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexpf.c (priority: 26)
-[ 17% 5634/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogb.c (priority: 26)
-[ 17% 5635/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogbf.c (priority: 26)
-[ 17% 5636/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_log1p.c (priority: 26)
-[ 17% 5637/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_log1pf.c (priority: 26)
-[ 17% 5638/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logb.c (priority: 26)
-[ 17% 5639/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logbf.c (priority: 26)
-[ 17% 5640/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modff.c (priority: 26)
-[ 17% 5641/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modf.c (priority: 26)
-[ 18% 5642/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nearbyint.c (priority: 26)
-[ 18% 5643/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nan.c (priority: 26)
-[ 18% 5644/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafterf.c (priority: 26)
-[ 18% 5645/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafter.c (priority: 26)
-[ 18% 5646/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbln.c (priority: 26)
-[ 18% 5647/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbn.c (priority: 26)
-[ 18% 5648/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquo.c (priority: 26)
-[ 18% 5649/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquof.c (priority: 26)
-[ 18% 5650/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_signgam.c (priority: 26)
-[ 18% 5651/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnf.c (priority: 26)
-[ 18% 5652/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_significand.c (priority: 26)
-[ 18% 5653/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_significandf.c (priority: 26)
-[ 18% 5654/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinpi.c (priority: 26)
-[ 18% 5655/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sin.c (priority: 26)
-[ 18% 5656/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tan.c (priority: 26)
-[ 18% 5657/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincos.c (priority: 26)
-[ 18% 5658/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanh.c (priority: 26)
-[ 18% 5659/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanf.c (priority: 26)
-[ 18% 5660/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhf.c (priority: 26)
-[ 18% 5661/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabs.c (priority: 26)
-[ 18% 5662/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tgammaf.c (priority: 26)
-[ 18% 5663/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabsf.c (priority: 26)
-[ 18% 5664/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabsl.c (priority: 26)
-[ 18% 5665/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_drem.c (priority: 26)
-[ 18% 5666/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_dremf.c (priority: 26)
-[ 18% 5667/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ccoshl.c (priority: 26)
-[ 18% 5668/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ccosl.c (priority: 26)
-[ 18% 5669/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/cexpl.c (priority: 26)
-[ 18% 5670/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/cephes_subrl.c (priority: 26)
-[ 18% 5671/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/csinhl.c (priority: 26)
-[ 18% 5672/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ctanhl.c (priority: 26)
-[ 18% 5673/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/csinl.c (priority: 26)
-[ 18% 5674/31340] //bionic/libm:libm clang significandl.c (priority: 26)
-[ 18% 5675/31340] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ctanl.c (priority: 26)
-[ 18% 5676/31340] //bionic/libm:libm clang fake_long_double.c (priority: 26)
-[ 18% 5677/31340] //bionic/libm:libm clang++ signbit.cpp (priority: 26)
-[ 18% 5678/31340] //bionic/libm:libm clang++ builtins.cpp (priority: 26)
-[ 18% 5679/31340] //bionic/libm:libm clang fenv-arm64.c (priority: 26)
-[ 18% 5680/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acoshl.c (priority: 26)
-[ 18% 5681/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acosl.c (priority: 26)
-[ 18% 5682/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_asinl.c (priority: 26)
-[ 18% 5683/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atanhl.c (priority: 26)
-[ 18% 5684/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/catrigl.c (priority: 26)
-[ 18% 5685/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atan2l.c (priority: 26)
-[ 18% 5686/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_fmodl.c (priority: 26)
-[ 18% 5687/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_hypotl.c (priority: 26)
-[ 18% 5688/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammal.c (priority: 26)
-[ 18% 5689/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainderl.c (priority: 26)
-[ 18% 5690/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sqrtl.c (priority: 26)
-[ 18% 5691/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinhl.c (priority: 26)
-[ 18% 5692/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrtl.c (priority: 26)
-[ 18% 5693/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atanl.c (priority: 26)
-[ 18% 5694/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ceill.c (priority: 26)
-[ 18% 5695/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogl.c (priority: 26)
-[ 18% 5696/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtl.c (priority: 26)
-[ 18% 5697/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_coshl.c (priority: 26)
-[ 18% 5698/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cosl.c (priority: 26)
-[ 18% 5699/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_floorl.c (priority: 26)
-[ 18% 5700/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fminl.c (priority: 26)
-[ 18% 5701/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmaxl.c (priority: 26)
-[ 18% 5702/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modfl.c (priority: 26)
-[ 18% 5703/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmal.c (priority: 26)
-[ 18% 5704/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexpl.c (priority: 26)
-[ 18% 5705/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogbl.c (priority: 26)
-[ 18% 5706/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_llrintl.c (priority: 26)
-[ 18% 5707/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_llroundl.c (priority: 26)
-[ 18% 5708/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_lrintl.c (priority: 26)
-[ 18% 5709/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logbl.c (priority: 26)
-[ 18% 5710/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_lroundl.c (priority: 26)
-[ 18% 5711/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafterl.c (priority: 26)
-[ 18% 5712/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttowardf.c (priority: 26)
-[ 18% 5713/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttoward.c (priority: 26)
-[ 18% 5714/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_rintl.c (priority: 26)
-[ 18% 5715/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_roundl.c (priority: 26)
-[ 18% 5716/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnl.c (priority: 26)
-[ 18% 5717/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquol.c (priority: 26)
-[ 18% 5718/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincosl.c (priority: 26)
-[ 18% 5719/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhl.c (priority: 26)
-[ 18% 5720/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhl.c (priority: 26)
-[ 18% 5721/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinl.c (priority: 26)
-[ 18% 5722/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/invtrig.c (priority: 26)
-[ 18% 5723/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_truncl.c (priority: 26)
-[ 18% 5724/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanl.c (priority: 26)
-[ 18% 5725/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_cosl.c (priority: 26)
-[ 18% 5726/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_lgammal_r.c (priority: 26)
-[ 18% 5727/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_sinl.c (priority: 26)
-[ 18% 5728/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_powl.c (priority: 26)
-[ 18% 5729/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_tanl.c (priority: 26)
-[ 18% 5730/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_exp2l.c (priority: 26)
-[ 18% 5731/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_nanl.c (priority: 26)
-[ 18% 5732/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_erfl.c (priority: 26)
-[ 18% 5733/31340] //bionic/libm:libm.arm.map raw genrule.sbox.textproto (priority: 26)
-[ 18% 5734/31340] //external/libchrome:libmojo_jni_headers raw genrule.sbox.textproto (priority: 26)
-[ 18% 5735/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_expl.c (priority: 26)
-[ 18% 5736/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_logl.c (priority: 26)
-[ 18% 5737/31340] //system/core/libpackagelistparser:libpackagelistparser strip libpackagelistparser.so (priority: 26)
-[ 18% 5738/31340] //prebuilts/rust:libpanic_abort.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/library/panic_abort/src/lib.rs (priority: 26)
-[ 18% 5739/31340] //external/pcre:libpcre2 strip libpcre2.so (priority: 26)
-[ 18% 5740/31340] //bionic/libm:libm.arm64.map generate libm.arm64.map.txt (priority: 26)
-[ 18% 5741/31340] //prebuilts/rust:libprofiler_builtins.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/library/profiler_builtins/src/lib.rs (priority: 26)
-[ 18% 5742/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arena.cc [linux_glibc] (priority: 26)
-[ 18% 5743/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any_lite.cc [linux_glibc] (priority: 26)
-[ 18% 5744/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenaz_sampler.cc [linux_glibc] (priority: 26)
-[ 18% 5745/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenastring.cc [linux_glibc] (priority: 26)
-[ 18% 5746/31340] //external/rust/android-crates-io/crates/paste:libpaste rustc src/lib.rs [linux_glibc] (priority: 26)
-[ 18% 5747/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_enum_util.cc [linux_glibc] (priority: 26)
-[ 18% 5748/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_util.cc [linux_glibc] (priority: 26)
-[ 18% 5749/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/implicit_weak_message.cc [linux_glibc] (priority: 26)
-::notice::Recovery build heartbeat at 09:29:24 UTC
+--- build.log (6948 lines), last 150:
+[ 20% 6423/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp (priority: 25)
+[ 20% 6424/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp (priority: 25)
+[ 20% 6425/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp (priority: 25)
+[ 20% 6426/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp (priority: 25)
+[ 20% 6427/31340] //bionic/libc:libicu4x_bionic rustc bionic/icu4x.rs (priority: 25)
+[ 20% 6428/31340] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support generate toc libkeymaster4_1support.so (priority: 25)
+[ 20% 6429/31340] //system/keymaster:libkeymaster_portable strip libkeymaster_portable.so [arm] (priority: 25)
+[ 20% 6430/31340] //system/keymaster:libkeymint generate toc libkeymint.so (priority: 25)
+[ 20% 6431/31340] //hardware/interfaces/security/keymint/support:libkeymint_support generate toc libkeymint_support.so (priority: 25)
+[ 20% 6432/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp (priority: 25)
+[ 20% 6433/31340] //system/security/keystore2/src/crypto:libkeystore2_crypto generate toc libkeystore2_crypto.so (priority: 25)
+[ 20% 6434/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp (priority: 25)
+[ 20% 6435/31340] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp (priority: 25)
+[ 20% 6436/31340] //system/security/keystore:libkeystore-attestation-application-id clang++ keystore_attestation_id.cpp (priority: 25)
+system/security/keystore/keystore_attestation_id.cpp:229:14: warning: 'sk_push' is deprecated [-Wdeprecated-declarations]
+  229 |         if (!sk_push(attestation_pinfo_stack, attestation_package_info.get())) {
+      |              ^
+external/boringssl/src/include/openssl/stack.h:301:16: note: 'sk_push' has been explicitly marked deprecated here
+  301 | OPENSSL_EXPORT OPENSSL_DEPRECATED size_t sk_push(OPENSSL_STACK *sk, void *p);
+      |                ^
+external/boringssl/src/include/openssl/base.h:110:43: note: expanded from macro 'OPENSSL_DEPRECATED'
+  110 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
+      |                                           ^
+system/security/keystore/keystore_attestation_id.cpp:258:14: warning: 'sk_push' is deprecated [-Wdeprecated-declarations]
+  258 |         if (!sk_push(signature_digest_stack, asn1_item.get())) {
+      |              ^
+external/boringssl/src/include/openssl/stack.h:301:16: note: 'sk_push' has been explicitly marked deprecated here
+  301 | OPENSSL_EXPORT OPENSSL_DEPRECATED size_t sk_push(OPENSSL_STACK *sk, void *p);
+      |                ^
+external/boringssl/src/include/openssl/base.h:110:43: note: expanded from macro 'OPENSSL_DEPRECATED'
+  110 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
+      |                                           ^
+2 warnings generated.
+[ 20% 6437/31340] //system/core/fs_mgr/liblp:liblp clang++ super_layout_builder.cpp (priority: 25)
+[ 20% 6438/31340] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp (priority: 25)
+[ 20% 6439/31340] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp (priority: 25)
+[ 20% 6440/31340] //system/core/fs_mgr/liblp:liblp clang++ images.cpp (priority: 25)
+[ 20% 6441/31340] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp (priority: 25)
+[ 20% 6442/31340] //system/core/fs_mgr/liblp:liblp clang++ utility.cpp (priority: 25)
+[ 20% 6443/31340] //system/core/fs_mgr/liblp:liblp clang++ reader.cpp (priority: 25)
+[ 20% 6444/31340] //bionic/libm:libm link libm.so (priority: 25)
+[ 20% 6445/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/bsdsrc/b_tgamma.c [arm] (priority: 25)
+[ 20% 6446/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/catrig.c [arm] (priority: 25)
+[ 20% 6447/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/catrigf.c [arm] (priority: 25)
+[ 20% 6448/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acos.c [arm] (priority: 25)
+[ 20% 6449/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acosf.c [arm] (priority: 25)
+[ 20% 6450/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acosh.c [arm] (priority: 25)
+[ 20% 6451/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acoshf.c [arm] (priority: 25)
+[ 20% 6452/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_asin.c [arm] (priority: 25)
+[ 20% 6453/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_asinf.c [arm] (priority: 25)
+[ 20% 6454/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atan2.c [arm] (priority: 25)
+[ 20% 6455/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atan2f.c [arm] (priority: 25)
+[ 20% 6456/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atanh.c [arm] (priority: 25)
+[ 20% 6457/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atanhf.c [arm] (priority: 25)
+[ 20% 6458/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_cosh.c [arm] (priority: 25)
+[ 20% 6459/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_coshf.c [arm] (priority: 25)
+[ 20% 6460/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_fmod.c [arm] (priority: 25)
+[ 20% 6461/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_fmodf.c [arm] (priority: 25)
+[ 20% 6462/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_gamma.c [arm] (priority: 25)
+[ 20% 6463/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_gammaf.c [arm] (priority: 25)
+[ 20% 6464/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_gammaf_r.c [arm] (priority: 25)
+[ 20% 6465/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_gamma_r.c [arm] (priority: 25)
+[ 20% 6466/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_hypot.c [arm] (priority: 25)
+[ 20% 6467/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_hypotf.c [arm] (priority: 25)
+[ 20% 6468/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_j0f.c [arm] (priority: 25)
+[ 20% 6469/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_j0.c [arm] (priority: 25)
+[ 20% 6470/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_j1.c [arm] (priority: 25)
+[ 20% 6471/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_j1f.c [arm] (priority: 25)
+[ 20% 6472/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_jnf.c [arm] (priority: 25)
+[ 20% 6473/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_jn.c [arm] (priority: 25)
+[ 20% 6474/31340] //system/core/fs_mgr/liblp:liblp clang++ writer.cpp (priority: 25)
+[ 20% 6475/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgamma.c [arm] (priority: 25)
+[ 20% 6476/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammaf.c [arm] (priority: 25)
+[ 20% 6477/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammaf_r.c [arm] (priority: 25)
+[ 20% 6478/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_log10.c [arm] (priority: 25)
+[ 20% 6479/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgamma_r.c [arm] (priority: 25)
+[ 20% 6480/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_log10f.c [arm] (priority: 25)
+[ 20% 6481/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainder.c [arm] (priority: 25)
+[ 20% 6482/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainderf.c [arm] (priority: 25)
+[ 20% 6483/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_rem_pio2.c [arm] (priority: 25)
+[ 20% 6484/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_rem_pio2f.c [arm] (priority: 25)
+[ 20% 6485/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_scalb.c [arm] (priority: 25)
+[ 20% 6486/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_scalbf.c [arm] (priority: 25)
+[ 20% 6487/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinh.c [arm] (priority: 25)
+[ 20% 6488/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhf.c [arm] (priority: 25)
+[ 20% 6489/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_cos.c [arm] (priority: 25)
+[ 20% 6490/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_cosf.c [arm] (priority: 25)
+[ 20% 6491/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_exp.c [arm] (priority: 25)
+[ 20% 6492/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_expf.c [arm] (priority: 25)
+[ 20% 6493/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_sin.c [arm] (priority: 25)
+[ 20% 6494/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_sinf.c [arm] (priority: 25)
+[ 20% 6495/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_rem_pio2.c [arm] (priority: 25)
+[ 20% 6496/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_tan.c [arm] (priority: 25)
+[ 20% 6497/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_tanf.c [arm] (priority: 25)
+[ 20% 6498/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinh.c [arm] (priority: 25)
+[ 20% 6499/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinhf.c [arm] (priority: 25)
+[ 20% 6500/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_carg.c [arm] (priority: 25)
+[ 20% 6501/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atan.c [arm] (priority: 25)
+[ 20% 6502/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atanf.c [arm] (priority: 25)
+[ 20% 6503/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cargl.c [arm] (priority: 25)
+[ 20% 6504/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cargf.c [arm] (priority: 25)
+[ 20% 6505/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrt.c [arm] (priority: 25)
+[ 20% 6506/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrtf.c [arm] (priority: 25)
+[ 20% 6507/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ccosh.c [arm] (priority: 25)
+[ 20% 6508/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ccoshf.c [arm] (priority: 25)
+[ 20% 6509/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cexp.c [arm] (priority: 25)
+[ 20% 6510/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cimag.c [arm] (priority: 25)
+[ 20% 6511/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cexpf.c [arm] (priority: 25)
+[ 20% 6512/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cimagf.c [arm] (priority: 25)
+[ 20% 6513/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cimagl.c [arm] (priority: 25)
+[ 20% 6514/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clog.c [arm] (priority: 25)
+[ 20% 6515/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conj.c [arm] (priority: 25)
+[ 20% 6516/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogf.c [arm] (priority: 25)
+[ 20% 6517/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjf.c [arm] (priority: 25)
+[ 20% 6518/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjl.c [arm] (priority: 25)
+[ 20% 6519/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cos.c [arm] (priority: 25)
+[ 20% 6520/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cospi.c [arm] (priority: 25)
+[ 20% 6521/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpow.c [arm] (priority: 25)
+[ 20% 6522/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowf.c [arm] (priority: 25)
+[ 20% 6523/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowl.c [arm] (priority: 25)
+[ 20% 6524/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cproj.c [arm] (priority: 25)
+[ 20% 6525/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojf.c [arm] (priority: 25)
+[ 20% 6526/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creal.c [arm] (priority: 25)
+[ 20% 6527/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojl.c [arm] (priority: 25)
+[ 20% 6528/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_crealf.c [arm] (priority: 25)
+[ 20% 6529/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creall.c [arm] (priority: 25)
+[ 20% 6530/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinh.c [arm] (priority: 25)
+[ 20% 6531/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinhf.c [arm] (priority: 25)
+[ 20% 6532/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrt.c [arm] (priority: 25)
+[ 20% 6533/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtf.c [arm] (priority: 25)
+[ 20% 6534/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanh.c [arm] (priority: 25)
+[ 20% 6535/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanhf.c [arm] (priority: 25)
+[ 20% 6536/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erf.c [arm] (priority: 25)
+::notice::Recovery build heartbeat at 09:30:25 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.3Gi        37Mi       9.9Gi        10Gi
+Mem:            15Gi       4.8Gi       1.2Gi        37Mi        10Gi        10Gi
 Swap:           11Gi       129Mi        11Gi
-[ 18% 5750/31340] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_lite.cc [linux_glibc] (priority: 26)
+[ 20% 6537/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1.c [arm] (priority: 25)
+[ 20% 6538/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erff.c [arm] (priority: 25)
+[ 20% 6539/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fdim.c [arm] (priority: 25)
+[ 20% 6540/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finite.c [arm] (priority: 25)
+[ 20% 6541/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1f.c [arm] (priority: 25)
+[ 20% 6542/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finitef.c [arm] (priority: 25)
+[ 20% 6543/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmaf.c [arm] (priority: 25)
+[ 20% 6544/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmax.c [arm] (priority: 25)
+[ 20% 6545/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fma.c [arm] (priority: 25)
+[ 20% 6546/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmaxf.c [arm] (priority: 25)
+[ 20% 6547/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fminf.c [arm] (priority: 25)
+[ 20% 6548/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexp.c [arm] (priority: 25)
+[ 20% 6549/31340] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmin.c [arm] (priority: 25)
