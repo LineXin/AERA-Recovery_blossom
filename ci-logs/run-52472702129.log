@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T08:30:33Z
+stage=heartbeat time=2026-12-29T08:31:35Z
 --- uptime
-08:30:33 up  1:04,  0 users,  load average: 6.49, 6.01, 5.85
+08:31:35 up  1:05,  0 users,  load average: 6.29, 6.06, 5.89
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.1Gi        41Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       1.0Gi        41Mi        10Gi        10Gi
 Swap:           11Gi       145Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35059   33070 3493084 ninja
- 161581  161580 169480 clang++.real
-  33070   33059 134860 soong_ui
-   1974    1958 110156 Runner.Worker
-   1910    1905 104136 provjobd3831005
- 161592  161591 87744 clang++.real
- 161587  161586 87124 clang++.real
-   1958    1858 64236 Runner.Listener
-   1266    1008 33128 ExtHandler
+  35059   33070 3494552 ninja
+  33070   33059 139512 soong_ui
+ 166259  166258 129332 clang++.real
+   1974    1958 110160 Runner.Worker
+ 166264  166263 105176 clang++.real
+   1910    1905 104524 provjobd3831005
+ 166275  166274 96348 clang++.real
+ 166270  166269 95808 clang++.real
+   1958    1858 64320 Runner.Listener
+   1266    1008 33208 ExtHandler
     922       1 23260 networkd-dispat
- 161599   33057 21776 python3
-    165       1 16348 systemd-journal
+ 166282   33057 21872 python3
+    165       1 16412 systemd-journal
       1       0 15836 systemd
-    223       1 14380 systemd-resolve
 --- oom messages
 
---- build.log (18094 lines), last 150:
-[ 54% 16937/31245] //hardware/interfaces/fastboot/aidl:android.hardware.fastboot-V1-ndk strip android.hardware.fastboot-V1-ndk.so (priority: 13)
-[ 54% 16938/31245] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk generate toc android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 13)
-[ 54% 16939/31245] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 strip android.hardware.fastboot@1.1.so (priority: 13)
-[ 54% 16940/31245] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 generate toc android.hardware.gatekeeper@1.0.so [arm] (priority: 13)
-[ 54% 16941/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk strip android.hardware.health-V4-ndk.so [arm] (priority: 13)
-[ 54% 16942/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk strip android.hardware.health-V4-ndk.so (priority: 13)
-[ 54% 16943/31245] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk link android.hardware.health-translate-ndk.so (priority: 13)
-[ 54% 16944/31245] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk link android.hardware.health-V3-ndk.so (priority: 13)
-[ 54% 16945/31245] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk clang++ android/hardware/health/translate-ndk.cpp (priority: 13)
-[ 54% 16946/31245] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk clang++ android/hardware/health/translate-ndk.cpp (priority: 13)
-[ 54% 16947/31245] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk strip android.hardware.health.storage-V1-ndk.so (priority: 13)
-[ 54% 16948/31245] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 strip android.hardware.health.storage@1.0.so (priority: 13)
-[ 54% 16949/31245] target SharedLib: libtar (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libtar_intermediates/LINKED/libtar.so) (priority: 13)
-[ 54% 16950/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so [arm] (priority: 13)
-[ 54% 16951/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so (priority: 13)
-[ 54% 16952/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so (priority: 13)
-[ 54% 16953/31245] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp (priority: 13)
-[ 54% 16954/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk strip android.hardware.security.keymint-V1-ndk.so (priority: 13)
-[ 54% 16955/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk strip android.hardware.security.keymint-V1-ndk.so [arm] (priority: 13)
-[ 54% 16956/31245] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp (priority: 13)
-[ 54% 16957/31245] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 strip android.hardware.vibrator@1.1.so (priority: 13)
-[ 54% 16958/31245] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk generate toc android.hardware.weaver-V2-ndk.so [arm] (priority: 13)
-[ 54% 16959/31245] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 strip android.hardware.vibrator@1.1.so [arm] (priority: 13)
-[ 54% 16960/31245] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 generate toc android.hardware.weaver@1.0.so [arm] (priority: 13)
-[ 54% 16961/31245] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk strip android.hardware.wifi.common-V2-ndk.so (priority: 13)
-[ 54% 16962/31245] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk strip android.hardware.wifi.common-V2-ndk.so [arm] (priority: 13)
-[ 54% 16963/31245] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 strip android.hidl.token@1.0.so (priority: 13)
-[ 54% 16964/31245] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk strip android.hardware.wifi.supplicant-V4-ndk.so (priority: 13)
-[ 54% 16965/31245] //system/security/keystore2/aidl:android.security.authorization-ndk generate toc android.security.authorization-ndk.so [arm] (priority: 13)
-[ 54% 16966/31245] //system/security/keystore2/aidl:android.security.apc-ndk generate toc android.security.apc-ndk.so [arm] (priority: 13)
-[ 54% 16967/31245] //system/security/keystore2/aidl:android.security.maintenance-ndk generate toc android.security.maintenance-ndk.so [arm] (priority: 13)
-[ 54% 16968/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk strip android.system.keystore2-V1-ndk.so [arm] (priority: 13)
-[ 54% 16969/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk generate toc android.system.keystore2-V4-ndk.so [arm] (priority: 13)
-[ 54% 16970/31245] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk strip android.system.suspend-V1-ndk.so [arm] (priority: 13)
-[ 54% 16971/31245] //system/hardware/interfaces/vold:android.system.vold-V1-cpp clang++ android/system/vold/CheckpointingState.cpp (priority: 13)
-[ 54% 16972/31245] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 link android.hardware.oemlock@1.0.so (priority: 13)
-[ 54% 16973/31245] //system/hardware/interfaces/vold:android.system.vold-V1-cpp clang++ android/system/vold/IVold.cpp (priority: 13)
-[ 54% 16974/31245] //system/hardware/interfaces/vold:android.system.vold-V1-cpp clang++ android/system/vold/IVoldCheckpointListener.cpp (priority: 13)
-[ 54% 16975/31245]  (priority: 13)
-[ 54% 16976/31245] //external/one-true-awk:awkgram.tab.c generate awkgram.tab.c (priority: 13)
-external/one-true-awk/awkgram.y: warning: 44 shift/reduce conflicts [-Wconflicts-sr]
-external/one-true-awk/awkgram.y: warning: 85 reduce/reduce conflicts [-Wconflicts-rr]
-external/one-true-awk/awkgram.y: note: rerun with option '-Wcounterexamples' to generate conflict counterexamples
-[ 54% 16977/31245] //external/bc:bc-bc_help.c generate bc_help.c (priority: 13)
-[ 54% 16978/31245] //external/bc:bc-lib.c generate lib.c (priority: 13)
-[ 54% 16979/31245] //build/make/tools:check_radio_versions Precompile the python sources of check_radio_versions [linux_glibc] (priority: 13)
-[ 54% 16980/31245] //bionic/libc:crtbegin_dynamic remove addrsig crtbegin_dynamic.o (priority: 13)
-[ 54% 16981/31245] //frameworks/base/libs/androidfw:backup_flags_cc_lib clang++ com_android_server_backup.cc [arm] (priority: 13)
-[ 54% 16982/31245] //bionic/libc:crtbegin_static link crtbegin_static.o (priority: 13)
-[ 54% 16983/31245] //bionic/libc:crtbegin_static link crtbegin_static.o (priority: 13)
-[ 54% 16984/31245] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crtend_android/android_vendor_arm64_armv8-a_cortex-a53/crtend_android.o (priority: 13)
-[ 54% 16985/31245] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 13)
-[ 54% 16986/31245] //system/sepolicy:file_contexts.concat.tmp raw genrule.sbox.textproto [common] (priority: 13)
-[ 54% 16987/31245] //system/sepolicy:file_contexts.local.tmp generate file_contexts.local.tmp [common] (priority: 13)
-[ 54% 16988/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery strip e2fsdroid (priority: 13)
-[ 54% 16989/31245] //external/f2fs-tools:fsck.f2fs clang fsck/dict.c (priority: 13)
-[ 54% 16990/31245] //external/f2fs-tools:fsck.f2fs clang fsck/dir.c (priority: 13)
-[ 54% 16991/31245] //system/security/keystore2/aidl:android.security.maintenance-ndk clang++ android/security/maintenance/IKeystoreMaintenance.cpp (priority: 13)
-[ 54% 16992/31245] //external/f2fs-tools:fsck.f2fs clang fsck/dump.c (priority: 13)
-[ 54% 16993/31245] //external/f2fs-tools:fsck.f2fs clang fsck/main.c (priority: 13)
-[ 54% 16994/31245] //external/f2fs-tools:fsck.f2fs clang fsck/mkquota.c (priority: 13)
-[ 54% 16995/31245] //external/f2fs-tools:fsck.f2fs clang fsck/node.c (priority: 13)
-[ 54% 16996/31245] //external/f2fs-tools:fsck.f2fs clang fsck/quotaio.c (priority: 13)
-[ 54% 16997/31245] //external/f2fs-tools:fsck.f2fs clang fsck/quotaio_tree.c (priority: 13)
-[ 54% 16998/31245] //external/f2fs-tools:fsck.f2fs clang fsck/quotaio_v2.c (priority: 13)
-[ 54% 16999/31245] //external/f2fs-tools:fsck.f2fs clang fsck/mount.c (priority: 13)
-[ 54% 17000/31245] //external/f2fs-tools:fsck.f2fs clang fsck/segment.c (priority: 13)
-[ 54% 17001/31245] //external/f2fs-tools:fsck.f2fs clang fsck/xattr.c (priority: 13)
-[ 54% 17002/31245] //external/f2fs-tools:fsck.f2fs clang lib/libf2fs_io.c (priority: 13)
-[ 54% 17003/31245] //external/f2fs-tools:fsck.f2fs clang lib/libf2fs.c (priority: 13)
-[ 54% 17004/31245] //external/f2fs-tools:fsck.f2fs clang lib/libf2fs_zoned.c (priority: 13)
-[ 54% 17005/31245] //external/f2fs-tools:fsck.f2fs clang fsck/defrag.c (priority: 13)
-[ 54% 17006/31245] //external/f2fs-tools:fsck.f2fs clang lib/nls_utf8.c (priority: 13)
-[ 54% 17007/31245] //external/f2fs-tools:fsck.f2fs clang fsck/resize.c (priority: 13)
-[ 54% 17008/31245] //build/soong/scripts:gen_build_prop Precompile the python sources of gen_build_prop [linux_glibc] (priority: 13)
-[ 54% 17009/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/common.cpp (priority: 13)
-[ 54% 17010/31245] //external/f2fs-tools:fsck.f2fs clang fsck/fsck.c (priority: 13)
-[ 54% 17011/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/crash_handler.cpp (priority: 13)
-[ 54% 17012/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/common_posix.cpp (priority: 13)
-[ 54% 17013/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/guarded_pool_allocator.cpp (priority: 13)
-[ 54% 17014/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/mutex_posix.cpp (priority: 13)
-[ 54% 17015/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/guarded_pool_allocator_posix.cpp (priority: 13)
-[ 54% 17016/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/utilities_posix.cpp (priority: 13)
-[ 54% 17017/31245] //external/gwp_asan:gwp_asan clang++ gwp_asan/stack_trace_compressor.cpp (priority: 13)
-[ 54% 17018/31245] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/common.cpp (priority: 13)
-[ 54% 17019/31245] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/crash_handler.cpp (priority: 13)
-[ 54% 17020/31245] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/platform_specific/common_posix.cpp (priority: 13)
-[ 54% 17021/31245] //external/fmtlib:fmtlib clang++ src/format.cc (priority: 13)
-[ 54% 17022/31245] //system/core/init:init_first_stage raw librustlibs.rs (priority: 13)
-[ 54% 17023/31245] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/platform_specific/utilities_posix.cpp (priority: 13)
-[ 54% 17024/31245] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/stack_trace_compressor.cpp (priority: 13)
-[ 54% 17025/31245]  (priority: 13)
-[ 54% 17026/31245] //system/core/init:init_second_stage.recovery rustc generated_rust_staticlib/librustlibs.rs (priority: 13)
-[ 54% 17027/31245] //system/core/init:init_second_stage.recovery clang++ main.cpp (priority: 13)
-[ 54% 17028/31245] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a (priority: 13)
-[ 54% 17029/31245] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc strip libaconfig_storage_read_api_cc.so [arm] (priority: 13)
-[ 54% 17030/31245] //packages/modules/adb/crypto:libadb_crypto link libadb_crypto.so (priority: 13)
-[ 54% 17031/31245] //packages/modules/adb/tls:libadb_tls_connection link libadb_tls_connection.so (priority: 13)
-[ 54% 17032/31245] //system/sepolicy:precompiled_sepolicy Compiling cil files for precompiled_sepolicy [common] (priority: 14)
-[ 54% 17033/31245] //system/sepolicy:file_contexts.device.sorted.tmp generate file_contexts.device.sorted.tmp [common] (priority: 13)
-[ 54% 17034/31245] //system/security/keystore:keystore_cli_v2 clang++ proto/system/security/keystore/keystore_client.pb.cc (priority: 13)
-[ 54% 17035/31245] //frameworks/native/libs/adbd_auth:libadbd_auth strip libadbd_auth.so (priority: 13)
-[ 54% 17036/31245] //packages/modules/adb/libs/adbconnection:libadbconnection_server link libadbconnection_server.so (priority: 13)
-[ 54% 17037/31245] //packages/modules/adb:libadbd_core clang++ adb_io.cpp (priority: 13)
-[ 54% 17038/31245] //packages/modules/adb:libadbd_core clang++ adb.cpp (priority: 13)
-[ 54% 17039/31245] //system/security/keystore:keystore_cli_v2 clang++ keystore_cli_v2.cpp (priority: 13)
-system/security/keystore/keystore_cli_v2.cpp:704:9: warning: variable 'test_count' set but not used [-Wunused-but-set-variable]
-  704 |     int test_count = 0;
-      |         ^
-system/security/keystore/keystore_cli_v2.cpp:864:25: warning: 'listEntries' is deprecated: use listEntriesBatched instead. [-Wdeprecated-declarations]
-  864 |     auto rc = keystore->listEntries(ks2::Domain::APP, -1 /* nspace ignored */, &key_list);
-      |                         ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V5-ndk-source/gen/include/aidl/android/system/keystore2/IKeystoreService.h:66:210: note: 'listEntries' has been explicitly marked deprecated here
-   66 |   virtual ::ndk::ScopedAStatus listEntries(::aidl::android::system::keystore2::Domain in_domain, int64_t in_nspace, std::vector<::aidl::android::system::keystore2::KeyDescriptor>* _aidl_return) __attribute__((deprecated("use listEntriesBatched instead."))) = 0;
-      |                                                                                                                                                                                                                  ^
-system/security/keystore/keystore_cli_v2.cpp:1002:33: warning: 'AServiceManager_getService' is deprecated: this polls 5s, use AServiceManager_waitForService or AServiceManager_checkService [-Wdeprecated-declarations]
- 1002 |     ::ndk::SpAIBinder apcBinder(AServiceManager_getService("android.security.apc"));
-      |                                 ^
-frameworks/native/libs/binder/ndk/include_platform/android/binder_manager.h:107:3: note: 'AServiceManager_getService' has been explicitly marked deprecated here
-  107 | [[deprecated("this polls 5s, use AServiceManager_waitForService or AServiceManager_checkService")]]
-      |   ^
-3 warnings generated.
-[ 54% 17040/31245] //packages/modules/adb:libadbd_core clang++ adb_mdns.cpp (priority: 13)
-[ 54% 17041/31245] //packages/modules/adb:libadbd_core clang++ adb_listeners.cpp (priority: 13)
-[ 54% 17042/31245] //packages/modules/adb:libadbd_core clang++ adb_unique_fd.cpp (priority: 13)
-[ 54% 17043/31245] //packages/modules/adb:libadbd_core clang++ adb_trace.cpp (priority: 13)
-[ 54% 17044/31245] //packages/modules/adb:libadbd_core clang++ adb_utils.cpp (priority: 13)
-[ 54% 17045/31245] //packages/modules/adb:libadbd_core clang++ apacket_reader.cpp (priority: 13)
-[ 54% 17046/31245] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent.cpp (priority: 13)
-[ 54% 17047/31245] //packages/modules/adb:libadbd_core clang++ services.cpp (priority: 13)
-[ 54% 17048/31245] //packages/modules/adb:libadbd_core clang++ sysdeps/env.cpp (priority: 13)
-[ 54% 17049/31245] //packages/modules/adb:libadbd_core clang++ sockets.cpp (priority: 13)
-[ 54% 17050/31245] //packages/modules/adb:libadbd_core clang++ socket_spec.cpp (priority: 13)
-[ 54% 17051/31245] //packages/modules/adb:libadbd_core clang++ sysdeps/errno.cpp (priority: 13)
-[ 54% 17052/31245] //packages/modules/adb:libadbd_core clang++ types.cpp (priority: 13)
-[ 54% 17053/31245] //packages/modules/adb:libadbd_core clang++ transport_fd.cpp (priority: 13)
-[ 54% 17054/31245] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent_epoll.cpp (priority: 13)
-[ 54% 17055/31245] //packages/modules/adb:libadbd_core clang++ transport.cpp (priority: 13)
-[ 54% 17056/31245] //packages/modules/adb:libadbd_core clang++ sysdeps/posix/network.cpp (priority: 13)
-[ 54% 17057/31245] //packages/modules/adb:libadbd_core clang++ sysdeps_unix.cpp (priority: 13)
-[ 54% 17058/31245] //packages/modules/adb:libadbd_core clang++ daemon/logging.cpp (priority: 13)
-[ 54% 17059/31245] //packages/modules/adb:libadbd_core clang++ daemon/jdwp_service.cpp (priority: 13)
-[ 54% 17060/31245] //packages/modules/adb:libadbd_core clang++ daemon/adb_wifi.cpp (priority: 13)
-[ 54% 17061/31245] //packages/modules/adb:libadbd_core clang++ daemon/property_monitor.cpp (priority: 13)
-[ 54% 17062/31245] //packages/modules/adb:libadbd_core clang++ daemon/auth.cpp (priority: 13)
-::notice::Recovery build heartbeat at 08:30:33 UTC
+--- build.log (18873 lines), last 150:
+[ 56% 17679/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vswprintf.c (priority: 13)
+[ 56% 17680/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/wsetup.c (priority: 13)
+[ 56% 17681/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/wbuf.c (priority: 13)
+[ 56% 17682/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/abs.c (priority: 13)
+[ 56% 17683/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdio/vswscanf.c (priority: 13)
+[ 56% 17684/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/div.c (priority: 13)
+[ 56% 17685/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/insque.c (priority: 13)
+[ 56% 17686/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/getsubopt.c (priority: 13)
+[ 56% 17687/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/getenv.c (priority: 13)
+[ 56% 17688/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/imaxabs.c (priority: 13)
+[ 56% 17689/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/imaxdiv.c (priority: 13)
+[ 56% 17690/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/labs.c (priority: 13)
+[ 56% 17691/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/ldiv.c (priority: 13)
+[ 56% 17692/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/llabs.c (priority: 13)
+[ 56% 17693/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/lldiv.c (priority: 13)
+[ 56% 17694/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/lsearch.c (priority: 13)
+[ 56% 17695/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/recallocarray.c (priority: 13)
+[ 56% 17696/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/tfind.c (priority: 13)
+[ 56% 17697/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/remque.c (priority: 13)
+[ 56% 17698/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/setenv.c (priority: 13)
+[ 56% 17699/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/stdlib/tsearch.c (priority: 13)
+[ 56% 17700/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/memccpy.c (priority: 13)
+[ 56% 17701/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcasecmp.c (priority: 13)
+[ 56% 17702/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcasestr.c (priority: 13)
+[ 56% 17703/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcoll.c (priority: 13)
+[ 56% 17704/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcspn.c (priority: 13)
+[ 56% 17705/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strdup.c (priority: 13)
+[ 56% 17706/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strpbrk.c (priority: 13)
+[ 56% 17707/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strndup.c (priority: 13)
+[ 56% 17708/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strsep.c (priority: 13)
+[ 56% 17709/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strspn.c (priority: 13)
+[ 56% 17710/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strxfrm.c (priority: 13)
+[ 56% 17711/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strtok.c (priority: 13)
+[ 56% 17712/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcslcpy.c (priority: 13)
+[ 56% 17713/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcswidth.c (priority: 13)
+[ 56% 17714/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcat.c (priority: 13)
+[ 56% 17715/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/stpncpy.c (priority: 13)
+[ 56% 17716/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncat.c (priority: 13)
+[ 56% 17717/31245] //bionic/libc:libc_openbsd clang bionic/fts.c (priority: 13)
+[ 56% 17718/31245] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncpy.c (priority: 13)
+[ 56% 17719/31245] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/memmem.c (priority: 13)
+[ 56% 17720/31245] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/strstr.c (priority: 13)
+[ 56% 17721/31245] //bionic/libc:libc_static_dispatch clang++ arch-arm64/dynamic_function_dispatch.cpp (priority: 13)
+[ 56% 17722/31245] //bionic/libc:libc_static_dispatch clang++ arch-arm64/dynamic_function_dispatch.cpp (priority: 13)
+[ 56% 17723/31245] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 13)
+[ 56% 17724/31245] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 13)
+[ 56% 17725/31245] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 13)
+[ 56% 17726/31245] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 13)
+[ 56% 17727/31245] //bionic/libc:libc_openbsd clang++ stdio/vfprintf.cpp (priority: 13)
+[ 56% 17728/31245] //bionic/libc:libc_openbsd clang++ stdio/vfwprintf.cpp (priority: 13)
+[ 56% 17729/31245] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 13)
+[ 56% 17730/31245] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 13)
+[ 56% 17731/31245] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 13)
+[ 56% 17732/31245] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 13)
+[ 56% 17733/31245] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 13)
+[ 56% 17734/31245] //external/libcap:libcap strip libcap.so (priority: 13)
+[ 56% 17735/31245] //bionic/libc:libc_unwind_static clang++ bionic/dl_iterate_phdr_static.cpp (priority: 13)
+[ 56% 17736/31245] //bionic/libc:libc_unwind_static clang++ bionic/dl_iterate_phdr_static.cpp (priority: 13)
+[ 56% 17737/31245] //external/libcap:libcap strip libcap.so [arm] (priority: 13)
+[ 56% 17738/31245] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 13)
+[ 56% 17739/31245] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 13)
+[ 56% 17740/31245] //external/libcap:libcap clang libcap/cap_extint.c (priority: 13)
+[ 56% 17741/31245] //external/libcap:libcap clang libcap/cap_file.c (priority: 13)
+[ 56% 17742/31245] //external/libcap:libcap clang libcap/cap_flag.c (priority: 13)
+[ 56% 17743/31245] //external/libcap:libcap clang libcap/cap_proc.c (priority: 13)
+[ 56% 17744/31245] //external/libcap:libcap clang libcap/cap_text.c (priority: 13)
+[ 56% 17745/31245] //system/core/healthd:libcharger_sysprop clang++ sysprop/charger.sysprop.cpp (priority: 13)
+[ 56% 17746/31245] //external/libchrome:libchrome clang++ base/base64.cc (priority: 13)
+[ 56% 17747/31245] //external/libchrome:libchrome clang++ base/at_exit.cc (priority: 13)
+[ 56% 17748/31245] //external/libchrome:libchrome clang++ base/barrier_closure.cc (priority: 13)
+[ 56% 17749/31245] //external/libchrome:libchrome clang++ base/base_switches.cc (priority: 13)
+[ 56% 17750/31245] //external/libchrome:libchrome clang++ base/base64url.cc (priority: 13)
+[ 56% 17751/31245] //external/libchrome:libchrome clang++ base/base_paths.cc (priority: 13)
+[ 56% 17752/31245] //external/libchrome:libchrome clang++ base/big_endian.cc (priority: 13)
+[ 56% 17753/31245] //external/libchrome:libchrome clang++ base/base_paths_posix.cc (priority: 13)
+[ 56% 17754/31245] //external/libchrome:libchrome clang++ base/build_time.cc (priority: 13)
+[ 56% 17755/31245] //external/libchrome:libchrome clang++ base/callback_helpers.cc (priority: 13)
+[ 56% 17756/31245] //external/libchrome:libchrome clang++ base/callback_internal.cc (priority: 13)
+[ 56% 17757/31245] //external/libchrome:libchrome clang++ base/command_line.cc (priority: 13)
+[ 56% 17758/31245] //external/libchrome:libchrome clang++ base/debug/alias.cc (priority: 13)
+[ 56% 17759/31245] //external/libchrome:libchrome clang++ base/cpu.cc (priority: 13)
+[ 56% 17760/31245] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc (priority: 13)
+[ 56% 17761/31245] //external/libchrome:libchrome clang++ base/debug/debugger.cc (priority: 13)
+[ 56% 17762/31245] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc (priority: 13)
+[ 56% 17763/31245] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc (priority: 13)
+[ 56% 17764/31245] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc (priority: 13)
+[ 56% 17765/31245] //external/libchrome:libchrome clang++ base/debug/profiler.cc (priority: 13)
+[ 56% 17766/31245] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc (priority: 13)
+[ 56% 17767/31245] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc (priority: 13)
+[ 56% 17768/31245] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc (priority: 13)
+[ 56% 17769/31245] //external/libchrome:libchrome clang++ base/environment.cc (priority: 13)
+[ 56% 17770/31245] //external/libchrome:libchrome clang++ base/files/file.cc (priority: 13)
+[ 56% 17771/31245] //external/libchrome:libchrome clang++ base/feature_list.cc (priority: 13)
+[ 56% 17772/31245] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc (priority: 13)
+[ 56% 17773/31245] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc (priority: 13)
+[ 56% 17774/31245] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc (priority: 13)
+[ 56% 17775/31245] //external/libchrome:libchrome clang++ base/files/file_path.cc (priority: 13)
+[ 56% 17776/31245] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc (priority: 13)
+[ 56% 17777/31245] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc (priority: 13)
+[ 56% 17778/31245] //external/libchrome:libchrome clang++ base/files/file_posix.cc (priority: 13)
+[ 56% 17779/31245] //external/libchrome:libchrome clang++ base/files/file_tracing.cc (priority: 13)
+[ 56% 17780/31245] //external/libchrome:libchrome clang++ base/files/file_util.cc (priority: 13)
+[ 56% 17781/31245] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc (priority: 13)
+[ 56% 17782/31245] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc (priority: 13)
+[ 56% 17783/31245] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc (priority: 13)
+[ 56% 17784/31245] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc (priority: 13)
+[ 56% 17785/31245] //external/libchrome:libchrome clang++ base/files/scoped_file.cc (priority: 13)
+[ 56% 17786/31245] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc (priority: 13)
+[ 56% 17787/31245] //external/libchrome:libchrome clang++ base/guid.cc (priority: 13)
+[ 56% 17788/31245] //external/libchrome:libchrome clang++ base/hash.cc (priority: 13)
+[ 56% 17789/31245] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc (priority: 13)
+[ 56% 17790/31245] //external/libchrome:libchrome clang++ base/json/json_reader.cc (priority: 13)
+[ 56% 17791/31245] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc (priority: 13)
+[ 56% 17792/31245] //external/libchrome:libchrome clang++ base/json/json_parser.cc (priority: 13)
+[ 56% 17793/31245] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc (priority: 13)
+[ 56% 17794/31245] //external/libchrome:libchrome clang++ base/json/json_writer.cc (priority: 13)
+[ 56% 17795/31245] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc (priority: 13)
+[ 56% 17796/31245] //external/libchrome:libchrome clang++ base/json/string_escape.cc (priority: 13)
+[ 56% 17797/31245] //external/libchrome:libchrome clang++ base/location.cc (priority: 13)
+[ 56% 17798/31245] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc (priority: 13)
+[ 56% 17799/31245] //external/libchrome:libchrome clang++ base/md5.cc (priority: 13)
+[ 56% 17800/31245] //external/libchrome:libchrome clang++ base/logging.cc (priority: 13)
+[ 56% 17801/31245] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc (priority: 13)
+[ 56% 17802/31245] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc (priority: 13)
+[ 56% 17803/31245] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc (priority: 13)
+[ 56% 17804/31245] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc (priority: 13)
+[ 56% 17805/31245] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc (priority: 13)
+[ 56% 17806/31245] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc (priority: 13)
+[ 56% 17807/31245] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc (priority: 13)
+[ 56% 17808/31245] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc (priority: 13)
+[ 56% 17809/31245] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc (priority: 13)
+[ 57% 17810/31245] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc (priority: 13)
+[ 57% 17811/31245] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc (priority: 13)
+[ 57% 17812/31245] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc (priority: 13)
+[ 57% 17813/31245] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc (priority: 13)
+[ 57% 17814/31245] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc (priority: 13)
+[ 57% 17815/31245] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc (priority: 13)
+[ 57% 17816/31245] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc (priority: 13)
+[ 57% 17817/31245] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc (priority: 13)
+[ 57% 17818/31245] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc (priority: 13)
+[ 57% 17819/31245] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc (priority: 13)
+[ 57% 17820/31245] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc (priority: 13)
+[ 57% 17821/31245] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc (priority: 13)
+[ 57% 17822/31245] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc (priority: 13)
+[ 57% 17823/31245] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc (priority: 13)
+[ 57% 17824/31245] //external/libchrome:libchrome clang++ base/metrics/histogram.cc (priority: 13)
+::notice::Recovery build heartbeat at 08:31:35 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.1Gi        41Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       1.0Gi        41Mi        10Gi        10Gi
 Swap:           11Gi       145Mi        11Gi
-[ 54% 17063/31245] //packages/modules/adb:libadbd_core clang++ daemon/transport_socket_server.cpp (priority: 13)
