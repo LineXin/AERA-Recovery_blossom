@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-29T20:05:12Z
+stage=done time=2026-12-29T20:05:51Z
 --- uptime
-20:05:12 up  1:32,  0 users,  load average: 5.91, 6.74, 6.43
+20:05:51 up  1:33,  0 users,  load average: 4.41, 6.26, 6.28
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.7Gi        33Mi       9.5Gi        10Gi
-Swap:           11Gi       214Mi        11Gi
+Mem:            15Gi       957Mi       5.2Gi        33Mi       9.8Gi        14Gi
+Swap:           11Gi       205Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 214.2M   -1
+/dev/dm-0 partition  12G 205.8M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35240   33229 3676108 ninja
-  33229   33218 250076 soong_ui
-   1973    1957 153852 Runner.Worker
-   1795    1790 105092 provjobd1374881
- 244643  244642 87564 clang.real
- 244672  244671 78388 clang.real
- 244693  244692 57264 clang.real
-   1957    1764 56780 Runner.Listener
+   1973    1957 157548 Runner.Worker
+   1795    1790 118268 provjobd1374881
+   1957    1764 56912 Runner.Listener
    1304    1010 33180 ExtHandler
     906       1 24368 networkd-dispat
- 244691   33217 21816 python3
+ 249468   31487 21880 python3
       1       0 16028 systemd
   25428       1 15728 systemd-journal
   25429       1 13148 systemd-resolve
+    233       1 12572 systemd-udevd
+   1161       1 12236 systemd
+   1764       1 12016 hosted-compute-
+  25431       1 10976 udisksd
+  25436       1 10648 systemd-network
 --- oom messages
 
---- build.log (36156 lines), last 150:
-[ 96% 32187/33265] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc [apex31] (priority: 9)
-[ 96% 32188/33265] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc [apex31] (priority: 9)
-[ 96% 32189/33265] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc [apex31] (priority: 9)
-[ 96% 32190/33265] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc [apex31] (priority: 9)
-[ 96% 32191/33265] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc [apex31] (priority: 9)
-[ 96% 32192/33265] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc [apex31] (priority: 9)
-[ 96% 32193/33265] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc [apex31] (priority: 9)
-[ 96% 32194/33265] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc [apex31] (priority: 9)
-[ 96% 32195/33265] //external/boringssl:libssl clang++ src/ssl/ssl_credential.cc [apex31] (priority: 9)
-[ 96% 32196/33265] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc [apex31] (priority: 9)
-[ 96% 32197/33265] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc [apex31] (priority: 9)
-[ 96% 32198/33265] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc [apex31] (priority: 9)
-[ 96% 32199/33265] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc [apex31] (priority: 9)
-[ 96% 32200/33265] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc [apex31] (priority: 9)
-[ 96% 32201/33265] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc [apex31] (priority: 9)
-[ 96% 32202/33265] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc [apex31] (priority: 9)
-[ 96% 32203/33265] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc [apex31] (priority: 9)
-[ 96% 32204/33265] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc [apex31] (priority: 9)
-[ 96% 32205/33265] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc [apex31] (priority: 9)
-[ 96% 32206/33265] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc [apex31] (priority: 9)
-[ 96% 32207/33265] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc [apex31] (priority: 9)
-[ 96% 32208/33265] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc [apex31] (priority: 9)
-[ 96% 32209/33265] //external/boringssl:libssl clang++ src/ssl/tls_method.cc [apex31] (priority: 9)
-[ 96% 32210/33265] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [apex31] (priority: 9)
-[ 96% 32211/33265] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc [linux_glibc] (priority: 9)
-[ 96% 32212/33265] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc [linux_glibc] (priority: 9)
-[ 96% 32213/33265] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc [linux_glibc] (priority: 9)
-[ 96% 32214/33265] //external/boringssl:libssl clang++ src/ssl/d1_both.cc [linux_glibc] (priority: 9)
-[ 96% 32215/33265] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc [linux_glibc] (priority: 9)
-[ 96% 32216/33265] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc [linux_glibc] (priority: 9)
-[ 96% 32217/33265] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc [linux_glibc] (priority: 9)
-[ 96% 32218/33265] //external/boringssl:libssl clang++ src/ssl/encrypted_client_hello.cc [linux_glibc] (priority: 9)
-[ 96% 32219/33265] //external/boringssl:libssl clang++ src/ssl/handoff.cc [linux_glibc] (priority: 9)
-[ 96% 32220/33265] //external/boringssl:libssl clang++ src/ssl/extensions.cc [linux_glibc] (priority: 9)
-[ 96% 32221/33265] //external/boringssl:libssl clang++ src/ssl/handshake.cc [linux_glibc] (priority: 9)
-[ 96% 32222/33265] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc [linux_glibc] (priority: 9)
-[ 96% 32223/33265] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc [linux_glibc] (priority: 9)
-[ 96% 32224/33265] //external/boringssl:libssl clang++ src/ssl/s3_both.cc [linux_glibc] (priority: 9)
-[ 96% 32225/33265] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc [linux_glibc] (priority: 9)
-[ 96% 32226/33265] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc [linux_glibc] (priority: 9)
-[ 96% 32227/33265] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc [linux_glibc] (priority: 9)
-[ 96% 32228/33265] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc [linux_glibc] (priority: 9)
-[ 96% 32229/33265] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc [linux_glibc] (priority: 9)
-[ 96% 32230/33265] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc [linux_glibc] (priority: 9)
-[ 96% 32231/33265] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc [linux_glibc] (priority: 9)
-[ 96% 32232/33265] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc [linux_glibc] (priority: 9)
-[ 96% 32233/33265] //external/boringssl:libssl clang++ src/ssl/ssl_credential.cc [linux_glibc] (priority: 9)
-[ 96% 32234/33265] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc [linux_glibc] (priority: 9)
-[ 96% 32235/33265] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc [linux_glibc] (priority: 9)
-[ 96% 32236/33265] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc [linux_glibc] (priority: 9)
-[ 96% 32237/33265] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc [linux_glibc] (priority: 9)
-[ 96% 32238/33265] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc [linux_glibc] (priority: 9)
-[ 96% 32239/33265] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc [linux_glibc] (priority: 9)
-[ 96% 32240/33265] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc [linux_glibc] (priority: 9)
-[ 96% 32241/33265] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc [linux_glibc] (priority: 9)
-[ 96% 32242/33265] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc [linux_glibc] (priority: 9)
-[ 96% 32243/33265] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc [linux_glibc] (priority: 9)
-[ 96% 32244/33265] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc [linux_glibc] (priority: 9)
-[ 96% 32245/33265] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc [linux_glibc] (priority: 9)
-[ 96% 32246/33265] //system/core/libsync:libsync strip libsync.so (priority: 9)
-[ 96% 32247/33265] //external/boringssl:libssl clang++ src/ssl/tls_method.cc [linux_glibc] (priority: 9)
-[ 96% 32248/33265] //external/zlib:libz clang adler32.c [linux_glibc x86] (priority: 9)
-[ 96% 32249/33265] //external/zlib:libz clang adler32_simd.c [linux_glibc x86] (priority: 9)
-[ 96% 32250/33265] //external/zlib:libz clang cpu_features.c [linux_glibc x86] (priority: 9)
-[ 96% 32251/33265] //external/zlib:libz clang compress.c [linux_glibc x86] (priority: 9)
-[ 96% 32252/33265] //external/zlib:libz clang crc32_simd.c [linux_glibc x86] (priority: 9)
-[ 96% 32253/33265] //external/zlib:libz clang crc_folding.c [linux_glibc x86] (priority: 9)
-[ 96% 32254/33265] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc [linux_glibc] (priority: 9)
-[ 96% 32255/33265] //external/zlib:libz clang crc32.c [linux_glibc x86] (priority: 9)
-[ 96% 32256/33265] //external/zlib:libz clang gzclose.c [linux_glibc x86] (priority: 9)
-[ 96% 32257/33265] //external/zlib:libz clang gzlib.c [linux_glibc x86] (priority: 9)
-[ 96% 32258/33265] //external/zlib:libz clang gzread.c [linux_glibc x86] (priority: 9)
-[ 96% 32259/33265] //external/zlib:libz clang gzwrite.c [linux_glibc x86] (priority: 9)
-[ 96% 32260/33265] //external/zlib:libz clang infback.c [linux_glibc x86] (priority: 9)
-[ 96% 32261/33265] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [linux_glibc] (priority: 9)
-[ 96% 32262/33265] //external/zlib:libz clang inffast.c [linux_glibc x86] (priority: 9)
-[ 96% 32263/33265] //external/zlib:libz clang deflate.c [linux_glibc x86] (priority: 9)
-[ 96% 32264/33265] //external/zlib:libz clang uncompr.c [linux_glibc x86] (priority: 9)
-[ 96% 32265/33265] //external/zlib:libz clang inftrees.c [linux_glibc x86] (priority: 9)
-[ 96% 32266/33265] //external/zlib:libz clang zutil.c [linux_glibc x86] (priority: 9)
-[ 96% 32267/33265] //external/zstd:libzstd clang lib/common/debug.c [apex31] (priority: 9)
-[ 97% 32268/33265] //external/zstd:libzstd clang lib/common/error_private.c [apex31] (priority: 9)
-[ 97% 32269/33265] //external/zstd:libzstd clang lib/common/entropy_common.c [apex31] (priority: 9)
-[ 97% 32270/33265] //external/zlib:libz clang trees.c [linux_glibc x86] (priority: 9)
-[ 97% 32271/33265] //external/zstd:libzstd clang lib/common/threading.c [apex31] (priority: 9)
-[ 97% 32272/33265] //external/zstd:libzstd clang lib/common/xxhash.c [apex31] (priority: 9)
-[ 97% 32273/33265] //external/zstd:libzstd clang lib/common/pool.c [apex31] (priority: 9)
-[ 97% 32274/33265] //external/zstd:libzstd clang lib/common/fse_decompress.c [apex31] (priority: 9)
-[ 97% 32275/33265] //external/zstd:libzstd clang lib/common/zstd_common.c [apex31] (priority: 9)
-[ 97% 32276/33265] //external/zlib:libz clang inflate.c [linux_glibc x86] (priority: 9)
-[ 97% 32277/33265] //external/zstd:libzstd clang lib/compress/hist.c [apex31] (priority: 9)
-[ 97% 32278/33265] //external/zstd:libzstd clang lib/compress/fse_compress.c [apex31] (priority: 9)
-[ 97% 32279/33265] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c [apex31] (priority: 9)
-[ 97% 32280/33265] //external/zstd:libzstd clang lib/compress/zstd_compress_sequences.c [apex31] (priority: 9)
-[ 97% 32281/33265] //external/zstd:libzstd clang lib/compress/huf_compress.c [apex31] (priority: 9)
-[ 97% 32282/33265] //external/zstd:libzstd clang lib/compress/zstd_compress_superblock.c [apex31] (priority: 9)
-[ 97% 32283/33265] //external/zstd:libzstd clang lib/compress/zstd_fast.c [apex31] (priority: 9)
-[ 97% 32284/33265] //external/zstd:libzstd clang lib/compress/zstd_double_fast.c [apex31] (priority: 9)
-[ 97% 32285/33265] //external/zstd:libzstd clang lib/compress/zstd_compress.c [apex31] (priority: 9)
-[ 97% 32286/33265] //external/zstd:libzstd clang lib/compress/zstd_preSplit.c [apex31] (priority: 9)
-[ 97% 32287/33265] //external/zstd:libzstd clang lib/compress/zstd_ldm.c [apex31] (priority: 9)
-[ 97% 32288/33265] //external/zstd:libzstd clang lib/compress/zstdmt_compress.c [apex31] (priority: 9)
-[ 97% 32289/33265] //external/zstd:libzstd clang lib/compress/zstd_opt.c [apex31] (priority: 9)
-[ 97% 32290/33265] //external/zstd:libzstd clang lib/decompress/zstd_ddict.c [apex31] (priority: 9)
-[ 97% 32291/33265] //external/zstd:libzstd clang lib/decompress/huf_decompress.c [apex31] (priority: 9)
-[ 97% 32292/33265] //external/zstd:libzstd clang lib/deprecated/zbuff_common.c [apex31] (priority: 9)
-[ 97% 32293/33265] //external/zstd:libzstd clang lib/decompress/zstd_decompress.c [apex31] (priority: 9)
-[ 97% 32294/33265] //external/zstd:libzstd clang lib/deprecated/zbuff_decompress.c [apex31] (priority: 9)
-[ 97% 32295/33265] //external/zstd:libzstd clang lib/deprecated/zbuff_compress.c [apex31] (priority: 9)
-[ 97% 32296/33265] //external/zstd:libzstd clang lib/compress/zstd_lazy.c [apex31] (priority: 9)
-[ 97% 32297/33265] //external/zstd:libzstd clang lib/dictBuilder/cover.c [apex31] (priority: 9)
-[ 97% 32298/33265] //external/zstd:libzstd clang lib/dictBuilder/fastcover.c [apex31] (priority: 9)
-[ 97% 32299/33265] //external/zstd:libzstd clang lib/decompress/zstd_decompress_block.c [apex31] (priority: 9)
-[ 97% 32300/33265] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c [apex31] (priority: 9)
-[ 97% 32301/33265] //external/zstd:libzstd clang lib/dictBuilder/zdict.c [apex31] (priority: 9)
-[ 97% 32302/33265] //external/zstd:libzstd clang lib/legacy/zstd_v01.c [apex31] (priority: 9)
-[ 97% 32303/33265] //external/zstd:libzstd clang lib/legacy/zstd_v02.c [apex31] (priority: 9)
-[ 97% 32304/33265] //external/zstd:libzstd clang lib/legacy/zstd_v04.c [apex31] (priority: 9)
-[ 97% 32305/33265] //external/zstd:libzstd clang lib/legacy/zstd_v03.c [apex31] (priority: 9)
-[ 97% 32306/33265] //external/zstd:libzstd clang lib/common/debug.c [linux_glibc] (priority: 9)
-[ 97% 32307/33265] //external/zstd:libzstd clang lib/legacy/zstd_v05.c [apex31] (priority: 9)
-[ 97% 32308/33265] //external/zstd:libzstd clang lib/common/entropy_common.c [linux_glibc] (priority: 9)
-[ 97% 32309/33265] //external/zstd:libzstd clang lib/legacy/zstd_v06.c [apex31] (priority: 9)
-[ 97% 32310/33265] //external/zstd:libzstd clang lib/common/error_private.c [linux_glibc] (priority: 9)
-[ 97% 32311/33265] //external/zstd:libzstd clang lib/common/threading.c [linux_glibc] (priority: 9)
-[ 97% 32312/33265] //external/zstd:libzstd clang lib/common/pool.c [linux_glibc] (priority: 9)
-[ 97% 32313/33265] //external/zstd:libzstd clang lib/common/zstd_common.c [linux_glibc] (priority: 9)
-[ 97% 32314/33265] //external/zstd:libzstd clang lib/common/xxhash.c [linux_glibc] (priority: 9)
-[ 97% 32315/33265] //external/zstd:libzstd clang lib/common/fse_decompress.c [linux_glibc] (priority: 9)
-[ 97% 32316/33265] //external/zstd:libzstd clang lib/legacy/zstd_v07.c [apex31] (priority: 9)
-[ 97% 32317/33265] //external/zstd:libzstd clang lib/compress/hist.c [linux_glibc] (priority: 9)
-[ 97% 32318/33265] //external/zstd:libzstd clang lib/compress/fse_compress.c [linux_glibc] (priority: 9)
-[ 97% 32319/33265] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c [linux_glibc] (priority: 9)
-[ 97% 32320/33265] //external/zstd:libzstd clang lib/compress/zstd_compress_sequences.c [linux_glibc] (priority: 9)
-[ 97% 32321/33265] //external/zstd:libzstd clang lib/compress/zstd_compress_superblock.c [linux_glibc] (priority: 9)
-[ 97% 32322/33265] //external/zstd:libzstd clang lib/compress/huf_compress.c [linux_glibc] (priority: 9)
-[ 97% 32323/33265] //external/zstd:libzstd clang lib/compress/zstd_compress.c [linux_glibc] (priority: 9)
-[ 97% 32324/33265] //external/zstd:libzstd clang lib/compress/zstd_fast.c [linux_glibc] (priority: 9)
-[ 97% 32325/33265] //external/zstd:libzstd clang lib/compress/zstd_double_fast.c [linux_glibc] (priority: 9)
-[ 97% 32326/33265] //external/zstd:libzstd clang lib/compress/zstd_preSplit.c [linux_glibc] (priority: 9)
-[ 97% 32327/33265] //external/zstd:libzstd clang lib/compress/zstd_ldm.c [linux_glibc] (priority: 9)
-[ 97% 32328/33265] //external/zstd:libzstd clang lib/compress/zstdmt_compress.c [linux_glibc] (priority: 9)
-[ 97% 32329/33265] //external/zstd:libzstd clang lib/decompress/zstd_ddict.c [linux_glibc] (priority: 9)
-::notice::Recovery build heartbeat at 20:05:12 UTC
-               total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.7Gi        33Mi       9.5Gi        10Gi
-Swap:           11Gi       214Mi        11Gi
-[ 97% 32330/33265] //external/zstd:libzstd clang lib/decompress/zstd_decompress.c [linux_glibc] (priority: 9)
-[ 97% 32331/33265] //external/zstd:libzstd clang lib/compress/zstd_opt.c [linux_glibc] (priority: 9)
-[ 97% 32332/33265] //external/zstd:libzstd clang lib/deprecated/zbuff_common.c [linux_glibc] (priority: 9)
+--- build.log (37186 lines), last 150:
+[ 99% 33212/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml (priority: 6)
+[ 99% 33213/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-recovery.so (priority: 6)
+[ 99% 33214/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/lib64/libshim_beanpod.so (priority: 6)
+[ 99% 33215/33265] host Prebuilt: fec (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/fec_intermediates/fec) (priority: 6)
+[ 99% 33216/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/lib/libc++.so (priority: 6)
+[ 99% 33217/33265] host Prebuilt: fec_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj32/EXECUTABLES/fec_intermediates/fec32) (priority: 6)
+[ 99% 33218/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/root/init.environ.rc (priority: 6)
+[ 99% 33219/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/plat_file_contexts (priority: 6)
+[ 99% 33220/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/plat_service_contexts (priority: 6)
+[ 99% 33221/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/plat_property_contexts (priority: 6)
+[ 99% 33222/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system_ext_file_contexts (priority: 6)
+[ 99% 33223/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system_ext_service_contexts (priority: 6)
+[ 99% 33224/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/system_ext_property_contexts (priority: 6)
+[ 99% 33225/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor_file_contexts (priority: 6)
+[ 99% 33226/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor_service_contexts (priority: 6)
+[ 99% 33227/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor_property_contexts (priority: 6)
+[ 99% 33228/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/odm_file_contexts (priority: 6)
+[ 99% 33229/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/odm_property_contexts (priority: 6)
+[ 99% 33230/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/product_file_contexts (priority: 6)
+[ 99% 33231/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/product_service_contexts (priority: 6)
+[ 99% 33232/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/product_property_contexts (priority: 6)
+[ 99% 33233/33265] Target recovery buildinfo: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/prop.default (priority: 6)
+[ 99% 33234/33265] //packages/modules/adb:adbd inject version symbol [linux_glibc] (priority: 6)
+[ 99% 33235/33265] //external/avb:avbtool embedded python archive [linux_glibc] (priority: 6)
+[ 99% 33236/33265] Target ramdisk: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk.img (priority: 6)
+[ 99% 33237/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/fec (priority: 5)
+[ 99% 33238/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/fec32 (priority: 5)
+[ 99% 33239/33265] //system/tools/mkbootimg:mkbootimg Precompile the python sources of mkbootimg [linux_glibc] (priority: 6)
+[ 99% 33240/33265] host Prebuilt: avbtool (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool) (priority: 5)
+[ 99% 33241/33265] host Prebuilt: libadbd_auth (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_auth_intermediates/libadbd_auth.so) (priority: 5)
+[ 99% 33242/33265] host Prebuilt: libadbd_fs (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_fs_intermediates/libadbd_fs.so) (priority: 5)
+[ 99% 33243/33265] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc] (priority: 5)
+[ 99% 33244/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/avbtool (priority: 4)
+[ 99% 33245/33265] //packages/modules/adb:adbd strip adbd [linux_glibc] (priority: 5)
+[ 99% 33246/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/lib64/libadbd_auth.so (priority: 4)
+[ 99% 33247/33265] host Prebuilt: adbd (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd) (priority: 4)
+[ 99% 33248/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/lib64/libadbd_fs.so (priority: 4)
+[ 99% 33249/33265] host Prebuilt: mkbootimg (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg) (priority: 4)
+[ 99% 33250/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootimg (priority: 3)
+[ 99% 33251/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/dtb.img (priority: 3)
+[ 99% 33252/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/adbd (priority: 3)
+[ 99% 33253/33265] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
+[ 99% 33254/33265] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
+[ 99% 33255/33265] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
+[ 99% 33256/33265] target Prebuilt: adbd.com.android.adbd (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
+[ 99% 33257/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/apex/com.android.adbd/bin/adbd (priority: 4)
+[ 99% 33258/33265] //system/sepolicy:sepolicy.recovery Compiling cil files for sepolicy.recovery [common] (priority: 8)
+[ 99% 33259/33265] target Prebuilt: sepolicy.recovery (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/ETC/sepolicy.recovery_intermediates/sepolicy.recovery) (priority: 7)
+[ 99% 33260/33265] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/sepolicy (priority: 6)
+[ 99% 33261/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 5)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_Before_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION= TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/vendor_ramdisk MKBOOTIMG=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/xiaomi/blossom/prebuilt/dtbo.img --dtb /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 99.87.36 --os_patch_level 2127-12-31 BOARD_MKBOOTIMG_ARGS="--base 0x40078000 --pagesize 2048 --ramdisk_offset 0x11a88000 --tags_offset 0x07808000 --kernel_offset 0x00008000 --second_offset 0x00e88000 --dtb_offset 0x07808000 --header_version 2" TARGET_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img BOARD_BOOTIMAGE_PARTITION_SIZE=67108864 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT= INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT= BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT= ORANGEFOX_CALLING_CARD=2.0 recovery_ramdisk=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img
+#########################################################################
+Building AERA Recovery Project...
+-- Setting up environment variables
+-- ARM64 arch detected. Copying ARM64 binaries
+-- Symlinking "resetprop" ...
+-- This build will use magiskboot for patching boot images ...
+-- Backing up /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root//sbin/magiskboot to: /tmp/fox_build_tmp/ ...
+-- Replacing any built-in "lzma" command with our own full version ...
+-- Copying bash ...
+-- Replacing the "sh" applet with bash ...
+-- Cleaning up any ash stragglers...
+-- Copying nano editor ...
+-- Copying the GNU "tar" binary (gnutar) ...
+-- Copying the GNU "sed" binary (gnused) ...
+-- Copying the GNU "grep" binary ...
+-- Copying the "zstd" binary ...
+-- Copying the "lz4" binary ...
+-- Copying the AERA InfoZip "zip" binary ...
+-- Changing the recovery system partition to "/dev/block/mapper/system" 
+-- Changing the recovery vendor partition to "/dev/block/mapper/vendor" 
+-- This build will use /persist for its internal settings ... 
+-- This build will use /persist for its stuff ... 
+-- Omitting the aapt binary ...
+-- Omitting the aapt binary (it is useless if the app manager is not enabled) ...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+-- Generating the build ID 
+-- Saving some original file sizes 
+-- Building the recovery image, using the official AOSP recovery image builder ...
+[ 99% 33262/33265] ----- Making uncompressed recovery ramdisk ------ (priority: 4)
+[ 99% 33263/33265] ----- Making compressed recovery ramdisk ------ (priority: 3)
+[ 99% 33264/33265] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img (priority: 2)
+[100% 33265/33265] build recoveryimage (priority: 1)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_After_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION= TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/vendor_ramdisk MKBOOTIMG=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/xiaomi/blossom/prebuilt/dtbo.img --dtb /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 99.87.36 --os_patch_level 2127-12-31 BOARD_MKBOOTIMG_ARGS="--base 0x40078000 --pagesize 2048 --ramdisk_offset 0x11a88000 --tags_offset 0x07808000 --kernel_offset 0x00008000 --second_offset 0x00e88000 --dtb_offset 0x07808000 --header_version 2" TARGET_OUT=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img INSTALLED_BOOTIMAGE_TARGET=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/boot.img BOARD_BOOTIMAGE_PARTITION_SIZE=67108864 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT= INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 androidboot.selinux=permissive androidboot.init_fatal_reboot_target=bootloader kpti=off quiet loglevel=3 cgroup_disable=pressure cgroup.memory=nokmem,nosocket nodebugmon noirqdebug ORANGEFOX_CALLING_CARD=4.0 recovery_ramdisk=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/ramdisk-recovery.img
+#########################################################################
+-- Setting up environment variables
+-- This is a system-as-root build ...
+-- Copying recovery: "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery.img" --> "/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.img" 
+-- Creating the AERA zip installer ...
+- Creating /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip for deployment ...
+-- Changing the recovery system partition to "/dev/block/mapper/system" 
+-- Changing the recovery vendor partition to "/dev/block/mapper/vendor" 
+-- This build will use /persist for its stuff ... 
+-- This build will use /persist for its settings ... 
+-- Deleting the initd addon ...
+- Running ZIP command: zip --exclude=*.git* -r9 /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip .
+  adding: META-INF/ (stored 0%)
+  adding: META-INF/debug/ (stored 0%)
+  adding: META-INF/debug/default.prop (deflated 74%)
+  adding: META-INF/debug/fox_build_vars.txt (deflated 55%)
+  adding: META-INF/com/ (stored 0%)
+  adding: META-INF/com/google/ (stored 0%)
+  adding: META-INF/com/google/android/ (stored 0%)
+  adding: META-INF/com/google/android/aera-installer (deflated 71%)
+  adding: META-INF/com/google/android/updater-script (stored 0%)
+  adding: META-INF/com/google/android/update-binary (deflated 71%)
+  adding: INSTALL.txt (deflated 41%)
+  adding: recovery.img (deflated 2%)
+  adding: sdcard/ (stored 0%)
+  adding: sdcard/AERA/ (stored 0%)
+  adding: sdcard/AERA/aera.bashrc (deflated 47%)
+  adding: sdcard/AERA/Files/ (stored 0%)
+enter new zip file comment (end with .):
+- Running ZIP command: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/vendor/recovery/signature/sign_zip.sh -z /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+- Signing /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip ...
+-- Creating md5 for /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+- Finished:
+---------------------------------
+ -rw-r--r-- 1 runner runner 65682054 Dec 29 20:05 /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+---------------------------------
+
+
+
+        █████╗ ███████╗██████╗  █████╗
+       ██╔══██╗██╔════╝██╔══██╗██╔══██╗
+       ███████║█████╗  ██████╔╝███████║
+       ██╔══██║██╔══╝  ██╔══██╗██╔══██║
+       ██║  ██║███████╗██║  ██║██║  ██║
+       ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+                 RECOVERY PROJECT R1.0
+
+
+=================Finished building AERA R1.0=================
+
+Recovery image: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.img
+          MD5: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.img.md5
+
+Recovery zip: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip
+          MD5: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/AERA-R1.0-Beta-Unofficial-blossom.zip.md5
+
+==================================================================
+
+#### build completed successfully (01:13:45 (hh:mm:ss)) ####
+
