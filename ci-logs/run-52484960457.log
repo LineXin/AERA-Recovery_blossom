@@ -1,6 +1,6 @@
-stage=heartbeat time=2026-12-29T09:52:08Z
+stage=heartbeat time=2026-12-29T09:53:10Z
 --- uptime
-09:52:08 up  1:03,  0 users,  load average: 5.85, 5.86, 5.79
+09:53:10 up  1:04,  0 users,  load average: 6.35, 6.02, 5.85
 --- free
 total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.7Gi       1.3Gi        40Mi         9Gi        10Gi
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35108   33125 3491160 ninja
-  33125   33116 132952 soong_ui
- 154941  154930 110732 ld.lld
+  35108   33125 3492476 ninja
+ 157826  157825 175592 clang++.real
+  33125   33116 134376 soong_ui
+ 157832  157831 131200 clang++.real
    1975    1959 106552 Runner.Worker
-   1809    1804 106368 provjobd1191991
- 154849  154842 81244 ld.lld
-   1959    1779 69192 Runner.Listener
- 154942  154936 67740 ld.lld
+   1809    1804 106012 provjobd1191991
+   1959    1779 69280 Runner.Listener
+ 157848  157843 67508 ld.lld
+ 157869  157868 43408 clang.real
    1309    1021 32588 ExtHandler
- 154930  154929 30860 clang++.real
- 154936  154935 30408 clang++.real
- 154842  154841 30388 clang++.real
- 155006  155005 30140 clang++.real
+ 157843  157842 30776 clang++.real
     919       1 25448 networkd-dispat
+ 157867   33114 21804 python3
+    164       1 16516 systemd-journal
 --- oom messages
 
---- build.log (16916 lines), last 150:
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:29:6: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
-   29 | std::wstring_convert<std::codecvt_utf8_utf16<char16_t>,char16_t> gConvert;
-      |      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:20:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3192:12: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3192 |     return to_bytes(__wstr.data(), __wstr.data() + __wstr.size());
-      |            ^
-bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:32:18: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-   32 |         return gConvert.to_bytes(input_str);
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-3 warnings generated.
-[ 51% 16040/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpStorage.cpp (priority: 14)
-[ 51% 16041/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpUtils.cpp (priority: 14)
-[ 51% 16042/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/mtp_MtpServer.cpp (priority: 14)
-[ 51% 16043/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/twrpMtp.cpp (priority: 14)
-[ 51% 16044/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/btree.cpp (priority: 14)
-[ 51% 16045/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/mtp_MtpDatabase.cpp (priority: 14)
-[ 51% 16046/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/node.cpp (priority: 14)
-[ 51% 16047/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpDescriptors.cpp (priority: 14)
-[ 51% 16048/31340] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libasyncio_intermediates/libasyncio.so.toc (priority: 14)
-[ 51% 16049/31340] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libusbhost_intermediates/libusbhost.so.toc (priority: 14)
-[ 51% 16050/31340] target Prebuilt: libtwrpinstall (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/STATIC_LIBRARIES/libtwrpinstall_intermediates/libtwrpinstall.a) (priority: 14)
-[ 51% 16051/31340] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libusbhost.so (priority: 14)
-[ 51% 16052/31340] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/recovery/root/system/lib64/libext2_e2p.so (priority: 14)
-[ 51% 16053/31340] Install: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/check_prop_prefix (priority: 14)
-[ 51% 16054/31340] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/IStats.aidl (priority: 14)
-[ 51% 16055/31340] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/VendorAtom.aidl (priority: 14)
-[ 51% 16056/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpFfsHandle.cpp (priority: 14)
-bootable/recovery/mtp/ffs/MtpFfsHandle.cpp:218:6: warning: variable 'ret' set but not used [-Wunused-but-set-variable]
-  218 |         int ret = 0;
-      |             ^
+--- build.log (17460 lines), last 150:
+[ 52% 16336/31340] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp (priority: 14)
+[ 52% 16337/31340] //external/f2fs-tools:libf2fs_fmt static link libf2fs_fmt.a (priority: 14)
+[ 52% 16338/31340] //system/extras/f2fs_utils:libf2fs_sparseblock strip libf2fs_sparseblock.so [arm] (priority: 14)
+[ 52% 16339/31340] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so [arm] (priority: 14)
+[ 52% 16340/31340] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so (priority: 14)
+[ 52% 16341/31340] //system/core/libcutils:libcutils_sockets header-abi-dumper android_get_control_file.cpp [arm] (priority: 14)
+[ 52% 16342/31340] //external/freetype:libft2 generate toc libft2.so (priority: 14)
+[ 52% 16343/31340] //system/extras/libfscrypt:libfscrypt strip libfscrypt.so [arm] (priority: 14)
+[ 52% 16344/31340] //bootable/recovery/fuse_sideload:libfusesideload generate toc libfusesideload.so (priority: 14)
+[ 52% 16345/31340] //external/freetype:libft2 link libft2.so [arm] (priority: 14)
+[ 52% 16346/31340] //bootable/recovery/fuse_sideload:libfusesideload link libfusesideload.so [arm] (priority: 14)
+[ 52% 16347/31340] //system/core/gatekeeperd:libgatekeeper_aidl strip libgatekeeper_aidl.so [arm] (priority: 14)
+[ 52% 16348/31340] //packages/modules/Gki/sysprop:libgkiprops sysprop android/sysprop/GkiProperties.sysprop (priority: 14)
+[ 52% 16349/31340] //system/sepolicy/compat/libgenfslabelsversion:libgenfslabelsversion.ffi rustc src/lib.rs (priority: 14)
+[ 52% 16350/31340] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp (priority: 14)
+[ 52% 16351/31340] //system/gsid:libgsi link libgsi.so (priority: 14)
+[ 52% 16352/31340] //hardware/libhardware:libhardware link libhardware.so (priority: 14)
+[ 52% 16353/31340] //system/gsid:libgsi strip libgsi.so (priority: 14)
+[ 52% 16354/31340] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so (priority: 14)
+[ 52% 16355/31340] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a (priority: 14)
+[ 52% 16356/31340] //system/tools/hidl/utils:libhidl-gen-utils link libhidl-gen-utils.so [arm] (priority: 14)
+[ 52% 16357/31340] //hardware/libhardware_legacy:libhardware_legacy link libhardware_legacy.so (priority: 14)
+[ 52% 16358/31340] //system/libhwbinder:libhwbinder strip libhwbinder.so [arm] (priority: 14)
+[ 52% 16359/31340] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so (priority: 14)
+[ 52% 16360/31340] //external/ntfs-3g:libfuse-lite link libfuse-lite.so (priority: 14)
+[ 52% 16361/31340] //bionic/libc:libicu4x_bionic clippy bionic/icu4x.rs (priority: 14)
+[ 52% 16362/31340] //external/icu/icu4c/source/i18n:libicui18n generate toc libicui18n.so (priority: 14)
+[ 52% 16363/31340] //system/incremental_delivery/incfs:libincfs link libincfs.so [arm] (priority: 14)
+[ 52% 16364/31340] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a (priority: 14)
+[ 52% 16365/31340] //system/core/init:libinit protoc persistent_properties.proto (priority: 14)
+[ 52% 16366/31340] //system/core/init:libinit protoc property_service.proto (priority: 14)
+[ 52% 16367/31340] //system/core/init:libinit protoc subcontext.proto (priority: 14)
+[ 52% 16368/31340] //system/core/init:libinit clang++ capabilities.cpp (priority: 14)
+[ 52% 16369/31340] //system/core/init:libinit clang++ action_parser.cpp (priority: 14)
+[ 52% 16370/31340] //system/core/init:libinit clang++ action_manager.cpp (priority: 14)
+[ 52% 16371/31340] //system/core/init:libinit clang++ action.cpp (priority: 14)
+[ 52% 16372/31340] //system/core/init:libinit clang++ epoll.cpp (priority: 14)
+[ 52% 16373/31340] //system/core/init:libinit clang++ import_parser.cpp (priority: 14)
+[ 52% 16374/31340] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 14)
+[ 52% 16375/31340] //system/core/init:libinit clang++ keychords.cpp (priority: 14)
+[ 52% 16376/31340] //system/core/init:libinit clang++ property_type.cpp (priority: 14)
+[ 52% 16377/31340] //system/core/init:libinit clang++ parser.cpp (priority: 14)
+[ 52% 16378/31340] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 14)
+[ 52% 16379/31340] //system/core/init:libinit clang++ service_list.cpp (priority: 14)
+[ 52% 16380/31340] //system/core/init:libinit clang++ service_utils.cpp (priority: 14)
+[ 52% 16381/31340] //system/core/init:libinit clang++ service.cpp (priority: 14)
+system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
+  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
+      |              ^
+system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
+   82 | [[deprecated("Unsupported in memcg v2")]]
+      |   ^
 1 warning generated.
-[ 51% 16057/31340] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/VendorAtomValue.aidl (priority: 14)
-[ 51% 16058/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/MtpFfsCompatHandle.cpp (priority: 14)
-[ 51% 16059/31340] target  C++: libtwrpmtp-ffs <= bootable/recovery/mtp/ffs/PosixAsyncIO.cpp (priority: 14)
-[ 51% 16060/31340] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 link android.hardware.boot@1.2.so (priority: 14)
-[ 51% 16061/31340] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk link android.hardware.confirmationui-V1-ndk.so [arm] (priority: 14)
-[ 51% 16062/31340] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/types.cpp (priority: 14)
-[ 51% 16063/31340] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 strip android.hardware.confirmationui@1.0.so [arm] (priority: 14)
-[ 51% 16064/31340] //hardware/interfaces/fastboot/aidl:android.hardware.fastboot-V1-ndk link android.hardware.fastboot-V1-ndk.so (priority: 14)
-[ 51% 16065/31340] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk strip android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 14)
-[ 51% 16066/31340] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 strip android.hardware.gatekeeper@1.0.so [arm] (priority: 14)
-[ 51% 16067/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp (priority: 14)
-[ 51% 16068/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp (priority: 14)
-[ 51% 16069/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingState.cpp (priority: 14)
-[ 51% 16070/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealth.cpp (priority: 14)
-[ 51% 16071/31340] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 link android.hardware.fastboot@1.1.so (priority: 14)
-[ 51% 16072/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryPartStatus.cpp (priority: 14)
-[ 51% 16073/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryStatus.cpp (priority: 14)
-[ 51% 16074/31340] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 clang++ android/hardware/authsecret/1.0/AuthSecretAll.cpp (priority: 14)
-[ 51% 16075/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealthData.cpp (priority: 14)
-[ 51% 16076/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/DiskStats.cpp (priority: 14)
-[ 51% 16077/31340] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/StatsAll.cpp (priority: 14)
-[ 51% 16078/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/HealthInfo.cpp (priority: 14)
-[ 51% 16079/31340] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk generate toc android.hardware.health-V4-ndk.so (priority: 14)
-[ 51% 16080/31340] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk link android.hardware.health-V4-ndk.so [arm] (priority: 14)
-[ 51% 16081/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/StorageInfo.cpp (priority: 14)
-[ 51% 16082/31340] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk link android.hardware.health-V4-ndk.so (priority: 14)
-[ 51% 16083/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealth.cpp (priority: 14)
-[ 51% 16084/31340] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk link android.hardware.health.storage-V1-ndk.so (priority: 14)
-[ 51% 16085/31340] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so (priority: 14)
-[ 51% 16086/31340] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp (priority: 14)
-[ 51% 16087/31340] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so (priority: 14)
-[ 51% 16088/31340] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so [arm] (priority: 14)
-[ 51% 16089/31340] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 link android.hardware.health.storage@1.0.so (priority: 14)
-[ 51% 16090/31340] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp (priority: 14)
-[ 51% 16091/31340] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk clang++ android/hardware/health/translate-ndk.cpp (priority: 14)
-[ 51% 16092/31340] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so (priority: 14)
-[ 51% 16093/31340] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp (priority: 14)
-[ 51% 16094/31340] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk link android.hardware.security.keymint-V1-ndk.so (priority: 14)
-[ 51% 16095/31340] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp (priority: 14)
-[ 51% 16096/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
-[ 51% 16097/31340] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk link android.hardware.security.keymint-V1-ndk.so [arm] (priority: 14)
-[ 51% 16098/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
-[ 51% 16099/31340] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp (priority: 14)
-[ 51% 16100/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/Effect.aidl (priority: 14)
-[ 51% 16101/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
-[ 51% 16102/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibrator.aidl (priority: 14)
-[ 51% 16103/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
-[ 51% 16104/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
-[ 51% 16105/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
-[ 51% 16106/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
-[ 51% 16107/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/Effect.aidl (priority: 14)
-[ 51% 16108/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibrator.aidl (priority: 14)
-[ 51% 16109/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
-[ 51% 16110/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl (priority: 14)
-[ 51% 16111/31340] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/OemLockAll.cpp (priority: 14)
-[ 51% 16112/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl (priority: 14)
-[ 51% 16113/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl (priority: 14)
-[ 51% 16114/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
-[ 51% 16115/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
-[ 51% 16116/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl (priority: 14)
-[ 51% 16117/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
-[ 51% 16118/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
-[ 51% 16119/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl (priority: 14)
-[ 51% 16120/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl (priority: 14)
-[ 51% 16121/31340] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl (priority: 14)
-[ 51% 16122/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl (priority: 14)
-[ 51% 16123/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl (priority: 14)
-[ 51% 16124/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl (priority: 14)
-[ 51% 16125/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl (priority: 14)
-[ 51% 16126/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl (priority: 14)
-[ 51% 16127/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl (priority: 14)
-[ 51% 16128/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl (priority: 14)
-[ 51% 16129/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl (priority: 14)
-[ 51% 16130/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl (priority: 14)
-[ 51% 16131/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl (priority: 14)
-[ 51% 16132/31340] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl (priority: 14)
-[ 51% 16133/31340] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 link android.hardware.vibrator@1.1.so [arm] (priority: 14)
-[ 51% 16134/31340] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk strip android.hardware.weaver-V2-ndk.so [arm] (priority: 14)
-[ 51% 16135/31340] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 strip android.hardware.weaver@1.0.so [arm] (priority: 14)
-[ 51% 16136/31340] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk link android.hardware.wifi.common-V2-ndk.so (priority: 14)
-[ 51% 16137/31340] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk link android.hardware.wifi.common-V2-ndk.so [arm] (priority: 14)
-[ 51% 16138/31340] HIDL c++-sources: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2_genc++/gen/android/hardware/vibrator/1.2/VibratorAll.cpp' (priority: 14)
-[ 51% 16139/31340] HIDL c++-headers: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => '/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2_genc++_headers/gen/android/hardware/vibrator/1.2/IVibrator.h' (priority: 14)
-[ 51% 16140/31340] //system/security/keystore2/aidl:android.security.apc-ndk strip android.security.apc-ndk.so [arm] (priority: 14)
-[ 51% 16141/31340] //system/security/keystore2/aidl:android.security.authorization-ndk strip android.security.authorization-ndk.so [arm] (priority: 14)
-::notice::Recovery build heartbeat at 09:52:07 UTC
+[ 52% 16382/31340] //system/core/init:libinit clang++ tokenizer.cpp (priority: 14)
+[ 52% 16383/31340] //system/core/init:libinit clang++ service_parser.cpp (priority: 14)
+[ 52% 16384/31340] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 14)
+[ 52% 16385/31340] //system/core/init:libinit clang++ subcontext.cpp (priority: 14)
+[ 52% 16386/31340] //system/core/init:libinit clang++ util.cpp (priority: 14)
+[ 52% 16387/31340] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 14)
+[ 52% 16388/31340] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 14)
+[ 52% 16389/31340] //system/core/init:libinit clang++ bootchart.cpp (priority: 14)
+[ 52% 16390/31340] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 14)
+[ 52% 16391/31340] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 14)
+[ 52% 16392/31340] //system/core/init:libinit clang++ devices.cpp (priority: 14)
+[ 52% 16393/31340] //system/core/init:libinit clang++ builtins.cpp (priority: 14)
+[ 52% 16394/31340] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 14)
+[ 52% 16395/31340] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 14)
+[ 52% 16396/31340] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 14)
+[ 52% 16397/31340] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 14)
+[ 52% 16398/31340] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 14)
+[ 52% 16399/31340] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 14)
+[ 52% 16400/31340] //system/core/init:libinit clang++ mount_handler.cpp (priority: 14)
+[ 52% 16401/31340] //system/core/init:libinit clang++ init.cpp (priority: 14)
+[ 52% 16402/31340] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 14)
+[ 52% 16403/31340] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 14)
+[ 52% 16404/31340] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 14)
+[ 52% 16405/31340] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 14)
+[ 52% 16406/31340] //system/core/init:libinit clang++ security.cpp (priority: 14)
+[ 52% 16407/31340] //system/core/init:libinit clang++ property_service.cpp (priority: 14)
+[ 52% 16408/31340] //system/core/init:libinit clang++ selabel.cpp (priority: 14)
+[ 52% 16409/31340] //system/core/init:libinit clang++ reboot.cpp (priority: 14)
+[ 52% 16410/31340] //system/core/init:libinit clang++ switch_root.cpp (priority: 14)
+[ 52% 16411/31340] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 14)
+[ 52% 16412/31340] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 14)
+[ 52% 16413/31340] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 14)
+[ 52% 16414/31340] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 14)
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 52% 16415/31340] //bootable/recovery/install:libinstall static link libinstall.a (priority: 14)
+[ 52% 16416/31340] //packages/modules/Connectivity/staticlibs/native/ip_checksum:libip_checksum static link libip_checksum.a (priority: 14)
+[ 52% 16417/31340] //external/libjpeg-turbo:libjpeg generate toc libjpeg.so (priority: 14)
+[ 52% 16418/31340] //external/libjpeg-turbo:libjpeg link libjpeg.so [arm] (priority: 14)
+[ 52% 16419/31340] //system/core/init:libinit clang++ selinux.cpp (priority: 14)
+[ 52% 16420/31340] //external/jsoncpp:libjsoncpp link libjsoncpp.so [arm] (priority: 14)
+[ 52% 16421/31340] //system/security/keystore:libkeystore-attestation-application-id strip libkeystore-attestation-application-id.so [arm] (priority: 14)
+[ 52% 16422/31340] //system/security/keystore-engine:libkeystore-engine-wifi-hidl link libkeystore-engine-wifi-hidl.so (priority: 14)
+[ 52% 16423/31340] //system/vold:libkeystoreinfo strip libkeystoreinfo.so [arm] (priority: 14)
+[ 52% 16424/31340] //external/jsoncpp:libjsoncpp link libjsoncpp.so (priority: 14)
+[ 52% 16425/31340] //system/core/libkeyutils:libkeyutils strip libkeyutils.so [arm] (priority: 14)
+[ 52% 16426/31340] //system/core/init:libinit clang++ ueventd.cpp (priority: 14)
+[ 52% 16427/31340] //system/security/keystore2/legacykeystore:liblegacykeystore-rust clippy lib.rs (priority: 14)
+[ 52% 16428/31340] //system/vold:libkeystoreinfo clang++ KeystoreInfo.cpp (priority: 14)
+[ 52% 16429/31340] //system/logging/logd:liblogd_binder gen aidl (priority: 14)
+[ 52% 16430/31340] //system/logging/logwrapper:liblogwrap strip liblogwrap.so (priority: 14)
+[ 52% 16431/31340] //system/extras/partition_tools:liblpdump strip liblpdump.so (priority: 14)
+[ 52% 16432/31340] //system/extras/partition_tools:liblpdump protoc dynamic_partitions_device_info.proto [arm] (priority: 14)
+[ 52% 16433/31340] //system/extras/partition_tools/aidl:liblpdump_interface-cpp strip liblpdump_interface-cpp.so (priority: 14)
+[ 52% 16434/31340] //system/core/init:libinit clang++ ueventd_parser.cpp (priority: 14)
+[ 52% 16435/31340] //external/lz4/lib:liblz4 generate toc liblz4.so (priority: 14)
+[ 52% 16436/31340] //external/magisk-prebuilt/systemproperties:libmagisksystemproperties static link libmagisksystemproperties.a (priority: 14)
+[ 52% 16437/31340] //external/magisk-prebuilt/systemproperties:libmagisksystemproperties static link libmagisksystemproperties.a (priority: 14)
+[ 52% 16438/31340] //external/magisk-prebuilt/utils:libmagiskutils static link libmagiskutils.a (priority: 14)
+[ 52% 16439/31340] //external/magisk-prebuilt/utils:libmagiskutils static link libmagiskutils.a (priority: 14)
+[ 52% 16440/31340] //system/security/keystore2/src/km_compat:libkm_compat link libkm_compat.so [arm] (priority: 14)
+[ 52% 16441/31340] //external/mdnsresponder:libmdnssd clang mDNSShared/dnssd_clientlib.c (priority: 14)
+[ 52% 16442/31340] //system/memory/lmkd:liblmkd_utils clang++ liblmkd_utils.cpp (priority: 14)
+[ 52% 16443/31340] //external/mdnsresponder:libmdnssd clang mDNSShared/dnssd_ipc.c (priority: 14)
+[ 52% 16444/31340] //external/minijail:libminijail_gen_syscall generate libsyscalls.c (priority: 14)
+[ 52% 16445/31340] //external/minijail:libminijail_gen_constants generate libconstants.c (priority: 14)
+[ 52% 16446/31340] //external/mdnsresponder:libmdnssd clang mDNSShared/dnssd_clientstub.c (priority: 14)
+[ 52% 16447/31340] //bootable/recovery/minui:libminui static link libminui.a (priority: 14)
+[ 52% 16448/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics_fbdev.cpp (priority: 14)
+[ 52% 16449/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ resources.cpp (priority: 14)
+[ 52% 16450/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics.cpp (priority: 14)
+[ 52% 16451/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics_utils.cpp (priority: 14)
+[ 52% 16452/31340] //external/lz4/lib:liblz4 link liblz4.so (priority: 14)
+[ 52% 16453/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ truetype.cpp (priority: 14)
+[ 52% 16454/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics_drm.cpp (priority: 14)
+[ 52% 16455/31340] //bootable/recovery/minuitwrp:libminuitwrp clang++ events.cpp (priority: 14)
+[ 52% 16456/31340] //system/core/libmodprobe:libmodprobe clang++ exthandler.cpp (priority: 14)
+[ 52% 16457/31340] //system/core/libmodprobe:libmodprobe clang++ libmodprobe_ext.cpp (priority: 14)
+[ 52% 16458/31340] //system/core/libmodprobe:libmodprobe clang++ exthandler.cpp (priority: 14)
+[ 52% 16459/31340] //external/magisk-prebuilt/external:libnanopb static link libnanopb.a (priority: 14)
+[ 52% 16460/31340] //external/magisk-prebuilt/external:libnanopb static link libnanopb.a (priority: 14)
+[ 52% 16461/31340] //system/core/libmodprobe:libmodprobe clang++ libmodprobe.cpp (priority: 14)
+[ 52% 16462/31340] //external/libncurses:libncurses_recovery clang ncurses/base/define_key.c (priority: 14)
+::notice::Recovery build heartbeat at 09:53:09 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       4.7Gi       1.3Gi        40Mi         9Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
-[ 51% 16142/31340] //system/security/keystore2/aidl:android.security.maintenance-ndk strip android.security.maintenance-ndk.so [arm] (priority: 14)
+[ 52% 16463/31340] //external/libncurses:libncurses_recovery clang ncurses/base/key_defined.c (priority: 14)
+[ 52% 16464/31340] //system/core/libmodprobe:libmodprobe clang++ libmodprobe_ext.cpp (priority: 14)
