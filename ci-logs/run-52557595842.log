@@ -1,38 +1,34 @@
-stage=heartbeat time=2026-12-29T16:19:49Z
+stage=heartbeat time=2026-12-29T16:20:50Z
 --- uptime
-16:19:49 up 29 min,  0 users,  load average: 5.40, 4.19, 2.62
+16:20:50 up 30 min,  0 users,  load average: 5.39, 4.41, 2.80
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi        10Gi       211Mi        37Mi       5.0Gi       4.8Gi
+Mem:            15Gi        11Gi       901Mi        37Mi       3.3Gi       3.8Gi
 Swap:           11Gi       125Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 125.5M   -1
+/dev/dm-0 partition  12G 125.4M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34777   34774 10346132 soong_build
-   1920    1916 105868 provjobd2506714
-   2006    1991 102372 Runner.Worker
-   1991    1863 61272 Runner.Listener
-   1238     998 35312 ExtHandler
-  33150   33138 34816 soong_ui
+  34777   34774 11344352 soong_build
+   1920    1916 106168 provjobd2506714
+   2006    1991 103388 Runner.Worker
+   1991    1863 61496 Runner.Listener
+   1238     998 35320 ExtHandler
+  33150   33138 34764 soong_ui
     917       1 25756 networkd-dispat
-  34877   33136 21860 python3
+  34915   33136 21820 python3
     998       1 16792 Daemon
-    164       1 16460 systemd-journal
+    164       1 16588 systemd-journal
       1       0 15972 systemd
     219       1 14588 systemd-resolve
-   1863       1 14416 hosted-compute-
+   1863       1 14264 hosted-compute-
     982       1 13820 udisksd
 --- oom messages
 
---- build.log (233 lines), last 150:
-BUILD_ID=BP2A.250605.031.A2
-OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
-SOONG_ONLY=false
-============================================
+--- build.log (237 lines), last 150:
 [100% 1/1] bootstrap blueprint
 Running globs...
 [  1% 2/130] compile /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/bin/go/blueprint-gobtools/pkg/github.com/google/blueprint/gobtools.a
@@ -178,4 +174,8 @@ Swap:           11Gi       125Mi        11Gi
 ::notice::Recovery build heartbeat at 16:19:48 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi        10Gi       227Mi        37Mi       5.0Gi       4.8Gi
+Swap:           11Gi       125Mi        11Gi
+::notice::Recovery build heartbeat at 16:20:50 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi        11Gi       901Mi        37Mi       3.3Gi       3.8Gi
 Swap:           11Gi       125Mi        11Gi
