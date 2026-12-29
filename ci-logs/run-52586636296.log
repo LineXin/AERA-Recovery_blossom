@@ -1,181 +1,181 @@
-stage=heartbeat time=2026-12-29T18:58:17Z
+stage=heartbeat time=2026-12-29T18:59:18Z
 --- uptime
-18:58:17 up 26 min,  0 users,  load average: 3.64, 5.23, 3.65
+18:59:18 up 27 min,  0 users,  load average: 3.97, 4.96, 3.65
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       7.4Gi       3.2Gi        35Mi       5.4Gi       8.2Gi
-Swap:           11Gi       176Mi        11Gi
+Mem:            15Gi       4.5Gi       3.0Gi        35Mi       8.4Gi        11Gi
+Swap:           11Gi       178Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
-/dev/dm-0 partition  12G 176.1M   -1
+/dev/dm-0 partition  12G 178.4M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35078   33229 6792752 ckati
-   1973    1957 114900 Runner.Worker
-   1795    1790 105740 provjobd1374881
-   1957    1764 60300 Runner.Listener
-   1304    1010 41008 ExtHandler
-  33229   33218 33160 soong_ui
+  35240   33229 3596400 ninja
+   1973    1957 122348 Runner.Worker
+   1795    1790 105372 provjobd1374881
+  36308   36307 87028 clang++.real
+  36321   36320 71000 clang++.real
+  36315   36314 67396 clang++.real
+   1957    1764 60428 Runner.Listener
+  36332   36331 54348 clang++.real
+   1304    1010 41100 ExtHandler
+  33229   33218 34364 soong_ui
     906       1 25628 networkd-dispat
-  35190   33217 21904 python3
-   1010       1 16372 Daemon
+  36329   33217 21888 python3
       1       0 15960 systemd
-  25428       1 14060 systemd-journal
-  25429       1 13136 systemd-resolve
-   1764       1 12852 hosted-compute-
-    233       1 12768 systemd-udevd
+  25428       1 14420 systemd-journal
 --- oom messages
 
---- build.log (402 lines), last 150:
-[ 92% 132/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/installs-twrp_blossom.mk ...
-[ 93% 133/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/Android-twrp_blossom.mk ...
-[ 93% 134/143] including build/make/target/board/android-info.mk ...
-[ 94% 135/143] including art/Android.mk ...
-[ 95% 136/143] including bootable/recovery/Android.mk ...
-bootable/recovery/aera_build.mk:782: warning: 'BOARD_BOOT_HEADER_VERSION' is not set. Defaulting to v1
-bootable/recovery/aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
-warning: Not a git repository. Use --no-index to compare two paths outside a working tree
-usage: git diff --no-index [<options>] <path> <path> [<pathspec>...]
-
-Diff output format options
-    -p, --patch           generate patch
-    -s, --no-patch        suppress diff output
-    -u                    generate patch
-    -U, --unified[=<n>]   generate diffs with <n> lines context
-    -W, --[no-]function-context
-                          generate diffs with <n> lines context
-    --raw                 generate the diff in raw format
-    --patch-with-raw      synonym for '-p --raw'
-    --patch-with-stat     synonym for '-p --stat'
-    --numstat             machine friendly --stat
-    --shortstat           output only the last line of --stat
-    -X, --dirstat[=<param1>,<param2>...]
-                          output the distribution of relative amount of changes for each sub-directory
-    --cumulative          synonym for --dirstat=cumulative
-    --dirstat-by-file[=<param1>,<param2>...]
-                          synonym for --dirstat=files,<param1>,<param2>...
-    --check               warn if changes introduce conflict markers or whitespace errors
-    --summary             condensed summary such as creations, renames and mode changes
-    --name-only           show only names of changed files
-    --name-status         show only names and status of changed files
-    --stat[=<width>[,<name-width>[,<count>]]]
-                          generate diffstat
-    --stat-width <width>  generate diffstat with a given width
-    --stat-name-width <width>
-                          generate diffstat with a given name width
-    --stat-graph-width <width>
-                          generate diffstat with a given graph width
-    --stat-count <count>  generate diffstat with limited lines
-    --[no-]compact-summary
-                          generate compact summary in diffstat
-    --binary              output a binary diff that can be applied
-    --[no-]full-index     show full pre- and post-image object names on the "index" lines
-    --[no-]color[=<when>] show colored diff
-    --ws-error-highlight <kind>
-                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
-    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
-    --[no-]abbrev[=<n>]   use <n> digits to display object names
-    --src-prefix <prefix> show the given source prefix instead of "a/"
-    --dst-prefix <prefix> show the given destination prefix instead of "b/"
-    --line-prefix <prefix>
-                          prepend an additional prefix to every line of output
-    --no-prefix           do not show any source or destination prefix
-    --default-prefix      use default prefixes a/ and b/
-    --inter-hunk-context <n>
-                          show context between diff hunks up to the specified number of lines
-    --output-indicator-new <char>
-                          specify the character to indicate a new line instead of '+'
-    --output-indicator-old <char>
-                          specify the character to indicate an old line instead of '-'
-    --output-indicator-context <char>
-                          specify the character to indicate a context instead of ' '
-
-Diff rename options
-    -B, --break-rewrites[=<n>[/<m>]]
-                          break complete rewrite changes into pairs of delete and create
-    -M, --find-renames[=<n>]
-                          detect renames
-    -D, --irreversible-delete
-                          omit the preimage for deletes
-    -C, --find-copies[=<n>]
-                          detect copies
-    --[no-]find-copies-harder
-                          use unmodified files as source to find copies
-    --no-renames          disable rename detection
-    --[no-]rename-empty   use empty blobs as rename source
-    --[no-]follow         continue listing the history of a file beyond renames
-    -l <n>                limit to cheap rename/copy detection if the number of rename/copy targets exceeds this value
-
-Diff algorithm options
-    --minimal             produce the smallest possible diff
-    -w, --ignore-all-space
-                          ignore whitespace when comparing lines
-    -b, --ignore-space-change
-                          ignore changes in amount of whitespace
-    --ignore-space-at-eol ignore changes in whitespace at EOL
-    --ignore-cr-at-eol    ignore carrier-return at the end of line
-    --ignore-blank-lines  ignore changes whose lines are all blank
-    -I, --[no-]ignore-matching-lines <regex>
-                          ignore changes whose all lines match <regex>
-    --[no-]indent-heuristic
-                          heuristic to shift diff hunk boundaries for easy reading
-    --patience            generate diff using the "patience diff" algorithm
-    --histogram           generate diff using the "histogram diff" algorithm
-    --diff-algorithm <algorithm>
-                          choose a diff algorithm
-    --anchored <text>     generate diff using the "anchored diff" algorithm
-    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
-    --word-diff-regex <regex>
-                          use <regex> to decide what a word is
-    --color-words[=<regex>]
-                          equivalent to --word-diff=color --word-diff-regex=<regex>
-    --[no-]color-moved[=<mode>]
-                          moved lines of code are colored differently
-    --[no-]color-moved-ws <mode>
-                          how white spaces are ignored in --color-moved
-
-Other diff options
-    --[no-]relative[=<prefix>]
-                          when run from subdir, exclude changes outside and show relative paths
-    -a, --[no-]text       treat all files as text
-    -R                    swap two inputs, reverse the diff
-    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
-    --[no-]quiet          disable all output of the program
-    --[no-]ext-diff       allow an external diff helper to be executed
-    --[no-]textconv       run external text conversion filters when comparing binary files
-    --ignore-submodules[=<when>]
-                          ignore changes to submodules in the diff generation
-    --submodule[=<format>]
-                          specify how differences in submodules are shown
-    --ita-invisible-in-index
-                          hide 'git add -N' entries from the index
-    --ita-visible-in-index
-                          treat 'git add -N' entries as real in the index
-    -S <string>           look for differences that change the number of occurrences of the specified string
-    -G <regex>            look for differences that change the number of occurrences of the specified regex
-    --pickaxe-all         show all changes in the changeset with -S or -G
-    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
-    -O <file>             control the order in which files appear in the output
-    --rotate-to <path>    show the change in the specified path first
-    --skip-to <path>      skip the output to the specified path
-    --find-object <object-id>
-                          look for differences that change the number of occurrences of the specified object
-    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
-                          select files by diff type
-    --max-depth <depth>   maximum tree depth to recurse
-    --output <file>       output to a specific file
-
-bootable/recovery/prebuilt/Android.mk:486: warning: vendor_hw:  bootable/recovery/prebuilt/relink.sh /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/recovery/root/vendor/bin/hw 
-bootable/recovery/orscmd/../aera_build.mk:782: warning: 'BOARD_BOOT_HEADER_VERSION' is not set. Defaulting to v1
-bootable/recovery/orscmd/../aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
-[ 95% 137/143] including device/qcom/twrp-common/Android.mk ...
-[ 96% 138/143] including device/xiaomi/blossom/Android.mk ...
-[ 97% 139/143] including external/magisk-prebuilt/Android.mk ...
-[ 97% 140/143] including vendor/twrp/Android.mk ...
-[ 98% 141/143] including /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/late-twrp_blossom.mk ...
-::notice::Recovery build heartbeat at 18:58:17 UTC
+--- build.log (619 lines), last 150:
+[  0% 173/33265] //external/icu/icu4c/source/common:libicuuc clang++ charstr.cpp [linux_glibc] (priority: 75)
+[  0% 174/33265] //external/icu/icu4c/source/common:libicuuc clang++ cstring.cpp [linux_glibc] (priority: 75)
+[  0% 175/33265] //external/icu/icu4c/source/common:libicuuc clang++ dtintrv.cpp [linux_glibc] (priority: 75)
+[  0% 176/33265] //external/icu/icu4c/source/common:libicuuc clang++ cstr.cpp [linux_glibc] (priority: 75)
+[  0% 177/33265] //external/icu/icu4c/source/common:libicuuc clang++ dictionarydata.cpp [linux_glibc] (priority: 75)
+[  0% 178/33265] //external/icu/icu4c/source/common:libicuuc clang++ errorcode.cpp [linux_glibc] (priority: 75)
+[  0% 179/33265] //external/icu/icu4c/source/common:libicuuc clang++ dictbe.cpp [linux_glibc] (priority: 75)
+[  0% 180/33265] //external/icu/icu4c/source/common:libicuuc clang++ edits.cpp [linux_glibc] (priority: 75)
+[  0% 181/33265] //external/icu/icu4c/source/common:libicuuc clang++ emojiprops.cpp [linux_glibc] (priority: 75)
+[  0% 182/33265] //external/icu/icu4c/source/common:libicuuc clang++ icuplug.cpp [linux_glibc] (priority: 75)
+[  0% 183/33265] //external/icu/icu4c/source/common:libicuuc clang++ filteredbrk.cpp [linux_glibc] (priority: 75)
+[  0% 184/33265] //external/icu/icu4c/source/common:libicuuc clang++ icudataver.cpp [linux_glibc] (priority: 75)
+[  0% 185/33265] //external/icu/icu4c/source/common:libicuuc clang++ filterednormalizer2.cpp [linux_glibc] (priority: 75)
+[  0% 186/33265] //external/icu/icu4c/source/common:libicuuc clang++ loadednormalizer2impl.cpp [linux_glibc] (priority: 75)
+[  0% 187/33265] //external/icu/icu4c/source/common:libicuuc clang++ localeprioritylist.cpp [linux_glibc] (priority: 75)
+[  0% 188/33265] //external/icu/icu4c/source/common:libicuuc clang++ localebuilder.cpp [linux_glibc] (priority: 75)
+[  0% 189/33265] //external/icu/icu4c/source/common:libicuuc clang++ localematcher.cpp [linux_glibc] (priority: 75)
+[  0% 190/33265] //external/icu/icu4c/source/common:libicuuc clang++ locavailable.cpp [linux_glibc] (priority: 75)
+[  0% 191/33265] //external/icu/icu4c/source/common:libicuuc clang++ locbased.cpp [linux_glibc] (priority: 75)
+[  0% 192/33265] //external/icu/icu4c/source/common:libicuuc clang++ locdistance.cpp [linux_glibc] (priority: 75)
+[  0% 193/33265] //external/icu/icu4c/source/common:libicuuc clang++ locdispnames.cpp [linux_glibc] (priority: 75)
+[  0% 194/33265] //external/icu/icu4c/source/common:libicuuc clang++ locdspnm.cpp [linux_glibc] (priority: 75)
+[  0% 195/33265] //external/icu/icu4c/source/common:libicuuc clang++ loclikely.cpp [linux_glibc] (priority: 75)
+[  0% 196/33265] //external/icu/icu4c/source/common:libicuuc clang++ loclikelysubtags.cpp [linux_glibc] (priority: 75)
+[  0% 197/33265] //external/icu/icu4c/source/common:libicuuc clang++ locid.cpp [linux_glibc] (priority: 75)
+[  0% 198/33265] //external/icu/icu4c/source/common:libicuuc clang++ locmap.cpp [linux_glibc] (priority: 75)
+[  0% 199/33265] //external/icu/icu4c/source/common:libicuuc clang++ locresdata.cpp [linux_glibc] (priority: 75)
+[  0% 200/33265] //external/icu/icu4c/source/common:libicuuc clang++ lsr.cpp [linux_glibc] (priority: 75)
+[  0% 201/33265] //external/icu/icu4c/source/common:libicuuc clang++ locutil.cpp [linux_glibc] (priority: 75)
+[  0% 202/33265] //external/icu/icu4c/source/common:libicuuc clang++ messagepattern.cpp [linux_glibc] (priority: 75)
+[  0% 203/33265] //external/icu/icu4c/source/common:libicuuc clang++ mlbe.cpp [linux_glibc] (priority: 75)
+[  0% 204/33265] //external/icu/icu4c/source/common:libicuuc clang++ lstmbe.cpp [linux_glibc] (priority: 75)
+[  0% 205/33265] //external/icu/icu4c/source/common:libicuuc clang++ parsepos.cpp [linux_glibc] (priority: 75)
+[  0% 206/33265] //external/icu/icu4c/source/common:libicuuc clang++ normalizer2.cpp [linux_glibc] (priority: 75)
+[  0% 207/33265] //external/icu/icu4c/source/common:libicuuc clang++ patternprops.cpp [linux_glibc] (priority: 75)
+[  0% 208/33265] //external/icu/icu4c/source/common:libicuuc clang++ normlzr.cpp [linux_glibc] (priority: 75)
+[  0% 209/33265] //external/icu/icu4c/source/common:libicuuc clang++ pluralmap.cpp [linux_glibc] (priority: 75)
+[  0% 210/33265] //external/icu/icu4c/source/common:libicuuc clang++ propsvec.cpp [linux_glibc] (priority: 75)
+[  0% 211/33265] //external/icu/icu4c/source/common:libicuuc clang++ punycode.cpp [linux_glibc] (priority: 75)
+[  0% 212/33265] //external/icu/icu4c/source/common:libicuuc clang++ propname.cpp [linux_glibc] (priority: 75)
+[  0% 213/33265] //external/icu/icu4c/source/common:libicuuc clang++ normalizer2impl.cpp [linux_glibc] (priority: 75)
+[  0% 214/33265] //external/icu/icu4c/source/common:libicuuc clang++ putil.cpp [linux_glibc] (priority: 75)
+[  0% 215/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbi_cache.cpp [linux_glibc] (priority: 75)
+[  0% 216/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbidata.cpp [linux_glibc] (priority: 75)
+[  0% 217/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbi.cpp [linux_glibc] (priority: 75)
+[  0% 218/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbinode.cpp [linux_glibc] (priority: 75)
+[  0% 219/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbirb.cpp [linux_glibc] (priority: 75)
+[  0% 220/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbisetb.cpp [linux_glibc] (priority: 75)
+[  0% 221/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbiscan.cpp [linux_glibc] (priority: 75)
+[  0% 222/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbistbl.cpp [linux_glibc] (priority: 75)
+[  0% 223/33265] //external/icu/icu4c/source/common:libicuuc clang++ resbund_cnv.cpp [linux_glibc] (priority: 75)
+[  0% 224/33265] //external/icu/icu4c/source/common:libicuuc clang++ restrace.cpp [linux_glibc] (priority: 75)
+[  0% 225/33265] //external/icu/icu4c/source/common:libicuuc clang++ resbund.cpp [linux_glibc] (priority: 75)
+[  0% 226/33265] //external/icu/icu4c/source/common:libicuuc clang++ rbbitblb.cpp [linux_glibc] (priority: 75)
+[  0% 227/33265] //external/icu/icu4c/source/common:libicuuc clang++ resource.cpp [linux_glibc] (priority: 75)
+[  0% 228/33265] //external/icu/icu4c/source/common:libicuuc clang++ ruleiter.cpp [linux_glibc] (priority: 75)
+[  0% 229/33265] //external/icu/icu4c/source/common:libicuuc clang++ schriter.cpp [linux_glibc] (priority: 75)
+[  0% 230/33265] //external/icu/icu4c/source/common:libicuuc clang++ servlk.cpp [linux_glibc] (priority: 75)
+[  0% 231/33265] //external/icu/icu4c/source/common:libicuuc clang++ serv.cpp [linux_glibc] (priority: 75)
+[  0% 232/33265] //external/icu/icu4c/source/common:libicuuc clang++ servlkf.cpp [linux_glibc] (priority: 75)
+[  0% 233/33265] //external/icu/icu4c/source/common:libicuuc clang++ servls.cpp [linux_glibc] (priority: 75)
+[  0% 234/33265] //external/icu/icu4c/source/common:libicuuc clang++ servnotf.cpp [linux_glibc] (priority: 75)
+[  0% 235/33265] //external/icu/icu4c/source/common:libicuuc clang++ servrbf.cpp [linux_glibc] (priority: 75)
+[  0% 236/33265] //external/icu/icu4c/source/common:libicuuc clang++ servslkf.cpp [linux_glibc] (priority: 75)
+[  0% 237/33265] //external/icu/icu4c/source/common:libicuuc clang++ sharedobject.cpp [linux_glibc] (priority: 75)
+[  0% 238/33265] //external/icu/icu4c/source/common:libicuuc clang++ simpleformatter.cpp [linux_glibc] (priority: 75)
+[  0% 239/33265] //external/icu/icu4c/source/common:libicuuc clang++ static_unicode_sets.cpp [linux_glibc] (priority: 75)
+[  0% 240/33265] //external/icu/icu4c/source/common:libicuuc clang++ stringtriebuilder.cpp [linux_glibc] (priority: 75)
+[  0% 241/33265] //external/icu/icu4c/source/common:libicuuc clang++ stringpiece.cpp [linux_glibc] (priority: 75)
+[  0% 242/33265] //external/icu/icu4c/source/common:libicuuc clang++ uarrsort.cpp [linux_glibc] (priority: 75)
+[  0% 243/33265] //external/icu/icu4c/source/common:libicuuc clang++ ubiditransform.cpp [linux_glibc] (priority: 75)
+[  0% 244/33265] //external/icu/icu4c/source/common:libicuuc clang++ ubidi_props.cpp [linux_glibc] (priority: 75)
+[  0% 245/33265] //external/icu/icu4c/source/common:libicuuc clang++ ubidiln.cpp [linux_glibc] (priority: 75)
+[  0% 246/33265] //external/icu/icu4c/source/common:libicuuc clang++ ubidi.cpp [linux_glibc] (priority: 75)
+[  0% 247/33265] //external/icu/icu4c/source/common:libicuuc clang++ ubidiwrt.cpp [linux_glibc] (priority: 75)
+[  0% 248/33265] //external/icu/icu4c/source/common:libicuuc clang++ ubrk.cpp [linux_glibc] (priority: 75)
+[  0% 249/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucasemap_titlecase_brkiter.cpp [linux_glibc] (priority: 75)
+[  0% 250/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucat.cpp [linux_glibc] (priority: 75)
+[  0% 251/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucase.cpp [linux_glibc] (priority: 75)
+[  0% 252/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucasemap.cpp [linux_glibc] (priority: 75)
+[  0% 253/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucharstrie.cpp [linux_glibc] (priority: 75)
+[  0% 254/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucharstriebuilder.cpp [linux_glibc] (priority: 75)
+[  0% 255/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucharstrieiterator.cpp [linux_glibc] (priority: 75)
+[  0% 256/33265] //external/icu/icu4c/source/common:libicuuc clang++ uchar.cpp [linux_glibc] (priority: 75)
+[  0% 257/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucmndata.cpp [linux_glibc] (priority: 75)
+[  0% 258/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucln_cmn.cpp [linux_glibc] (priority: 75)
+[  0% 259/33265] //external/icu/icu4c/source/common:libicuuc clang++ uchriter.cpp [linux_glibc] (priority: 75)
+[  0% 260/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv.cpp [linux_glibc] (priority: 75)
+[  0% 261/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_cb.cpp [linux_glibc] (priority: 75)
+[  0% 262/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv2022.cpp [linux_glibc] (priority: 75)
+[  0% 263/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_bld.cpp [linux_glibc] (priority: 75)
+[  0% 264/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_cnv.cpp [linux_glibc] (priority: 75)
+[  0% 265/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_err.cpp [linux_glibc] (priority: 75)
+[  0% 266/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_ct.cpp [linux_glibc] (priority: 75)
+[  0% 267/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_ext.cpp [linux_glibc] (priority: 75)
+[  0% 268/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_io.cpp [linux_glibc] (priority: 75)
+[  0% 269/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_set.cpp [linux_glibc] (priority: 75)
+[  0% 270/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_lmb.cpp [linux_glibc] (priority: 75)
+[  0% 271/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u16.cpp [linux_glibc] (priority: 75)
+[  0% 272/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u32.cpp [linux_glibc] (priority: 75)
+[  0% 273/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u7.cpp [linux_glibc] (priority: 75)
+[  0% 274/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u8.cpp [linux_glibc] (priority: 75)
+[  0% 275/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvbocu.cpp [linux_glibc] (priority: 75)
+[  0% 276/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvdisp.cpp [linux_glibc] (priority: 75)
+[  0% 277/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvhz.cpp [linux_glibc] (priority: 75)
+[  0% 278/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvisci.cpp [linux_glibc] (priority: 75)
+[  0% 279/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvlat1.cpp [linux_glibc] (priority: 75)
+[  0% 280/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucol_swp.cpp [linux_glibc] (priority: 75)
+[  0% 281/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvscsu.cpp [linux_glibc] (priority: 75)
+[  0% 282/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvsel.cpp [linux_glibc] (priority: 75)
+[  0% 283/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucnvmbcs.cpp [linux_glibc] (priority: 75)
+[  0% 284/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucptrie.cpp [linux_glibc] (priority: 75)
+[  0% 285/33265] //external/icu/icu4c/source/common:libicuuc clang++ udatamem.cpp [linux_glibc] (priority: 75)
+[  0% 286/33265] //external/icu/icu4c/source/common:libicuuc clang++ udataswp.cpp [linux_glibc] (priority: 75)
+[  0% 287/33265] //external/icu/icu4c/source/common:libicuuc clang++ uenum.cpp [linux_glibc] (priority: 75)
+[  0% 288/33265] //external/icu/icu4c/source/common:libicuuc clang++ udata.cpp [linux_glibc] (priority: 75)
+[  0% 289/33265] //external/icu/icu4c/source/common:libicuuc clang++ ucurr.cpp [linux_glibc] (priority: 75)
+[  0% 290/33265] //external/icu/icu4c/source/common:libicuuc clang++ uhash.cpp [linux_glibc] (priority: 75)
+[  0% 291/33265] //external/icu/icu4c/source/common:libicuuc clang++ uhash_us.cpp [linux_glibc] (priority: 75)
+[  0% 292/33265] //external/icu/icu4c/source/common:libicuuc clang++ uidna.cpp [linux_glibc] (priority: 75)
+[  0% 293/33265] //external/icu/icu4c/source/common:libicuuc clang++ uinit.cpp [linux_glibc] (priority: 75)
+[  0% 294/33265] //external/icu/icu4c/source/common:libicuuc clang++ uinvchar.cpp [linux_glibc] (priority: 75)
+[  0% 295/33265] //external/icu/icu4c/source/common:libicuuc clang++ ulist.cpp [linux_glibc] (priority: 75)
+[  0% 296/33265] //external/icu/icu4c/source/common:libicuuc clang++ uiter.cpp [linux_glibc] (priority: 75)
+[  0% 297/33265] //external/icu/icu4c/source/common:libicuuc clang++ ulocale.cpp [linux_glibc] (priority: 75)
+[  0% 298/33265] //external/icu/icu4c/source/common:libicuuc clang++ uloc_keytype.cpp [linux_glibc] (priority: 75)
+[  0% 299/33265] //external/icu/icu4c/source/common:libicuuc clang++ uloc.cpp [linux_glibc] (priority: 75)
+[  0% 300/33265] //external/icu/icu4c/source/common:libicuuc clang++ umath.cpp [linux_glibc] (priority: 75)
+[  0% 301/33265] //external/icu/icu4c/source/common:libicuuc clang++ umapfile.cpp [linux_glibc] (priority: 75)
+[  0% 302/33265] //external/icu/icu4c/source/common:libicuuc clang++ uloc_tag.cpp [linux_glibc] (priority: 75)
+[  0% 303/33265] //external/icu/icu4c/source/common:libicuuc clang++ ulocbuilder.cpp [linux_glibc] (priority: 75)
+[  0% 304/33265] //external/icu/icu4c/source/common:libicuuc clang++ umutex.cpp [linux_glibc] (priority: 75)
+[  0% 305/33265] //external/icu/icu4c/source/common:libicuuc clang++ unifilt.cpp [linux_glibc] (priority: 75)
+[  0% 306/33265] //external/icu/icu4c/source/common:libicuuc clang++ unifunct.cpp [linux_glibc] (priority: 75)
+[  0% 307/33265] //external/icu/icu4c/source/common:libicuuc clang++ umutablecptrie.cpp [linux_glibc] (priority: 75)
+[  0% 308/33265] //external/icu/icu4c/source/common:libicuuc clang++ unifiedcache.cpp [linux_glibc] (priority: 75)
+[  0% 309/33265] //external/icu/icu4c/source/common:libicuuc clang++ unames.cpp [linux_glibc] (priority: 75)
+[  0% 310/33265] //external/icu/icu4c/source/common:libicuuc clang++ uniset_closure.cpp [linux_glibc] (priority: 75)
+[  0% 311/33265] //external/icu/icu4c/source/common:libicuuc clang++ uniset.cpp [linux_glibc] (priority: 75)
+[  0% 312/33265] //external/icu/icu4c/source/common:libicuuc clang++ uniset_props.cpp [linux_glibc] (priority: 75)
+[  0% 313/33265] //external/icu/icu4c/source/common:libicuuc clang++ unisetspan.cpp [linux_glibc] (priority: 75)
+[  0% 314/33265] //external/icu/icu4c/source/common:libicuuc clang++ unistr_case.cpp [linux_glibc] (priority: 75)
+[  0% 315/33265] //external/icu/icu4c/source/common:libicuuc clang++ unistr_case_locale.cpp [linux_glibc] (priority: 75)
+[  0% 316/33265] //external/icu/icu4c/source/common:libicuuc clang++ unistr.cpp [linux_glibc] (priority: 75)
+[  0% 317/33265] //external/icu/icu4c/source/common:libicuuc clang++ unistr_cnv.cpp [linux_glibc] (priority: 75)
+::notice::Recovery build heartbeat at 18:59:18 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       7.4Gi       3.2Gi        35Mi       5.4Gi       8.2Gi
-Swap:           11Gi       176Mi        11Gi
+Mem:            15Gi       4.5Gi       3.1Gi        35Mi       8.4Gi        11Gi
+Swap:           11Gi       178Mi        11Gi
+[  0% 318/33265] //external/icu/icu4c/source/common:libicuuc clang++ unistr_props.cpp [linux_glibc] (priority: 75)
