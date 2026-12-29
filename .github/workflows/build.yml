@@ -109,6 +109,38 @@ jobs:
           mkdir -p frameworks/base/core/java
           cp -r "$GITHUB_WORKSPACE/device/xiaomi/blossom/ci/androidjava/." frameworks/base/core/java/
           mv frameworks/base/core/java/Android.bp.stub frameworks/base/core/java/Android.bp
+          # ART's conscrypt-host helper is only for host-side ART tests.
+          # Disable its Android variant: it has no device dex jar and breaks
+          # Make's legacy Soong prebuilt checks in recovery builds.
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          path = Path("art/build/Android.bp")
+          text = path.read_text()
+          marker = 'name: "conscrypt-host",'
+          if text.count(marker) != 1:
+              raise SystemExit(f"Expected one conscrypt-host module in {path}")
+          start = text.rfind("java_library {", 0, text.index(marker))
+          end = text.index("\n}", text.index(marker)) + 2
+          block = text[start:end]
+          if "hostdex: true" not in block or 'sdk_version: "core_platform"' not in block:
+              raise SystemExit("conscrypt-host module does not match expected ART definition")
+          if re.search(r"android:\\s*\\{\\s*enabled:\\s*false", block):
+              print("conscrypt-host Android variant already disabled")
+          else:
+              block, count = re.subn(
+                  r"(target:\\s*\\{\\s*\\n)(\\s*hostdex:\\s*\\{)",
+                  r"\\1            android: { enabled: false },\\n\\2",
+                  block,
+                  count=1,
+              )
+              if count != 1:
+                  raise SystemExit("Could not safely locate conscrypt-host target block")
+              text = text[:start] + block + text[end:]
+              path.write_text(text)
+              print("Disabled the device variant of conscrypt-host")
+          PY
           # art is trimmed; provide minimal libdexfile/libdexfile_support stubs
           # so consumers (libunwindstack/debuggerd) can link.
           mkdir -p art/libdexfile
