@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T21:24:29Z
+stage=heartbeat time=2026-12-29T21:25:31Z
 --- uptime
-21:24:29 up  1:11,  0 users,  load average: 5.59, 5.89, 5.88
+21:25:31 up  1:13,  0 users,  load average: 5.49, 5.83, 5.87
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.9Gi       749Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       775Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35145   33140 3648624 ninja
-  33140   33130 164252 soong_ui
- 172612  172611 127888 clang++.real
- 172618  172617 121624 clang++.real
-   1994    1979 117472 Runner.Worker
-   1780    1773 110776 provjobd1998606
-   1979    1747 76288 Runner.Listener
- 172629  172628 62816 clang++.real
- 172624  172623 62372 clang++.real
-   1828    1009 34448 ExtHandler
+  35145   33140 3650864 ninja
+ 175957  175956 191072 clang++.real
+  33140   33130 166144 soong_ui
+   1994    1979 117484 Runner.Worker
+   1780    1773 111360 provjobd1998606
+ 175988  175987 94520 clang++.real
+ 175982  175981 89508 clang++.real
+ 175976  175975 86664 clang++.real
+   1979    1747 76368 Runner.Listener
+   1828    1009 34456 ExtHandler
     914       1 25640 networkd-dispat
- 172637   33129 21832 python3
+ 175995   33129 21852 python3
     165       1 16576 systemd-journal
       1       0 15664 systemd
 --- oom messages
 
---- build.log (19726 lines), last 150:
-[ 55% 18532/33265] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 13)
-[ 55% 18533/33265] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 13)
-[ 55% 18534/33265] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 13)
-[ 55% 18535/33265] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 13)
-[ 55% 18536/33265] //bionic/libc:libc_openbsd clang++ stdio/vfprintf.cpp (priority: 13)
-[ 55% 18537/33265] //bionic/libc:libc_openbsd clang++ stdio/vfwprintf.cpp (priority: 13)
-[ 55% 18538/33265] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 13)
-[ 55% 18539/33265] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 13)
-[ 55% 18540/33265] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 13)
-[ 55% 18541/33265] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 13)
-[ 55% 18542/33265] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 13)
-[ 55% 18543/33265] //bionic/libc:libc_unwind_static clang++ bionic/dl_iterate_phdr_static.cpp (priority: 13)
-[ 55% 18544/33265] //bionic/libc:libc_unwind_static clang++ bionic/dl_iterate_phdr_static.cpp (priority: 13)
-[ 55% 18545/33265] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 13)
-[ 55% 18546/33265] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 13)
-[ 55% 18547/33265] //external/libcap:libcap strip libcap.so (priority: 13)
-[ 55% 18548/33265] //external/libcap:libcap strip libcap.so [arm] (priority: 13)
-[ 55% 18549/33265] //external/libcap:libcap clang libcap/cap_extint.c (priority: 13)
-[ 55% 18550/33265] //external/libcap:libcap clang libcap/cap_file.c (priority: 13)
-[ 55% 18551/33265] //external/libcap:libcap clang libcap/cap_flag.c (priority: 13)
-[ 55% 18552/33265] //external/libcap:libcap clang libcap/cap_proc.c (priority: 13)
-[ 55% 18553/33265] //external/libcap:libcap clang libcap/cap_text.c (priority: 13)
-[ 55% 18554/33265] //system/core/healthd:libcharger_sysprop clang++ sysprop/charger.sysprop.cpp (priority: 13)
-[ 55% 18555/33265] //external/libchrome:libchrome clang++ base/at_exit.cc (priority: 13)
-[ 55% 18556/33265] //external/libchrome:libchrome clang++ base/barrier_closure.cc (priority: 13)
-[ 55% 18557/33265] //external/libchrome:libchrome clang++ base/base64.cc (priority: 13)
-[ 55% 18558/33265] //external/libchrome:libchrome clang++ base/base_switches.cc (priority: 13)
-[ 55% 18559/33265] //external/libchrome:libchrome clang++ base/base64url.cc (priority: 13)
-[ 55% 18560/33265] //external/libchrome:libchrome clang++ base/base_paths.cc (priority: 13)
-[ 55% 18561/33265] //external/libchrome:libchrome clang++ base/big_endian.cc (priority: 13)
-[ 55% 18562/33265] //external/libchrome:libchrome clang++ base/base_paths_posix.cc (priority: 13)
-[ 55% 18563/33265] //external/libchrome:libchrome clang++ base/callback_helpers.cc (priority: 13)
-[ 55% 18564/33265] //external/libchrome:libchrome clang++ base/build_time.cc (priority: 13)
-[ 55% 18565/33265] //external/libchrome:libchrome clang++ base/callback_internal.cc (priority: 13)
-[ 55% 18566/33265] //external/libchrome:libchrome clang++ base/command_line.cc (priority: 13)
-[ 55% 18567/33265] //external/libchrome:libchrome clang++ base/debug/alias.cc (priority: 13)
-[ 55% 18568/33265] //external/libchrome:libchrome clang++ base/cpu.cc (priority: 13)
-[ 55% 18569/33265] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc (priority: 13)
-[ 55% 18570/33265] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc (priority: 13)
-[ 55% 18571/33265] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc (priority: 13)
-[ 55% 18572/33265] //external/libchrome:libchrome clang++ base/debug/debugger.cc (priority: 13)
-[ 55% 18573/33265] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc (priority: 13)
-[ 55% 18574/33265] //external/libchrome:libchrome clang++ base/debug/profiler.cc (priority: 13)
-[ 55% 18575/33265] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc (priority: 13)
-[ 55% 18576/33265] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc (priority: 13)
-[ 55% 18577/33265] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc (priority: 13)
-[ 55% 18578/33265] //external/libchrome:libchrome clang++ base/environment.cc (priority: 13)
-[ 55% 18579/33265] //external/libchrome:libchrome clang++ base/files/file.cc (priority: 13)
-[ 55% 18580/33265] //external/libchrome:libchrome clang++ base/feature_list.cc (priority: 13)
-[ 55% 18581/33265] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc (priority: 13)
-[ 55% 18582/33265] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc (priority: 13)
-[ 55% 18583/33265] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc (priority: 13)
-[ 55% 18584/33265] //external/libchrome:libchrome clang++ base/files/file_path.cc (priority: 13)
-[ 55% 18585/33265] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc (priority: 13)
-[ 55% 18586/33265] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc (priority: 13)
-[ 55% 18587/33265] //external/libchrome:libchrome clang++ base/files/file_posix.cc (priority: 13)
-[ 55% 18588/33265] //external/libchrome:libchrome clang++ base/files/file_tracing.cc (priority: 13)
-[ 55% 18589/33265] //external/libchrome:libchrome clang++ base/files/file_util.cc (priority: 13)
-[ 55% 18590/33265] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc (priority: 13)
-[ 55% 18591/33265] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc (priority: 13)
-[ 55% 18592/33265] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc (priority: 13)
-[ 55% 18593/33265] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc (priority: 13)
-[ 55% 18594/33265] //external/libchrome:libchrome clang++ base/files/scoped_file.cc (priority: 13)
-[ 55% 18595/33265] //external/libchrome:libchrome clang++ base/guid.cc (priority: 13)
-[ 55% 18596/33265] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc (priority: 13)
-[ 55% 18597/33265] //external/libchrome:libchrome clang++ base/hash.cc (priority: 13)
-[ 55% 18598/33265] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc (priority: 13)
-[ 55% 18599/33265] //external/libchrome:libchrome clang++ base/json/json_reader.cc (priority: 13)
-[ 55% 18600/33265] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc (priority: 13)
-[ 55% 18601/33265] //external/libchrome:libchrome clang++ base/json/json_parser.cc (priority: 13)
-[ 55% 18602/33265] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc (priority: 13)
-[ 55% 18603/33265] //external/libchrome:libchrome clang++ base/json/json_writer.cc (priority: 13)
-[ 55% 18604/33265] //external/libchrome:libchrome clang++ base/json/string_escape.cc (priority: 13)
-[ 55% 18605/33265] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc (priority: 13)
-[ 55% 18606/33265] //external/libchrome:libchrome clang++ base/location.cc (priority: 13)
-[ 55% 18607/33265] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc (priority: 13)
-[ 55% 18608/33265] //external/libchrome:libchrome clang++ base/md5.cc (priority: 13)
-[ 55% 18609/33265] //external/libchrome:libchrome clang++ base/logging.cc (priority: 13)
-[ 55% 18610/33265] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc (priority: 13)
-[ 55% 18611/33265] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc (priority: 13)
-[ 55% 18612/33265] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc (priority: 13)
-[ 55% 18613/33265] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc (priority: 13)
-[ 55% 18614/33265] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc (priority: 13)
-[ 55% 18615/33265] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc (priority: 13)
-[ 55% 18616/33265] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc (priority: 13)
-[ 55% 18617/33265] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc (priority: 13)
-[ 55% 18618/33265] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc (priority: 13)
-[ 55% 18619/33265] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc (priority: 13)
-[ 55% 18620/33265] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc (priority: 13)
-[ 55% 18621/33265] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc (priority: 13)
-[ 55% 18622/33265] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc (priority: 13)
-[ 55% 18623/33265] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc (priority: 13)
-[ 55% 18624/33265] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc (priority: 13)
-[ 55% 18625/33265] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc (priority: 13)
-[ 55% 18626/33265] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc (priority: 13)
-[ 55% 18627/33265] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc (priority: 13)
-[ 55% 18628/33265] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc (priority: 13)
-[ 56% 18629/33265] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc (priority: 13)
-[ 56% 18630/33265] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc (priority: 13)
-[ 56% 18631/33265] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc (priority: 13)
-[ 56% 18632/33265] //external/libchrome:libchrome clang++ base/metrics/histogram.cc (priority: 13)
-[ 56% 18633/33265] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc (priority: 13)
-[ 56% 18634/33265] //external/libchrome:libchrome clang++ base/metrics/histogram_functions.cc (priority: 13)
-[ 56% 18635/33265] //external/libchrome:libchrome clang++ base/metrics/metrics_hashes.cc (priority: 13)
-[ 56% 18636/33265] //external/libchrome:libchrome clang++ base/metrics/histogram_samples.cc (priority: 13)
-[ 56% 18637/33265] //external/libchrome:libchrome clang++ base/metrics/histogram_snapshot_manager.cc (priority: 13)
-[ 56% 18638/33265] //external/libchrome:libchrome clang++ base/metrics/persistent_histogram_allocator.cc (priority: 13)
-[ 56% 18639/33265] //external/libchrome:libchrome clang++ base/metrics/persistent_memory_allocator.cc (priority: 13)
-[ 56% 18640/33265] //external/libchrome:libchrome clang++ base/metrics/persistent_sample_map.cc (priority: 13)
-[ 56% 18641/33265] //external/libchrome:libchrome clang++ base/metrics/sample_map.cc (priority: 13)
-[ 56% 18642/33265] //external/libchrome:libchrome clang++ base/metrics/sample_vector.cc (priority: 13)
-[ 56% 18643/33265] //external/libchrome:libchrome clang++ base/native_library.cc (priority: 13)
-[ 56% 18644/33265] //external/libchrome:libchrome clang++ base/metrics/sparse_histogram.cc (priority: 13)
-[ 56% 18645/33265] //external/libchrome:libchrome clang++ base/native_library_posix.cc (priority: 13)
-[ 56% 18646/33265] //external/libchrome:libchrome clang++ base/metrics/statistics_recorder.cc (priority: 13)
-[ 56% 18647/33265] //external/libchrome:libchrome clang++ base/observer_list_threadsafe.cc (priority: 13)
-[ 56% 18648/33265] //external/libchrome:libchrome clang++ base/path_service.cc (priority: 13)
-[ 56% 18649/33265] //external/libchrome:libchrome clang++ base/pending_task.cc (priority: 13)
-[ 56% 18650/33265] //external/libchrome:libchrome clang++ base/posix/file_descriptor_shuffle.cc (priority: 13)
-[ 56% 18651/33265] //external/libchrome:libchrome clang++ base/pickle.cc (priority: 13)
-[ 56% 18652/33265] //external/libchrome:libchrome clang++ base/posix/global_descriptors.cc (priority: 13)
-[ 56% 18653/33265] //external/libchrome:libchrome clang++ base/posix/safe_strerror.cc (priority: 13)
-[ 56% 18654/33265] //external/libchrome:libchrome clang++ base/process/kill.cc (priority: 13)
-[ 56% 18655/33265] //external/libchrome:libchrome clang++ base/process/kill_posix.cc (priority: 13)
-[ 56% 18656/33265] //external/libchrome:libchrome clang++ base/process/launch.cc (priority: 13)
-[ 56% 18657/33265] //external/libchrome:libchrome clang++ base/process/launch_posix.cc (priority: 13)
-[ 56% 18658/33265] //external/libchrome:libchrome clang++ base/process/memory.cc (priority: 13)
-[ 56% 18659/33265] //external/libchrome:libchrome clang++ base/process/process_handle.cc (priority: 13)
-[ 56% 18660/33265] //external/libchrome:libchrome clang++ base/process/process_handle_posix.cc (priority: 13)
-[ 56% 18661/33265] //external/libchrome:libchrome clang++ base/process/process_iterator.cc (priority: 13)
-[ 56% 18662/33265] //external/libchrome:libchrome clang++ base/process/process_metrics.cc (priority: 13)
-[ 56% 18663/33265] //external/libchrome:libchrome clang++ base/process/process_metrics_posix.cc (priority: 13)
-[ 56% 18664/33265] //external/libchrome:libchrome clang++ base/process/process_posix.cc (priority: 13)
-[ 56% 18665/33265] //external/libchrome:libchrome clang++ base/rand_util.cc (priority: 13)
-[ 56% 18666/33265] //external/libchrome:libchrome clang++ base/rand_util_posix.cc (priority: 13)
-[ 56% 18667/33265] //external/libchrome:libchrome clang++ base/scoped_native_library.cc (priority: 13)
-[ 56% 18668/33265] //external/libchrome:libchrome clang++ base/run_loop.cc (priority: 13)
-[ 56% 18669/33265] //external/libchrome:libchrome clang++ base/sequence_checker_impl.cc (priority: 13)
-[ 56% 18670/33265] //external/libchrome:libchrome clang++ base/sequence_token.cc (priority: 13)
-[ 56% 18671/33265] //external/libchrome:libchrome clang++ base/sequenced_task_runner.cc (priority: 13)
-[ 56% 18672/33265] //external/libchrome:libchrome clang++ base/sha1.cc (priority: 13)
-[ 56% 18673/33265] //external/libchrome:libchrome clang++ base/strings/safe_sprintf.cc (priority: 13)
-[ 56% 18674/33265] //external/libchrome:libchrome clang++ base/strings/nullable_string16.cc (priority: 13)
-[ 56% 18675/33265] //external/libchrome:libchrome clang++ base/strings/pattern.cc (priority: 13)
-[ 56% 18676/33265] //external/libchrome:libchrome clang++ base/strings/strcat.cc (priority: 13)
-[ 56% 18677/33265] //external/libchrome:libchrome clang++ base/strings/string16.cc (priority: 13)
-::notice::Recovery build heartbeat at 21:24:29 UTC
+--- build.log (20339 lines), last 150:
+[ 57% 19141/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-586-linux.S (priority: 13)
+[ 57% 19142/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-586-apple.S (priority: 13)
+[ 57% 19143/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-x86_64-apple.S (priority: 13)
+[ 57% 19144/33265] //external/boringssl:libcrypto_static clang src/gen/crypto/md5-x86_64-linux.S (priority: 13)
+[ 57% 19145/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv4-linux.S (priority: 13)
+[ 57% 19146/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv8-apple.S (priority: 13)
+[ 57% 19147/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv8-linux.S (priority: 13)
+[ 57% 19148/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-armv8-win.S (priority: 13)
+[ 57% 19149/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86-apple.S (priority: 13)
+[ 57% 19150/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86-linux.S (priority: 13)
+[ 57% 19151/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86_64-apple.S (priority: 13)
+[ 57% 19152/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_curve25519_adx_mul.S (priority: 13)
+[ 57% 19153/33265] //external/boringssl:libcrypto_static clang src/gen/test_support/trampoline-x86_64-linux.S (priority: 13)
+[ 57% 19154/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_p256_adx_mul.S (priority: 13)
+[ 57% 19155/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_p256_adx_sqr.S (priority: 13)
+[ 57% 19156/33265] //external/boringssl:libcrypto_static clang src/third_party/fiat/asm/fiat_curve25519_adx_square.S (priority: 13)
+[ 57% 19157/33265] //system/core/libcutils:libcutils clang++ iosched_policy.cpp (priority: 13)
+[ 57% 19158/33265] //system/core/libcutils:libcutils clang++ config_utils.cpp (priority: 13)
+[ 57% 19159/33265] //system/core/libcutils:libcutils clang++ load_file.cpp (priority: 13)
+[ 57% 19160/33265] //system/core/libcutils:libcutils clang++ native_handle.cpp (priority: 13)
+[ 57% 19161/33265] //system/core/libcutils:libcutils clang++ record_stream.cpp (priority: 13)
+[ 57% 19162/33265] //system/core/libcutils:libcutils clang strlcpy.c (priority: 13)
+[ 57% 19163/33265] //system/core/libcrypto_utils:libcrypto_utils clang++ android_pubkey.cpp (priority: 13)
+[ 57% 19164/33265] //system/core/libcutils:libcutils clang++ properties.cpp (priority: 13)
+[ 57% 19165/33265] //system/core/libcutils:libcutils clang++ fs.cpp (priority: 13)
+[ 57% 19166/33265] //system/core/libcutils:libcutils clang++ hashmap.cpp (priority: 13)
+[ 57% 19167/33265] //system/core/libcutils:libcutils clang++ multiuser.cpp (priority: 13)
+[ 57% 19168/33265] //system/core/libcutils:libcutils clang++ fs_config.cpp (priority: 13)
+[ 57% 19169/33265] //system/core/libcutils:libcutils clang++ android_reboot.cpp (priority: 13)
+[ 57% 19170/33265] //system/core/libcutils:libcutils clang++ str_parms.cpp (priority: 13)
+[ 57% 19171/33265] //system/core/libcutils:libcutils clang++ klog.cpp (priority: 13)
+[ 57% 19172/33265] //system/core/libcutils:libcutils clang++ partition_utils.cpp (priority: 13)
+[ 57% 19173/33265] //system/core/libcutils:libcutils clang++ qtaguid.cpp (priority: 13)
+[ 57% 19174/33265] //system/core/libcutils:libcutils clang++ canned_fs_config.cpp (priority: 13)
+[ 57% 19175/33265] //system/core/libcutils:libcutils clang++ uevent.cpp (priority: 13)
+[ 57% 19176/33265] //system/core/libcutils:libcutils clang arch-arm64/android_memset.S (priority: 13)
+[ 57% 19177/33265] //system/core/libcutils:libcutils header-abi-linker libcutils.so.lsdump [arm] (priority: 13)
+[ 57% 19178/33265] //system/core/libcutils:libcutils_sockets clang++ sockets.cpp (priority: 13)
+[ 57% 19179/33265] //external/boringssl:libcrypto_static clang++ src/crypto/fipsmodule/bcm.cc (priority: 13)
+[ 57% 19180/33265] //system/core/libcutils:libcutils clang++ trace-dev.cpp (priority: 13)
+[ 57% 19181/33265] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp (priority: 13)
+[ 57% 19182/33265] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp (priority: 13)
+[ 57% 19183/33265] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp (priority: 13)
+[ 57% 19184/33265] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp (priority: 13)
+[ 57% 19185/33265] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp (priority: 13)
+[ 57% 19186/33265] //system/core/libcutils:libcutils_sockets link libcutils_sockets.so (priority: 13)
+[ 57% 19187/33265] //system/core/libcutils:libcutils_sockets clang++ android_get_control_file.cpp (priority: 13)
+[ 57% 19188/33265] //system/core/libcutils:libcutils clang++ ashmem-dev.cpp (priority: 13)
+[ 57% 19189/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/backtrace.cpp (priority: 13)
+[ 57% 19190/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/open_files_list.cpp (priority: 13)
+[ 57% 19191/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/gwp_asan.cpp (priority: 13)
+[ 57% 19192/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/scudo.cpp (priority: 13)
+[ 57% 19193/33265] //system/core/debuggerd:libdebuggerd_handler_core clang++ handler/debuggerd_handler.cpp (priority: 13)
+system/core/debuggerd/handler/debuggerd_handler.cpp:449:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  449 |     ASSERT_SAME_OFFSET(fdsan_table_address, fdsan_table);
+      |     ^                  ~~~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:450:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  450 |     ASSERT_SAME_OFFSET(gwp_asan_state, gwp_asan_state);
+      |     ^                  ~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:451:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  451 |     ASSERT_SAME_OFFSET(gwp_asan_metadata, gwp_asan_metadata);
+      |     ^                  ~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:452:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  452 |     ASSERT_SAME_OFFSET(scudo_stack_depot, scudo_stack_depot);
+      |     ^                  ~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:453:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  453 |     ASSERT_SAME_OFFSET(scudo_region_info, scudo_region_info);
+      |     ^                  ~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:454:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  454 |     ASSERT_SAME_OFFSET(scudo_ring_buffer, scudo_ring_buffer);
+      |     ^                  ~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:455:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  455 |     ASSERT_SAME_OFFSET(scudo_ring_buffer_size, scudo_ring_buffer_size);
+      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:456:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  456 |     ASSERT_SAME_OFFSET(scudo_stack_depot_size, scudo_stack_depot_size);
+      |     ^                  ~~~~~~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:457:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  457 |     ASSERT_SAME_OFFSET(recoverable_crash, recoverable_crash);
+      |     ^                  ~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+system/core/debuggerd/handler/debuggerd_handler.cpp:458:5: warning: offset of on non-standard-layout type 'CrashInfoDataDynamic' [-Winvalid-offsetof]
+  458 |     ASSERT_SAME_OFFSET(crash_detail_page, crash_detail_page);
+      |     ^                  ~~~~~~~~~~~~~~~~~
+system/core/debuggerd/handler/debuggerd_handler.cpp:446:45: note: expanded from macro 'ASSERT_SAME_OFFSET'
+  446 |     static_assert(sizeof(CrashInfoHeader) + offsetof(CrashInfoDataDynamic, MEMBER1) == \
+      |                                             ^                              ~~~~~~~
+prebuilts/clang/host/linux-x86/clang-r547379/lib/clang/20/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+10 warnings generated.
+[ 57% 19194/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/utility.cpp (priority: 13)
+[ 57% 19195/33265] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone.cpp (priority: 13)
+::notice::Recovery build heartbeat at 21:25:31 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.9Gi       757Mi        39Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       783Mi        39Mi        10Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
