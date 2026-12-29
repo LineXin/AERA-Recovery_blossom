@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T21:21:25Z
+stage=heartbeat time=2026-12-29T21:22:26Z
 --- uptime
-21:21:25 up  1:08,  0 users,  load average: 5.76, 5.88, 5.88
+21:22:26 up  1:09,  0 users,  load average: 5.78, 5.85, 5.87
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.3Gi        39Mi         9Gi        10Gi
+Mem:            15Gi       4.9Gi       1.0Gi        39Mi        10Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35145   33140 3644632 ninja
-  33140   33130 156140 soong_ui
- 162373  162369 124804 header-abi-dump
- 162363  162358 124152 header-abi-dump
- 162374  162371 118592 header-abi-dump
+  35145   33140 3645924 ninja
+ 164953  164952 163156 clang++.real
+ 165046  165041 157472 ld.lld
+  33140   33130 156372 soong_ui
+ 164969  164964 146776 ld.lld
    1994    1979 117288 Runner.Worker
-   1780    1773 110268 provjobd1998606
- 162392  162390 100884 header-abi-dump
-   1979    1747 76104 Runner.Listener
+   1780    1773 109544 provjobd1998606
+   1979    1747 76140 Runner.Listener
+ 165057  165056 68836 clang++.real
    1828    1009 34440 ExtHandler
+ 165041  165040 30472 clang++.real
+ 164964  164963 30456 clang++.real
     914       1 25640 networkd-dispat
- 162395   33129 21856 python3
-    165       1 16384 systemd-journal
-      1       0 15656 systemd
+ 165063   33129 21804 python3
 --- oom messages
 
---- build.log (18100 lines), last 150:
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
-In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 51% 17019/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp (priority: 14)
-[ 51% 17020/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp (priority: 14)
-[ 51% 17021/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp (priority: 14)
-[ 51% 17022/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp (priority: 14)
-[ 51% 17023/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp (priority: 14)
-[ 51% 17024/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp (priority: 14)
-[ 51% 17025/33265] //frameworks/base/libs/androidfw:libandroidfw_pathutils static link libandroidfw_pathutils.a (priority: 14)
-[ 51% 17026/33265] //external/icu/libandroidicu/static_shim:libandroidicu_static static link libandroidicu_static.a (priority: 14)
-[ 51% 17027/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp (priority: 14)
-[ 51% 17028/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp (priority: 14)
-[ 51% 17029/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp (priority: 14)
-[ 51% 17030/33265] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp (priority: 14)
-[ 51% 17031/33265] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp (priority: 14)
-[ 51% 17032/33265] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp (priority: 14)
-[ 51% 17033/33265] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp (priority: 14)
-[ 51% 17034/33265] //bootable/recovery:libaosprecovery clang++ install/install.cpp (priority: 14)
-[ 51% 17035/33265] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a (priority: 14)
-[ 51% 17036/33265] //bionic/libc/async_safe:libasync_safe header-abi-dumper async_safe_log.cpp [arm] (priority: 14)
-[ 51% 17037/33265] //system/core/libasyncio:libasyncio strip libasyncio.so [arm] (priority: 14)
-[ 51% 17038/33265] //system/core/libasyncio:libasyncio link libasyncio.so (priority: 14)
-[ 51% 17039/33265] //bootable/recovery:libaosprecovery clang++ install/wipe_device.cpp (priority: 14)
-[ 51% 17040/33265] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp (priority: 14)
-bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
-   40 | static security_context_t selinux_context;
-      |        ^
-external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
-   19 | __attribute__ ((deprecated))
-      |                 ^
-1 warning generated.
-[ 51% 17041/33265] //system/libbase:libbase clang++ abi_compatibility.cpp [apex31] (priority: 14)
-[ 51% 17042/33265] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp (priority: 14)
-[ 51% 17043/33265] //system/libbase:libbase clang++ chrono_utils.cpp [apex31] (priority: 14)
-[ 51% 17044/33265] //system/libbase:libbase clang++ cmsg.cpp [apex31] (priority: 14)
-[ 51% 17045/33265] //system/libbase:libbase clang++ mapped_file.cpp [apex31] (priority: 14)
-[ 51% 17046/33265] //system/libbase:libbase clang++ hex.cpp [apex31] (priority: 14)
-[ 51% 17047/33265] //system/libbase:libbase clang++ file.cpp [apex31] (priority: 14)
-[ 51% 17048/33265] //system/libbase:libbase clang++ posix_strerror_r.cpp [apex31] (priority: 14)
-[ 51% 17049/33265] //system/libbase:libbase clang++ parsebool.cpp [apex31] (priority: 14)
-[ 51% 17050/33265] //system/libbase:libbase clang++ logging.cpp [apex31] (priority: 14)
-[ 51% 17051/33265] //system/libbase:libbase clang++ process.cpp [apex31] (priority: 14)
-[ 51% 17052/33265] //system/libbase:libbase clang++ parsenetaddress.cpp [apex31] (priority: 14)
-[ 51% 17053/33265] //system/libbase:libbase clang++ properties.cpp [apex31] (priority: 14)
-[ 51% 17054/33265] //system/libbase:libbase clang++ stringprintf.cpp [apex31] (priority: 14)
-[ 51% 17055/33265] //system/libbase:libbase clang++ threads.cpp [apex31] (priority: 14)
-[ 51% 17056/33265] //system/libbase:libbase clang++ result.cpp [apex31] (priority: 14)
-[ 51% 17057/33265] //system/libbase:libbase clang++ errors_unix.cpp [apex31] (priority: 14)
-[ 51% 17058/33265] //frameworks/native/libs/binder:libbinder strip libbinder.so (priority: 14)
-[ 51% 17059/33265] //bootable/recovery/bootloader_message:libbootloader_message strip libbootloader_message.so [arm] (priority: 14)
-[ 51% 17060/33265] //hardware/interfaces/boot/aidl/client:libboot_control_client link libboot_control_client.so (priority: 14)
-[ 51% 17061/33265] //external/brotli:libbrotli clang c/common/constants.c (priority: 14)
-[ 51% 17062/33265] //system/libbase:libbase clang++ strings.cpp [apex31] (priority: 14)
-[ 51% 17063/33265] //external/brotli:libbrotli clang c/common/context.c (priority: 14)
-[ 51% 17064/33265] //external/brotli:libbrotli clang c/common/platform.c (priority: 14)
-[ 51% 17065/33265] //system/libbase:libbase clang++ test_utils.cpp [apex31] (priority: 14)
-[ 51% 17066/33265] //external/brotli:libbrotli clang c/common/transform.c (priority: 14)
-[ 51% 17067/33265] //external/brotli:libbrotli clang c/dec/bit_reader.c (priority: 14)
-[ 51% 17068/33265] //external/brotli:libbrotli clang c/common/dictionary.c (priority: 14)
-[ 51% 17069/33265] //external/brotli:libbrotli clang c/dec/huffman.c (priority: 14)
-[ 51% 17070/33265] //external/brotli:libbrotli clang c/dec/state.c (priority: 14)
-[ 51% 17071/33265] //external/brotli:libbrotli clang c/dec/decode.c (priority: 14)
-[ 51% 17072/33265] //external/brotli:libbrotli clang c/enc/backward_references_hq.c (priority: 14)
-[ 51% 17073/33265] //external/brotli:libbrotli clang c/enc/bit_cost.c (priority: 14)
-[ 51% 17074/33265] //external/brotli:libbrotli clang c/enc/backward_references.c (priority: 14)
-[ 51% 17075/33265] //external/brotli:libbrotli clang c/enc/block_splitter.c (priority: 14)
-[ 51% 17076/33265] //external/brotli:libbrotli clang c/enc/brotli_bit_stream.c (priority: 14)
-[ 51% 17077/33265] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so (priority: 14)
-[ 51% 17078/33265] //external/brotli:libbrotli clang c/enc/command.c (priority: 14)
-[ 51% 17079/33265] //external/brotli:libbrotli clang c/enc/cluster.c (priority: 14)
-[ 51% 17080/33265] //external/brotli:libbrotli clang c/enc/dictionary_hash.c (priority: 14)
-[ 51% 17081/33265] //external/brotli:libbrotli clang c/enc/compress_fragment.c (priority: 14)
-[ 51% 17082/33265] //external/brotli:libbrotli clang c/enc/entropy_encode.c (priority: 14)
-[ 51% 17083/33265] //external/brotli:libbrotli clang c/enc/fast_log.c (priority: 14)
-[ 51% 17084/33265] //external/brotli:libbrotli clang c/enc/encoder_dict.c (priority: 14)
-[ 51% 17085/33265] //external/brotli:libbrotli clang c/enc/compress_fragment_two_pass.c (priority: 14)
-[ 51% 17086/33265] //external/brotli:libbrotli clang c/enc/literal_cost.c (priority: 14)
-[ 51% 17087/33265] //external/brotli:libbrotli clang c/enc/memory.c (priority: 14)
-[ 51% 17088/33265] //external/brotli:libbrotli clang c/enc/encode.c (priority: 14)
-[ 51% 17089/33265] //external/brotli:libbrotli clang c/enc/utf8_util.c (priority: 14)
-[ 51% 17090/33265] //external/brotli:libbrotli clang c/enc/histogram.c (priority: 14)
-[ 51% 17091/33265] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so [apex31] (priority: 14)
-[ 51% 17092/33265] //external/brotli:libbrotli clang c/enc/metablock.c (priority: 14)
-[ 51% 17093/33265] //external/libcap:libcap link libcap.so [arm] (priority: 14)
-[ 51% 17094/33265] //external/brotli:libbrotli clang c/enc/static_dict.c (priority: 14)
-[ 51% 17095/33265] //external/libcap:libcap link libcap.so (priority: 14)
-[ 51% 17096/33265] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 14)
-[ 51% 17097/33265] //external/libcap:libcap clang libcap/cap_extint.c (priority: 14)
-[ 51% 17098/33265] //external/libcap:libcap clang libcap/cap_file.c (priority: 14)
-[ 51% 17099/33265] //external/boringssl:libcrypto inject crypto hash [arm] (priority: 14)
-[ 51% 17100/33265] //external/libcap:libcap clang libcap/cap_flag.c (priority: 14)
-[ 51% 17101/33265] //system/core/libcutils:libcutils header-abi-dumper config_utils.cpp [arm] (priority: 14)
-[ 51% 17102/33265] //external/libcap:libcap clang libcap/cap_proc.c (priority: 14)
-[ 51% 17103/33265] //system/core/libcutils:libcutils header-abi-dumper iosched_policy.cpp [arm] (priority: 14)
-[ 51% 17104/33265] //external/libcap:libcap clang libcap/cap_text.c (priority: 14)
-[ 51% 17105/33265] //system/core/libcutils:libcutils header-abi-dumper load_file.cpp [arm] (priority: 14)
-[ 51% 17106/33265] //system/core/libcutils:libcutils header-abi-dumper native_handle.cpp [arm] (priority: 14)
-[ 51% 17107/33265] //system/core/libcutils:libcutils header-abi-dumper record_stream.cpp [arm] (priority: 14)
-[ 51% 17108/33265] //system/core/libcutils:libcutils header-abi-dumper strlcpy.c [arm] (priority: 14)
-[ 51% 17109/33265] //system/core/libcutils:libcutils header-abi-dumper fs.cpp [arm] (priority: 14)
-[ 51% 17110/33265] //system/core/libcutils:libcutils header-abi-dumper hashmap.cpp [arm] (priority: 14)
-[ 51% 17111/33265] //system/core/libcutils:libcutils header-abi-dumper multiuser.cpp [arm] (priority: 14)
-[ 51% 17112/33265] //system/core/libcutils:libcutils header-abi-dumper str_parms.cpp [arm] (priority: 14)
-[ 51% 17113/33265] //system/core/libcutils:libcutils header-abi-dumper android_reboot.cpp [arm] (priority: 14)
-::notice::Recovery build heartbeat at 21:21:24 UTC
+--- build.log (18511 lines), last 150:
+[ 52% 17358/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/free_ttype.c (priority: 14)
+[ 52% 17359/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/hashed_db.c (priority: 14)
+[ 52% 17360/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/getenv_num.c (priority: 14)
+[ 52% 17361/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/home_terminfo.c (priority: 14)
+[ 52% 17362/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/init_keytry.c (priority: 14)
+[ 52% 17363/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_acs.c (priority: 14)
+[ 52% 17364/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_baudrate.c (priority: 14)
+[ 52% 17365/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_cur_term.c (priority: 14)
+[ 52% 17366/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_data.c (priority: 14)
+[ 52% 17367/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_has_cap.c (priority: 14)
+[ 52% 17368/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_kernel.c (priority: 14)
+[ 52% 17369/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_longname.c (priority: 14)
+[ 52% 17370/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_napms.c (priority: 14)
+[ 52% 17371/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_print.c (priority: 14)
+[ 52% 17372/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_options.c (priority: 14)
+[ 52% 17373/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_raw.c (priority: 14)
+[ 52% 17374/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_setup.c (priority: 14)
+[ 52% 17375/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_termname.c (priority: 14)
+[ 52% 17376/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_tgoto.c (priority: 14)
+[ 52% 17377/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_termcap.c (priority: 14)
+[ 52% 17378/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_ti.c (priority: 14)
+[ 52% 17379/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_tputs.c (priority: 14)
+[ 52% 17380/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_ttyflags.c (priority: 14)
+[ 52% 17381/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/make_hash.c (priority: 14)
+[ 52% 17382/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/lib_tparm.c (priority: 14)
+[ 52% 17383/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/name_match.c (priority: 14)
+[ 52% 17384/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/obsolete.c (priority: 14)
+[ 52% 17385/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/read_termcap.c (priority: 14)
+[ 52% 17386/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/strings.c (priority: 14)
+[ 52% 17387/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/read_entry.c (priority: 14)
+[ 52% 17388/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/parse_entry.c (priority: 14)
+[ 52% 17389/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/use_screen.c (priority: 14)
+[ 52% 17390/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/trim_sgr0.c (priority: 14)
+[ 52% 17391/33265] //external/libncurses:libncurses_recovery clang ncurses/trace/lib_trace.c (priority: 14)
+[ 52% 17392/33265] //external/libncurses:libncurses_recovery clang ncurses/trace/varargs.c (priority: 14)
+[ 52% 17393/33265] //external/libncurses:libncurses_recovery clang ncurses/trace/visbuf.c (priority: 14)
+[ 52% 17394/33265] //external/libncurses:libncurses_recovery clang ncurses/tinfo/write_entry.c (priority: 14)
+[ 52% 17395/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/hardscroll.c (priority: 14)
+[ 52% 17396/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/hashmap.c (priority: 14)
+[ 52% 17397/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/lib_tstp.c (priority: 14)
+[ 52% 17398/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/lib_mvcur.c (priority: 14)
+[ 52% 17399/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/lib_twait.c (priority: 14)
+[ 52% 17400/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/charable.c (priority: 14)
+[ 52% 17401/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/lib_vidattr.c (priority: 14)
+[ 52% 17402/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_add_wch.c (priority: 14)
+[ 52% 17403/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_box_set.c (priority: 14)
+[ 52% 17404/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_cchar.c (priority: 14)
+[ 52% 17405/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_erasewchar.c (priority: 14)
+[ 52% 17406/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_get_wch.c (priority: 14)
+[ 52% 17407/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_get_wstr.c (priority: 14)
+[ 52% 17408/33265] //external/libncurses:libncurses_recovery clang ncurses/tty/tty_update.c (priority: 14)
+[ 52% 17409/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_hline_set.c (priority: 14)
+[ 52% 17410/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_in_wch.c (priority: 14)
+[ 52% 17411/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_in_wchnstr.c (priority: 14)
+[ 52% 17412/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_ins_wch.c (priority: 14)
+[ 52% 17413/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_inwstr.c (priority: 14)
+[ 52% 17414/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_key_name.c (priority: 14)
+[ 52% 17415/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_pecho_wchar.c (priority: 14)
+[ 52% 17416/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_slk_wset.c (priority: 14)
+[ 52% 17417/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_unget_wch.c (priority: 14)
+[ 52% 17418/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_vline_set.c (priority: 14)
+[ 52% 17419/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_wacs.c (priority: 14)
+[ 52% 17420/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_wunctrl.c (priority: 14)
+[ 52% 17421/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_vid_attr.c (priority: 14)
+[ 52% 17422/33265] //external/libncurses:libncurses_recovery clang ncurses/widechar/widechars.c (priority: 14)
+[ 52% 17423/33265] //external/libncurses:libncurses_recovery clang ncurses/codes.c (priority: 14)
+[ 52% 17424/33265] //external/libncurses:libncurses_recovery clang ncurses/comp_userdefs.c (priority: 14)
+[ 52% 17425/33265] //external/libncurses:libncurses_recovery clang ncurses/comp_captab.c (priority: 14)
+[ 52% 17426/33265] //external/libncurses:libncurses_recovery clang ncurses/expanded.c (priority: 14)
+[ 52% 17427/33265] //external/libncurses:libncurses_recovery clang ncurses/fallback.c (priority: 14)
+[ 52% 17428/33265] //external/libncurses:libncurses_recovery clang ncurses/lib_keyname.c (priority: 14)
+[ 52% 17429/33265] //external/libncurses:libncurses_recovery clang ncurses/unctrl.c (priority: 14)
+[ 52% 17430/33265] //external/libncurses:libncurses_recovery clang ncurses/names.c (priority: 14)
+[ 52% 17431/33265] //external/libncurses:libncurses_recovery clang ncurses/lib_gen.c (priority: 14)
+[ 52% 17432/33265] //system/core/libnetutils:libnetutils clang dhcpmsg.c (priority: 14)
+[ 52% 17433/33265] //system/core/libnetutils:libnetutils clang dhcpclient.c (priority: 14)
+[ 52% 17434/33265] //system/core/libnetutils:libnetutils clang packet.c (priority: 14)
+[ 52% 17435/33265] //system/core/libnetutils:libnetutils clang ifc_utils.c (priority: 14)
+[ 52% 17436/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp static link libpixelflinger_twrp.a (priority: 14)
+[ 52% 17437/33265] //external/libpng:libpng static link libpng.a (priority: 14)
+[ 52% 17438/33265] //external/libnl:libnl link libnl.so (priority: 14)
+[ 52% 17439/33265] //system/core/libprocessgroup/setup:libprocessgroup_setup strip libprocessgroup_setup.so (priority: 14)
+[ 52% 17440/33265] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 14)
+[ 52% 17441/33265] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 14)
+[ 52% 17442/33265] //external/ntfs-3g:libntfs-3g link libntfs-3g.so (priority: 14)
+[ 52% 17443/33265] //system/core/libprocessgroup:libprocessgroup link libprocessgroup.so (priority: 14)
+[ 52% 17444/33265] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_serializer.cpp (priority: 14)
+[ 52% 17445/33265] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_file.cpp (priority: 14)
+[ 52% 17446/33265] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full.so [arm] (priority: 14)
+[ 52% 17447/33265] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a (priority: 14)
+[ 52% 17448/33265] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a (priority: 14)
+[ 52% 17449/33265] //bootable/recovery:librecovery_fastboot static link librecovery_fastboot.a (priority: 14)
+[ 52% 17450/33265] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a (priority: 14)
+[ 52% 17451/33265] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_builder.cpp (priority: 14)
+[ 52% 17452/33265] //external/magisk-prebuilt/resetprop:libresetprop clang++ persist.cpp (priority: 14)
+[ 52% 17453/33265] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_serializer.cpp (priority: 14)
+[ 52% 17454/33265] //external/magisk-prebuilt/resetprop:libresetprop clang++ resetprop.cpp (priority: 14)
+[ 52% 17455/33265] //external/magisk-prebuilt/resetprop:libresetprop clang++ persist.cpp (priority: 14)
+[ 52% 17456/33265] //external/scrypt:libscrypt_static clang lib/crypto/crypto_scrypt-neon.c [arm] (priority: 14)
+[ 52% 17457/33265] //external/selinux/libselinux:libselinux clang stub.c (priority: 14)
+[ 52% 17458/33265] //external/magisk-prebuilt/resetprop:libresetprop clang++ resetprop.cpp (priority: 14)
+[ 52% 17459/33265] //system/core/fs_mgr/libsnapshot:libsnapshot link libsnapshot.so [arm] (priority: 14)
+[ 52% 17460/33265] //external/rust/android-crates-io/crates/rustc-demangle:librustc_demangle rustc src/lib.rs (priority: 14)
+[ 52% 17461/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_compress.cpp (priority: 14)
+[ 52% 17462/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_decompress.cpp (priority: 14)
+[ 52% 17463/33265] //external/perfetto:libperfetto_c link libperfetto_c.so (priority: 14)
+[ 52% 17464/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_format.cpp (priority: 14)
+[ 52% 17465/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v2.cpp (priority: 14)
+[ 52% 17466/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp (priority: 14)
+[ 52% 17467/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp (priority: 14)
+[ 52% 17468/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp (priority: 14)
+[ 52% 17469/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init protoc android/snapshot/snapshot.proto (priority: 14)
+[ 52% 17470/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 14)
+[ 52% 17471/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp (priority: 14)
+[ 52% 17472/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ proto/android/snapshot/snapshot.pb.cc (priority: 14)
+[ 52% 17473/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v3.cpp (priority: 14)
+[ 52% 17474/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ device_info.cpp (priority: 14)
+[ 52% 17475/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stats.cpp (priority: 14)
+[ 52% 17476/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stub.cpp (priority: 14)
+[ 52% 17477/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_metadata_updater.cpp (priority: 14)
+[ 52% 17478/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ return.cpp (priority: 14)
+[ 52% 17479/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ partition_cow_creator.cpp (priority: 14)
+[ 52% 17480/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot.cpp (priority: 14)
+[ 52% 17481/33265] //external/sqlite/dist:libsqlite generate toc libsqlite.so (priority: 14)
+[ 52% 17482/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ utility.cpp (priority: 14)
+[ 52% 17483/33265] //external/boringssl:libssl generate toc libssl.so (priority: 14)
+[ 52% 17484/33265] //system/core/libsync:libsync generate toc libsync.so (priority: 14)
+[ 52% 17485/33265] //system/core/libsync:libsync link libsync.so [arm] (priority: 14)
+[ 52% 17486/33265] //system/core/libsysutils:libsysutils strip libsysutils.so [arm] (priority: 14)
+[ 52% 17487/33265] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ scratch_super.cpp (priority: 14)
+[ 52% 17488/33265] //system/core/fs_mgr/libsnapshot/snapuserd:libsnapuserd_client clang++ snapuserd_client.cpp (priority: 14)
+[ 52% 17489/33265] //external/tinyxml2:libtinyxml2 link libtinyxml2.so [arm] (priority: 14)
+[ 52% 17490/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ asn1_decoder.cpp [arm] (priority: 14)
+[ 52% 17491/33265] //external/boringssl:libssl link libssl.so (priority: 14)
+[ 52% 17492/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ adb_install.cpp [arm] (priority: 14)
+[ 52% 17493/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ tw_atomic.cpp [arm] (priority: 14)
+[ 52% 17494/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ installcommand.cpp [arm] (priority: 14)
+[ 52% 17495/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ install.cpp [arm] (priority: 14)
+[ 52% 17496/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ package.cpp [arm] (priority: 14)
+[ 52% 17497/33265] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so [arm] (priority: 14)
+[ 52% 17498/33265] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so (priority: 14)
+[ 52% 17499/33265] //system/core/libusbhost:libusbhost strip libusbhost.so [arm] (priority: 14)
+[ 52% 17500/33265] //system/core/libutils:libutils link libutils.so [arm] (priority: 14)
+[ 52% 17501/33265] //system/core/libvendorsupport:libvendorsupport strip libvendorsupport.so (priority: 14)
+[ 52% 17502/33265] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp [arm] (priority: 14)
+[ 52% 17503/33265] //system/libvintf:libvintf static link libvintf.a (priority: 14)
+::notice::Recovery build heartbeat at 21:22:26 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.3Gi        39Mi         9Gi        10Gi
+Mem:            15Gi       4.9Gi       1.0Gi        39Mi        10Gi        10Gi
 Swap:           11Gi       128Mi        11Gi
