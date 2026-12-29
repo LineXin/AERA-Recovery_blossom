@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T08:24:23Z
+stage=heartbeat time=2026-12-29T08:25:24Z
 --- uptime
-08:24:23 up 58 min,  0 users,  load average: 5.20, 5.72, 5.75
+08:25:24 up 59 min,  0 users,  load average: 5.58, 5.76, 5.77
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       882Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       4.8Gi       758Mi        41Mi        10Gi        10Gi
 Swap:           11Gi       145Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35059   33070 3485728 ninja
- 143663  143662 124176 clang++.real
-  33070   33059 117800 soong_ui
-   1974    1958 108728 Runner.Worker
-   1910    1905 103912 provjobd3831005
-   1958    1858 63036 Runner.Listener
- 143673  143672 62404 clang++.real
- 143696  143695 39520 clang++.real
+  35059   33070 3487184 ninja
+ 145246  145245 496676 rustc
+  33070   33059 118888 soong_ui
+   1974    1958 108736 Runner.Worker
+   1910    1905 104152 provjobd3831005
+   1958    1858 65596 Runner.Listener
+ 145589  145587 59456 clang.real
+ 145627  145626 49224 clang.real
    1266    1008 30724 ExtHandler
     922       1 23260 networkd-dispat
- 143680   33057 21760 python3
-    165       1 16408 systemd-journal
+ 145603   33057 21780 python3
+    165       1 16280 systemd-journal
       1       0 15836 systemd
     223       1 14380 systemd-resolve
 --- oom messages
 
---- build.log (15225 lines), last 150:
-[ 46% 14494/31245] target Prebuilt: libcppcose_rkp_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libcppcose_rkp_intermediates/libcppcose_rkp.so) (priority: 15)
-[ 46% 14495/31245] target SharedLib: libbmlutils_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libbmlutils_intermediates/LINKED/libbmlutils.so) (priority: 15)
-[ 46% 14496/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/io.c (priority: 15)
-[ 46% 14497/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/cluster.c (priority: 15)
-[ 46% 14498/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/log.c (priority: 15)
-[ 46% 14499/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/lookup.c (priority: 15)
-[ 46% 14500/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/mount.c (priority: 15)
-[ 46% 14501/31245] //system/sepolicy:vendor_sepolicy.cil Versioning mapping file vendor_sepolicy.cil [common] (priority: 16)
-[ 46% 14502/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/repair.c (priority: 15)
-[ 46% 14503/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/node.c (priority: 15)
-[ 46% 14504/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/time.c (priority: 15)
-[ 46% 14505/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/utf.c (priority: 15)
-[ 46% 14506/31245] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so.toc (priority: 15)
-[ 46% 14507/31245] target SharedLib: libmmcutils_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libmmcutils_intermediates/LINKED/libmmcutils.so) (priority: 15)
-[ 46% 14508/31245] target SharedLib: libmtdutils_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libmtdutils_intermediates/LINKED/libmtdutils.so) (priority: 15)
-[ 46% 14509/31245] target Prebuilt: libgatekeeper_aidl (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libgatekeeper_aidl_intermediates/libgatekeeper_aidl.so) (priority: 15)
-[ 46% 14510/31245] target Prebuilt: libfscrypt (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libfscrypt_intermediates/libfscrypt.so) (priority: 15)
-[ 46% 14511/31245] target Prebuilt: libhwbinder (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libhwbinder_intermediates/libhwbinder.so) (priority: 15)
-[ 46% 14512/31245] Copy symbols with mapping: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/symbols/system/lib/libkeymaster_portable.so (priority: 15)
-[ 46% 14513/31245] target Prebuilt: libkeyutils (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeyutils_intermediates/libkeyutils.so) (priority: 15)
-[ 46% 14514/31245] Copy: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libz_intermediates/libz.so.toc (priority: 15)
-[ 46% 14515/31245] target Prebuilt: libkeystoreinfo (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libkeystoreinfo_intermediates/libkeystoreinfo.so) (priority: 15)
-[ 46% 14516/31245] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/utils.c (priority: 15)
-[ 46% 14517/31245] build /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libtwrpdigest_intermediates/libtwrpdigest.so.toc (priority: 15)
-[ 46% 14518/31245] target SharedLib: libtwrpdigest_32 (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj_arm/SHARED_LIBRARIES/libtwrpdigest_intermediates/LINKED/libtwrpdigest.so) (priority: 15)
-[ 46% 14519/31245] target Prebuilt: libusbhost (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/target/product/blossom/obj/SHARED_LIBRARIES/libusbhost_intermediates/libusbhost.so) (priority: 15)
-[ 46% 14520/31245] host Prebuilt: check_prop_prefix (/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/host/linux-x86/obj/EXECUTABLES/check_prop_prefix_intermediates/check_prop_prefix) (priority: 15)
-[ 46% 14521/31245] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-V1-ndk-source/gen/timestamp (priority: 15)
-[ 46% 14522/31245] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/dump against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/current (priority: 15)
-[ 46% 14523/31245] Verify frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1 files have not been modified (priority: 15)
-[ 46% 14524/31245] Verify frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 files have not been modified (priority: 15)
-[ 46% 14525/31245] AIDL CHECK API: frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1 (priority: 15)
-[ 46% 14526/31245] AIDL CHECK API: frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/current against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 (priority: 15)
-[ 46% 14527/31245] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk generate toc android.hardware.boot-V1-ndk.so (priority: 15)
-[ 46% 14528/31245] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 generate toc android.hardware.boot@1.1.so (priority: 15)
-[ 46% 14529/31245] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 generate toc android.hardware.boot@1.2.so (priority: 15)
-[ 46% 14530/31245] target  C++: libtwadbbu <= bootable/recovery/adbbu/libtwadbbu.cpp (priority: 15)
-bootable/recovery/adbbu/libtwadbbu.cpp:43:6: warning: variable 'bytes' set but not used [-Wunused-but-set-variable]
-   43 |         int bytes;
-      |             ^
+--- build.log (15633 lines), last 150:
+[ 47% 14787/31245] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsProvisionMethod.cpp (priority: 15)
+[ 47% 14788/31245] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdPublishConfig.cpp (priority: 15)
+[ 47% 14789/31245] //system/security/keystore2/aidl:android.security.apc-ndk generate toc android.security.apc-ndk.so (priority: 15)
+[ 47% 14790/31245] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdServiceDiscoveryInfo.cpp (priority: 15)
+[ 47% 14791/31245] //system/security/keystore2/aidl:android.security.apc-ndk link android.security.apc-ndk.so [arm] (priority: 15)
+[ 47% 14792/31245] //system/security/keystore2/aidl:android.security.authorization-ndk generate toc android.security.authorization-ndk.so (priority: 15)
+[ 47% 14793/31245] //system/security/keystore2/aidl:android.security.compat-ndk generate toc android.security.compat-ndk.so [arm] (priority: 15)
+[ 47% 14794/31245] //system/security/keystore2/aidl:android.security.authorization-ndk link android.security.authorization-ndk.so [arm] (priority: 15)
+[ 47% 14795/31245] //system/security/keystore2/aidl:android.security.maintenance-ndk generate toc android.security.maintenance-ndk.so (priority: 15)
+[ 47% 14796/31245] //system/security/keystore2/aidl:android.security.maintenance-ndk link android.security.maintenance-ndk.so [arm] (priority: 15)
+[ 47% 14797/31245] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdSubscribeConfig.cpp (priority: 15)
+[ 47% 14798/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk generate toc android.system.keystore2-V1-ndk.so (priority: 15)
+[ 47% 14799/31245] //system/security/keystore2/aidl:android.security.legacykeystore-rust rustc android_security_legacykeystore.rs (priority: 15)
+[ 47% 14800/31245] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp (priority: 15)
+[ 47% 14801/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 15)
+[ 47% 14802/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 15)
+[ 47% 14803/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 15)
+[ 47% 14804/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 15)
+[ 47% 14805/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 15)
+[ 47% 14806/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 15)
+[ 47% 14807/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 15)
+[ 47% 14808/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 15)
+[ 47% 14809/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 15)
+[ 47% 14810/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 15)
+[ 47% 14811/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 15)
+[ 47% 14812/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 15)
+[ 47% 14813/31245] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V3-ndk-source/gen/timestamp (priority: 15)
+[ 47% 14814/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk generate toc android.system.keystore2-V4-ndk.so (priority: 15)
+[ 47% 14815/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk link android.system.keystore2-V4-ndk.so [arm] (priority: 15)
+[ 47% 14816/31245] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk generate toc android.system.suspend-V1-ndk.so (priority: 15)
+[ 47% 14817/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 15)
+[ 47% 14818/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 15)
+[ 47% 14819/31245] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/WakeLockType.cpp [arm] (priority: 15)
+[ 47% 14820/31245] //system/apex/apexd:apex-info-list raw cpp.sbox.textproto (priority: 15)
+[ 47% 14821/31245] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 15)
+[ 47% 14822/31245] //external/one-true-awk:awk-maketab clang maketab.c [linux_glibc] (priority: 15)
+[ 47% 14823/31245]  (priority: 15)
+[ 47% 14824/31245] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/ISystemSuspend.cpp [arm] (priority: 15)
+[ 47% 14825/31245] //frameworks/base/libs/androidfw:backup_flags_cc_lib cc_aconfig_library [arm] (priority: 15)
+[ 47% 14826/31245] //external/bc:bc-version.h raw genrule.sbox.textproto (priority: 15)
+[ 47% 14827/31245] //frameworks/base/libs/androidfw:backup_flags_cc_lib clang++ com_android_server_backup.cc (priority: 15)
+[ 47% 14828/31245] //bionic/libc:crtbegin_dynamic remove addrsig crtbegin_dynamic.o (priority: 15)
+[ 47% 14829/31245] //system/sepolicy/tools:checkfc clang checkfc.c [linux_glibc] (priority: 15)
+[ 47% 14830/31245] //bionic/libc:crtbegin_dynamic clang arch-common/bionic/crtbegin.c (priority: 15)
+[ 47% 14831/31245] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crtend_android/android_recovery_arm64_armv8-a_cortex-a53/crtend_android.o (priority: 15)
+[ 47% 14832/31245] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S (priority: 15)
+[ 47% 14833/31245] //external/e2fsprogs/misc:e2freefrag strip e2freefrag (priority: 15)
+[ 47% 14834/31245] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid (priority: 15)
+[ 47% 14835/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_range.c (priority: 15)
+[ 47% 14836/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang e2fsdroid.c (priority: 15)
+[ 47% 14837/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang fsmap.c (priority: 15)
+[ 47% 14838/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_list.c (priority: 15)
+[ 47% 14839/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang base_fs.c (priority: 15)
+[ 47% 14840/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang perms.c (priority: 15)
+[ 47% 14841/31245] //system/sepolicy:file_contexts.device.tmp raw genrule.sbox.textproto [common] (priority: 15)
+[ 47% 14842/31245] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang basefs_allocator.c (priority: 15)
+[ 47% 14843/31245]  (priority: 15)
+[ 47% 14844/31245]  (priority: 15)
+[ 47% 14845/31245] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/IWakeLock.cpp [arm] (priority: 15)
+[ 47% 14846/31245] //system/libvintf:assemble_vintf clang++ assemble_vintf_main.cpp [linux_glibc] (priority: 15)
+[ 47% 14847/31245] //system/core/init:host_init_verifier clang++ host_import_parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14848/31245] //system/core/init:host_init_verifier clang++ interface_utils.cpp [linux_glibc] (priority: 15)
+[ 47% 14849/31245] //system/core/init:host_init_verifier clang++ check_builtins.cpp [linux_glibc] (priority: 15)
+[ 47% 14850/31245] //system/core/init:host_init_verifier clang++ host_init_verifier.cpp [linux_glibc] (priority: 15)
+system/core/init/host_init_verifier.cpp:108:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'pw_dir' will be initialized after field 'pw_uid' [-Wreorder-init-list]
+  108 |         .pw_uid = 0,
+      |         ~~~~~~~~~~^
+system/core/init/host_init_verifier.cpp:107:19: note: previous initialization for field 'pw_dir' is here
+  107 |         .pw_dir = static_dir,
+      |                   ^~~~~~~~~~
 1 warning generated.
-[ 46% 14531/31245] target  C++: libtwadbbu <= bootable/recovery/adbbu/twrpback.cpp (priority: 15)
-bootable/recovery/adbbu/twrpback.cpp:513:7: warning: variable 'compressed' set but not used [-Wunused-but-set-variable]
-  513 |         bool compressed, tweofrcvd, extraData;
+[ 47% 14851/31245] //system/core/init:host_init_verifier clang++ action.cpp [linux_glibc] (priority: 15)
+[ 47% 14852/31245] //system/core/init:host_init_verifier clang++ capabilities.cpp [linux_glibc] (priority: 15)
+[ 47% 14853/31245] //system/core/init:host_init_verifier clang++ action_manager.cpp [linux_glibc] (priority: 15)
+[ 47% 14854/31245] //system/core/init:host_init_verifier clang++ action_parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14855/31245] //system/core/init:host_init_verifier clang++ import_parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14856/31245] //system/core/init:host_init_verifier clang++ epoll.cpp [linux_glibc] (priority: 15)
+[ 47% 14857/31245] //system/core/init:host_init_verifier clang++ interprocess_fifo.cpp [linux_glibc] (priority: 15)
+[ 47% 14858/31245] //system/core/init:host_init_verifier clang++ property_type.cpp [linux_glibc] (priority: 15)
+[ 47% 14859/31245] //system/core/init:host_init_verifier clang++ keychords.cpp [linux_glibc] (priority: 15)
+[ 47% 14860/31245] //system/core/init:host_init_verifier clang++ parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14861/31245] //system/core/init:host_init_verifier clang++ rlimit_parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14862/31245] //system/core/init:host_init_verifier clang++ service_list.cpp [linux_glibc] (priority: 15)
+[ 47% 14863/31245] //system/core/init:host_init_verifier clang++ service_utils.cpp [linux_glibc] (priority: 15)
+[ 47% 14864/31245] //system/core/init:host_init_verifier clang++ service.cpp [linux_glibc] (priority: 15)
+system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
+  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
       |              ^
-bootable/recovery/adbbu/twrpback.cpp:513:30: warning: variable 'extraData' set but not used [-Wunused-but-set-variable]
-  513 |         bool compressed, tweofrcvd, extraData;
-      |                                     ^
-2 warnings generated.
-[ 46% 14532/31245] //system/update_engine:update_metadata-protos clang++ proto/update_engine/update_metadata.pb.cc [arm] (priority: 16)
-[ 46% 14533/31245] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/TestModeCommands.cpp [arm] (priority: 15)
-[ 46% 14534/31245] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/UIOption.cpp [arm] (priority: 15)
-[ 46% 14535/31245] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 link android.hardware.confirmationui@1.0.so [arm] (priority: 15)
-[ 46% 14536/31245] //hardware/interfaces/fastboot/aidl:android.hardware.fastboot-V1-ndk clang++ android/hardware/fastboot/FileSystemType.cpp (priority: 15)
-[ 46% 14537/31245] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 clang++ android/hardware/boot/1.2/BootControlAll.cpp (priority: 15)
-[ 46% 14538/31245] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 generate toc android.hardware.fastboot@1.0.so (priority: 15)
-[ 46% 14539/31245] //hardware/interfaces/fastboot/aidl:android.hardware.fastboot-V1-ndk clang++ android/hardware/fastboot/IFastboot.cpp (priority: 15)
-[ 46% 14540/31245] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk generate toc android.hardware.gatekeeper-V1-ndk.so (priority: 15)
-[ 46% 14541/31245] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk link android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 15)
-[ 46% 14542/31245] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationResultCallback.cpp [arm] (priority: 15)
-[ 46% 14543/31245] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 generate toc android.hardware.gatekeeper@1.0.so (priority: 15)
-[ 46% 14544/31245] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 link android.hardware.gatekeeper@1.0.so [arm] (priority: 15)
-[ 46% 14545/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk strip android.hardware.health-V4-ndk.so (priority: 15)
-[ 46% 14546/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp [arm] (priority: 15)
-[ 46% 14547/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp [arm] (priority: 15)
-[ 46% 14548/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingState.cpp [arm] (priority: 15)
-[ 46% 14549/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealth.cpp [arm] (priority: 15)
-[ 46% 14550/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryPartStatus.cpp [arm] (priority: 15)
-[ 46% 14551/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryStatus.cpp [arm] (priority: 15)
-[ 46% 14552/31245] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationUI.cpp [arm] (priority: 15)
-[ 46% 14553/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealthData.cpp [arm] (priority: 15)
-[ 46% 14554/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/DiskStats.cpp [arm] (priority: 15)
-[ 46% 14555/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HealthInfo.cpp [arm] (priority: 15)
-[ 46% 14556/31245] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 clang++ android/hardware/fastboot/1.1/FastbootAll.cpp (priority: 15)
-[ 46% 14557/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HingeInfo.cpp [arm] (priority: 15)
-[ 46% 14558/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp (priority: 15)
-[ 46% 14559/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp (priority: 15)
-[ 46% 14560/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingState.cpp (priority: 15)
-[ 46% 14561/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealth.cpp (priority: 15)
-[ 46% 14562/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealth.cpp [arm] (priority: 15)
-[ 46% 14563/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryPartStatus.cpp (priority: 15)
-[ 46% 14564/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryStatus.cpp (priority: 15)
-[ 46% 14565/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/StorageInfo.cpp [arm] (priority: 15)
-[ 46% 14566/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp [arm] (priority: 15)
-[ 46% 14567/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealthData.cpp (priority: 15)
-[ 46% 14568/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/DiskStats.cpp (priority: 15)
-[ 46% 14569/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HingeInfo.cpp (priority: 15)
-[ 46% 14570/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HealthInfo.cpp (priority: 15)
-[ 46% 14571/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealth.cpp (priority: 15)
-[ 46% 14572/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/StorageInfo.cpp (priority: 15)
-[ 46% 14573/31245] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/Result.cpp (priority: 15)
-[ 46% 14574/31245] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp (priority: 15)
-[ 46% 14575/31245] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IGarbageCollectCallback.cpp (priority: 15)
-[ 46% 14576/31245] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IStorage.cpp (priority: 15)
-[ 46% 14577/31245] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so [arm] (priority: 15)
-[ 46% 14578/31245] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so (priority: 15)
-[ 46% 14579/31245] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so (priority: 15)
-[ 46% 14580/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so (priority: 15)
-[ 46% 14581/31245] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/types.cpp (priority: 15)
-[ 46% 14582/31245] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/GarbageCollectCallbackAll.cpp (priority: 15)
-[ 46% 14583/31245] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/StorageAll.cpp (priority: 15)
-[ 46% 14584/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp [arm] (priority: 15)
-[ 46% 14585/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp [arm] (priority: 15)
-[ 46% 14586/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp [arm] (priority: 15)
-[ 46% 14587/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Algorithm.cpp (priority: 15)
-[ 46% 14588/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp (priority: 15)
-[ 46% 14589/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp (priority: 15)
-[ 46% 14590/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BlockMode.cpp (priority: 15)
-[ 46% 14591/31245] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp (priority: 15)
-[ 46% 14592/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Digest.cpp (priority: 15)
-[ 46% 14593/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/EcCurve.cpp (priority: 15)
-[ 46% 14594/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp (priority: 15)
-[ 46% 14595/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Certificate.cpp (priority: 15)
-[ 46% 14596/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp (priority: 15)
-[ 46% 14597/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp (priority: 15)
-[ 46% 14598/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BeginResult.cpp (priority: 15)
-[ 46% 14599/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp (priority: 15)
-[ 46% 14600/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp (priority: 15)
-[ 46% 14601/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp (priority: 15)
-[ 46% 14602/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp (priority: 15)
-[ 46% 14603/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp (priority: 15)
-[ 46% 14604/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp (priority: 15)
-[ 46% 14605/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp (priority: 15)
-[ 46% 14606/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp (priority: 15)
-[ 46% 14607/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp (priority: 15)
-[ 46% 14608/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp (priority: 15)
-[ 46% 14609/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Tag.cpp (priority: 15)
-[ 46% 14610/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/TagType.cpp (priority: 15)
-[ 46% 14611/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Algorithm.cpp [arm] (priority: 15)
-[ 46% 14612/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp (priority: 15)
-[ 46% 14613/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp (priority: 15)
-[ 46% 14614/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BlockMode.cpp [arm] (priority: 15)
-[ 46% 14615/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp (priority: 15)
-[ 46% 14616/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Digest.cpp [arm] (priority: 15)
-[ 46% 14617/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/EcCurve.cpp [arm] (priority: 15)
-[ 46% 14618/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp [arm] (priority: 15)
-[ 46% 14619/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp [arm] (priority: 15)
-[ 46% 14620/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp [arm] (priority: 15)
-[ 46% 14621/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BeginResult.cpp [arm] (priority: 15)
-[ 46% 14622/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Certificate.cpp [arm] (priority: 15)
-[ 46% 14623/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp [arm] (priority: 15)
-[ 46% 14624/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp [arm] (priority: 15)
-[ 46% 14625/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp [arm] (priority: 15)
-::notice::Recovery build heartbeat at 08:24:23 UTC
+system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
+   82 | [[deprecated("Unsupported in memcg v2")]]
+      |   ^
+1 warning generated.
+[ 47% 14865/31245] //system/core/init:host_init_verifier clang++ tokenizer.cpp [linux_glibc] (priority: 15)
+[ 47% 14866/31245] //system/core/init:host_init_verifier clang++ subcontext.cpp [linux_glibc] (priority: 15)
+[ 47% 14867/31245] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto (priority: 15)
+[ 47% 14868/31245] //system/core/init:host_init_verifier clang++ service_parser.cpp [linux_glibc] (priority: 15)
+[ 47% 14869/31245] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so (priority: 15)
+[ 47% 14870/31245] //system/core/init:host_init_verifier clang++ proto/system/core/init/subcontext.pb.cc [linux_glibc] (priority: 15)
+[ 47% 14871/31245] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage/lib.rs.cc [arm] (priority: 15)
+[ 47% 14872/31245] //packages/modules/adb/proto:libadb_protos strip libadb_protos.so (priority: 15)
+[ 47% 14873/31245] //packages/modules/adb:libadb_sysdeps strip libadb_sysdeps.so (priority: 15)
+[ 47% 14874/31245] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage_read_api.cpp [arm] (priority: 15)
+[ 47% 14875/31245] //packages/modules/adb/libs/libadbd_fs:libadbd_fs clang++ adbd_fs.cpp (priority: 15)
+[ 47% 14876/31245] //system/tools/aidl/metadata:libaidlmetadata static link libaidlmetadata.a [linux_glibc] (priority: 15)
+[ 47% 14877/31245] //system/core/init:host_init_verifier clang++ util.cpp [linux_glibc] (priority: 15)
+[ 47% 14878/31245] //external/icu/libandroidicu/static_shim:libandroidicu_static clang++ shim.cpp (priority: 15)
+[ 47% 14879/31245] //frameworks/base/libs/androidfw:libandroidfw_pathutils clang++ PathUtils.cpp (priority: 15)
+[ 47% 14880/31245] //system/libvintf:libassemblevintf static link libassemblevintf.a [linux_glibc] (priority: 15)
+[ 47% 14881/31245] //system/core/libasyncio:libasyncio generate toc libasyncio.so (priority: 15)
+[ 47% 14882/31245] //system/core/libasyncio:libasyncio link libasyncio.so [arm] (priority: 15)
+[ 47% 14883/31245] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp (priority: 15)
+[ 47% 14884/31245] //system/libbase:libbase static link libbase.a [arm] (priority: 15)
+[ 47% 14885/31245] //packages/modules/adb/proto:libapp_processes_protos_lite clang++ proto/packages/modules/adb/proto/app_processes.pb.cc (priority: 15)
+[ 47% 14886/31245] //frameworks/native/libs/adbd_auth:libadbd_auth clang++ adbd_auth.cpp (priority: 15)
+[ 47% 14887/31245] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so [arm] (priority: 15)
+[ 47% 14888/31245] //bootable/recovery/bootloader_message:libbootloader_message generate toc libbootloader_message.so (priority: 15)
+[ 47% 14889/31245] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so [arm] (priority: 15)
+[ 47% 14890/31245] //hardware/interfaces/boot/aidl/client:libboot_control_client clang++ BootControlClient.cpp (priority: 15)
+[ 47% 14891/31245] //external/brotli:libbrotli static link libbrotli.a [arm] (priority: 15)
+[ 47% 14892/31245] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 15)
+[ 47% 14893/31245] //external/libcap:libcap clang libcap/cap_extint.c (priority: 15)
+[ 47% 14894/31245] //external/libcap:libcap clang libcap/cap_file.c (priority: 15)
+[ 47% 14895/31245] //bootable/recovery/bootloader_message:libbootloader_message clang++ bootloader_message.cpp (priority: 15)
+[ 47% 14896/31245] //external/libcap:libcap clang libcap/cap_flag.c (priority: 15)
+[ 47% 14897/31245] //external/libcap:libcap clang libcap/cap_proc.c (priority: 15)
+[ 47% 14898/31245] //external/libcap:libcap clang libcap/cap_text.c (priority: 15)
+[ 47% 14899/31245] //external/libcap:libcap clang libcap/cap_alloc.c [arm] (priority: 15)
+[ 47% 14900/31245] //external/libcap:libcap clang libcap/cap_extint.c [arm] (priority: 15)
+[ 47% 14901/31245] //external/libcap:libcap clang libcap/cap_flag.c [arm] (priority: 15)
+[ 47% 14902/31245] //external/libcap:libcap clang libcap/cap_file.c [arm] (priority: 15)
+[ 47% 14903/31245] //external/libcap:libcap clang libcap/cap_proc.c [arm] (priority: 15)
+[ 47% 14904/31245] //external/libcap:libcap static link libcap.a [linux_glibc] (priority: 15)
+[ 47% 14905/31245] //system/core/healthd:libcharger_sysprop sysprop charger.sysprop (priority: 15)
+[ 47% 14906/31245] //frameworks/native/libs/binder:libbinder link libbinder.so (priority: 15)
+[ 47% 14907/31245] //external/libcap:libcap clang libcap/cap_text.c [arm] (priority: 15)
+[ 47% 14908/31245] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental static link libcom.android.sysprop.incremental.a [arm] (priority: 15)
+[ 47% 14909/31245] //external/libchrome:libchrome generate toc libchrome.so [arm] (priority: 15)
+[ 47% 14910/31245] //system/core/libcutils:libcutils static link libcutils.a [arm] (priority: 15)
+[ 47% 14911/31245] //external/boringssl:libcrypto generate toc libcrypto.so (priority: 15)
+[ 47% 14912/31245] //system/core/libcutils:libcutils generate toc libcutils.so [arm] (priority: 15)
+[ 47% 14913/31245] //system/core/libcutils:libcutils static link libcutils.a (priority: 15)
+::notice::Recovery build heartbeat at 08:25:24 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.7Gi       875Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       5.1Gi       397Mi        41Mi        10Gi        10Gi
 Swap:           11Gi       145Mi        11Gi
-[ 46% 14626/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp [arm] (priority: 15)
-[ 46% 14627/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp [arm] (priority: 15)
-[ 46% 14628/31245] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp [arm] (priority: 15)
+[ 47% 14914/31245] //system/core/libcutils:libcutils generate toc libcutils.so [linux_glibc] (priority: 15)
+[ 47% 14915/31245] //external/libdrm:libdrm clang xf86drmHash.c (priority: 15)
+[ 47% 14916/31245] //external/boringssl:libcrypto link libcrypto.so [arm] (priority: 15)
+[ 47% 14917/31245] //external/libdrm:libdrm clang xf86drmRandom.c (priority: 15)
+[ 47% 14918/31245] //external/libdrm:libdrm clang xf86drmSL.c (priority: 15)
