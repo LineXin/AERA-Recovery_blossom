@@ -12,7 +12,12 @@ cc_library {
     recovery_available: true,
     ramdisk_available: true,
     vendor_ramdisk_available: true,
-    apex_available: ["com.android.runtime"],
+    apex_available: [
+        "com.android.art",
+        "com.android.art.debug",
+        "com.android.runtime",
+    ],
+    min_sdk_version: "31",
     visibility: ["//visibility:public"],
 }
 
@@ -23,6 +28,12 @@ cc_library_static {
     recovery_available: true,
     ramdisk_available: true,
     vendor_ramdisk_available: true,
-    apex_available: ["com.android.runtime"],
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.art",
+        "com.android.art.debug",
+        "com.android.runtime",
+    ],
+    min_sdk_version: "31",
     visibility: ["//visibility:public"],
 }
