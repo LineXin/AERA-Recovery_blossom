@@ -1,38 +1,34 @@
-stage=heartbeat time=2026-12-29T07:45:19Z
+stage=heartbeat time=2026-12-29T07:46:20Z
 --- uptime
-07:45:19 up 19 min,  0 users,  load average: 5.64, 3.89, 2.39
+07:46:20 up 20 min,  0 users,  load average: 5.07, 4.04, 2.53
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       7.6Gi       158Mi        40Mi       8.3Gi       8.0Gi
-Swap:           11Gi       132Mi        11Gi
+Mem:            15Gi       9.4Gi       333Mi        41Mi       6.2Gi       6.2Gi
+Swap:           11Gi       133Mi        11Gi
 --- swap
-NAME      TYPE      SIZE USED PRIO
-/dev/dm-0 partition  12G 132M   -1
+NAME      TYPE      SIZE   USED PRIO
+/dev/dm-0 partition  12G 133.3M   -1
 --- systemd-oomd
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  34700   34696 7021248 soong_build
-   1910    1905 104084 provjobd3831005
-   1974    1958 101444 Runner.Worker
-   1958    1858 68372 Runner.Listener
+  34700   34696 8921060 soong_build
+   1910    1905 103920 provjobd3831005
+   1974    1958 103080 Runner.Worker
+   1958    1858 68548 Runner.Listener
   33070   33059 32692 soong_ui
-   1266    1008 27804 ExtHandler
-    922       1 26068 networkd-dispat
-  34743   33057 21800 python3
-   1008       1 18496 Daemon
-    165       1 16468 systemd-journal
-      1       0 16244 systemd
-    223       1 14448 systemd-resolve
-    999       1 14108 udisksd
-   1858       1 13588 hosted-compute-
+   1266    1008 27028 ExtHandler
+    922       1 25808 networkd-dispat
+  34777   33057 21808 python3
+   1008       1 18264 Daemon
+    165       1 16428 systemd-journal
+      1       0 16232 systemd
+    223       1 14380 systemd-resolve
+    999       1 14112 udisksd
+   1858       1 13596 hosted-compute-
 --- oom messages
 
---- build.log (225 lines), last 150:
-TARGET_ARCH_VARIANT=armv8-a
-TARGET_CPU_VARIANT=cortex-a53
-TARGET_2ND_ARCH=arm
-TARGET_2ND_ARCH_VARIANT=armv8-a
+--- build.log (229 lines), last 150:
 TARGET_2ND_CPU_VARIANT=cortex-a53
 HOST_OS=linux
 HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
@@ -179,3 +175,7 @@ Swap:           11Gi       132Mi        11Gi
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       7.6Gi       168Mi        40Mi       8.3Gi       8.1Gi
 Swap:           11Gi       132Mi        11Gi
+::notice::Recovery build heartbeat at 07:46:20 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       9.4Gi       339Mi        41Mi       6.2Gi       6.2Gi
+Swap:           11Gi       133Mi        11Gi
