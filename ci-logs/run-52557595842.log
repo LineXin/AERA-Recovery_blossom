@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T17:08:14Z
+stage=heartbeat time=2026-12-29T17:09:15Z
 --- uptime
-17:08:14 up  1:17,  0 users,  load average: 5.47, 5.64, 5.86
+17:09:15 up  1:18,  0 users,  load average: 5.69, 5.67, 5.86
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       955Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       4.9Gi       1.2Gi        40Mi       9.9Gi        10Gi
 Swap:           11Gi       125Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35165   33150 3651932 ninja
-  33150   33138 167016 soong_ui
- 176933  176932 128804 clang++.real
+  35165   33150 3653424 ninja
+  33150   33138 171488 soong_ui
+ 180038  180037 124692 clang++.real
+ 180049  180046 120876 clang++.real
    2006    1991 118724 Runner.Worker
-   1920    1916 108804 provjobd2506714
- 176938  176937 83432 clang++.real
- 176944  176943 80040 clang++.real
-   1991    1863 70652 Runner.Listener
+ 180044  180043 116932 clang++.real
+   1920    1916 109064 provjobd2506714
+ 180055  180054 97820 clang++.real
+   1991    1863 70780 Runner.Listener
    1238     998 38220 ExtHandler
- 176960  176957 37136 llvm-ar
     917       1 25384 networkd-dispat
- 176951   33136 21836 python3
-    164       1 16804 systemd-journal
+ 180062   33136 21800 python3
+    164       1 16808 systemd-journal
     998       1 16632 Daemon
 --- oom messages
 
---- build.log (20510 lines), last 150:
-[ 57% 19209/33265] //external/libdrm:libdrm clang xf86drmRandom.c [arm] (priority: 13)
-[ 57% 19210/33265] //external/libdrm:libdrm clang xf86drmSL.c [arm] (priority: 13)
-[ 57% 19211/33265] //system/core/fs_mgr/libdm:libdm clang++ dm.cpp (priority: 13)
-[ 57% 19212/33265] //external/libevent:libevent clang bufferevent.c (priority: 13)
-[ 57% 19213/33265] //external/libdrm:libdrm clang xf86drmMode.c [arm] (priority: 13)
-[ 57% 19214/33265] //external/libevent:libevent clang buffer.c (priority: 13)
-[ 57% 19215/33265] //external/libevent:libevent clang bufferevent_pair.c (priority: 13)
-[ 57% 19216/33265] //external/libevent:libevent clang bufferevent_filter.c (priority: 13)
-[ 57% 19217/33265] //external/libevent:libevent clang bufferevent_ratelim.c (priority: 13)
-[ 57% 19218/33265] //external/libevent:libevent clang bufferevent_sock.c (priority: 13)
-[ 57% 19219/33265] //external/libdrm:libdrm clang xf86drm.c [arm] (priority: 13)
-[ 57% 19220/33265] //external/libevent:libevent clang evthread.c (priority: 13)
-[ 57% 19221/33265] //external/libevent:libevent clang evthread_pthread.c (priority: 13)
-[ 57% 19222/33265] //external/libevent:libevent clang evmap.c (priority: 13)
-[ 57% 19223/33265] //external/libevent:libevent clang evutil_rand.c (priority: 13)
-[ 57% 19224/33265] //external/libevent:libevent clang evutil.c (priority: 13)
-[ 57% 19225/33265] //external/libevent:libevent clang evutil_time.c (priority: 13)
-[ 57% 19226/33265] //external/libevent:libevent clang log.c (priority: 13)
-[ 57% 19227/33265] //external/libevent:libevent clang listener.c (priority: 13)
-[ 57% 19228/33265] //external/libevent:libevent clang signal.c (priority: 13)
-[ 57% 19229/33265] //external/libevent:libevent clang event.c (priority: 13)
-[ 57% 19230/33265] //external/libevent:libevent clang strlcpy.c (priority: 13)
-[ 57% 19231/33265] //external/libevent:libevent clang event_tagging.c (priority: 13)
-[ 57% 19232/33265] //external/libevent:libevent clang evrpc.c (priority: 13)
-[ 57% 19233/33265] //external/libevent:libevent clang select.c (priority: 13)
-[ 57% 19234/33265] //external/libevent:libevent clang poll.c (priority: 13)
-[ 57% 19235/33265] //external/e2fsprogs/lib/e2p:libext2_e2p generate toc libext2_e2p.so (priority: 13)
-[ 57% 19236/33265] //external/e2fsprogs/lib/support:libext2_quota strip libext2_quota.so [arm] (priority: 13)
-[ 57% 19237/33265] //external/libevent:libevent clang epoll.c (priority: 13)
-[ 57% 19238/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c (priority: 13)
-[ 57% 19239/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c (priority: 13)
-[ 57% 19240/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c (priority: 13)
-[ 57% 19241/33265] //external/libevent:libevent clang http.c (priority: 13)
-[ 57% 19242/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c (priority: 13)
-[ 57% 19243/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c (priority: 13)
-[ 57% 19244/33265] //external/libevent:libevent clang evdns.c (priority: 13)
-[ 57% 19245/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c (priority: 13)
-[ 57% 19246/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c (priority: 13)
-[ 57% 19247/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c (priority: 13)
-[ 57% 19248/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c (priority: 13)
-[ 57% 19249/33265] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c (priority: 13)
-[ 57% 19250/33265] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp (priority: 13)
-[ 57% 19251/33265] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp (priority: 13)
-[ 57% 19252/33265] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs_zoned.c (priority: 13)
-[ 57% 19253/33265] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs.c (priority: 13)
-[ 57% 19254/33265] //external/f2fs-tools:libf2fs_fmt clang lib/nls_utf8.c (priority: 13)
-[ 57% 19255/33265] //system/extras/f2fs_utils:libf2fs_sparseblock generate toc libf2fs_sparseblock.so [arm] (priority: 13)
-[ 57% 19256/33265] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format_utils.c (priority: 13)
-[ 57% 19257/33265] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format.c (priority: 13)
-[ 57% 19258/33265] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp (priority: 13)
-[ 57% 19259/33265] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 13)
-[ 57% 19260/33265] //system/extras/libfec:libfec clang++ fec_read.cpp (priority: 13)
-[ 57% 19261/33265] //system/extras/libfec:libfec clang++ fec_verity.cpp (priority: 13)
-[ 57% 19262/33265] //external/fec:libfec_rs clang encode_rs_char.c (priority: 13)
-[ 57% 19263/33265] //hardware/interfaces/fastboot/aidl/fastbootshim:libfastbootshim clang++ fastbootshim.cpp (priority: 13)
-[ 57% 19264/33265] //external/fec:libfec_rs clang decode_rs_char.c (priority: 13)
-[ 57% 19265/33265] //external/fec:libfec_rs clang init_rs_char.c (priority: 13)
-[ 57% 19266/33265] //system/extras/libfec:libfec clang++ fec_process.cpp (priority: 13)
-[ 57% 19267/33265] //system/extras/libfec:libfec clang++ avb_utils.cpp (priority: 13)
-[ 57% 19268/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp (priority: 13)
-[ 57% 19269/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_util.cpp (priority: 13)
-[ 57% 19270/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb_util.cpp (priority: 13)
-[ 57% 19271/33265] //system/core/fs_mgr:libfs_mgr generate toc libfs_mgr.so [arm] (priority: 13)
-[ 57% 19272/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb.cpp (priority: 13)
-[ 57% 19273/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ types.cpp (priority: 13)
-[ 57% 19274/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ util.cpp (priority: 13)
-[ 57% 19275/33265] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp (priority: 13)
-[ 57% 19276/33265] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp (priority: 13)
-[ 57% 19277/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp (priority: 13)
-[ 57% 19278/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp (priority: 13)
-[ 57% 19279/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp (priority: 13)
-[ 57% 19280/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp (priority: 13)
-[ 57% 19281/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp (priority: 13)
-[ 57% 19282/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_control.cpp (priority: 13)
-[ 57% 19283/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_mount.cpp (priority: 13)
-[ 57% 19284/33265] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp (priority: 13)
-[ 57% 19285/33265] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp (priority: 13)
-[ 57% 19286/33265] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp (priority: 13)
-[ 57% 19287/33265] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp (priority: 13)
-[ 57% 19288/33265] //system/core/fs_mgr:libfs_mgr generate toc libfs_mgr.so (priority: 13)
-[ 57% 19289/33265] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp (priority: 13)
-[ 57% 19290/33265] //system/extras/libfscrypt:libfscrypt generate toc libfscrypt.so [arm] (priority: 13)
-[ 57% 19291/33265] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp (priority: 13)
-[ 57% 19292/33265] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp (priority: 13)
-[ 57% 19293/33265] //system/extras/libfscrypt:libfscrypt clang++ fscrypt.cpp (priority: 13)
-[ 58% 19294/33265] //external/freetype:libft2 strip libft2.so [arm] (priority: 13)
-[ 58% 19295/33265] //external/ntfs-3g:libfuse-lite strip libfuse-lite.so (priority: 13)
-[ 58% 19296/33265] //bootable/recovery/fuse_sideload:libfusesideload strip libfusesideload.so [arm] (priority: 13)
-[ 58% 19297/33265] //system/core/fs_mgr/libfstab:libfstab clang++ boot_config.cpp (priority: 13)
-[ 58% 19298/33265] //system/core/fs_mgr/libfstab:libfstab clang++ slotselect.cpp (priority: 13)
-[ 58% 19299/33265] //system/core/gatekeeperd:libgatekeeper_aidl generate toc libgatekeeper_aidl.so [arm] (priority: 13)
-[ 58% 19300/33265] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_sideload.cpp (priority: 13)
-[ 58% 19301/33265] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_provider.cpp (priority: 13)
-[ 58% 19302/33265] //external/gptfdisk:libgptf clang++ crc32.cc (priority: 13)
-[ 58% 19303/33265] //system/core/fs_mgr/libfstab:libfstab clang++ fstab.cpp (priority: 13)
-[ 58% 19304/33265] //packages/modules/Gki/sysprop:libgkiprops clang++ sysprop/android/sysprop/GkiProperties.sysprop.cpp (priority: 13)
-[ 58% 19305/33265] //external/gptfdisk:libgptf clang++ guid.cc (priority: 13)
-[ 58% 19306/33265] //external/gptfdisk:libgptf clang++ support.cc (priority: 13)
-[ 58% 19307/33265] //external/gptfdisk:libgptf clang++ gptcl.cc (priority: 13)
-[ 58% 19308/33265] //external/gptfdisk:libgptf clang++ gptpart.cc (priority: 13)
-[ 58% 19309/33265] //external/gptfdisk:libgptf clang++ mbrpart.cc (priority: 13)
-[ 58% 19310/33265] //external/gptfdisk:libgptf clang++ mbr.cc (priority: 13)
-[ 58% 19311/33265] //external/gptfdisk:libgptf clang++ basicmbr.cc (priority: 13)
-[ 58% 19312/33265] //external/gptfdisk:libgptf clang++ gpt.cc (priority: 13)
-[ 58% 19313/33265] //external/gptfdisk:libgptf clang++ bsd.cc (priority: 13)
-[ 58% 19314/33265] //external/gptfdisk:libgptf clang++ android_popt.cc (priority: 13)
-[ 58% 19315/33265] //external/gptfdisk:libgptf clang++ parttypes.cc (priority: 13)
-[ 58% 19316/33265] //system/gsid:libgsi strip libgsi.so (priority: 13)
-[ 58% 19317/33265] //external/gptfdisk:libgptf clang++ attributes.cc (priority: 13)
-[ 58% 19318/33265] //system/gsid:libgsi generate toc libgsi.so (priority: 13)
-[ 58% 19319/33265] //hardware/libhardware:libhardware strip libhardware.so (priority: 13)
-[ 58% 19320/33265] //hardware/libhardware_legacy:libhardware_legacy strip libhardware_legacy.so (priority: 13)
-[ 58% 19321/33265] //external/gptfdisk:libgptf clang++ diskio.cc (priority: 13)
-[ 58% 19322/33265] //external/gptfdisk:libgptf clang++ diskio-unix.cc (priority: 13)
-[ 58% 19323/33265] //system/gsid:libgsi clang++ libgsi.cpp (priority: 13)
-[ 58% 19324/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
-[ 58% 19325/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
-[ 58% 19326/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
-[ 58% 19327/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
-[ 58% 19328/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
-[ 58% 19329/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
-[ 58% 19330/33265] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp (priority: 13)
-[ 58% 19331/33265] //system/core/healthd:libhealthd_charger clang++ healthd_mode_charger_hidl.cpp (priority: 13)
-[ 58% 19332/33265] //system/core/healthd:libhealthd_charger_ui clang++ AnimationParser.cpp (priority: 13)
-[ 58% 19333/33265] //system/core/healthd:libhealthd_draw clang++ healthd_draw.cpp (priority: 13)
-[ 58% 19334/33265] //system/core/healthd:libhealthd_charger_ui clang++ healthd_mode_charger.cpp (priority: 13)
-[ 58% 19335/33265] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 13)
-[ 58% 19336/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
-[ 58% 19337/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
-[ 58% 19338/33265] //system/tools/hidl/utils:libhidl-gen-utils strip libhidl-gen-utils.so [arm] (priority: 13)
-[ 58% 19339/33265] //system/libhwbinder:libhwbinder generate toc libhwbinder.so [arm] (priority: 13)
-[ 58% 19340/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
-[ 58% 19341/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
-[ 58% 19342/33265] //system/hwservicemanager:libhwservicemanager clang++ AccessControl.cpp (priority: 13)
-[ 58% 19343/33265] //system/hwservicemanager:libhwservicemanager clang++ HidlService.cpp (priority: 13)
-[ 58% 19344/33265] //bionic/libc:libicu4x_bionic rustc bionic/icu4x.rs (priority: 13)
-[ 58% 19345/33265] //system/incremental_delivery/incfs:libincfs strip libincfs.so [arm] (priority: 13)
-[ 58% 19346/33265] //system/hwservicemanager:libhwservicemanager clang++ Vintf.cpp (priority: 13)
-[ 58% 19347/33265] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 13)
-hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
-  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
-      |                                                                   ^
+--- build.log (21036 lines), last 150:
+[ 59% 19727/33265] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp (priority: 13)
+[ 59% 19728/33265] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp (priority: 13)
+[ 59% 19729/33265] //bootable/recovery/otautil:libotautil clang++ verifier.cpp (priority: 13)
+[ 59% 19730/33265] //system/update_engine:libpayload_consumer clang++ common/constants.cc (priority: 13)
+[ 59% 19731/33265] //system/update_engine:libpayload_consumer clang++ common/action_processor.cc (priority: 13)
+[ 59% 19732/33265] //system/update_engine:libpayload_consumer clang++ common/clock.cc (priority: 13)
+[ 59% 19733/33265] //system/update_engine:libpayload_consumer clang++ common/boot_control_stub.cc (priority: 13)
+[ 59% 19734/33265] //system/update_engine:libpayload_consumer clang++ common/dynamic_partition_control_stub.cc (priority: 13)
+[ 59% 19735/33265] //system/update_engine:libpayload_consumer clang++ common/error_code_utils.cc (priority: 13)
+[ 59% 19736/33265] //system/update_engine:libpayload_consumer clang++ common/cpu_limiter.cc (priority: 13)
+[ 59% 19737/33265] //system/update_engine:libpayload_consumer clang++ common/file_fetcher.cc (priority: 13)
+[ 59% 19738/33265] //system/update_engine:libpayload_consumer clang++ common/http_common.cc (priority: 13)
+[ 59% 19739/33265] //system/update_engine:libpayload_consumer clang++ common/hash_calculator.cc (priority: 13)
+[ 59% 19740/33265] //system/update_engine:libpayload_consumer clang++ common/http_fetcher.cc (priority: 13)
+[ 59% 19741/33265] //system/update_engine:libpayload_consumer clang++ common/hwid_override.cc (priority: 13)
+[ 59% 19742/33265] //system/update_engine:libpayload_consumer clang++ common/terminator.cc (priority: 13)
+[ 59% 19743/33265] //system/update_engine:libpayload_consumer clang++ common/multi_range_http_fetcher.cc (priority: 13)
+[ 59% 19744/33265] //system/update_engine:libpayload_consumer clang++ common/subprocess.cc (priority: 13)
+[ 59% 19745/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/bzip_extent_writer.cc (priority: 13)
+[ 59% 19746/33265] //system/update_engine:libpayload_consumer clang++ common/prefs.cc (priority: 13)
+[ 59% 19747/33265] //system/update_engine:libpayload_consumer clang++ common/utils.cc (priority: 13)
+[ 59% 19748/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/cached_file_descriptor.cc (priority: 13)
+[ 59% 19749/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/certificate_parser_android.cc (priority: 13)
+[ 59% 19750/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/cow_writer_file_descriptor.cc (priority: 13)
+[ 59% 19751/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/extent_reader.cc (priority: 13)
+[ 59% 19752/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/extent_writer.cc (priority: 13)
+[ 59% 19753/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_descriptor.cc (priority: 13)
+[ 59% 19754/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/delta_performer.cc (priority: 13)
+[ 59% 19755/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_descriptor_utils.cc (priority: 13)
+[ 59% 19756/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_writer.cc (priority: 13)
+[ 59% 19757/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/install_operation_executor.cc (priority: 13)
+system/update_engine/payload_consumer/install_operation_executor.cc:257:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+  257 |     case InstallOperation::BSDIFF:
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
 1 warning generated.
-[ 58% 19348/33265] //system/incremental_delivery/incfs:libincfs-utils clang++ util/map_ptr.cpp [arm] (priority: 13)
-[ 58% 19349/33265] //system/hwservicemanager:libhwservicemanager clang++ ServiceManager.cpp (priority: 13)
-::notice::Recovery build heartbeat at 17:08:14 UTC
+[ 59% 19758/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/filesystem_verifier_action.cc (priority: 13)
+[ 59% 19759/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/mount_history.cc (priority: 13)
+[ 59% 19760/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_constants.cc (priority: 13)
+system/update_engine/payload_consumer/payload_constants.cc:77:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+   77 |     case InstallOperation::BSDIFF:
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+system/update_engine/payload_consumer/payload_constants.cc:78:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
+   78 |     case InstallOperation::MOVE:
+      |                            ^
+/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_cortex-a53_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
+  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+2 warnings generated.
+[ 59% 19761/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_metadata.cc (priority: 13)
+[ 59% 19762/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/install_plan.cc (priority: 13)
+[ 59% 19763/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_verifier.cc (priority: 13)
+[ 59% 19764/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer.cc (priority: 13)
+[ 59% 19765/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer_factory_android.cc (priority: 13)
+[ 59% 19766/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/vabc_partition_writer.cc (priority: 13)
+[ 59% 19767/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/xor_extent_writer.cc (priority: 13)
+[ 59% 19768/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/snapshot_extent_writer.cc (priority: 13)
+[ 59% 19769/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/block_extent_writer.cc (priority: 13)
+[ 59% 19770/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/verified_source_fd.cc (priority: 13)
+[ 59% 19771/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/postinstall_runner_action.cc (priority: 13)
+[ 59% 19772/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/xz_extent_writer.cc (priority: 13)
+[ 59% 19773/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/verity_writer_android.cc (priority: 13)
+[ 59% 19774/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/fec_file_descriptor.cc (priority: 13)
+[ 59% 19775/33265] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_update_generator_android.cc (priority: 13)
+[ 59% 19776/33265] //system/update_engine:libpayload_consumer clang++ update_status_utils.cc (priority: 13)
+[ 59% 19777/33265] //external/pcre:libpcre2 clang src/pcre2_auto_possess.c (priority: 13)
+[ 59% 19778/33265] //external/pcre:libpcre2 clang src/pcre2_chartables.c (priority: 13)
+[ 59% 19779/33265] //external/pcre:libpcre2 clang src/pcre2_chkdint.c (priority: 13)
+[ 59% 19780/33265] //external/pcre:libpcre2 clang src/pcre2_config.c (priority: 13)
+[ 59% 19781/33265] //external/pcre:libpcre2 clang src/pcre2_context.c (priority: 13)
+[ 59% 19782/33265] //system/update_engine:libpayload_extent_ranges clang++ payload_generator/extent_ranges.cc (priority: 13)
+[ 59% 19783/33265] //external/pcre:libpcre2 clang src/pcre2_convert.c (priority: 13)
+[ 59% 19784/33265] //external/pcre:libpcre2 clang src/pcre2_error.c (priority: 13)
+[ 59% 19785/33265] //external/pcre:libpcre2 clang src/pcre2_extuni.c (priority: 13)
+[ 59% 19786/33265] //external/pcre:libpcre2 clang src/pcre2_find_bracket.c (priority: 13)
+[ 59% 19787/33265] //external/pcre:libpcre2 clang src/pcre2_dfa_match.c (priority: 13)
+[ 59% 19788/33265] //external/pcre:libpcre2 clang src/pcre2_jit_compile.c (priority: 13)
+[ 59% 19789/33265] //system/update_engine:libpayload_extent_utils clang++ payload_generator/extent_utils.cc (priority: 13)
+[ 59% 19790/33265] //external/pcre:libpcre2 clang src/pcre2_compile.c (priority: 13)
+[ 59% 19791/33265] //external/pcre:libpcre2 clang src/pcre2_match_data.c (priority: 13)
+[ 59% 19792/33265] //external/pcre:libpcre2 clang src/pcre2_maketables.c (priority: 13)
+[ 59% 19793/33265] //external/pcre:libpcre2 clang src/pcre2_newline.c (priority: 13)
+[ 59% 19794/33265] //external/pcre:libpcre2 clang src/pcre2_ord2utf.c (priority: 13)
+[ 59% 19795/33265] //external/pcre:libpcre2 clang src/pcre2_pattern_info.c (priority: 13)
+[ 59% 19796/33265] //external/pcre:libpcre2 clang src/pcre2_serialize.c (priority: 13)
+[ 59% 19797/33265] //external/pcre:libpcre2 clang src/pcre2_string_utils.c (priority: 13)
+[ 59% 19798/33265] //external/pcre:libpcre2 clang src/pcre2_script_run.c (priority: 13)
+[ 59% 19799/33265] //external/pcre:libpcre2 clang src/pcre2_substring.c (priority: 13)
+[ 59% 19800/33265] //external/pcre:libpcre2 clang src/pcre2_substitute.c (priority: 13)
+[ 59% 19801/33265] //external/pcre:libpcre2 clang src/pcre2_tables.c (priority: 13)
+[ 59% 19802/33265] //external/pcre:libpcre2 clang src/pcre2_study.c (priority: 13)
+[ 59% 19803/33265] //external/pcre:libpcre2 clang src/pcre2_valid_utf.c (priority: 13)
+[ 59% 19804/33265] //external/pcre:libpcre2 clang src/pcre2_xclass.c (priority: 13)
+[ 59% 19805/33265] //external/pcre:libpcre2 clang src/pcre2_ucd.c (priority: 13)
+[ 59% 19806/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerInterface.cpp [arm] (priority: 13)
+[ 59% 19807/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerProxy.cpp [arm] (priority: 13)
+[ 59% 19808/33265] //external/perfetto:libperfetto_c strip libperfetto_c.so (priority: 13)
+[ 59% 19809/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/GGLAssembler.cpp [arm] (priority: 13)
+[ 59% 19810/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/load_store.cpp [arm] (priority: 13)
+[ 59% 19811/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/blending.cpp [arm] (priority: 13)
+[ 59% 19812/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ format.cpp [arm] (priority: 13)
+[ 59% 19813/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ clear.cpp [arm] (priority: 13)
+[ 59% 19814/33265] //external/pcre:libpcre2 clang src/pcre2_match.c (priority: 13)
+[ 59% 19815/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/texturing.cpp [arm] (priority: 13)
+[ 59% 19816/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ raster.cpp [arm] (priority: 13)
+[ 59% 19817/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp [arm] (priority: 13)
+[ 59% 19818/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang col32cb16blend.S [arm] (priority: 13)
+[ 59% 19819/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang codeflinger/disassem.c [arm] (priority: 13)
+[ 59% 19820/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang t32cb16blend.S [arm] (priority: 13)
+[ 59% 19821/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ buffer.cpp [arm] (priority: 13)
+[ 59% 19822/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang col32cb16blend_neon.S [arm] (priority: 13)
+[ 59% 19823/33265] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp [arm] (priority: 13)
+[ 59% 19824/33265] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp [arm] (priority: 13)
+[ 59% 19825/33265] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp [arm] (priority: 13)
+[ 59% 19826/33265] //system/core/libprocessgroup:libprocessgroup strip libprocessgroup.so (priority: 13)
+[ 59% 19827/33265] //system/core/libprocessgroup/setup:libprocessgroup_setup generate toc libprocessgroup_setup.so (priority: 13)
+[ 59% 19828/33265] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssembler.cpp [arm] (priority: 13)
+[ 59% 19829/33265] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp [arm] (priority: 13)
+[ 59% 19830/33265] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_controller.cpp [arm] (priority: 13)
+[ 59% 19831/33265] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_descriptor.cpp [arm] (priority: 13)
+[ 59% 19832/33265] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 13)
+[ 59% 19833/33265] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 13)
+[ 59% 19834/33265] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 13)
+[ 59% 19835/33265] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer static link libpropertyinfoserializer.a (priority: 13)
+[ 59% 19836/33265] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp [arm] (priority: 13)
+[ 59% 19837/33265] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full.so [arm] (priority: 13)
+[ 59% 19838/33265] //system/libprocinfo:libprocinfo clang++ process.cpp (priority: 13)
+[ 59% 19839/33265] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc (priority: 13)
+[ 59% 19840/33265] //system/core/libprocessgroup/util:libprocessgroup_util clang++ util.cpp [arm] (priority: 13)
+[ 59% 19841/33265] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc (priority: 13)
+[ 59% 19842/33265] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc (priority: 13)
+[ 59% 19843/33265] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc (priority: 13)
+::notice::Recovery build heartbeat at 17:09:15 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       959Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       4.9Gi       1.2Gi        40Mi       9.9Gi        10Gi
 Swap:           11Gi       125Mi        11Gi
-[ 58% 19350/33265] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
