@@ -127,7 +127,12 @@ TARGET_USERIMAGES_USE_F2FS := true
 # AERA UI and tools
 AERA_THEME := portrait_hdpi
 AERA_FRAMERATE := 60
-AERA_SCREEN_H := 1600
+# Panel is 720x1600 (9:20). Render the 1440x3200 adaptive canvas and scale
+# it down to the panel, so UI elements keep their designed size.
+AERA_UI_ADAPTIVE_RESOLUTION := true
+AERA_SCREEN_W := 1080
+AERA_SCREEN_H := 2400
+AERA_STATUS_H := 115
 AERA_SCREEN_BLANK_ON_BOOT := true
 AERA_INPUT_BLACKLIST := "hbtp_vm"
 AERA_EXCLUDE_DEFAULT_USB_INIT := true
