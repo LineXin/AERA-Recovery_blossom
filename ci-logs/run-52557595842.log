@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-29T16:58:58Z
+stage=heartbeat time=2026-12-29T16:59:59Z
 --- uptime
-16:58:58 up  1:08,  0 users,  load average: 7.30, 6.40, 6.13
+16:59:59 up  1:09,  0 users,  load average: 6.33, 6.29, 6.11
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       5.1Gi       363Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       5.7Gi       366Mi        40Mi       9.9Gi       9.9Gi
 Swap:           11Gi       125Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35165   33150 3638856 ninja
- 148309  148308 259976 rustc
- 148265  148264 164768 clang++.real
- 148284  148283 153120 clang++.real
- 148272  148271 146180 clang++.real
-  33150   33138 121136 soong_ui
-   2006    1991 118788 Runner.Worker
-   1920    1916 107020 provjobd2506714
-   1991    1863 69972 Runner.Listener
-   1238     998 38204 ExtHandler
+  35165   33150 3640212 ninja
+ 149980  149979 1064284 rustc
+  33150   33138 131912 soong_ui
+   2006    1991 118784 Runner.Worker
+ 152470  152469 108664 clang++.real
+   1920    1916 107428 provjobd2506714
+ 152482  152481 83536 clang++.real
+   1991    1863 70020 Runner.Listener
+   1238     998 38208 ExtHandler
     917       1 25384 networkd-dispat
- 148349   33136 21848 python3
+ 152488   33136 21840 python3
     164       1 16740 systemd-journal
     998       1 16632 Daemon
+      1       0 15940 systemd
 --- oom messages
 
---- build.log (15917 lines), last 150:
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
-      |                                                                      ^
-frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
-      |                                                                                    ^
-/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
-   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
-      |                                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 45% 15087/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyStatusCode.cpp (priority: 15)
-[ 45% 15088/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/RxFilterType.cpp (priority: 15)
-[ 45% 15089/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SaeH2eMode.cpp (priority: 15)
-[ 45% 15090/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/StaIfaceCallbackState.cpp (priority: 15)
-[ 45% 15091/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/StaIfaceReasonCode.cpp (priority: 15)
-[ 45% 15092/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/StaIfaceStatusCode.cpp (priority: 15)
-[ 45% 15093/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyScsResponseStatus.cpp (priority: 15)
-[ 45% 15094/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SupplicantStatusCode.cpp (priority: 15)
-[ 45% 15095/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/TlsVersion.cpp (priority: 15)
-[ 45% 15096/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/TransitionDisableIndication.cpp (priority: 15)
-[ 45% 15097/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/QosPolicyStatus.cpp (priority: 15)
-[ 45% 15098/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SignalPollResult.cpp (priority: 15)
-[ 45% 15099/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/SupplicantStateChangeData.cpp (priority: 15)
-[ 45% 15100/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdBaseConfig.cpp (priority: 15)
-[ 45% 15101/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdPublishTransmissionType.cpp (priority: 15)
-[ 45% 15102/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdCapabilities.cpp (priority: 15)
-[ 45% 15103/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdServiceProtoType.cpp (priority: 15)
-[ 45% 15104/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdMessageInfo.cpp (priority: 15)
-[ 45% 15105/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdTerminateReasonCode.cpp (priority: 15)
-[ 45% 15106/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WifiChannelWidthInMhz.cpp (priority: 15)
-[ 45% 15107/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WifiTechnology.cpp (priority: 15)
-[ 45% 15108/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpaDriverCapabilitiesMask.cpp (priority: 15)
-[ 45% 15109/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsConfigError.cpp (priority: 15)
-[ 45% 15110/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsConfigMethods.cpp (priority: 15)
-[ 45% 15111/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsDevPasswordId.cpp (priority: 15)
-[ 45% 15112/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsErrorIndication.cpp (priority: 15)
-[ 45% 15113/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/WpsProvisionMethod.cpp (priority: 15)
-[ 45% 15114/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdPublishConfig.cpp (priority: 15)
-[ 45% 15115/33265] //system/security/keystore2/aidl:android.security.apc-ndk generate toc android.security.apc-ndk.so (priority: 15)
-[ 45% 15116/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdServiceDiscoveryInfo.cpp (priority: 15)
-[ 45% 15117/33265] //system/security/keystore2/aidl:android.security.authorization-ndk generate toc android.security.authorization-ndk.so (priority: 15)
-[ 45% 15118/33265] //system/security/keystore2/aidl:android.security.apc-ndk link android.security.apc-ndk.so [arm] (priority: 15)
-[ 45% 15119/33265] //system/security/keystore2/aidl:android.security.compat-ndk generate toc android.security.compat-ndk.so [arm] (priority: 15)
-[ 45% 15120/33265] //system/security/keystore2/aidl:android.security.authorization-ndk link android.security.authorization-ndk.so [arm] (priority: 15)
-[ 45% 15121/33265] //system/security/keystore2/aidl:android.security.maintenance-ndk generate toc android.security.maintenance-ndk.so (priority: 15)
-[ 45% 15122/33265] //system/security/keystore2/aidl:android.security.maintenance-ndk link android.security.maintenance-ndk.so [arm] (priority: 15)
-[ 45% 15123/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk generate toc android.system.keystore2-V1-ndk.so (priority: 15)
-[ 45% 15124/33265] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/UsdSubscribeConfig.cpp (priority: 15)
-[ 45% 15125/33265] //system/security/keystore2/aidl:android.security.legacykeystore-rust rustc android_security_legacykeystore.rs (priority: 15)
-[ 45% 15126/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 15)
-[ 45% 15127/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 15)
-[ 45% 15128/33265] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp (priority: 15)
-[ 45% 15129/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 15)
-[ 45% 15130/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 15)
-[ 45% 15131/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 15)
-[ 45% 15132/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 15)
-[ 45% 15133/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 15)
-[ 45% 15134/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 15)
-[ 45% 15135/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 15)
-[ 45% 15136/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 15)
-[ 45% 15137/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 15)
-[ 45% 15138/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 15)
-[ 45% 15139/33265] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V3-ndk-source/gen/timestamp (priority: 15)
-[ 45% 15140/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk generate toc android.system.keystore2-V4-ndk.so (priority: 15)
-[ 45% 15141/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk link android.system.keystore2-V4-ndk.so [arm] (priority: 15)
-[ 45% 15142/33265] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk generate toc android.system.suspend-V1-ndk.so (priority: 15)
-[ 45% 15143/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 15)
-[ 45% 15144/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 15)
-[ 45% 15145/33265] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/WakeLockType.cpp [arm] (priority: 15)
-[ 45% 15146/33265] //system/apex/apexd:apex-info-list raw cpp.sbox.textproto (priority: 15)
-[ 45% 15147/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 15)
-[ 45% 15148/33265] //external/one-true-awk:awk-maketab clang maketab.c [linux_glibc] (priority: 15)
-[ 45% 15149/33265]  (priority: 15)
-[ 45% 15150/33265] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/ISystemSuspend.cpp [arm] (priority: 15)
-[ 45% 15151/33265] //frameworks/base/libs/androidfw:backup_flags_cc_lib cc_aconfig_library [arm] (priority: 15)
-[ 45% 15152/33265] //external/bc:bc-version.h raw genrule.sbox.textproto (priority: 15)
-[ 45% 15153/33265] //frameworks/base/libs/androidfw:backup_flags_cc_lib clang++ com_android_server_backup.cc (priority: 15)
-[ 45% 15154/33265] //bionic/libc:crt_pad_segment clang arch-common/bionic/crt_pad_segment.S [apex31] (priority: 15)
-[ 45% 15155/33265] //bionic/libc:crtbegin_dynamic remove addrsig crtbegin_dynamic.o (priority: 15)
-[ 45% 15156/33265] //system/sepolicy/tools:checkfc clang checkfc.c [linux_glibc] (priority: 15)
-[ 45% 15157/33265] //bionic/libc:crtbegin_dynamic clang arch-common/bionic/crtbegin.c (priority: 15)
-[ 45% 15158/33265] //bionic/libc:crtbegin_so link crtbegin_so.o [apex31] (priority: 15)
-[ 45% 15159/33265] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S (priority: 15)
-[ 45% 15160/33265] cp /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/bionic/libc/crtend_android/android_recovery_arm64_armv8-a_cortex-a53/crtend_android.o (priority: 15)
-[ 45% 15161/33265] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S [apex31] (priority: 15)
-[ 45% 15162/33265] //external/e2fsprogs/misc:e2freefrag strip e2freefrag (priority: 15)
-[ 45% 15163/33265] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid (priority: 15)
-[ 45% 15164/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_range.c (priority: 15)
-[ 45% 15165/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang e2fsdroid.c (priority: 15)
-[ 45% 15166/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_list.c (priority: 15)
-[ 45% 15167/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang fsmap.c (priority: 15)
-[ 45% 15168/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang base_fs.c (priority: 15)
-[ 45% 15169/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang perms.c (priority: 15)
-[ 45% 15170/33265] //system/sepolicy:file_contexts.device.tmp raw genrule.sbox.textproto [common] (priority: 15)
-[ 45% 15171/33265] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang basefs_allocator.c (priority: 15)
-[ 45% 15172/33265] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/IWakeLock.cpp [arm] (priority: 15)
-[ 45% 15173/33265]  (priority: 15)
-[ 45% 15174/33265]  (priority: 15)
-[ 45% 15175/33265] //system/libvintf:assemble_vintf clang++ assemble_vintf_main.cpp [linux_glibc] (priority: 15)
-[ 45% 15176/33265] //external/fmtlib:fmtlib clang++ src/format.cc [apex31] (priority: 15)
-[ 45% 15177/33265] //system/core/init:host_init_verifier clang++ host_import_parser.cpp [linux_glibc] (priority: 15)
-[ 45% 15178/33265] //system/core/init:host_init_verifier clang++ check_builtins.cpp [linux_glibc] (priority: 15)
-[ 45% 15179/33265] //system/core/init:host_init_verifier clang++ host_init_verifier.cpp [linux_glibc] (priority: 15)
-system/core/init/host_init_verifier.cpp:108:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'pw_dir' will be initialized after field 'pw_uid' [-Wreorder-init-list]
-  108 |         .pw_uid = 0,
-      |         ~~~~~~~~~~^
-system/core/init/host_init_verifier.cpp:107:19: note: previous initialization for field 'pw_dir' is here
-  107 |         .pw_dir = static_dir,
-      |                   ^~~~~~~~~~
-1 warning generated.
-[ 45% 15180/33265] //system/core/init:host_init_verifier clang++ interface_utils.cpp [linux_glibc] (priority: 15)
-[ 45% 15181/33265] //system/core/init:host_init_verifier clang++ action.cpp [linux_glibc] (priority: 15)
-[ 45% 15182/33265] //system/core/init:host_init_verifier clang++ capabilities.cpp [linux_glibc] (priority: 15)
-[ 45% 15183/33265] //system/core/init:host_init_verifier clang++ action_manager.cpp [linux_glibc] (priority: 15)
-[ 45% 15184/33265] //system/core/init:host_init_verifier clang++ action_parser.cpp [linux_glibc] (priority: 15)
-[ 45% 15185/33265] //system/core/init:host_init_verifier clang++ epoll.cpp [linux_glibc] (priority: 15)
-[ 45% 15186/33265] //system/core/init:host_init_verifier clang++ import_parser.cpp [linux_glibc] (priority: 15)
-[ 45% 15187/33265] //system/core/init:host_init_verifier clang++ interprocess_fifo.cpp [linux_glibc] (priority: 15)
-[ 45% 15188/33265] //system/core/init:host_init_verifier clang++ property_type.cpp [linux_glibc] (priority: 15)
-[ 45% 15189/33265] //system/core/init:host_init_verifier clang++ keychords.cpp [linux_glibc] (priority: 15)
-[ 45% 15190/33265] //system/core/init:host_init_verifier clang++ parser.cpp [linux_glibc] (priority: 15)
-[ 45% 15191/33265] //system/core/init:host_init_verifier clang++ rlimit_parser.cpp [linux_glibc] (priority: 15)
-[ 45% 15192/33265] //system/core/init:host_init_verifier clang++ service_list.cpp [linux_glibc] (priority: 15)
-[ 45% 15193/33265] //system/core/init:host_init_verifier clang++ service_utils.cpp [linux_glibc] (priority: 15)
-[ 45% 15194/33265] //system/core/init:host_init_verifier clang++ service.cpp [linux_glibc] (priority: 15)
-system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
-  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
-      |              ^
-system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
-   82 | [[deprecated("Unsupported in memcg v2")]]
-      |   ^
-1 warning generated.
-[ 45% 15195/33265] //system/core/init:host_init_verifier clang++ tokenizer.cpp [linux_glibc] (priority: 15)
-[ 45% 15196/33265] //system/core/init:host_init_verifier clang++ service_parser.cpp [linux_glibc] (priority: 15)
-[ 45% 15197/33265] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto (priority: 15)
-[ 45% 15198/33265] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so (priority: 15)
-::notice::Recovery build heartbeat at 16:58:57 UTC
+--- build.log (16557 lines), last 150:
+[ 47% 15689/33265] //external/libnl:libnl clang lib/msg.c (priority: 15)
+[ 47% 15690/33265] //external/libnl:libnl clang lib/version.c (priority: 15)
+[ 47% 15691/33265] //external/libnl:libnl clang lib/socket.c (priority: 15)
+[ 47% 15692/33265] //external/libnl:libnl clang lib/utils.c (priority: 15)
+[ 47% 15693/33265] //external/libnl:libnl clang lib/fib_lookup/lookup.c (priority: 15)
+[ 47% 15694/33265] //external/libnl:libnl clang lib/fib_lookup/request.c (priority: 15)
+[ 47% 15695/33265] //external/libnl:libnl clang lib/genl/ctrl.c (priority: 15)
+[ 47% 15696/33265] //external/libnl:libnl clang lib/genl/family.c (priority: 15)
+[ 47% 15697/33265] //external/libnl:libnl clang lib/genl/genl.c (priority: 15)
+[ 47% 15698/33265] //external/libnl:libnl clang lib/netfilter/nfnl.c (priority: 15)
+[ 47% 15699/33265] //external/libnl:libnl clang lib/genl/mngt.c (priority: 15)
+[ 47% 15700/33265] //external/libnl:libnl clang lib/route/addr.c (priority: 15)
+[ 47% 15701/33265] //external/libnl:libnl clang lib/route/link/api.c (priority: 15)
+[ 47% 15702/33265] //external/libnl:libnl clang lib/route/link/macsec.c (priority: 15)
+[ 47% 15703/33265] //external/libnl:libnl clang lib/route/link.c (priority: 15)
+[ 47% 15704/33265] //external/libnl:libnl clang lib/route/link/sriov.c (priority: 15)
+[ 47% 15705/33265] //external/libnl:libnl clang lib/route/nexthop.c (priority: 15)
+[ 47% 15706/33265] //external/libnl:libnl clang lib/route/link/vlan.c (priority: 15)
+[ 47% 15707/33265] //external/libnl:libnl clang lib/route/nexthop_encap.c (priority: 15)
+[ 47% 15708/33265] //external/libnl:libnl clang lib/route/nh_encap_mpls.c (priority: 15)
+[ 47% 15709/33265] //external/libnl:libnl clang lib/route/route.c (priority: 15)
+[ 47% 15710/33265] //external/libnl:libnl clang lib/route/route_obj.c (priority: 15)
+[ 47% 15711/33265] //external/libnl:libnl clang lib/route/route_utils.c (priority: 15)
+[ 47% 15712/33265] //external/libnl:libnl clang lib/route/rtnl.c (priority: 15)
+[ 47% 15713/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrlist.c (priority: 15)
+[ 47% 15714/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bitmap.c (priority: 15)
+[ 47% 15715/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/acls.c (priority: 15)
+[ 47% 15716/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bootsect.c (priority: 15)
+[ 47% 15717/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/cache.c (priority: 15)
+[ 47% 15718/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/collate.c (priority: 15)
+[ 47% 15719/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compat.c (priority: 15)
+[ 47% 15720/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/debug.c (priority: 15)
+[ 47% 15721/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/device.c (priority: 15)
+[ 47% 15722/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrib.c (priority: 15)
+[ 47% 15723/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compress.c (priority: 15)
+[ 47% 15724/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/efs.c (priority: 15)
+[ 47% 15725/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ea.c (priority: 15)
+[ 47% 15726/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/dir.c (priority: 15)
+[ 47% 15727/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ioctl.c (priority: 15)
+[ 47% 15728/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/inode.c (priority: 15)
+[ 47% 15729/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/index.c (priority: 15)
+[ 47% 15730/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/lcnalloc.c (priority: 15)
+[ 47% 15731/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logfile.c (priority: 15)
+[ 47% 15732/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logging.c (priority: 15)
+[ 47% 15733/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/misc.c (priority: 15)
+[ 47% 15734/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mst.c (priority: 15)
+[ 47% 15735/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/realpath.c (priority: 15)
+[ 47% 15736/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/object_id.c (priority: 15)
+[ 47% 15737/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mft.c (priority: 15)
+[ 47% 15738/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/reparse.c (priority: 15)
+[ 47% 15739/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/runlist.c (priority: 15)
+[ 47% 15740/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unix_io.c (priority: 15)
+[ 47% 15741/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/security.c (priority: 15)
+[ 47% 15742/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unistr.c (priority: 15)
+[ 47% 15743/33265] //bootable/recovery/otautil:libotautil static link libotautil.a [arm] (priority: 15)
+[ 47% 15744/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/volume.c (priority: 15)
+[ 47% 15745/33265] //external/perfetto:libperfetto_c clang++ src/base/default_platform.cc (priority: 15)
+[ 47% 15746/33265] //external/ntfs-3g:libntfs-3g clang libntfs-3g/xattrs.c (priority: 15)
+[ 47% 15747/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc (priority: 15)
+[ 47% 15748/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc (priority: 15)
+[ 47% 15749/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc (priority: 15)
+[ 47% 15750/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc (priority: 15)
+[ 47% 15751/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc (priority: 15)
+[ 47% 15752/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/ftrace_descriptor.gen.cc (priority: 15)
+[ 47% 15753/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc (priority: 15)
+[ 47% 15754/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc (priority: 15)
+[ 47% 15755/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc (priority: 15)
+[ 47% 15756/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc (priority: 15)
+[ 47% 15757/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc (priority: 15)
+[ 47% 15758/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/protolog_common.gen.cc (priority: 15)
+[ 47% 15759/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc (priority: 15)
+[ 47% 15760/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc (priority: 15)
+[ 47% 15761/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc (priority: 15)
+[ 47% 15762/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc (priority: 15)
+[ 47% 15763/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc (priority: 15)
+[ 47% 15764/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc (priority: 15)
+[ 47% 15765/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc (priority: 15)
+[ 47% 15766/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc (priority: 15)
+[ 47% 15767/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc (priority: 15)
+[ 47% 15768/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/ftrace_descriptor.pbzero.cc (priority: 15)
+[ 47% 15769/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc (priority: 15)
+[ 47% 15770/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc (priority: 15)
+[ 47% 15771/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc (priority: 15)
+[ 47% 15772/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc (priority: 15)
+[ 47% 15773/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/protolog_common.pbzero.cc (priority: 15)
+[ 47% 15774/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc (priority: 15)
+[ 47% 15775/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc (priority: 15)
+[ 47% 15776/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc (priority: 15)
+[ 47% 15777/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc (priority: 15)
+[ 47% 15778/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc (priority: 15)
+[ 47% 15779/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc (priority: 15)
+[ 47% 15780/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc (priority: 15)
+[ 47% 15781/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_game_intervention_list_config.gen.cc (priority: 15)
+[ 47% 15782/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_input_event_config.gen.cc (priority: 15)
+[ 47% 15783/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc (priority: 15)
+[ 47% 15784/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc (priority: 15)
+[ 47% 15785/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_sdk_sysprop_guard_config.gen.cc (priority: 15)
+[ 47% 15786/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/app_wakelock_config.gen.cc (priority: 15)
+[ 47% 15787/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_system_property_config.gen.cc (priority: 15)
+[ 47% 15788/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/kernel_wakelocks_config.gen.cc (priority: 15)
+[ 47% 15789/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/network_trace_config.gen.cc (priority: 15)
+[ 47% 15790/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc (priority: 15)
+[ 47% 15791/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/pixel_modem_config.gen.cc (priority: 15)
+[ 47% 15792/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/protolog_config.gen.cc (priority: 15)
+[ 47% 15793/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_layers_config.gen.cc (priority: 15)
+[ 47% 15794/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_game_intervention_list_config.pbzero.cc (priority: 15)
+[ 47% 15795/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_input_event_config.pbzero.cc (priority: 15)
+[ 47% 15796/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc (priority: 15)
+[ 47% 15797/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc (priority: 15)
+[ 47% 15798/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_sdk_sysprop_guard_config.pbzero.cc (priority: 15)
+[ 47% 15799/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_system_property_config.pbzero.cc (priority: 15)
+[ 47% 15800/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/app_wakelock_config.pbzero.cc (priority: 15)
+[ 47% 15801/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/kernel_wakelocks_config.pbzero.cc (priority: 15)
+[ 47% 15802/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/network_trace_config.pbzero.cc (priority: 15)
+[ 47% 15803/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc (priority: 15)
+[ 47% 15804/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/pixel_modem_config.pbzero.cc (priority: 15)
+[ 47% 15805/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/protolog_config.pbzero.cc (priority: 15)
+[ 47% 15806/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_layers_config.pbzero.cc (priority: 15)
+[ 47% 15807/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_transactions_config.pbzero.cc (priority: 15)
+[ 47% 15808/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_transactions_config.gen.cc (priority: 15)
+[ 47% 15809/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/windowmanager_config.pbzero.cc (priority: 15)
+[ 47% 15810/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/windowmanager_config.gen.cc (priority: 15)
+[ 47% 15811/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc (priority: 15)
+[ 47% 15812/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/histogram_samples.gen.cc (priority: 15)
+[ 47% 15813/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/system_metrics.gen.cc (priority: 15)
+[ 47% 15814/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/v8_config.gen.cc (priority: 15)
+[ 47% 15815/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/scenario_config.gen.cc (priority: 15)
+[ 47% 15816/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc (priority: 15)
+[ 47% 15817/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/etw/etw_config.gen.cc (priority: 15)
+[ 47% 15818/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc (priority: 15)
+[ 47% 15819/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc (priority: 15)
+[ 47% 15820/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc (priority: 15)
+[ 47% 15821/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc (priority: 15)
+[ 47% 15822/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc (priority: 15)
+[ 47% 15823/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc (priority: 15)
+[ 47% 15824/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc (priority: 15)
+[ 47% 15825/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc (priority: 15)
+[ 47% 15826/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_renderstages_config.pbzero.cc (priority: 15)
+[ 47% 15827/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc (priority: 15)
+[ 47% 15828/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_renderstages_config.gen.cc (priority: 15)
+[ 47% 15829/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc (priority: 15)
+[ 47% 15830/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc (priority: 15)
+[ 47% 15831/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc (priority: 15)
+[ 47% 15832/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc (priority: 15)
+[ 47% 15833/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc (priority: 15)
+::notice::Recovery build heartbeat at 16:59:59 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       5.1Gi       415Mi        40Mi        10Gi        10Gi
+Mem:            15Gi       5.7Gi       375Mi        40Mi       9.9Gi       9.9Gi
 Swap:           11Gi       125Mi        11Gi
+[ 47% 15834/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc (priority: 15)
