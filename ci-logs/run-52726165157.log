@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-30T10:46:02Z
+stage=heartbeat time=2026-12-30T10:47:03Z
 --- uptime
-10:46:02 up 47 min,  0 users,  load average: 6.16, 6.53, 5.75
+10:47:03 up 48 min,  0 users,  load average: 5.76, 6.35, 5.74
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       2.0Gi        40Mi       9.2Gi        10Gi
+Mem:            15Gi       4.8Gi       1.8Gi        40Mi       9.4Gi        10Gi
 Swap:           11Gi       132Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35234   33239 3624296 ninja
- 113277  113276 167860 rustc
-   1914    1909 107112 provjobd1121946
-   1978    1962 105624 Runner.Worker
-  33239   33229 98168 soong_ui
- 113308  113307 84260 clang++.real
- 113320  113319 81268 clang++.real
- 113314  113313 76772 clang++.real
-   1962    1863 71552 Runner.Listener
+  35234   33239 3626172 ninja
+ 116883  116882 134640 clang++.real
+ 116890  116889 126224 clang++.real
+   1914    1909 108204 provjobd1121946
+   1978    1962 104652 Runner.Worker
+  33239   33229 101024 soong_ui
+ 116902  116901 90224 clang++.real
+ 116896  116895 90112 clang++.real
+   1962    1863 71672 Runner.Listener
    1275    1004 29244 ExtHandler
     926       1 24192 networkd-dispat
- 113328   33227 21888 python3
+ 116909   33227 21884 python3
       1       0 16192 systemd
   25442       1 15092 systemd-journal
 --- oom messages
 
---- build.log (11288 lines), last 150:
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl:28.12-20: The enum field 'outcome' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl:31.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10664/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyOperationWithPurposeAndModesInfo.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithPurposeAndModesInfo.aidl:27.12-20: The enum field 'purpose' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10665/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyOrigin.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOrigin.aidl:25.5-15: The enumerator 'ORIGIN_UNSPECIFIED' has a redundant substring 'ORIGIN' being defined in 'KeyOrigin' [-Wredundant-name]
-[ 32% 10666/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Keystore2AtomWithOverflow.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/Keystore2AtomWithOverflow.aidl:33.11-19: The enum field 'atom_id' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10667/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeystoreAtom.aidl (priority: 19)
-[ 32% 10668/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeystoreAtomPayload.aidl (priority: 19)
-[ 32% 10669/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Outcome.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/Outcome.aidl:25.5-13: The enumerator 'OUTCOME_UNSPECIFIED' has a redundant substring 'OUTCOME' being defined in 'Outcome' [-Wredundant-name]
-[ 32% 10670/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Purpose.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/Purpose.aidl:25.5-13: The enumerator 'KEY_PURPOSE_UNSPECIFIED' has a redundant substring 'PURPOSE' being defined in 'Purpose' [-Wredundant-name]
-[ 32% 10671/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/RkpError.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpError.aidl:24.5-14: The enumerator 'RKP_ERROR_UNSPECIFIED' has a redundant substring 'RKP' being defined in 'RkpError' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpError.aidl:24.5-14: The enumerator 'RKP_ERROR_UNSPECIFIED' has a redundant substring 'ERROR' being defined in 'RkpError' [-Wredundant-name]
-[ 32% 10672/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl:27.13-22: The enum field 'rkpError' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl:28.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10673/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_UNSPECIFIED' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_UNSPECIFIED' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_SOFTWARE' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_SOFTWARE' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_TRUSTED_ENVIRONMENT' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_TRUSTED_ENVIRONMENT' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_STRONGBOX' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_STRONGBOX' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_KEYSTORE' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_KEYSTORE' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-[ 32% 10674/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Storage.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/Storage.aidl:24.5-13: The enumerator 'STORAGE_UNSPECIFIED' has a redundant substring 'STORAGE' being defined in 'Storage' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/Storage.aidl:24.5-13: The enumerator 'LEGACY_STORAGE' has a redundant substring 'STORAGE' being defined in 'Storage' [-Wredundant-name]
-[ 32% 10675/33265] AIDL Rust system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl (priority: 19)
-WARNING: system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl:27.12-25: The enum field 'storage_type' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10676/33265] //system/security/keystore2/aidl:android.security.compat-rust rustc android_security_compat.rs (priority: 19)
-[ 32% 10677/33265] //frameworks/base/core/java:android.security.aaid_aidl-cpp clang++ android/security/keystore/KeyAttestationPackageInfo.cpp [arm] (priority: 19)
-[ 32% 10678/33265] //frameworks/base/core/java:android.security.aaid_aidl-cpp clang++ android/security/keystore/Signature.cpp [arm] (priority: 19)
-[ 32% 10679/33265] //system/security/keystore2/aidl:android.security.postprocessor-rust rustc android_security_postprocessor.rs (priority: 19)
-[ 32% 10680/33265] //frameworks/base/core/java:android.security.rkp_aidl-rust rustc android_security_rkp_aidl.rs (priority: 19)
-[ 32% 10681/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 19)
-[ 32% 10682/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 19)
-[ 32% 10683/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 19)
-[ 32% 10684/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 19)
-[ 32% 10685/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 19)
-[ 32% 10686/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 19)
-[ 32% 10687/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 19)
-[ 32% 10688/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 19)
-[ 32% 10689/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 19)
-[ 32% 10690/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 19)
-[ 32% 10691/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 19)
-[ 32% 10692/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 19)
-[ 32% 10693/33265]  (priority: 19)
-[ 32% 10694/33265] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/vold/android.system.vold-V1-cpp-source/gen/timestamp (priority: 19)
-[ 32% 10695/33265] AIDL CHECK API: /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/hardware/interfaces/vold/android.system.vold_interface/dump against system/hardware/interfaces/vold/aidl_api/android.system.vold/current (priority: 19)
-[ 32% 10696/33265] Verify system/hardware/interfaces/vold/aidl_api/android.system.vold/1 files have not been modified (priority: 19)
-[ 32% 10697/33265] AIDL CHECK API: system/hardware/interfaces/vold/aidl_api/android.system.vold/current against system/hardware/interfaces/vold/aidl_api/android.system.vold/1 (priority: 19)
-[ 32% 10698/33265] //system/apex/apexd:apex-info-list-tinyxml xsdc cpp (priority: 19)
-[ 32% 10699/33265] AIDL Rust system/apex/apexd/aidl/android/apex/ApexInfo.aidl (priority: 19)
-WARNING: system/apex/apexd/aidl/android/apex/ApexInfo.aidl:54.14-24: The enum field 'partition' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10700/33265] AIDL Rust system/apex/apexd/aidl/android/apex/ApexInfoList.aidl (priority: 19)
-[ 32% 10701/33265] AIDL Rust system/apex/apexd/aidl/android/apex/ApexSessionInfo.aidl (priority: 19)
-[ 32% 10702/33265] AIDL Rust system/apex/apexd/aidl/android/apex/ApexSessionParams.aidl (priority: 19)
-[ 32% 10703/33265] AIDL Rust system/apex/apexd/aidl/android/apex/CompressedApexInfo.aidl (priority: 19)
-[ 32% 10704/33265] AIDL Rust system/apex/apexd/aidl/android/apex/CompressedApexInfoList.aidl (priority: 19)
-[ 32% 10705/33265] AIDL Rust system/apex/apexd/aidl/android/apex/IApexService.aidl (priority: 19)
-[ 32% 10706/33265] //external/boringssl:bcm_object remove addrsig bcm_object.o (priority: 19)
-[ 32% 10707/33265] //external/libcap:cap_names.h raw genrule.sbox.textproto (priority: 19)
-[ 32% 10708/33265] //bionic/libc:crtbegin_dynamic clang arch-common/bionic/crtbegin.c (priority: 19)
-[ 32% 10709/33265] //system/sepolicy/tests:fc_sort Precompile the python sources of fc_sort [linux_glibc] (priority: 19)
-[ 32% 10710/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 19)
-[ 32% 10711/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 19)
-[ 32% 10712/33265] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 19)
-[ 32% 10713/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/AvbPublicKey.cpp [arm] (priority: 19)
-[ 32% 10714/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/GsiProgress.cpp [arm] (priority: 19)
-[ 32% 10715/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IGsiServiceCallback.cpp [arm] (priority: 19)
-[ 32% 10716/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IGsiService.cpp [arm] (priority: 19)
-[ 32% 10717/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IImageService.cpp [arm] (priority: 19)
-[ 32% 10718/33265] //system/tools/hidl/metadata:hidl_metadata_in_cpp raw genrule.sbox.textproto [linux_glibc] (priority: 19)
-[ 32% 10719/33265] //external/guava:guava-both javac [linux_glibc common] (priority: 19)
-[ 32% 10720/33265] //system/tools/hidl/metadata:hidl_metadata_parser link hidl_metadata_parser [linux_glibc] (priority: 19)
-[ 32% 10721/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IProgressCallback.cpp [arm] (priority: 19)
-[ 32% 10722/33265] //external/perfetto:ipc_plugin clang++ src/base/default_platform.cc [linux_glibc] (priority: 19)
-[ 32% 10723/33265] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/MappedImage.cpp [arm] (priority: 19)
-[ 32% 10724/33265] Joining JSON objects into array /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/hidl_inheritance_hierarchy.json (priority: 19)
-[ 32% 10725/33265] //external/perfetto:ipc_plugin clang++ src/base/android_utils.cc [linux_glibc] (priority: 19)
-[ 32% 10726/33265] //external/perfetto:ipc_plugin clang++ src/base/ctrl_c_handler.cc [linux_glibc] (priority: 19)
-[ 32% 10727/33265] //external/perfetto:ipc_plugin clang++ src/base/crash_keys.cc [linux_glibc] (priority: 19)
-[ 32% 10728/33265] //external/perfetto:ipc_plugin clang++ src/base/base64.cc [linux_glibc] (priority: 19)
-[ 32% 10729/33265] //external/perfetto:ipc_plugin clang++ src/base/event_fd.cc [linux_glibc] (priority: 19)
-[ 32% 10730/33265] //external/perfetto:ipc_plugin clang++ src/base/getopt_compat.cc [linux_glibc] (priority: 19)
-[ 32% 10731/33265] //external/perfetto:ipc_plugin clang++ src/base/logging.cc [linux_glibc] (priority: 19)
-[ 32% 10732/33265] //external/perfetto:ipc_plugin clang++ src/base/file_utils.cc [linux_glibc] (priority: 19)
-[ 32% 10733/33265] //external/perfetto:ipc_plugin clang++ src/base/paged_memory.cc [linux_glibc] (priority: 19)
-[ 32% 10734/33265] //external/perfetto:ipc_plugin clang++ src/base/pipe.cc [linux_glibc] (priority: 19)
-[ 32% 10735/33265] //external/perfetto:ipc_plugin clang++ src/base/metatrace.cc [linux_glibc] (priority: 19)
-[ 32% 10736/33265] //external/perfetto:ipc_plugin clang++ src/base/periodic_task.cc [linux_glibc] (priority: 19)
-[ 32% 10737/33265] //external/perfetto:ipc_plugin clang++ src/base/string_splitter.cc [linux_glibc] (priority: 19)
-[ 32% 10738/33265] //external/perfetto:ipc_plugin clang++ src/base/scoped_mmap.cc [linux_glibc] (priority: 19)
-[ 32% 10739/33265] //external/perfetto:ipc_plugin clang++ src/base/status.cc [linux_glibc] (priority: 19)
-[ 32% 10740/33265] //external/perfetto:ipc_plugin clang++ src/base/string_view.cc [linux_glibc] (priority: 19)
-[ 32% 10741/33265] //external/perfetto:ipc_plugin clang++ src/base/string_utils.cc [linux_glibc] (priority: 19)
-[ 32% 10742/33265] //external/perfetto:ipc_plugin clang++ src/base/string_view_splitter.cc [linux_glibc] (priority: 19)
-[ 32% 10743/33265] //external/perfetto:ipc_plugin clang++ src/base/subprocess.cc [linux_glibc] (priority: 19)
-[ 32% 10744/33265] //external/perfetto:ipc_plugin clang++ src/base/temp_file.cc [linux_glibc] (priority: 19)
-[ 32% 10745/33265] //external/perfetto:ipc_plugin clang++ src/base/subprocess_posix.cc [linux_glibc] (priority: 19)
-[ 32% 10746/33265] //external/perfetto:ipc_plugin clang++ src/base/subprocess_windows.cc [linux_glibc] (priority: 19)
-[ 32% 10747/33265] //external/perfetto:ipc_plugin clang++ src/base/thread_checker.cc [linux_glibc] (priority: 19)
-[ 32% 10748/33265] //external/perfetto:ipc_plugin clang++ src/base/thread_utils.cc [linux_glibc] (priority: 19)
-[ 32% 10749/33265] //external/perfetto:ipc_plugin clang++ src/base/time.cc [linux_glibc] (priority: 19)
-[ 32% 10750/33265] //external/perfetto:ipc_plugin clang++ src/base/thread_task_runner.cc [linux_glibc] (priority: 19)
-[ 32% 10751/33265] //external/perfetto:ipc_plugin clang++ src/base/utils.cc [linux_glibc] (priority: 19)
-[ 32% 10752/33265] //external/perfetto:ipc_plugin clang++ src/base/unix_task_runner.cc [linux_glibc] (priority: 19)
-[ 32% 10753/33265] //external/perfetto:ipc_plugin clang++ src/base/uuid.cc [linux_glibc] (priority: 19)
-[ 32% 10754/33265] //external/perfetto:ipc_plugin clang++ src/base/virtual_destructors.cc [linux_glibc] (priority: 19)
-[ 32% 10755/33265] //external/perfetto:ipc_plugin clang++ src/base/waitable_event.cc [linux_glibc] (priority: 19)
-[ 32% 10756/33265] //system/security/keystore2:keystore2_flags aconfig_declarations (priority: 19)
-[ 32% 10757/33265] //system/keymaster:lib_android_keymaster_keymint_utils strip lib_android_keymaster_keymint_utils.so [arm] (priority: 19)
-[ 32% 10758/33265] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file clippy src/lib.rs [arm] (priority: 19)
-[ 32% 10759/33265] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api clippy src/lib.rs (priority: 19)
-[ 32% 10760/33265] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc raw librustlibs.rs (priority: 19)
-[ 32% 10761/33265] //external/perfetto:ipc_plugin clang++ src/base/weak_runner.cc [linux_glibc] (priority: 19)
-[ 32% 10762/33265] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto (priority: 19)
-[ 32% 10763/33265] //packages/modules/adb/proto:libadb_protos protoc key_type.proto (priority: 19)
-[ 32% 10764/33265] //packages/modules/adb/proto:libadb_protos protoc pairing.proto (priority: 19)
-[ 32% 10765/33265] //external/icu/libandroidicu:libandroidicu generate toc libandroidicu.so [arm] (priority: 19)
-[ 32% 10766/33265] //external/icu/libandroidicu:libandroidicu clang stub.c (priority: 19)
-[ 32% 10767/33265] //system/apex/libs/libapexsupport:libapexsupport generate stubs libapexsupport.map.txt (priority: 19)
-[ 32% 10768/33265] //external/perfetto:ipc_plugin clang++ src/base/watchdog_posix.cc [linux_glibc] (priority: 19)
-[ 32% 10769/33265] //external/avb:libavb static link libavb.a (priority: 19)
-[ 32% 10770/33265] //system/libbase:libbase strip libbase.so [arm] (priority: 19)
-[ 32% 10771/33265] //frameworks/native/libs/binder:libbinder raw aidl.sbox.textproto (priority: 19)
-[ 32% 10772/33265] //frameworks/native/libs/binder/ndk:libbinder_ndk strip libbinder_ndk.so (priority: 19)
-[ 32% 10773/33265] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so (priority: 19)
-[ 32% 10774/33265] //external/brotli:libbrotli static link libbrotli.a (priority: 19)
-[ 32% 10775/33265] //external/boringssl:libbssl_sys cp out (priority: 19)
-[ 32% 10776/33265] //external/boringssl:libbssl_sys_raw_staticfns static link libbssl_sys_raw_staticfns.a (priority: 19)
-[ 32% 10777/33265] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cxx_bridge rustc src/lib.rs (priority: 19)
-[ 32% 10778/33265] //external/libchrome:libchrome generate toc libchrome.so (priority: 19)
-[ 32% 10779/33265] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp [arm] (priority: 19)
-[ 32% 10780/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_bitstr.cc (priority: 19)
-[ 32% 10781/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_bool.cc (priority: 19)
-[ 32% 10782/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_d2i_fp.cc (priority: 19)
-[ 32% 10783/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_dup.cc (priority: 19)
-[ 32% 10784/33265] //external/perfetto:ipc_plugin clang++ src/ipc/protoc_plugin/ipc_plugin.cc [linux_glibc] (priority: 19)
-::notice::Recovery build heartbeat at 10:46:01 UTC
+--- build.log (11827 lines), last 150:
+[ 33% 11174/33265] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 19)
+[ 33% 11175/33265] //external/fec:libfec_rs static link libfec_rs.a (priority: 19)
+[ 33% 11176/33265] //system/extras/libfec:libfec clang++ fec_verity.cpp (priority: 19)
+[ 33% 11177/33265] //system/extras/libfec:libfec clang++ fec_process.cpp (priority: 19)
+[ 33% 11178/33265] //system/extras/libfec:libfec clang++ avb_utils.cpp (priority: 19)
+[ 33% 11179/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp [arm] (priority: 19)
+[ 33% 11180/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_util.cpp [arm] (priority: 19)
+[ 33% 11181/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb_util.cpp [arm] (priority: 19)
+[ 33% 11182/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb.cpp [arm] (priority: 19)
+[ 33% 11183/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ types.cpp [arm] (priority: 19)
+[ 33% 11184/33265] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp (priority: 19)
+[ 33% 11185/33265] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ util.cpp [arm] (priority: 19)
+[ 33% 11186/33265] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp (priority: 19)
+[ 33% 11187/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp (priority: 19)
+[ 33% 11188/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp (priority: 19)
+[ 33% 11189/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp (priority: 19)
+[ 33% 11190/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp (priority: 19)
+[ 33% 11191/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp (priority: 19)
+[ 33% 11192/33265] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp (priority: 19)
+[ 33% 11193/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_control.cpp (priority: 19)
+[ 33% 11194/33265] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_mount.cpp (priority: 19)
+[ 33% 11195/33265] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp (priority: 19)
+[ 33% 11196/33265] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp (priority: 19)
+[ 33% 11197/33265] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp (priority: 19)
+[ 33% 11198/33265] //system/core/fs_mgr:libfs_mgr_binder generate toc libfs_mgr_binder.so (priority: 19)
+[ 33% 11199/33265] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp (priority: 19)
+[ 33% 11200/33265] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp (priority: 19)
+[ 33% 11201/33265] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp (priority: 19)
+[ 33% 11202/33265] //system/extras/libfscrypt:libfscrypt clang++ fscrypt.cpp [arm] (priority: 19)
+[ 33% 11203/33265] //system/core/gatekeeperd:libgatekeeper_aidl raw aidl.sbox.textproto [arm] (priority: 19)
+[ 33% 11204/33265] //system/core/fs_mgr/libfstab:libfstab clang++ boot_config.cpp [arm] (priority: 19)
+[ 33% 11205/33265] //system/core/fs_mgr/libfstab:libfstab clang++ slotselect.cpp [arm] (priority: 19)
+[ 33% 11206/33265] //system/gsid:libgsi clang++ libgsi.cpp [arm] (priority: 19)
+[ 33% 11207/33265] //external/rust/android-crates-io/crates/hashbrown:libhashbrown rustc src/lib.rs (priority: 19)
+[ 33% 11208/33265] //system/gsid:libgsid clang++ libgsid.cpp [arm] (priority: 19)
+[ 33% 11209/33265] //frameworks/base/core/java:libincremental_aidl-cpp raw aidl.sbox.textproto (priority: 19)
+[ 33% 11210/33265] //system/core/fs_mgr/libfstab:libfstab clang++ fstab.cpp [arm] (priority: 19)
+[ 33% 11211/33265] //external/rust/android-crates-io/crates/icu_provider:libicu_provider rustc src/lib.rs (priority: 19)
+[ 33% 11212/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp (priority: 19)
+[ 33% 11213/33265] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support strip libkeymaster4support.so [arm] (priority: 19)
+[ 33% 11214/33265] //system/security/keystore2/aaid:libkeystore2_aaid generate toc libkeystore2_aaid.so (priority: 19)
+[ 33% 11215/33265] //system/security/keystore2/aaid:libkeystore2_aaid_bindgen rustc bindings.rs (priority: 19)
+[ 33% 11216/33265] //system/security/keystore2/apc_compat:libkeystore2_apc_compat generate toc libkeystore2_apc_compat.so (priority: 19)
+[ 33% 11217/33265] //system/security/keystore2/apc_compat:libkeystore2_apc_compat_bindgen rustc bindings.rs (priority: 19)
+[ 33% 11218/33265] //system/security/keystore2/src/crypto:libkeystore2_crypto_bindgen rustc bindings.rs (priority: 19)
+[ 33% 11219/33265] //system/security/keystore2/src/hal_instance_names:libkeystore2_hal_names_cpp static link libkeystore2_hal_names_cpp.a (priority: 19)
+[ 33% 11220/33265] //system/security/keystore2/src/km_compat:libkm_compat_service generate toc libkm_compat_service.so (priority: 19)
+[ 33% 11221/33265] //external/rust/android-crates-io/crates/libsqlite3-sys:liblibsqlite3_sys cp out (priority: 19)
+[ 33% 11222/33265] //system/logging/rust:liblog_event_list rustc liblog_event_list.rs (priority: 19)
+[ 33% 11223/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp (priority: 19)
+[ 33% 11224/33265] //system/logging/rust:liblogger clippy logger.rs (priority: 19)
+[ 33% 11225/33265] //system/logging/logwrapper:liblogwrap strip liblogwrap.so (priority: 19)
+[ 33% 11226/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp (priority: 19)
+[ 33% 11227/33265] //system/core/fs_mgr/liblp:liblp strip liblp.so [arm] (priority: 19)
+[ 33% 11228/33265] //system/logging/logwrapper:liblogwrap clang++ logwrap.cpp [arm] (priority: 19)
+[ 33% 11229/33265] //system/core/fs_mgr/liblp:liblp clang++ super_layout_builder.cpp (priority: 19)
+[ 33% 11230/33265] //system/core/fs_mgr/liblp:liblp clang++ images.cpp (priority: 19)
+[ 33% 11231/33265] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp (priority: 19)
+[ 33% 11232/33265] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp (priority: 19)
+[ 33% 11233/33265] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp (priority: 19)
+[ 33% 11234/33265] //external/icu/icu4c/source/common:libicuuc link libicuuc.so (priority: 19)
+[ 33% 11235/33265] create /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out/soong/.intermediates/system/extras/partition_tools/aidl/liblpdump_interface-cpp-source/gen/timestamp (priority: 19)
+[ 33% 11236/33265] //external/lz4/lib:liblz4 static link liblz4.a (priority: 19)
+[ 33% 11237/33265] //external/lzma:liblzma clang C/7zAlloc.c (priority: 19)
+[ 33% 11238/33265] //system/core/fs_mgr/liblp:liblp clang++ reader.cpp (priority: 19)
+[ 33% 11239/33265] //external/lzma:liblzma clang C/7zBuf2.c (priority: 19)
+[ 33% 11240/33265] //external/lzma:liblzma clang C/7zArcIn.c (priority: 19)
+[ 33% 11241/33265] //external/lzma:liblzma clang C/7zBuf.c (priority: 19)
+[ 33% 11242/33265] //external/lzma:liblzma clang C/7zCrc.c (priority: 19)
+[ 33% 11243/33265] //external/lzma:liblzma clang C/7zCrcOpt.c (priority: 19)
+[ 33% 11244/33265] //external/lzma:liblzma clang C/7zFile.c (priority: 19)
+[ 33% 11245/33265] //system/core/fs_mgr/liblp:liblp clang++ utility.cpp (priority: 19)
+[ 33% 11246/33265] //external/lzma:liblzma clang C/7zDec.c (priority: 19)
+[ 33% 11247/33265] //external/lzma:liblzma clang C/7zStream.c (priority: 19)
+[ 33% 11248/33265] //external/lzma:liblzma clang C/Aes.c (priority: 19)
+[ 33% 11249/33265] //external/lzma:liblzma clang C/Alloc.c (priority: 19)
+[ 33% 11250/33265] //external/lzma:liblzma clang C/Bcj2.c (priority: 19)
+[ 33% 11251/33265] //external/lzma:liblzma clang C/Bra86.c (priority: 19)
+[ 33% 11252/33265] //external/lzma:liblzma clang C/BraIA64.c (priority: 19)
+[ 33% 11253/33265] //external/lzma:liblzma clang C/AesOpt.c (priority: 19)
+[ 33% 11254/33265] //external/lzma:liblzma clang C/CpuArch.c (priority: 19)
+[ 33% 11255/33265] //external/lzma:liblzma clang C/Bra.c (priority: 19)
+[ 33% 11256/33265] //external/lzma:liblzma clang C/Delta.c (priority: 19)
+[ 33% 11257/33265] //external/lzma:liblzma clang C/Lzma2Dec.c (priority: 19)
+[ 33% 11258/33265] //external/lzma:liblzma clang C/Lzma86Dec.c (priority: 19)
+[ 33% 11259/33265] //external/lzma:liblzma clang C/Lzma2Enc.c (priority: 19)
+[ 33% 11260/33265] //external/lzma:liblzma clang C/Lzma86Enc.c (priority: 19)
+[ 33% 11261/33265] //system/core/fs_mgr/liblp:liblp clang++ writer.cpp (priority: 19)
+[ 33% 11262/33265] //external/lzma:liblzma clang C/LzmaLib.c (priority: 19)
+[ 33% 11263/33265] //external/lzma:liblzma clang C/LzmaDec.c (priority: 19)
+[ 33% 11264/33265] //external/lzma:liblzma clang C/LzFind.c (priority: 19)
+[ 33% 11265/33265] //external/lzma:liblzma clang C/Ppmd7.c (priority: 19)
+[ 33% 11266/33265] //external/lzma:liblzma clang C/Ppmd7Dec.c (priority: 19)
+[ 33% 11267/33265] //external/lzma:liblzma clang C/Ppmd7Enc.c (priority: 19)
+[ 33% 11268/33265] //external/lzma:liblzma clang C/Sort.c (priority: 19)
+[ 33% 11269/33265] //external/lzma:liblzma clang C/Sha256.c (priority: 19)
+[ 33% 11270/33265] //external/lzma:liblzma clang C/Xz.c (priority: 19)
+[ 33% 11271/33265] //external/lzma:liblzma clang C/XzCrc64.c (priority: 19)
+[ 33% 11272/33265] //external/lzma:liblzma clang C/LzmaEnc.c (priority: 19)
+[ 33% 11273/33265] //external/lzma:liblzma clang C/XzCrc64Opt.c (priority: 19)
+[ 33% 11274/33265] //external/lzma:liblzma clang C/Sha256Opt.c (priority: 19)
+[ 33% 11275/33265] //system/security/keystore2/message_macro:libmessage_macro rustc src/lib.rs (priority: 19)
+[ 33% 11276/33265] //external/lzma:liblzma clang C/XzIn.c (priority: 19)
+[ 33% 11277/33265] //external/lzma:liblzma clang C/XzEnc.c (priority: 19)
+[ 33% 11278/33265] //system/core/libpackagelistparser:libpackagelistparser generate toc libpackagelistparser.so (priority: 19)
+[ 33% 11279/33265] //external/lzma:liblzma clang C/XzDec.c (priority: 19)
+[ 33% 11280/33265] //external/pcre:libpcre2 generate toc libpcre2.so (priority: 19)
+[ 33% 11281/33265] //external/pcre:libpcre2 generate toc libpcre2.so [linux_glibc] (priority: 19)
+[ 33% 11282/33265] //external/rust/android-crates-io/crates/ppv-lite86:libppv_lite86 rustc src/lib.rs (priority: 19)
+[ 33% 11283/33265] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_controller.cpp (priority: 19)
+[ 33% 11284/33265] //external/modp_b64:libmodpb64 clang++ modp_b64.cc [arm] (priority: 19)
+[ 33% 11285/33265] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_descriptor.cpp (priority: 19)
+[ 33% 11286/33265] //external/libpng:libpng link libpng.so (priority: 19)
+[ 33% 11287/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arena.cc (priority: 19)
+[ 33% 11288/33265] //system/core/libprocessgroup/util:libprocessgroup_util clang++ util.cpp (priority: 19)
+[ 33% 11289/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any_lite.cc (priority: 19)
+[ 33% 11290/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenaz_sampler.cc (priority: 19)
+[ 33% 11291/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/arenastring.cc (priority: 19)
+[ 33% 11292/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_enum_util.cc (priority: 19)
+[ 33% 11293/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set.cc (priority: 19)
+[ 33% 11294/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_util.cc (priority: 19)
+[ 33% 11295/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_lite.cc (priority: 19)
+[ 33% 11296/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/implicit_weak_message.cc (priority: 19)
+[ 33% 11297/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/io_win32.cc (priority: 19)
+[ 33% 11298/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/inlined_string_field.cc (priority: 19)
+[ 33% 11299/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/coded_stream.cc (priority: 19)
+[ 33% 11300/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/strtod.cc (priority: 19)
+[ 33% 11301/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream.cc (priority: 19)
+[ 33% 11302/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream_impl.cc (priority: 19)
+[ 33% 11303/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc (priority: 19)
+[ 33% 11304/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/map.cc (priority: 19)
+[ 33% 11305/33265] //external/rust/android-crates-io/crates/nix:libnix rustc src/lib.rs (priority: 19)
+[ 33% 11306/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/message_lite.cc (priority: 19)
+[ 33% 11307/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/parse_context.cc (priority: 19)
+[ 33% 11308/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/repeated_ptr_field.cc (priority: 19)
+[ 33% 11309/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/repeated_field.cc (priority: 19)
+[ 33% 11310/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/bytestream.cc (priority: 19)
+[ 34% 11311/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/common.cc (priority: 19)
+[ 34% 11312/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/statusor.cc (priority: 19)
+[ 34% 11313/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/int128.cc (priority: 19)
+[ 34% 11314/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/status.cc (priority: 19)
+[ 34% 11315/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringpiece.cc (priority: 19)
+[ 34% 11316/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringprintf.cc (priority: 19)
+[ 34% 11317/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/structurally_valid.cc (priority: 19)
+[ 34% 11318/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/time.cc (priority: 19)
+[ 34% 11319/33265] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/strutil.cc (priority: 19)
+::notice::Recovery build heartbeat at 10:47:03 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       2.0Gi        40Mi       9.2Gi        10Gi
+Mem:            15Gi       4.8Gi       1.8Gi        40Mi       9.4Gi        10Gi
 Swap:           11Gi       132Mi        11Gi
