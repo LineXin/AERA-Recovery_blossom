@@ -15,7 +15,7 @@ log() {
     echo "[aera-blossom-wlan] uptime=$(cut -d ' ' -f 1 /proc/uptime) $*" >> "$LOG"
     echo "[aera-blossom-wlan] $*" > /dev/kmsg 2>/dev/null || true
 }
-fail() { log "STOP: $*"; exit 1; }
+fail() { log "STOP: $*"; setprop sys.aera.wlan.up 0 2>/dev/null || true; exit 1; }
 prop() { getprop "$1" 2>/dev/null; }
 
 loaded() {
@@ -99,7 +99,8 @@ if [ -n "$serial" ] && [ -r /sys/class/net/wlan0/address ]; then
             "$(printf '%s' "$hex" | cut -c9-10)")"
         cur="$(cat /sys/class/net/wlan0/address 2>/dev/null)"
         if [ "$cur" != "$mac" ]; then
-            ip link set dev wlan0 down 2>/dev/null
+            # Recovery has toybox ifconfig but no ip command.
+            ifconfig wlan0 down 2>> "$LOG"
             if ip link set dev wlan0 address "$mac" 2>> "$LOG"; then
                 log "set MAC address $mac (was $cur)"
             elif ifconfig wlan0 hw ether "$mac" 2>> "$LOG"; then
@@ -107,9 +108,13 @@ if [ -n "$serial" ] && [ -r /sys/class/net/wlan0/address ]; then
             else
                 log "could not set MAC address $mac"
             fi
-            ip link set dev wlan0 up 2>/dev/null
         fi
     fi
+fi
+
+# wlan0 is created down; bring it up before starting wpa_supplicant.
+if ! ifconfig wlan0 up 2>> "$LOG"; then
+    log "warning: could not bring wlan0 up"
 fi
 
 log "WLAN ready; publishing wifi.driver.ready"

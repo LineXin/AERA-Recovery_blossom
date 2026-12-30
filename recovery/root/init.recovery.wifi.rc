@@ -9,6 +9,10 @@ on boot
 # If the driver is already up, restart wpa_supplicant right away. If the
 # driver is still starting, the property:wifi.driver.ready=true trigger below
 # starts it as soon as the driver is ready.
+# Retry driver bring-up when the user enables Wi-Fi after an early failure.
+on property:sys.aera.wlan.up=1
+    start aera-blossom-wlan
+
 on property:sys.aera.wlan.up=1 && property:wifi.driver.ready=true
     setprop sys.aera.wlan.up 0
     mkdir /tmp/recovery 0777 root root

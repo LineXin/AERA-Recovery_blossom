@@ -53,6 +53,10 @@ BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 # exact kernel version and config. Do not replace this kernel without also
 # replacing the modules in recovery/root/vendor/lib/modules.
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2
+# The stock bootloader does not pass a hardware name to recovery, so init
+# falls back to ro.hardware=unknown and skips /init.recovery.mt6765.rc
+# (which imports the WLAN rules). Keep the stock platform name here.
+BOARD_KERNEL_CMDLINE += androidboot.hardware=mt6765
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 BOARD_KERNEL_CMDLINE += androidboot.init_fatal_reboot_target=bootloader
 BOARD_KERNEL_CMDLINE += kpti=off
