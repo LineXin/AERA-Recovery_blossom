@@ -1,0 +1,84 @@
+stage=heartbeat time=2026-12-30T07:28:56Z
+--- uptime
+07:28:56 up 18 min,  0 users,  load average: 3.04, 2.10, 1.48
+--- free
+total        used        free      shared  buff/cache   available
+Mem:            15Gi       981Mi       4.1Gi        34Mi        10Gi        14Gi
+Swap:           11Gi       104Mi        11Gi
+--- swap
+NAME      TYPE      SIZE USED PRIO
+/dev/dm-0 partition  12G 104M   -1
+--- systemd-oomd
+inactive
+--- top processes (rss kB)
+PID    PPID   RSS COMMAND
+   1911    1907 104036 provjobd3230589
+   1971    1955 95644 Runner.Worker
+   1955    1860 58216 Runner.Listener
+   1271     970 33860 ExtHandler
+    921       1 25624 networkd-dispat
+    970       1 23296 Daemon
+  33222   33216 21836 python3
+      1       0 15784 systemd
+   1860       1 13396 hosted-compute-
+  25432       1 12976 systemd-resolve
+    234       1 12932 systemd-udevd
+   1155       1 11920 systemd
+  25431       1 10464 systemd-journal
+  25434       1 10424 udisksd
+--- oom messages
+
+--- build.log (53 lines), last 150:
+including device/xiaomi/blossom/vendorsetup.sh
+Detected build device: blossom
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/root                    145G  143G  1.9G  99% /
+tmpfs                        7.9G     0  7.9G   0% /dev/shm
+tmpfs                        3.2G  1.1M  3.2G   1% /run
+/dev/nvme0n1p13              989M   80M  842M   9% /boot
+/dev/nvme0n1p15              105M  6.3M   99M   7% /boot/efi
+tmpfs                        1.6G  4.0K  1.6G   1% /run/user/1001
+none                         1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none                         1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+none                         1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                         1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                         1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+/dev/mapper/buildvg-buildlv  121G   46G   76G  38% /home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.0Gi       4.6Gi        33Mi        10Gi        14Gi
+Swap:           11Gi       104Mi        11Gi
+07:28:53 Build sandboxing disabled due to nsjail error.
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Trying dependencies-only mode on a non-existing device tree?
+07:28:55 Build sandboxing disabled due to nsjail error.
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /home/runner/work/AERA-Recovery_blossom)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=99.87.36
+TARGET_PRODUCT=twrp_blossom
+TARGET_BUILD_VARIANT=eng
+TARGET_ARCH=arm64
+TARGET_ARCH_VARIANT=armv8-a
+TARGET_CPU_VARIANT=cortex-a53
+TARGET_2ND_ARCH=arm
+TARGET_2ND_ARCH_VARIANT=armv8-a
+TARGET_2ND_CPU_VARIANT=cortex-a53
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-7.0.0-1024-azure-x86_64-Ubuntu-26.04.1-LTS
+HOST_CROSS_OS=windows
+BUILD_ID=BP2A.250605.031.A2
+OUT_DIR=/home/runner/work/AERA-Recovery_blossom/AERA-Recovery_blossom/out
+SOONG_ONLY=false
+============================================
+Building with 4 parallel jobs
+::notice::Recovery build heartbeat at 07:28:56 UTC
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       980Mi       4.1Gi        34Mi        10Gi        14Gi
+Swap:           11Gi       104Mi        11Gi
