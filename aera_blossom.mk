@@ -5,6 +5,9 @@
 #
 # Device-specific AERA recovery configuration for Xiaomi blossom (MT6765).
 
+# Maintainer
+AERA_MAINTAINER := LineXin
+
 # Wi-Fi
 # Enables wpa_supplicant, wpa_cli and dhcptool in the recovery ramdisk.
 # The MT6631 driver modules and firmware are shipped in recovery/root and
