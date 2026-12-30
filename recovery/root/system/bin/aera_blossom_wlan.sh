@@ -1,11 +1,13 @@
 #!/system/bin/sh
 # Bring up MediaTek MT6631 (CONSYS_6765) Wi-Fi inside AERA recovery.
 #
-# The kernel (stock 4.19.127) has cfg80211/mac80211 built in. The ramdisk
-# provides three vendor modules built for that exact kernel:
+# The sashimi kernel (4.19.325) has cfg80211/mac80211 and the MTK WLAN driver
+# (wmt + gen4m) built into the kernel, so /dev/wmtWifi exists at boot. Writing
+# "STA" to /dev/wmtWifi powers the connectivity subsystem, downloads firmware
+# and brings up wlan0.
+#
+# Fallback for a kernel that ships the driver as modules (stock 4.19.127):
 #   wmt_drv.ko -> wmt_chrdev_wifi.ko -> wlan_drv_gen4m.ko
-# Writing "STA" to /dev/wmtWifi powers the connectivity subsystem, downloads
-# firmware and brings up wlan0.
 
 PATH=/system/bin:/sbin:/vendor/bin
 export PATH
@@ -55,16 +57,26 @@ else
         echo -n "$FWDIR" > /sys/module/firmware_class/parameters/path 2>/dev/null
     fi
 
-    log "loading MT6631 WLAN modules"
-    load_mod wmt_drv.ko || fail "cannot load wmt_drv.ko"
-    load_mod wmt_chrdev_wifi.ko || fail "cannot load wmt_chrdev_wifi.ko"
-    load_mod wlan_drv_gen4m.ko || fail "cannot load wlan_drv_gen4m.ko"
-
-    count=0
-    while [ "$count" -lt 50 ] && [ ! -c /dev/wmtWifi ]; do
+    # Built-in driver: /dev/wmtWifi is created by the kernel before init.
+    wait=0
+    while [ "$wait" -lt 30 ] && [ ! -c /dev/wmtWifi ]; do
         sleep 0.1
-        count=$((count + 1))
+        wait=$((wait + 1))
     done
+    if [ -c /dev/wmtWifi ]; then
+        log "WLAN driver is built into the kernel"
+    else
+        log "loading MT6631 WLAN modules"
+        load_mod wmt_drv.ko || fail "cannot load wmt_drv.ko"
+        load_mod wmt_chrdev_wifi.ko || fail "cannot load wmt_chrdev_wifi.ko"
+        load_mod wlan_drv_gen4m.ko || fail "cannot load wlan_drv_gen4m.ko"
+
+        count=0
+        while [ "$count" -lt 50 ] && [ ! -c /dev/wmtWifi ]; do
+            sleep 0.1
+            count=$((count + 1))
+        done
+    fi
     [ -c /dev/wmtWifi ] || fail "/dev/wmtWifi not created"
 
     log "powering up Wi-Fi (STA)"

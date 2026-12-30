@@ -78,6 +78,23 @@ jobs:
           path: device/xiaomi/blossom
           fetch-depth: 1
 
+      - name: Install sashimi kernel with built-in WLAN
+        run: |
+          set -euo pipefail
+          # Kernel 4.19.325 built from zyexro/sashimi_kernel_xiaomi_blossom
+          # (branch sashimi, blossom_defconfig). The MTK MT6631 WLAN driver
+          # (gen4m + wmt) is built into the kernel image, so recovery does not
+          # need external WLAN modules. The prebuilt files come from the
+          # matching device repo of the same kernel.
+          KURL="https://raw.githubusercontent.com/zyexro/android_device_xiaomi_blossom-kernel/main"
+          D="$GITHUB_WORKSPACE/device/xiaomi/blossom/prebuilt"
+          curl -fsSL --retry 3 "$KURL/kernel" -o "$D/Image.gz"
+          curl -fsSL --retry 3 "$KURL/dtb.img" -o "$D/dtb/mt6765.dtb"
+          curl -fsSL --retry 3 "$KURL/dtbo.img" -o "$D/dtbo.img"
+          gzip -t "$D/Image.gz"
+          gzip -dc "$D/Image.gz" | strings | grep -m1 'Linux version'
+          ls -lh "$D/Image.gz" "$D/dtb/mt6765.dtb" "$D/dtbo.img"
+
       - name: Sync AERA source
         run: |
           repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 --depth=1
