@@ -48,10 +48,14 @@ BUILD_BROKEN_PREBUILT_ELF_FILES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
 # Kernel
-# Stock Xiaomi MT6765 kernel (4.19.127-perf-g7288046673d5).
-# The recovery ships its own MTK WLAN modules in the ramdisk, built for this
-# exact kernel version and config. Do not replace this kernel without also
-# replacing the modules in recovery/root/vendor/lib/modules.
+# Sashimi kernel for MT6765 (4.19.325-cip135-st19-sashimi), built from
+# zyexro/sashimi_kernel_xiaomi_blossom (branch sashimi, blossom_defconfig).
+# The CI workflow installs Image.gz, mt6765.dtb and dtbo.img from the
+# zyexro/android_device_xiaomi_blossom-kernel prebuilt repo before the build.
+# This kernel has the MTK WLAN driver (gen4m + wmt, MT6631) built in, and it
+# carries the newer fscrypt/crypto support used by Android 16/17 data.
+# The stock 4.19.127 WLAN modules in recovery/root/vendor/lib/modules are only
+# a fallback for a kernel that ships them separately.
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2
 # The stock bootloader does not pass a hardware name to recovery, so init
 # falls back to ro.hardware=unknown and skips /init.recovery.mt6765.rc
