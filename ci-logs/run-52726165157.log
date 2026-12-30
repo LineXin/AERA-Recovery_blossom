@@ -1,9 +1,9 @@
-stage=heartbeat time=2026-12-30T11:12:47Z
+stage=heartbeat time=2026-12-30T11:13:48Z
 --- uptime
-11:12:47 up  1:14,  0 users,  load average: 5.26, 5.58, 5.70
+11:13:48 up  1:15,  0 users,  load average: 5.57, 5.60, 5.70
 --- free
 total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.8Gi        42Mi       9.4Gi        10Gi
+Mem:            15Gi       5.0Gi       1.6Gi        42Mi       9.4Gi        10Gi
 Swap:           11Gi       129Mi        11Gi
 --- swap
 NAME      TYPE      SIZE   USED PRIO
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35234   33239 3661720 ninja
-  33239   33229 188592 soong_ui
-   1978    1962 118968 Runner.Worker
-   1914    1909 109072 provjobd1121946
- 194396  194395 75296 clang++.real
-   1962    1863 74560 Runner.Listener
- 194390  194389 69132 clang++.real
- 194405  194404 65376 clang++.real
+  35234   33239 3663536 ninja
+ 197695  197694 198676 clang++.real
+  33239   33229 191268 soong_ui
+ 197707  197706 162304 clang++.real
+ 197738  197737 140084 clang++.real
+   1978    1962 118972 Runner.Worker
+   1914    1909 110404 provjobd1121946
+ 197772  197771 79104 clang++.real
+   1962    1863 74740 Runner.Listener
    1275    1004 33056 ExtHandler
     926       1 24188 networkd-dispat
- 194403   33227 21800 python3
+ 197779   33227 21888 python3
       1       0 16192 systemd
   25442       1 15244 systemd-journal
-   1863       1 14288 hosted-compute-
 --- oom messages
 
---- build.log (25815 lines), last 150:
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 66% 22044/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp [arm] (priority: 12)
-[ 66% 22045/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp [arm] (priority: 12)
-[ 66% 22046/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp [arm] (priority: 12)
-[ 66% 22047/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp [arm] (priority: 12)
-[ 66% 22048/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp [arm] (priority: 12)
-[ 66% 22049/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp [arm] (priority: 12)
-[ 66% 22050/33265] //frameworks/base/libs/androidfw:libandroidfw_pathutils static link libandroidfw_pathutils.a [arm] (priority: 12)
-[ 66% 22051/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp [arm] (priority: 12)
-[ 66% 22052/33265] //external/icu/libandroidicu:libandroidicu strip libandroidicu.so (priority: 12)
-[ 66% 22053/33265] //bootable/recovery:libaosprecovery strip libaosprecovery.so (priority: 12)
-[ 66% 22054/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp [arm] (priority: 12)
-[ 66% 22055/33265] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp [arm] (priority: 12)
-[ 66% 22056/33265] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp [arm] (priority: 12)
-[ 66% 22057/33265] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp [arm] (priority: 12)
-[ 66% 22058/33265] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp [arm] (priority: 12)
-[ 66% 22059/33265] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp [arm] (priority: 12)
-[ 66% 22060/33265] //bootable/recovery:libaosprecovery clang++ install/install.cpp [arm] (priority: 12)
-[ 66% 22061/33265] //bootable/recovery:libaosprecovery clang++ install/wipe_device.cpp [arm] (priority: 12)
-[ 66% 22062/33265] //packages/modules/adb/proto:libapp_processes_protos_lite strip libapp_processes_protos_lite.so (priority: 12)
-[ 66% 22063/33265] //system/core/libasyncio:libasyncio generate toc libasyncio.so (priority: 12)
-[ 66% 22064/33265] //system/core/libasyncio:libasyncio static link libasyncio.a (priority: 12)
-[ 66% 22065/33265] //system/logging/logd:libaudit static link libaudit.a (priority: 12)
-[ 66% 22066/33265] //external/avb:libavb static link libavb.a (priority: 12)
-[ 66% 22067/33265] //external/avb:libavb_user static link libavb_user.a (priority: 12)
-[ 66% 22068/33265] //system/libbase:libbase strip libbase.so [apex31] (priority: 12)
-[ 66% 22069/33265] //system/libbase:libbase static link libbase.a (priority: 12)
-[ 66% 22070/33265] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a (priority: 12)
-[ 66% 22071/33265] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp [arm] (priority: 12)
-[ 66% 22072/33265] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a (priority: 12)
-[ 66% 22073/33265] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so (priority: 12)
-[ 66% 22074/33265] //bootable/recovery/bootloader_message:libbootloader_message static link libbootloader_message.a (priority: 12)
-[ 66% 22075/33265] //bootable/recovery/bootloader_message:libbootloader_message static link libbootloader_message.a (priority: 12)
-[ 66% 22076/33265] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp [arm] (priority: 12)
-bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
-   40 | static security_context_t selinux_context;
-      |        ^
-external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
-   19 | __attribute__ ((deprecated))
-      |                 ^
+--- build.log (26369 lines), last 150:
+[ 67% 22556/33265] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp [arm] (priority: 12)
+[ 67% 22557/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
+[ 67% 22558/33265] //system/core/healthd:libhealthd_charger static link libhealthd_charger.a (priority: 12)
+[ 67% 22559/33265] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a (priority: 12)
+[ 67% 22560/33265] //system/core/healthd:libhealthd_charger_ui static link libhealthd_charger_ui.a (priority: 12)
+[ 67% 22561/33265] //system/core/healthd:libhealthd_draw static link libhealthd_draw.a (priority: 12)
+[ 67% 22562/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 12)
+[ 67% 22563/33265] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a (priority: 12)
+[ 67% 22564/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
+[ 67% 22565/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 12)
+[ 67% 22566/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 12)
+[ 67% 22567/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
+[ 67% 22568/33265] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 12)
+[ 67% 22569/33265] //hardware/interfaces/health/utils/libhealthshim:libhealthshim static link libhealthshim.a (priority: 12)
+[ 67% 22570/33265] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [arm] (priority: 12)
+[ 67% 22571/33265] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [arm] (priority: 12)
+[ 67% 22572/33265] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a (priority: 12)
+[ 67% 22573/33265] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so [arm] (priority: 12)
+[ 67% 22574/33265] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a [arm] (priority: 12)
+[ 67% 22575/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 12)
+[ 67% 22576/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 12)
+[ 67% 22577/33265] //system/core/init:libinit clang++ action.cpp (priority: 12)
+[ 67% 22578/33265] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 12)
+hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
+  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
+      |                                                                   ^
 1 warning generated.
-[ 66% 22077/33265] //bootable/recovery/bootloader_message:libbootloader_message generate toc libbootloader_message.so (priority: 12)
-[ 66% 22078/33265] //external/libbrillo:libbrillo-stream static link libbrillo-stream.a (priority: 12)
-[ 66% 22079/33265] //external/libbrillo:libbrillo static link libbrillo.a (priority: 12)
-[ 66% 22080/33265] //external/bsdiff:libbspatch static link libbspatch.a (priority: 12)
-[ 66% 22081/33265] //external/brotli:libbrotli static link libbrotli.a (priority: 12)
-[ 66% 22082/33265] //external/bzip2:libbz clang blocksort.c (priority: 12)
-[ 66% 22083/33265] //external/bzip2:libbz clang bzlib.c (priority: 12)
-[ 66% 22084/33265] //external/bzip2:libbz clang crctable.c (priority: 12)
-[ 66% 22085/33265] //external/bzip2:libbz clang decompress.c (priority: 12)
-[ 66% 22086/33265] //external/bzip2:libbz clang compress.c (priority: 12)
-[ 66% 22087/33265] //external/bzip2:libbz clang huffman.c (priority: 12)
-[ 66% 22088/33265] //external/bzip2:libbz static link libbz.a (priority: 12)
-[ 66% 22089/33265] //external/bzip2:libbz clang randtable.c (priority: 12)
-[ 66% 22090/33265] //bionic/libc:libc static link libc.a (priority: 12)
-[ 66% 22091/33265] //bionic/libc:libc_dynamic_dispatch static link libc_dynamic_dispatch.a (priority: 12)
-[ 66% 22092/33265] //bionic/libc:libc_nomalloc static link libc_nomalloc.a (priority: 12)
-[ 66% 22093/33265] //bionic/libc:libc static link libc.a (priority: 12)
-[ 66% 22094/33265] //external/libcap:libcap generate toc libcap.so (priority: 12)
-[ 66% 22095/33265] //external/libcap:libcap static link libcap.a (priority: 12)
-[ 66% 22096/33265] //external/libcap:libcap generate toc libcap.so [arm] (priority: 12)
-[ 66% 22097/33265] //system/core/healthd:libcharger_sysprop static link libcharger_sysprop.a (priority: 12)
-[ 66% 22098/33265] //system/core/healthd:libcharger_sysprop sysprop charger.sysprop (priority: 12)
-[ 66% 22099/33265] //system/update_engine:libcow_operation_convert static link libcow_operation_convert.a (priority: 12)
-[ 66% 22100/33265] //external/libchrome:libchrome static link libchrome.a (priority: 12)
-[ 66% 22101/33265] //system/apex/libs/libapexutil:libapexutil clang++ apexutil.cpp [linux_glibc] (priority: 12)
-[ 66% 22102/33265] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp (priority: 12)
-system/core/healthd/BatteryMonitor.cpp:132:30: warning: ISO C++ requires field designators to be specified in declaration order; field 'batteryChargeTimeToFullNowSeconds' will be initialized after field 'batteryStatus' [-Wreorder-init-list]
-  132 |             .batteryStatus = BatteryStatus::UNKNOWN,
-      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
-system/core/healthd/BatteryMonitor.cpp:131:21: note: previous initialization for field 'batteryChargeTimeToFullNowSeconds' is here
-  131 |                     (int64_t)HealthInfo::BATTERY_CHARGE_TIME_TO_FULL_NOW_SECONDS_UNSUPPORTED,
-      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 67% 22579/33265] //system/core/init:libinit clang++ action_manager.cpp (priority: 12)
+[ 67% 22580/33265] //system/core/init:libinit clang++ capabilities.cpp (priority: 12)
+[ 67% 22581/33265] //system/core/init:libinit clang++ action_parser.cpp (priority: 12)
+[ 67% 22582/33265] //system/core/init:libinit clang++ epoll.cpp (priority: 12)
+[ 67% 22583/33265] //system/core/init:libinit clang++ import_parser.cpp (priority: 12)
+[ 67% 22584/33265] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 12)
+[ 67% 22585/33265] //system/core/init:libinit clang++ keychords.cpp (priority: 12)
+[ 67% 22586/33265] //system/core/init:libinit clang++ property_type.cpp (priority: 12)
+[ 67% 22587/33265] //system/core/init:libinit clang++ parser.cpp (priority: 12)
+[ 67% 22588/33265] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 12)
+[ 67% 22589/33265] //system/core/init:libinit clang++ service_list.cpp (priority: 12)
+[ 67% 22590/33265] //system/core/init:libinit clang++ service_utils.cpp (priority: 12)
+[ 67% 22591/33265] //system/core/init:libinit clang++ service.cpp (priority: 12)
+system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
+  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
+      |              ^
+system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
+   82 | [[deprecated("Unsupported in memcg v2")]]
+      |   ^
 1 warning generated.
-[ 66% 22103/33265] //system/libcppbor:libcppbor_external clang++ src/cppbor.cpp (priority: 12)
-[ 66% 22104/33265] //system/libcppbor:libcppbor_external clang++ src/cppbor_parse.cpp (priority: 12)
-[ 66% 22105/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_bitstr.cc [apex31] (priority: 12)
-[ 66% 22106/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_d2i_fp.cc [apex31] (priority: 12)
-[ 66% 22107/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_bool.cc [apex31] (priority: 12)
-[ 66% 22108/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_dup.cc [apex31] (priority: 12)
-[ 66% 22109/33265] //system/libcppbor:libcppbor_external clang++ src/cppbor.cpp [arm] (priority: 12)
-[ 66% 22110/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_gentm.cc [apex31] (priority: 12)
-[ 66% 22111/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_i2d_fp.cc [apex31] (priority: 12)
-[ 66% 22112/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_int.cc [apex31] (priority: 12)
-[ 66% 22113/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_mbstr.cc [apex31] (priority: 12)
-[ 66% 22114/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_object.cc [apex31] (priority: 12)
-[ 66% 22115/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_octet.cc [apex31] (priority: 12)
-[ 66% 22116/33265] //system/libcppbor:libcppbor_external clang++ src/cppbor_parse.cpp [arm] (priority: 12)
-[ 66% 22117/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_strex.cc [apex31] (priority: 12)
-[ 66% 22118/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_strnid.cc [apex31] (priority: 12)
-[ 66% 22119/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_time.cc [apex31] (priority: 12)
-[ 66% 22120/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_type.cc [apex31] (priority: 12)
-[ 66% 22121/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/a_utctm.cc [apex31] (priority: 12)
-[ 66% 22122/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/asn1_par.cc [apex31] (priority: 12)
-[ 66% 22123/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/asn1_lib.cc [apex31] (priority: 12)
-[ 66% 22124/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/asn_pack.cc [apex31] (priority: 12)
-[ 66% 22125/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/f_int.cc [apex31] (priority: 12)
-[ 66% 22126/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/posix_time.cc [apex31] (priority: 12)
-[ 66% 22127/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/f_string.cc [apex31] (priority: 12)
-[ 66% 22128/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/tasn_dec.cc [apex31] (priority: 12)
-[ 66% 22129/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/tasn_enc.cc [apex31] (priority: 12)
-[ 66% 22130/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/tasn_fre.cc [apex31] (priority: 12)
-[ 66% 22131/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/tasn_typ.cc [apex31] (priority: 12)
-[ 66% 22132/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/tasn_new.cc [apex31] (priority: 12)
-[ 66% 22133/33265] //external/boringssl:libcrypto clang++ src/crypto/base64/base64.cc [apex31] (priority: 12)
-[ 66% 22134/33265] //external/boringssl:libcrypto clang++ src/crypto/asn1/tasn_utl.cc [apex31] (priority: 12)
-[ 66% 22135/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/bio_mem.cc [apex31] (priority: 12)
-[ 66% 22136/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/bio.cc [apex31] (priority: 12)
-[ 66% 22137/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/connect.cc [apex31] (priority: 12)
-[ 66% 22138/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/errno.cc [apex31] (priority: 12)
-[ 66% 22139/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/fd.cc [apex31] (priority: 12)
-[ 66% 22140/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/file.cc [apex31] (priority: 12)
-[ 66% 22141/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/hexdump.cc [apex31] (priority: 12)
-[ 66% 22142/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/pair.cc [apex31] (priority: 12)
-[ 66% 22143/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/printf.cc [apex31] (priority: 12)
-[ 66% 22144/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/socket.cc [apex31] (priority: 12)
-[ 66% 22145/33265] //external/boringssl:libcrypto clang++ src/crypto/bio/socket_helper.cc [apex31] (priority: 12)
-[ 66% 22146/33265] //external/boringssl:libcrypto clang++ src/crypto/blake2/blake2.cc [apex31] (priority: 12)
-[ 66% 22147/33265] //external/boringssl:libcrypto clang++ src/crypto/bn_extra/bn_asn1.cc [apex31] (priority: 12)
-[ 66% 22148/33265] //external/boringssl:libcrypto clang++ src/crypto/buf/buf.cc [apex31] (priority: 12)
-[ 66% 22149/33265] //external/boringssl:libcrypto clang++ src/crypto/bn_extra/convert.cc [apex31] (priority: 12)
-::notice::Recovery build heartbeat at 11:12:46 UTC
+[ 67% 22592/33265] //system/core/init:libinit clang++ tokenizer.cpp (priority: 12)
+[ 67% 22593/33265] //system/core/init:libinit clang++ service_parser.cpp (priority: 12)
+[ 67% 22594/33265] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 12)
+[ 67% 22595/33265] //system/core/init:libinit clang++ subcontext.cpp (priority: 12)
+[ 67% 22596/33265] //system/core/init:libinit clang++ util.cpp (priority: 12)
+[ 67% 22597/33265] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 12)
+[ 67% 22598/33265] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 12)
+[ 67% 22599/33265] //system/core/init:libinit clang++ bootchart.cpp (priority: 12)
+[ 67% 22600/33265] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 12)
+[ 67% 22601/33265] //system/core/init:libinit clang++ devices.cpp (priority: 12)
+[ 67% 22602/33265] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 12)
+[ 67% 22603/33265] //system/core/init:libinit clang++ builtins.cpp (priority: 12)
+[ 67% 22604/33265] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 12)
+[ 67% 22605/33265] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 12)
+[ 67% 22606/33265] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 12)
+[ 67% 22607/33265] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 12)
+[ 67% 22608/33265] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 12)
+[ 67% 22609/33265] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 12)
+[ 67% 22610/33265] //system/core/init:libinit clang++ mount_handler.cpp (priority: 12)
+[ 67% 22611/33265] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 12)
+[ 67% 22612/33265] //system/core/init:libinit clang++ init.cpp (priority: 12)
+[ 67% 22613/33265] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 12)
+[ 67% 22614/33265] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 12)
+[ 67% 22615/33265] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 12)
+[ 67% 22616/33265] //system/core/init:libinit clang++ property_service.cpp (priority: 12)
+[ 67% 22617/33265] //system/core/init:libinit clang++ security.cpp (priority: 12)
+[ 67% 22618/33265] //system/core/init:libinit clang++ reboot.cpp (priority: 12)
+[ 67% 22619/33265] //system/core/init:libinit clang++ selabel.cpp (priority: 12)
+[ 67% 22620/33265] //system/core/init:libinit clang++ switch_root.cpp (priority: 12)
+[ 68% 22621/33265] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 12)
+[ 68% 22622/33265] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 12)
+[ 68% 22623/33265] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 12)
+[ 68% 22624/33265] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 12)
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 68% 22625/33265] //system/core/init:libinit clang++ selinux.cpp (priority: 12)
+[ 68% 22626/33265] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp (priority: 12)
+[ 68% 22627/33265] //bootable/recovery/install:libinstall static link libinstall.a [arm] (priority: 12)
+[ 68% 22628/33265] //external/libjpeg-turbo:libjpeg generate toc libjpeg.so [arm] (priority: 12)
+[ 68% 22629/33265] //external/json-c:libjson-c clang arraylist.c (priority: 12)
+[ 68% 22630/33265] //external/json-c:libjson-c clang debug.c (priority: 12)
+[ 68% 22631/33265] //external/json-c:libjson-c clang json_c_version.c (priority: 12)
+[ 68% 22632/33265] //system/core/init:libinit clang++ cpp/com_android_apex.cpp (priority: 12)
+[ 68% 22633/33265] //external/json-c:libjson-c clang json_object.c (priority: 12)
+[ 68% 22634/33265] //external/json-c:libjson-c clang json_object_iterator.c (priority: 12)
+[ 68% 22635/33265] //external/json-c:libjson-c clang json_util.c (priority: 12)
+[ 68% 22636/33265] //external/json-c:libjson-c clang json_visit.c (priority: 12)
+[ 68% 22637/33265] //external/json-c:libjson-c clang json_tokener.c (priority: 12)
+[ 68% 22638/33265] //external/json-c:libjson-c clang printbuf.c (priority: 12)
+[ 68% 22639/33265] //external/json-c:libjson-c clang linkhash.c (priority: 12)
+[ 68% 22640/33265] //external/json-c:libjson-c clang random_seed.c (priority: 12)
+[ 68% 22641/33265] //external/json-c:libjson-c clang strerror_override.c (priority: 12)
+[ 68% 22642/33265] //external/json-c:libjson-c clang json_patch.c (priority: 12)
+[ 68% 22643/33265] //external/json-c:libjson-c clang json_pointer.c (priority: 12)
+[ 68% 22644/33265] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so (priority: 12)
+[ 68% 22645/33265] //system/core/init:libinit clang++ ueventd.cpp (priority: 12)
+[ 68% 22646/33265] //system/core/init:libinit clang++ ueventd_parser.cpp (priority: 12)
+[ 68% 22647/33265] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so [arm] (priority: 12)
+[ 68% 22648/33265] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm] (priority: 12)
+[ 68% 22649/33265] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a [arm] (priority: 12)
+[ 68% 22650/33265] //system/libvintf:libkernelconfigs static link libkernelconfigs.a [arm] (priority: 12)
+[ 68% 22651/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_key.cpp (priority: 12)
+[ 68% 22652/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [apex31] (priority: 12)
+[ 68% 22653/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_engine.cpp (priority: 12)
+[ 68% 22654/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [apex31] (priority: 12)
+[ 68% 22655/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [apex31] (priority: 12)
+[ 68% 22656/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_key.cpp [arm] (priority: 12)
+[ 68% 22657/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_operation.cpp (priority: 12)
+[ 68% 22658/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_engine.cpp [arm] (priority: 12)
+[ 68% 22659/33265] //system/keymaster:libkeymaster4 clang++ android_keymaster/keymaster_configuration.cpp (priority: 12)
+[ 68% 22660/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_operation.cpp [arm] (priority: 12)
+[ 68% 22661/33265] //system/keymaster:libkeymaster4 clang++ ng/AndroidKeymaster4Device.cpp (priority: 12)
+[ 68% 22662/33265] //system/keymaster:libkeymaster4 clang++ android_keymaster/keymaster_configuration.cpp [arm] (priority: 12)
+[ 68% 22663/33265] //system/keymaster:libkeymaster4 clang++ ng/AndroidKeymaster4Device.cpp [arm] (priority: 12)
+[ 68% 22664/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp (priority: 12)
+[ 68% 22665/33265] //system/security/keystore-engine:libkeystore-engine-wifi-hidl generate toc libkeystore-engine-wifi-hidl.so (priority: 12)
+[ 68% 22666/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp (priority: 12)
+[ 68% 22667/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp (priority: 12)
+[ 68% 22668/33265] //system/security/keystore-engine:libkeystore-engine-wifi-hidl clang++ android_engine.cpp [arm] (priority: 12)
+[ 68% 22669/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp (priority: 12)
+[ 68% 22670/33265] //system/vold:libkeystoreinfo strip libkeystoreinfo.so (priority: 12)
+[ 68% 22671/33265] //system/security/keystore2/aaid:libkeystore2_aaid clang++ aaid.cpp [arm] (priority: 12)
+[ 68% 22672/33265] //system/security/keystore2/src/km_compat:libkm_compat generate toc libkm_compat.so [arm] (priority: 12)
+[ 68% 22673/33265] //packages/modules/Gki/libkver:libkver static link libkver.a [arm] (priority: 12)
+[ 68% 22674/33265] //bionic/linker:liblinker_main static link liblinker_main.a (priority: 12)
+[ 68% 22675/33265] //bionic/linker:liblinker_malloc static link liblinker_malloc.a (priority: 12)
+[ 68% 22676/33265] //system/logging/liblog:liblog static link liblog.a (priority: 12)
+[ 68% 22677/33265] //system/logging/liblog:liblog static link liblog.a (priority: 12)
+[ 68% 22678/33265] //system/logging/liblog:liblog static link liblog.a (priority: 12)
+[ 68% 22679/33265] //system/logging/liblog:liblog_for_runtime_apex static link liblog_for_runtime_apex.a (priority: 12)
+[ 68% 22680/33265] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_list.cpp [linux_glibc] (priority: 12)
+::notice::Recovery build heartbeat at 11:13:48 UTC
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       4.8Gi       1.8Gi        42Mi       9.4Gi        10Gi
+Mem:            15Gi       5.0Gi       1.6Gi        42Mi       9.4Gi        10Gi
 Swap:           11Gi       129Mi        11Gi
-[ 66% 22150/33265] //external/boringssl:libcrypto clang++ src/crypto/bytestring/asn1_compat.cc [apex31] (priority: 12)
-[ 66% 22151/33265] //external/boringssl:libcrypto clang++ src/crypto/bytestring/ber.cc [apex31] (priority: 12)
