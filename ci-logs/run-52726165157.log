@@ -1,6 +1,6 @@
-stage=heartbeat time=2026-12-30T11:13:48Z
+stage=heartbeat time=2026-12-30T11:14:50Z
 --- uptime
-11:13:48 up  1:15,  0 users,  load average: 5.57, 5.60, 5.70
+11:14:50 up  1:16,  0 users,  load average: 5.28, 5.53, 5.67
 --- free
 total        used        free      shared  buff/cache   available
 Mem:            15Gi       5.0Gi       1.6Gi        42Mi       9.4Gi        10Gi
@@ -12,170 +12,170 @@ NAME      TYPE      SIZE   USED PRIO
 inactive
 --- top processes (rss kB)
 PID    PPID   RSS COMMAND
-  35234   33239 3663536 ninja
- 197695  197694 198676 clang++.real
-  33239   33229 191268 soong_ui
- 197707  197706 162304 clang++.real
- 197738  197737 140084 clang++.real
-   1978    1962 118972 Runner.Worker
-   1914    1909 110404 provjobd1121946
- 197772  197771 79104 clang++.real
-   1962    1863 74740 Runner.Listener
+  35234   33239 3666160 ninja
+  33239   33229 223232 soong_ui
+ 204953  204952 148744 clang++.real
+   1978    1962 118612 Runner.Worker
+   1914    1909 108792 provjobd1121946
+ 204964  204963 106432 clang++.real
+ 204969  204968 96572 clang++.real
+   1962    1863 74860 Runner.Listener
+ 204975  204974 62200 clang++.real
    1275    1004 33056 ExtHandler
     926       1 24188 networkd-dispat
- 197779   33227 21888 python3
+ 204981   33227 21820 python3
       1       0 16192 systemd
-  25442       1 15244 systemd-journal
+  25442       1 15248 systemd-journal
 --- oom messages
 
---- build.log (26369 lines), last 150:
-[ 67% 22556/33265] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp [arm] (priority: 12)
-[ 67% 22557/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
-[ 67% 22558/33265] //system/core/healthd:libhealthd_charger static link libhealthd_charger.a (priority: 12)
-[ 67% 22559/33265] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a (priority: 12)
-[ 67% 22560/33265] //system/core/healthd:libhealthd_charger_ui static link libhealthd_charger_ui.a (priority: 12)
-[ 67% 22561/33265] //system/core/healthd:libhealthd_draw static link libhealthd_draw.a (priority: 12)
-[ 67% 22562/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 12)
-[ 67% 22563/33265] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a (priority: 12)
-[ 67% 22564/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
-[ 67% 22565/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 12)
-[ 67% 22566/33265] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 12)
-[ 67% 22567/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
-[ 67% 22568/33265] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 12)
-[ 67% 22569/33265] //hardware/interfaces/health/utils/libhealthshim:libhealthshim static link libhealthshim.a (priority: 12)
-[ 67% 22570/33265] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [arm] (priority: 12)
-[ 67% 22571/33265] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [arm] (priority: 12)
-[ 67% 22572/33265] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a (priority: 12)
-[ 67% 22573/33265] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so [arm] (priority: 12)
-[ 67% 22574/33265] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a [arm] (priority: 12)
-[ 67% 22575/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 12)
-[ 67% 22576/33265] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 12)
-[ 67% 22577/33265] //system/core/init:libinit clang++ action.cpp (priority: 12)
-[ 67% 22578/33265] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 12)
-hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
-  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
-      |                                                                   ^
-1 warning generated.
-[ 67% 22579/33265] //system/core/init:libinit clang++ action_manager.cpp (priority: 12)
-[ 67% 22580/33265] //system/core/init:libinit clang++ capabilities.cpp (priority: 12)
-[ 67% 22581/33265] //system/core/init:libinit clang++ action_parser.cpp (priority: 12)
-[ 67% 22582/33265] //system/core/init:libinit clang++ epoll.cpp (priority: 12)
-[ 67% 22583/33265] //system/core/init:libinit clang++ import_parser.cpp (priority: 12)
-[ 67% 22584/33265] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 12)
-[ 67% 22585/33265] //system/core/init:libinit clang++ keychords.cpp (priority: 12)
-[ 67% 22586/33265] //system/core/init:libinit clang++ property_type.cpp (priority: 12)
-[ 67% 22587/33265] //system/core/init:libinit clang++ parser.cpp (priority: 12)
-[ 67% 22588/33265] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 12)
-[ 67% 22589/33265] //system/core/init:libinit clang++ service_list.cpp (priority: 12)
-[ 67% 22590/33265] //system/core/init:libinit clang++ service_utils.cpp (priority: 12)
-[ 67% 22591/33265] //system/core/init:libinit clang++ service.cpp (priority: 12)
-system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
-  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
-      |              ^
-system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
-   82 | [[deprecated("Unsupported in memcg v2")]]
-      |   ^
-1 warning generated.
-[ 67% 22592/33265] //system/core/init:libinit clang++ tokenizer.cpp (priority: 12)
-[ 67% 22593/33265] //system/core/init:libinit clang++ service_parser.cpp (priority: 12)
-[ 67% 22594/33265] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 12)
-[ 67% 22595/33265] //system/core/init:libinit clang++ subcontext.cpp (priority: 12)
-[ 67% 22596/33265] //system/core/init:libinit clang++ util.cpp (priority: 12)
-[ 67% 22597/33265] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 12)
-[ 67% 22598/33265] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 12)
-[ 67% 22599/33265] //system/core/init:libinit clang++ bootchart.cpp (priority: 12)
-[ 67% 22600/33265] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 12)
-[ 67% 22601/33265] //system/core/init:libinit clang++ devices.cpp (priority: 12)
-[ 67% 22602/33265] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 12)
-[ 67% 22603/33265] //system/core/init:libinit clang++ builtins.cpp (priority: 12)
-[ 67% 22604/33265] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 12)
-[ 67% 22605/33265] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 12)
-[ 67% 22606/33265] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 12)
-[ 67% 22607/33265] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 12)
-[ 67% 22608/33265] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 12)
-[ 67% 22609/33265] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 12)
-[ 67% 22610/33265] //system/core/init:libinit clang++ mount_handler.cpp (priority: 12)
-[ 67% 22611/33265] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 12)
-[ 67% 22612/33265] //system/core/init:libinit clang++ init.cpp (priority: 12)
-[ 67% 22613/33265] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 12)
-[ 67% 22614/33265] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 12)
-[ 67% 22615/33265] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 12)
-[ 67% 22616/33265] //system/core/init:libinit clang++ property_service.cpp (priority: 12)
-[ 67% 22617/33265] //system/core/init:libinit clang++ security.cpp (priority: 12)
-[ 67% 22618/33265] //system/core/init:libinit clang++ reboot.cpp (priority: 12)
-[ 67% 22619/33265] //system/core/init:libinit clang++ selabel.cpp (priority: 12)
-[ 67% 22620/33265] //system/core/init:libinit clang++ switch_root.cpp (priority: 12)
-[ 68% 22621/33265] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 12)
-[ 68% 22622/33265] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 12)
-[ 68% 22623/33265] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 12)
-[ 68% 22624/33265] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 12)
-system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
-  196 |             .fd = device_fd_.get(),
-      |             ~~~~~~^~~~~~~~~~~~~~~~
-system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
-  195 |             .events = POLLIN,
-      |                       ^~~~~~
-bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
-    9 | #define POLLIN 0x0001
-      |                ^~~~~~
-1 warning generated.
-[ 68% 22625/33265] //system/core/init:libinit clang++ selinux.cpp (priority: 12)
-[ 68% 22626/33265] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp (priority: 12)
-[ 68% 22627/33265] //bootable/recovery/install:libinstall static link libinstall.a [arm] (priority: 12)
-[ 68% 22628/33265] //external/libjpeg-turbo:libjpeg generate toc libjpeg.so [arm] (priority: 12)
-[ 68% 22629/33265] //external/json-c:libjson-c clang arraylist.c (priority: 12)
-[ 68% 22630/33265] //external/json-c:libjson-c clang debug.c (priority: 12)
-[ 68% 22631/33265] //external/json-c:libjson-c clang json_c_version.c (priority: 12)
-[ 68% 22632/33265] //system/core/init:libinit clang++ cpp/com_android_apex.cpp (priority: 12)
-[ 68% 22633/33265] //external/json-c:libjson-c clang json_object.c (priority: 12)
-[ 68% 22634/33265] //external/json-c:libjson-c clang json_object_iterator.c (priority: 12)
-[ 68% 22635/33265] //external/json-c:libjson-c clang json_util.c (priority: 12)
-[ 68% 22636/33265] //external/json-c:libjson-c clang json_visit.c (priority: 12)
-[ 68% 22637/33265] //external/json-c:libjson-c clang json_tokener.c (priority: 12)
-[ 68% 22638/33265] //external/json-c:libjson-c clang printbuf.c (priority: 12)
-[ 68% 22639/33265] //external/json-c:libjson-c clang linkhash.c (priority: 12)
-[ 68% 22640/33265] //external/json-c:libjson-c clang random_seed.c (priority: 12)
-[ 68% 22641/33265] //external/json-c:libjson-c clang strerror_override.c (priority: 12)
-[ 68% 22642/33265] //external/json-c:libjson-c clang json_patch.c (priority: 12)
-[ 68% 22643/33265] //external/json-c:libjson-c clang json_pointer.c (priority: 12)
-[ 68% 22644/33265] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so (priority: 12)
-[ 68% 22645/33265] //system/core/init:libinit clang++ ueventd.cpp (priority: 12)
-[ 68% 22646/33265] //system/core/init:libinit clang++ ueventd_parser.cpp (priority: 12)
-[ 68% 22647/33265] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so [arm] (priority: 12)
-[ 68% 22648/33265] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm] (priority: 12)
-[ 68% 22649/33265] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a [arm] (priority: 12)
-[ 68% 22650/33265] //system/libvintf:libkernelconfigs static link libkernelconfigs.a [arm] (priority: 12)
-[ 68% 22651/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_key.cpp (priority: 12)
-[ 68% 22652/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [apex31] (priority: 12)
-[ 68% 22653/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_engine.cpp (priority: 12)
-[ 68% 22654/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [apex31] (priority: 12)
-[ 68% 22655/33265] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [apex31] (priority: 12)
-[ 68% 22656/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_key.cpp [arm] (priority: 12)
-[ 68% 22657/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_operation.cpp (priority: 12)
-[ 68% 22658/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_engine.cpp [arm] (priority: 12)
-[ 68% 22659/33265] //system/keymaster:libkeymaster4 clang++ android_keymaster/keymaster_configuration.cpp (priority: 12)
-[ 68% 22660/33265] //system/keymaster:libkeymaster4 clang++ legacy_support/keymaster_passthrough_operation.cpp [arm] (priority: 12)
-[ 68% 22661/33265] //system/keymaster:libkeymaster4 clang++ ng/AndroidKeymaster4Device.cpp (priority: 12)
-[ 68% 22662/33265] //system/keymaster:libkeymaster4 clang++ android_keymaster/keymaster_configuration.cpp [arm] (priority: 12)
-[ 68% 22663/33265] //system/keymaster:libkeymaster4 clang++ ng/AndroidKeymaster4Device.cpp [arm] (priority: 12)
-[ 68% 22664/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp (priority: 12)
-[ 68% 22665/33265] //system/security/keystore-engine:libkeystore-engine-wifi-hidl generate toc libkeystore-engine-wifi-hidl.so (priority: 12)
-[ 68% 22666/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp (priority: 12)
-[ 68% 22667/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp (priority: 12)
-[ 68% 22668/33265] //system/security/keystore-engine:libkeystore-engine-wifi-hidl clang++ android_engine.cpp [arm] (priority: 12)
-[ 68% 22669/33265] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp (priority: 12)
-[ 68% 22670/33265] //system/vold:libkeystoreinfo strip libkeystoreinfo.so (priority: 12)
-[ 68% 22671/33265] //system/security/keystore2/aaid:libkeystore2_aaid clang++ aaid.cpp [arm] (priority: 12)
-[ 68% 22672/33265] //system/security/keystore2/src/km_compat:libkm_compat generate toc libkm_compat.so [arm] (priority: 12)
-[ 68% 22673/33265] //packages/modules/Gki/libkver:libkver static link libkver.a [arm] (priority: 12)
-[ 68% 22674/33265] //bionic/linker:liblinker_main static link liblinker_main.a (priority: 12)
-[ 68% 22675/33265] //bionic/linker:liblinker_malloc static link liblinker_malloc.a (priority: 12)
-[ 68% 22676/33265] //system/logging/liblog:liblog static link liblog.a (priority: 12)
-[ 68% 22677/33265] //system/logging/liblog:liblog static link liblog.a (priority: 12)
-[ 68% 22678/33265] //system/logging/liblog:liblog static link liblog.a (priority: 12)
-[ 68% 22679/33265] //system/logging/liblog:liblog_for_runtime_apex static link liblog_for_runtime_apex.a (priority: 12)
-[ 68% 22680/33265] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_list.cpp [linux_glibc] (priority: 12)
-::notice::Recovery build heartbeat at 11:13:48 UTC
+--- build.log (27592 lines), last 150:
+[ 71% 23754/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc [arm] (priority: 12)
+[ 71% 23755/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal_exynos.pbzero.cc [arm] (priority: 12)
+[ 71% 23756/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ufs.pbzero.cc [arm] (priority: 12)
+[ 71% 23757/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/v4l2.pbzero.cc [arm] (priority: 12)
+[ 71% 23758/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/virtio_gpu.pbzero.cc [arm] (priority: 12)
+[ 71% 23759/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/virtio_video.pbzero.cc [arm] (priority: 12)
+[ 71% 23760/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc [arm] (priority: 12)
+[ 71% 23761/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc [arm] (priority: 12)
+[ 71% 23762/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc [arm] (priority: 12)
+[ 71% 23763/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23764/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23765/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23766/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23767/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc [arm] (priority: 12)
+[ 71% 23768/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc [arm] (priority: 12)
+[ 71% 23769/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23770/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace_uuid.pbzero.cc [arm] (priority: 12)
+[ 71% 23771/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc [arm] (priority: 12)
+[ 71% 23772/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23773/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc [arm] (priority: 12)
+[ 71% 23774/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc [arm] (priority: 12)
+[ 71% 23775/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/remote_clock_sync.pbzero.cc [arm] (priority: 12)
+[ 71% 23776/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc [arm] (priority: 12)
+[ 71% 23777/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc [arm] (priority: 12)
+[ 71% 23778/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23779/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc [arm] (priority: 12)
+[ 71% 23780/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc [arm] (priority: 12)
+[ 71% 23781/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc [arm] (priority: 12)
+[ 71% 23782/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc [arm] (priority: 12)
+[ 71% 23783/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23784/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc [arm] (priority: 12)
+[ 71% 23785/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/android_entity_state_residency.pbzero.cc [arm] (priority: 12)
+[ 71% 23786/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc [arm] (priority: 12)
+[ 71% 23787/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc [arm] (priority: 12)
+[ 71% 23788/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc [arm] (priority: 12)
+[ 71% 23789/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc [arm] (priority: 12)
+[ 71% 23790/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc [arm] (priority: 12)
+[ 71% 23791/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc [arm] (priority: 12)
+[ 71% 23792/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc [arm] (priority: 12)
+[ 71% 23793/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc [arm] (priority: 12)
+[ 71% 23794/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc [arm] (priority: 12)
+[ 71% 23795/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/statsd/statsd_atom.pbzero.cc [arm] (priority: 12)
+[ 71% 23796/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc [arm] (priority: 12)
+[ 71% 23797/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23798/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc [arm] (priority: 12)
+[ 71% 23799/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc [arm] (priority: 12)
+[ 71% 23800/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_active_processes.gen.cc [arm] (priority: 12)
+[ 71% 23801/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc [arm] (priority: 12)
+[ 71% 23802/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc [arm] (priority: 12)
+[ 71% 23803/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc [arm] (priority: 12)
+[ 71% 23804/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc [arm] (priority: 12)
+[ 71% 23805/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.gen.cc [arm] (priority: 12)
+[ 71% 23806/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.gen.cc [arm] (priority: 12)
+[ 71% 23807/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc [arm] (priority: 12)
+[ 71% 23808/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.gen.cc [arm] (priority: 12)
+[ 71% 23809/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.gen.cc [arm] (priority: 12)
+[ 71% 23810/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.gen.cc [arm] (priority: 12)
+[ 71% 23811/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.gen.cc [arm] (priority: 12)
+[ 71% 23812/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.gen.cc [arm] (priority: 12)
+[ 71% 23813/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.gen.cc [arm] (priority: 12)
+[ 71% 23814/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.gen.cc [arm] (priority: 12)
+[ 71% 23815/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.gen.cc [arm] (priority: 12)
+[ 71% 23816/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.gen.cc [arm] (priority: 12)
+[ 71% 23817/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.gen.cc [arm] (priority: 12)
+[ 71% 23818/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/range_of_interest.gen.cc [arm] (priority: 12)
+[ 71% 23819/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/screenshot.gen.cc [arm] (priority: 12)
+[ 71% 23820/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.gen.cc [arm] (priority: 12)
+[ 71% 23821/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.gen.cc [arm] (priority: 12)
+[ 71% 23822/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_active_processes.pbzero.cc [arm] (priority: 12)
+[ 71% 23823/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23824/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pbzero.cc [arm] (priority: 12)
+[ 71% 23825/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23826/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pbzero.cc [arm] (priority: 12)
+[ 71% 23827/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pbzero.cc [arm] (priority: 12)
+[ 71% 23828/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pbzero.cc [arm] (priority: 12)
+[ 71% 23829/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23830/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pbzero.cc [arm] (priority: 12)
+[ 71% 23831/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pbzero.cc [arm] (priority: 12)
+[ 71% 23832/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23833/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23834/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pbzero.cc [arm] (priority: 12)
+[ 71% 23835/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23836/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23837/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pbzero.cc [arm] (priority: 12)
+[ 71% 23838/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23839/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pbzero.cc [arm] (priority: 12)
+[ 71% 23840/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pbzero.cc [arm] (priority: 12)
+[ 71% 23841/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23842/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/range_of_interest.pbzero.cc [arm] (priority: 12)
+[ 71% 23843/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/screenshot.pbzero.cc [arm] (priority: 12)
+[ 71% 23844/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.gen.cc [arm] (priority: 12)
+[ 71% 23845/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pbzero.cc [arm] (priority: 12)
+[ 71% 23846/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pbzero.cc [arm] (priority: 12)
+[ 71% 23847/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23848/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pbzero.cc [arm] (priority: 12)
+[ 71% 23849/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pbzero.cc [arm] (priority: 12)
+[ 71% 23850/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/translation/translation_table.pbzero.cc [arm] (priority: 12)
+[ 71% 23851/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.gen.cc [arm] (priority: 12)
+[ 71% 23852/33265] //external/perfetto:libperfetto_c clang++ src/android_internal/lazy_library_loader.cc [arm] (priority: 12)
+[ 71% 23853/33265] //external/perfetto:libperfetto_c clang++ src/android_stats/statsd_logging_helper.cc [arm] (priority: 12)
+[ 71% 23854/33265] //external/perfetto:libperfetto_c clang++ src/base/android_utils.cc [arm] (priority: 12)
+[ 71% 23855/33265] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.gen.cc [arm] (priority: 12)
+[ 71% 23856/33265] //external/perfetto:libperfetto_c clang++ src/base/ctrl_c_handler.cc [arm] (priority: 12)
+[ 71% 23857/33265] //external/perfetto:libperfetto_c clang++ src/base/base64.cc [arm] (priority: 12)
+[ 71% 23858/33265] //external/perfetto:libperfetto_c clang++ src/base/crash_keys.cc [arm] (priority: 12)
+[ 71% 23859/33265] //external/perfetto:libperfetto_c clang++ src/base/event_fd.cc [arm] (priority: 12)
+[ 71% 23860/33265] //external/perfetto:libperfetto_c clang++ src/base/getopt_compat.cc [arm] (priority: 12)
+[ 71% 23861/33265] //external/perfetto:libperfetto_c clang++ src/base/file_utils.cc [arm] (priority: 12)
+[ 71% 23862/33265] //external/perfetto:libperfetto_c clang++ src/base/logging.cc [arm] (priority: 12)
+[ 71% 23863/33265] //external/perfetto:libperfetto_c clang++ src/base/paged_memory.cc [arm] (priority: 12)
+[ 71% 23864/33265] //external/perfetto:libperfetto_c clang++ src/base/metatrace.cc [arm] (priority: 12)
+[ 71% 23865/33265] //external/perfetto:libperfetto_c clang++ src/base/pipe.cc [arm] (priority: 12)
+[ 71% 23866/33265] //external/perfetto:libperfetto_c clang++ src/base/periodic_task.cc [arm] (priority: 12)
+[ 71% 23867/33265] //external/perfetto:libperfetto_c clang++ src/base/scoped_mmap.cc [arm] (priority: 12)
+[ 71% 23868/33265] //external/perfetto:libperfetto_c clang++ src/base/status.cc [arm] (priority: 12)
+[ 71% 23869/33265] //external/perfetto:libperfetto_c clang++ src/base/string_splitter.cc [arm] (priority: 12)
+[ 71% 23870/33265] //external/perfetto:libperfetto_c clang++ src/base/string_utils.cc [arm] (priority: 12)
+[ 71% 23871/33265] //external/perfetto:libperfetto_c clang++ src/base/string_view.cc [arm] (priority: 12)
+[ 71% 23872/33265] //external/perfetto:libperfetto_c clang++ src/base/string_view_splitter.cc [arm] (priority: 12)
+[ 71% 23873/33265] //external/perfetto:libperfetto_c clang++ src/base/subprocess.cc [arm] (priority: 12)
+[ 71% 23874/33265] //external/perfetto:libperfetto_c clang++ src/base/subprocess_windows.cc [arm] (priority: 12)
+[ 71% 23875/33265] //external/perfetto:libperfetto_c clang++ src/base/temp_file.cc [arm] (priority: 12)
+[ 71% 23876/33265] //external/perfetto:libperfetto_c clang++ src/base/subprocess_posix.cc [arm] (priority: 12)
+[ 71% 23877/33265] //external/perfetto:libperfetto_c clang++ src/base/thread_checker.cc [arm] (priority: 12)
+[ 71% 23878/33265] //external/perfetto:libperfetto_c clang++ src/base/thread_utils.cc [arm] (priority: 12)
+[ 71% 23879/33265] //external/perfetto:libperfetto_c clang++ src/base/time.cc [arm] (priority: 12)
+[ 71% 23880/33265] //external/perfetto:libperfetto_c clang++ src/base/thread_task_runner.cc [arm] (priority: 12)
+[ 71% 23881/33265] //external/perfetto:libperfetto_c clang++ src/base/utils.cc [arm] (priority: 12)
+[ 71% 23882/33265] //external/perfetto:libperfetto_c clang++ src/base/unix_task_runner.cc [arm] (priority: 12)
+[ 71% 23883/33265] //external/perfetto:libperfetto_c clang++ src/base/virtual_destructors.cc [arm] (priority: 12)
+[ 71% 23884/33265] //external/perfetto:libperfetto_c clang++ src/base/waitable_event.cc [arm] (priority: 12)
+[ 71% 23885/33265] //external/perfetto:libperfetto_c clang++ src/base/uuid.cc [arm] (priority: 12)
+[ 71% 23886/33265] //external/perfetto:libperfetto_c clang++ src/base/weak_runner.cc [arm] (priority: 12)
+[ 71% 23887/33265] //external/perfetto:libperfetto_c clang++ src/base/version.cc [arm] (priority: 12)
+[ 71% 23888/33265] //external/perfetto:libperfetto_c clang++ src/base/watchdog_posix.cc [arm] (priority: 12)
+[ 71% 23889/33265] //external/perfetto:libperfetto_c clang++ src/base/clock_snapshots.cc [arm] (priority: 12)
+[ 71% 23890/33265] //external/perfetto:libperfetto_c clang++ src/base/unix_socket.cc [arm] (priority: 12)
+[ 71% 23891/33265] //external/perfetto:libperfetto_c clang++ src/ipc/service_proxy.cc [arm] (priority: 12)
+[ 71% 23892/33265] //external/perfetto:libperfetto_c clang++ src/ipc/buffered_frame_deserializer.cc [arm] (priority: 12)
+[ 71% 23893/33265] //external/perfetto:libperfetto_c clang++ src/ipc/client_impl.cc [arm] (priority: 12)
+[ 71% 23894/33265] //external/perfetto:libperfetto_c clang++ src/ipc/deferred.cc [arm] (priority: 12)
+[ 71% 23895/33265] //external/perfetto:libperfetto_c clang++ src/ipc/virtual_destructors.cc [arm] (priority: 12)
+[ 71% 23896/33265] //external/perfetto:libperfetto_c clang++ src/protozero/filtering/filter_bytecode_parser.cc [arm] (priority: 12)
+[ 71% 23897/33265] //external/perfetto:libperfetto_c clang++ src/protozero/filtering/message_filter.cc [arm] (priority: 12)
+[ 71% 23898/33265] //external/perfetto:libperfetto_c clang++ src/ipc/host_impl.cc [arm] (priority: 12)
+[ 71% 23899/33265] //external/perfetto:libperfetto_c clang++ src/protozero/field.cc [arm] (priority: 12)
+::notice::Recovery build heartbeat at 11:14:50 UTC
                total        used        free      shared  buff/cache   available
 Mem:            15Gi       5.0Gi       1.6Gi        42Mi       9.4Gi        10Gi
 Swap:           11Gi       129Mi        11Gi
